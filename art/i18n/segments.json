@@ -1,6 +1,6 @@
 {
-"e0329c09b": {
-"s": "Ảnh mùa vụ cà phê của MeDili: vườn vào mùa, hái bằng tay, máy cày chở bao rời vườn, phơi và xay xát, pha cà phê giữa đồi.",
+"faa74ac3f": {
+"s": "Ảnh mùa vụ cà phê của MeDili: vườn vào mùa, hái bằng tay, máy cày chở bao rời vườn, phơi và xay xát.",
 "k": "a",
 "f": [
 "anh-vuon.html"
@@ -5300,8 +5300,8 @@
 ],
 "c": "Từ cành chín <em>đến sân phơi.</em>"
 },
-"f40bdc26b": {
-"s": "Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, phơi và xay xát, rồi pha cà phê giữa đồi. Bấm vào ảnh để xem lớn.",
+"f5253e286": {
+"s": "Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, rồi phơi và xay xát. Bấm vào ảnh để xem lớn.",
 "k": "h",
 "f": [
 "anh-vuon.html"
@@ -5471,6 +5471,7 @@
 "k": "a",
 "f": [
 "anh-vuon.html",
+"index.html",
 "vung-trong.html"
 ],
 "c": ""
@@ -5623,8 +5624,7 @@
 "s": "Bàn tay hái giữa những chùm cà phê chín",
 "k": "a",
 "f": [
-"anh-vuon.html",
-"index.html"
+"anh-vuon.html"
 ],
 "c": ""
 },
