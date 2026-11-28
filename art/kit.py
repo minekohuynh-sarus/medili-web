@@ -71,6 +71,10 @@ PRIMARY_KEEP = {'gia-ca-phe.html': 9, 'horeca.html': 8, 'cau-chuyen.html': 7, 'j
                 'vung-trong.html': 4, 'quan-medili.html': 3, 'xuong-rang.html': 2, 'anh-vuon.html': 1}
 
 
+LOGO_MH = ('<img class="mh-lg" src="assets/logo-chu-mau.png" alt="MeDili Café" width="120" height="30">'
+           '<img class="mh-lg d" src="assets/logo-chu-kem.png" alt="MeDili Café" width="120" height="30">')
+
+
 def _cur(href, current):
     return ' aria-current="page"' if (href == current or (href == './' and current == 'index.html')) else ''
 
@@ -98,7 +102,9 @@ def header(current):
     prim = ''.join(_prim(h, t, current) for h, t in PRIMARY)
     cols = ''.join('<div class="mh-c"><p class="mh-g">' + g + '</p><ul>' +
                    ''.join(f'<li><a href="{h}"{_cur(h, current)}>{t}</a></li>' for h, t in items) + '</ul></div>' for g, items in GROUPS)
-    return (notice() + f'<div class="mh"><div class="mh-in"><a class="mh-b" href="./">MeDili Café</a>'
+    # Logo chữ MeDili ở đầu trang thay cho dòng chữ "MeDili Café" (nâng cấp giao diện 29/11/2026).
+    # assets/logo-chu-*.png: phần chữ MeDili cắt từ logo-mau/logo-kem (bỏ dòng CAFÉ · DI LINH vì quá nhỏ ở cỡ 30px), 384×96.
+    return (notice() + f'<div class="mh"><div class="mh-in"><a class="mh-b" href="./">{LOGO_MH}</a>'
             f'<nav class="mh-p" aria-label="Mục chính">{prim}</nav>'
             f'<details class="mh-m" id="mhm"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></summary>'
             f'<nav class="mh-pan" aria-label="Tất cả trang"><div class="mh-grid">{cols}</div></nav></details>'
@@ -199,6 +205,7 @@ ICON = {
     'phantu': '<circle cx="6" cy="16.5" r="2.6"/><circle cx="12" cy="6.5" r="2.6"/><circle class="fi" cx="18" cy="16.5" r="2.6"/><path d="M7.4 14.2l3.2-5.4M13.4 8.8l3.2 5.4M8.6 16.5h6.8"/>',
     'banhxe': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3v5.8M12 15.2V21M3 12h5.8M15.2 12H21M5.6 5.6l4.1 4.1M14.3 14.3l4.1 4.1M18.4 5.6l-4.1 4.1M9.7 14.3l-4.1 4.1"/>',
     'la': '<path d="M5 19c0-8.5 5.2-13.6 14.5-14.5C18.6 13.8 13.5 19 5 19z"/><path d="M5 19l8.5-8.5"/>',
+    'the': '<rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3 9.5h18M7 14.5h4"/>',
     'soi': '<ellipse cx="7" cy="12" rx="4.2" ry="6.6"/><path d="M7 6.8v10.4"/><ellipse cx="17" cy="12" rx="4.2" ry="6.6"/><path d="M17 6.6c2.6 3-2.6 7.2 0 10.8"/>',
 }
 
@@ -323,7 +330,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* menu */
 .mh{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--panel);border-bottom:1px solid var(--rule)}
 .mh-in{max-width:1560px;margin:auto;display:flex;align-items:center;gap:8px 14px;padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.mh-b{font:700 1rem var(--body);color:var(--accent);text-decoration:none;white-space:nowrap;margin-right:auto}
+.mh-b{display:flex;align-items:center;min-height:44px;flex:none;margin-right:auto;padding-right:6px;text-decoration:none}
+.mh-lg{display:block;width:auto;height:30px}
+.mh-lg.d{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mh-lg{display:none}:root:not([data-theme="light"]) .mh-lg.d{display:block}}
+:root[data-theme="dark"] .mh-lg{display:none}:root[data-theme="dark"] .mh-lg.d{display:block}
 .mh-p{display:flex;align-items:center;gap:4px 18px;font:600 .88rem/1.3 var(--body);min-width:0;flex:0 1 auto;overflow:hidden}
 .mh-p a{color:var(--ink);text-decoration:none;white-space:nowrap;padding:5px 1px;border-bottom:2px solid transparent;line-height:1.3}
 .mh-p a:hover{color:var(--accent)}
@@ -349,7 +360,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .mh-cn{position:absolute;top:-6px;right:-7px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:var(--accent);color:var(--on-accent);font:700 .68rem/19px var(--body);text-align:center;box-shadow:0 0 0 2px var(--panel)}
 @media (max-width:1023px){.mh-p{display:none}}
 @media (max-width:980px){.mh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.mh-grid{grid-template-columns:minmax(0,1fr);gap:14px}.mh-c a{padding:8px 0;font-size:1rem}.mh-b{font-size:.95rem}}
+@media (max-width:560px){.mh-grid{grid-template-columns:minmax(0,1fr);gap:14px}.mh-c a{padding:8px 0;font-size:1rem}.mh-lg{height:26px}}
 @media (max-width:430px){.mh-in{gap:6px}.mh-m>summary{padding:8px 10px}.mh-m>summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.mh-go{padding:7px 11px}}
 
 /* chân trang */
@@ -628,7 +639,6 @@ body{font-size:16px}
 @media (min-width:821px){.meta span,.meta b{font-size:12px}}
 .warn b,#verdict.warn b{color:var(--warn-t)}
 .chain .nd span{color:var(--band-t)}
-.mh-b{padding-block:8px}
 .pd-bc a,.pd-bc span{display:inline-block;padding-block:4px}
 .sh-h a{display:inline-block;padding-block:3px}
 :where(details)>summary{padding-block:3px}
@@ -647,7 +657,7 @@ section.card>p,.p-sec>p,.mnote,.note,.src,.tt-art>p,p.lead{max-width:68ch}
  .pd-st button{width:44px;height:44px}
  input[type=range]{min-height:44px}
  input[type=checkbox],input[type=radio]{width:22px;height:22px}
- .tt-cp{min-height:32px;min-width:44px}
+ .tt-cp{min-height:44px;min-width:44px}
  .lnks a,.mf-col>a{min-height:44px;display:flex;align-items:center}
  .pd-l select,.zalo a,.zalo button,[data-copy]{min-height:44px}
  .mh-i,.mh-m>summary,.mh-l>summary,.mh-go{position:relative}
@@ -661,10 +671,110 @@ section.card>p,.p-sec>p,.mnote,.note,.src,.tt-art>p,p.lead{max-width:68ch}
 @media (hover:hover){.fl-b:hover::after,.fl-b:focus-visible::after{transform:translate(0,-50%)}}
 @media (min-width:601px){.mf-base{padding-left:0;padding-right:76px}}
 """
+# Nâng cấp giao diện (chị Ngân 29/11/2026: "website triệu đô", hiện đại, sang trọng, dễ dùng). Giữ bảng màu phong thủy Thổ:
+# nâu, vàng đất, đỏ gạch, kem; không xanh lá, không đen, tránh xanh dương. Đặt sau STD_CSS nên đè được CSS từng trang.
+# Đầu trang có logo, nền kem trong mờ, đổ bóng nhẹ khi cuộn. Nút to và rõ hơn, có hiệu ứng khi rê chuột.
+# Thẻ viền mảnh, bóng mềm; thẻ bấm được nhích lên khi rê chuột. Ảnh bỏ viền. Tiêu đề mục lớn hơn, khoảng cách giữa các mục rộng hơn.
+# Ô nhập viền đậm hơn (tương phản ≥ 3:1 theo WCAG 1.4.11), ô sai có viền đỏ. Điện thoại: các dãy thẻ ở trang chủ vuốt ngang thay cho xếp dọc.
+LUX_CSS = """
+:root{--mhh:57px;--ease:cubic-bezier(.22,.7,.2,1);--line:color-mix(in srgb,var(--rule) 68%,var(--panel));
+ --fld:color-mix(in srgb,var(--ink) 56%,var(--panel));
+ --sh1:0 1px 2px rgba(74,44,26,.05),0 12px 28px -20px rgba(74,44,26,.36);
+ --sh2:0 2px 6px rgba(74,44,26,.06),0 26px 48px -26px rgba(74,44,26,.5)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sh1:0 1px 2px rgba(14,7,3,.3),0 12px 28px -18px rgba(14,7,3,.62);--sh2:0 2px 6px rgba(14,7,3,.3),0 26px 48px -24px rgba(14,7,3,.78)}}
+:root[data-theme="dark"]{--sh1:0 1px 2px rgba(14,7,3,.3),0 12px 28px -18px rgba(14,7,3,.62);--sh2:0 2px 6px rgba(14,7,3,.3),0 26px 48px -24px rgba(14,7,3,.78)}
+html{scroll-padding-top:calc(var(--mhh) + 14px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::selection{background:#EBC793;color:#4A2C1A}
+/* đầu trang */
+.mh{background:var(--panel);border-bottom-color:var(--line);transition:box-shadow .3s var(--ease)}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+ .mh{background:color-mix(in srgb,var(--panel) 84%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(16px);backdrop-filter:saturate(1.6) blur(16px)}}
+.mh.sc{box-shadow:0 14px 34px -26px rgba(74,44,26,.7)}
+.mh-in{padding-block:6px}
+.mh-pan{max-height:calc(100vh - var(--mhh) - env(safe-area-inset-top,0px))}
+.mh-p{gap:4px 20px}
+.mh-p a,.mh-d>summary,.mh-i,.mh-m>summary,.mh-l>summary{transition:color .2s,border-color .2s,background-color .2s}
+.mh-m>summary,.mh-l>summary{min-height:36px}
+.mh-go{box-shadow:0 8px 16px -10px rgba(158,59,38,.8);transition:background-color .2s,box-shadow .2s}
+@media (min-width:431px){.mh-go{padding:8px 16px}}
+@media (hover:hover){.mh-go:hover{background:color-mix(in srgb,var(--accent) 85%,#2A1208)}}
+.cs-tabs{top:calc(var(--mhh) + env(safe-area-inset-top,0px))}
+/* đầu trang trên điện thoại: logo, Menu, ngôn ngữ, tìm, giỏ, Cửa hàng vừa một hàng từ 320px (đo 375, 390: trước đó nút Cửa hàng sát/lố mép phải) */
+@media (max-width:430px){.mh-in{gap:4px}.mh-b{padding-right:0}.mh-lg{height:24px}.mh-i{width:34px;height:34px}.mh-go{padding:7px 10px;font-size:.82rem}}
+@media (max-width:374px){.mh-lg{height:22px}.mh-m>summary,.mh-l>summary{padding-inline:7px}.mh-go{padding:7px 9px}}
+@media (max-width:340px){.mh-i[href$="tim-kiem.html"]{display:none}}
+/* nút */
+.btn,.pill{transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),box-shadow .25s var(--ease),transform .2s var(--ease)}
+.btn{padding:10px 18px}
+.btn.small{padding:7px 13px}
+.btn.main{box-shadow:0 10px 20px -12px rgba(158,59,38,.85)}
+@media (hover:hover){
+ .btn.main:hover{background:color-mix(in srgb,var(--accent) 85%,#2A1208);border-color:color-mix(in srgb,var(--accent) 85%,#2A1208);box-shadow:0 14px 26px -14px rgba(158,59,38,.9)}
+ :where(.btn:not(.main)):hover{border-color:var(--accent);color:var(--accent)}}
+.btn:active{transform:translateY(1px)}
+:where(a,button,summary,.btn):focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:2px}
+/* thẻ, ảnh */
+.box,.card,.pst>li,.jcards a,.trip a,.sr-list a{border-color:var(--line)}
+.box,.wrap>.card,.wrap>section.card,.jcards a,.trip a,.sr-list a{box-shadow:var(--sh1)}
+.box .box{box-shadow:none}
+.pf img,.split img{border-color:transparent}
+.pf img{border-radius:16px}
+.trip img,.jcards .th svg{transition:transform .6s var(--ease)}
+@media (hover:hover){
+ a.box,.jcards a,.trip a,.sr-list a{transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+ a.box:hover,.jcards a:hover,.trip a:hover,.sr-list a:hover{transform:translateY(-3px);box-shadow:var(--sh2);border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+ .trip a:hover img,.jcards a:hover .th svg{transform:scale(1.04)}}
+@media (prefers-reduced-motion:reduce){a.box,.jcards a,.trip a,.sr-list a,.trip img,.jcards .th svg{transition:none!important;transform:none!important}}
+/* chữ, khoảng cách */
+.p-h2,section>h2{font-size:clamp(1.8rem,1.1rem + 2.1vw,2.7rem);line-height:1.08}
+.eye{letter-spacing:.11em}
+.wrap{gap:clamp(20px,2.2vw,30px)}
+.wrap.hm{gap:clamp(36px,4.4vw,64px)}
+.p-head .lgw,.wrap>header>.lgw,.wrap>article header>.lgw{display:none}
+.wrap>.p-head:first-child,.wrap>header:first-child{padding-top:clamp(4px,1.4vw,20px)}
+/* ô nhập */
+.p-form input,.p-form select,.p-form textarea,.pd-l select,.sh-row select,.ct-n select,.sh-s{border-color:var(--fld)}
+.p-form input,.p-form select,.p-form textarea,.pd-l select,.sh-row select,.ct-n select{transition:border-color .2s,box-shadow .2s}
+.p-form :is(input,select,textarea):focus,.pd-l select:focus,.sh-row select:focus,.ct-n select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)}
+.p-form [aria-invalid="true"]{border-color:var(--bad);box-shadow:0 0 0 3px color-mix(in srgb,var(--bad) 16%,transparent)}
+/* điện thoại: dãy thẻ vuốt ngang, chừa chỗ cho nút Zalo/FB */
+@media (max-width:640px){
+ .hm .g4,.hm .jcards,.trip{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;gap:12px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:4px max(16px,env(safe-area-inset-left,0px)) 16px;scroll-padding-inline:max(16px,env(safe-area-inset-left,0px))}
+ .hm .g4>*,.hm .jcards>*,.trip>li{scroll-snap-align:start;min-width:0}
+ .hm .g4::-webkit-scrollbar,.hm .jcards::-webkit-scrollbar,.trip::-webkit-scrollbar{display:none}}
+@media (max-width:600px){.phero .tick{margin-right:58px}}
+@media (pointer:coarse){
+ .pd-bc a{display:inline-flex;align-items:center;min-height:44px;padding:0 5px;margin-inline:-5px}
+ .opts label{min-height:44px}
+ :where(details)>summary{padding-block:11px}
+ .cs-tab{min-height:44px}
+ select{min-height:44px}
+ .ct-n select{min-height:44px;padding:6px 8px}
+ .pd-zl,.tru-l a{min-height:44px}
+ .rx-bal button{min-height:44px}.rx-st button{width:44px;height:44px}
+ .mh-i::after,.mh-m>summary::after,.mh-l>summary::after,.mh-go::after{inset:-7px -5px}
+ :where(details:not(.mh-m,.mh-l,.mh-d))>summary{min-height:44px}
+ label.pk,label.op{min-height:44px}}
+@media (pointer:coarse) and (max-width:374px){.mh-m>summary::after,.mh-l>summary::after{inset:-7px -6px}}
+.brandbar a{display:inline-block;padding-block:4px}
+/* chữ nhỏ còn sót dưới 12px ở các cỗ máy (đo 29/11/2026). Giữ cỡ cũ cho chữ trong thanh mốc thời gian Trái chín (.tl2): ô hẹp, chữ to hơn bị cắt. */
+:root :is(.dt span,.hd-jump a small,.pX b,.signs em,.r small,th.n>small,.tlx,.stk i){font-size:12px}
+:root #mix .stk i{font-size:12px}
+"""
+STD_CSS += LUX_CSS
+# Trang Giỏ hàng, Thanh toán trên điện thoại: ẩn nút Zalo/FB nổi (29/11/2026) vì nút nổi che nút Bỏ khỏi giỏ, giá, mã QR;
+# trong trang đã có link gửi đơn qua Zalo và số Zalo hỗ trợ.
+FLOAT_OFF_M = '@media (max-width:600px){.fl-c{display:none}footer.mf{padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}}'
+
 # Thanh mục chính (25/11/2026): không đủ chỗ thì ẩn bớt mục ít quan trọng (data-p nhỏ) thay vì đẩy nút Cửa hàng ra ngoài màn hình.
 COMMON_JS += ("(()=>{const n=document.querySelector('.mh-p');if(!n)return;const it=[...n.children].sort((a,b)=>(+a.dataset.p||0)-(+b.dataset.p||0));"
               "const fit=()=>{it.forEach(a=>a.hidden=false);if(!n.offsetWidth)return;for(const a of it){if(n.scrollWidth<=n.clientWidth+1)break;a.hidden=true}};"
               "fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit)})();\n")
+# Đầu trang đổ bóng nhẹ khi trang đã cuộn xuống (nâng cấp giao diện 29/11/2026).
+COMMON_JS += ("(()=>{const h=document.querySelector('.mh');if(!h)return;let s=-1;const f=()=>{const v=scrollY>4;if(v!==s){s=v;h.classList.toggle('sc',v)}};"
+              "f();addEventListener('scroll',f,{passive:true})})();\n")
 # Ngôn ngữ (25/11/2026): mỗi trang ghi lại ngôn ngữ khách đang xem, để trang chủ tiếng Việt (LANG_GO trong build_manus)
 # mở đúng ngôn ngữ lần sau. Không ghi khi trang chủ đang chuyển khách sang tiếng Anh (window.MD_GO).
 COMMON_JS += ("(()=>{const m={'zh-Hans':'zh'},set=v=>{try{localStorage.setItem('medili-lang',m[v]||v)}catch(e){}};const a=document.querySelector('.mh-l a[aria-current]');"

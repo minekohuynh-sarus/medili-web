@@ -83,7 +83,7 @@ def page():
     js = 'const B=' + json.dumps(BANK, ensure_ascii=False) + ';\n' + JS
     desc = ('Thanh toán đơn cà phê MeDili: chuyển khoản bằng mã QR (app ngân hàng, MoMo, ZaloPay) với số tiền và mã đơn điền sẵn, '
             'hoặc trả tiền mặt khi nhận hàng.')
-    out = doc(FILE, 'Thanh toán · MeDili', desc, body, css=CSS, js=js, wrap_cls='wrap pg', contact=False)
+    out = doc(FILE, 'Thanh toán · MeDili', desc, body, css=CSS + FLOAT_OFF_M, js=js, wrap_cls='wrap pg', contact=False)
     return out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="robots" content="noindex">', 1)
 
 

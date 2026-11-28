@@ -1,0 +1,9 @@
+{
+ "Mua ngay": {"en": "Buy now", "ja": "今すぐ購入", "zh": "立即购买"},
+ "Xóa lọc": {"en": "Clear filters", "ja": "絞り込みを解除", "zh": "清除筛选"},
+ "Giao hàng và đổi trả": {"en": "Delivery and returns", "ja": "配送と返品", "zh": "配送与退换货"},
+ "<1>Giao toàn quốc</1><2>Miễn phí giao cho đơn từ 10 kg</2>": {"en": "<1>Nationwide delivery</1><2>Free delivery on orders from 10 kg</2>", "ja": "<1>全国配送</1><2>10 kg以上のご注文は配送無料</2>", "zh": "<1>全国配送</1><2>订单满10公斤免运费</2>"},
+ "<1>Kiểm hàng khi nhận</1><2>Mở xem cùng người giao trước khi nhận</2>": {"en": "<1>Inspect on delivery</1><2>Check the goods with the courier before accepting</2>", "ja": "<1>受け取り時に検品</1><2>受け取る前に配達員と一緒に中身を確認</2>", "zh": "<1>收货时验货</1><2>签收前与快递员一起开箱查看</2>"},
+ "<1>Đổi trả trong 7 ngày</1><2>Khi hàng lỗi hoặc giao sai loại</2>": {"en": "<1>Returns within 7 days</1><2>For faulty goods or the wrong product</2>", "ja": "<1>7日以内の返品・交換</1><2>不良品や商品違いの場合</2>", "zh": "<1>7天内退换货</1><2>商品有问题或发错货时</2>"},
+ "<1>Thanh toán linh hoạt</1><2>Chuyển khoản QR hoặc tiền mặt khi nhận</2>": {"en": "<1>Flexible payment</1><2>QR bank transfer or cash on delivery</2>", "ja": "<1>選べるお支払い</1><2>QRコード振込または代金引換</2>", "zh": "<1>灵活付款</1><2>扫码转账或货到付款</2>"}
+}

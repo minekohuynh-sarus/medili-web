@@ -313,7 +313,10 @@ HOME_CSS = '''
 .tick b{font:700 .95rem var(--mono)}.tick i{font-style:normal;color:var(--accent);font-weight:600;margin-left:auto}
 .tick:hover{border-color:var(--accent)}
 .coll{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink)}.coll p{margin:0}.coll .ft{margin-top:auto}
-.coll .bag{display:block;width:30px;height:40px;background:var(--c);clip-path:polygon(14% 0,86% 0,100% 16%,100% 100%,0 100%,0 16%);border-radius:0 0 6px 6px;margin-bottom:6px}
+.coll .bag{position:relative;display:block;width:34px;height:44px;margin-bottom:8px;border-radius:0 0 6px 6px;clip-path:polygon(8% 0,92% 0,100% 8%,100% 100%,0 100%,0 8%);background:linear-gradient(90deg,rgba(30,18,12,.22),rgba(30,18,12,0) 14%,rgba(30,18,12,0) 84%,rgba(30,18,12,.26)),linear-gradient(160deg,color-mix(in srgb,var(--c) 80%,#FFF3D6),var(--c) 55%,color-mix(in srgb,var(--c) 80%,#1E120C))}
+.coll .bag::before{content:"";position:absolute;left:0;right:0;top:0;height:10%;background:repeating-linear-gradient(90deg,rgba(255,243,214,.22) 0 1px,rgba(30,18,12,.12) 1px 2px)}
+.coll .bag::after{content:"";position:absolute;left:20%;right:20%;top:42%;height:32%;border-radius:2px;background:#FFF3D6;box-shadow:inset 0 0 0 1px rgba(141,78,34,.4)}
+@media (min-width:821px){.phero .btn{padding:12px 22px;font-size:.98rem}}
 .coll .use{font-size:.88rem;color:var(--muted)}
 .coll:hover h3{color:var(--accent)}
 .gu{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 18px;align-items:center}
@@ -371,6 +374,9 @@ HOME_FULL = (SKELETON_HEAD + f'<meta name="description" content="{esc(HOME_DESC)
 # ---------- ghi ra ----------
 for f, s in {**NEW, **UPD, 'index.html': HOME_FULL}.items():
     s = nguon_tong_hop(s)
+    # Logo lớn đầu mỗi trang con bỏ đi (29/11/2026): đầu trang đã có logo, khỏi lặp và khỏi tải thêm 2 ảnh logo ~190 KB.
+    # Giữ logo ở trang chủ (ảnh đầu trang) và phần đầu bản in của Phiếu chọn nhân xanh (.pr-head).
+    s = re.sub(r'(<header(?: class="p-head")?>\s*)<span class="lgw">.*?</span>', r'\1', s, flags=re.S)
     if f != 'index.html' and 'id="md-std"' not in s:
         s = s.replace('</head>', STD_STYLE + '</head>', 1)
     open(os.path.join(OUT, f), 'w', encoding='utf8').write(s)

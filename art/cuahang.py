@@ -205,8 +205,9 @@ def price_html(x):
 
 
 def bag(x, cls=''):
-    return (f'<div class="sb {cls}" style="--c:{x["col"]}" aria-hidden="true"><span class="sb-t">{esc(x["badge"])}</span>'
-            f'<span class="sb-l"><b>MeDili</b><i>{esc(x["n"])}</i><small>{esc(x["sub"])}</small></span></div>')
+    # .sbw bọc ngoài để đổ bóng theo đúng dáng túi (bóng đặt trên .sb thì bị clip-path cắt mất)
+    return (f'<div class="sbw" aria-hidden="true"><div class="sb {cls}" style="--c:{x["col"]}"><span class="sb-t">{esc(x["badge"])}</span>'
+            f'<span class="sb-l"><b>MeDili</b><i>{esc(x["n"])}</i><small>{esc(x["sub"])}</small></span></div></div>')
 
 
 def badge_html(x):
@@ -241,19 +242,28 @@ def js_head(L):
 # ---------------- CSS ----------------
 CSS = r'''
 .sh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-/* bao bì minh họa */
+/* bao bì minh họa: túi có mép hàn răng cưa, van một chiều, hai mép hông tối, nếp đáy, nhãn kem viền đôi (nâng cấp 29/11/2026).
+   Bóng đổ đặt ở .sbw bọc ngoài, theo đúng dáng túi. */
+.sbw{filter:drop-shadow(0 18px 16px rgba(46,24,12,.2)) drop-shadow(0 3px 4px rgba(46,24,12,.16));pointer-events:none}
 .sb{position:relative;width:100%;max-width:230px;margin:auto;aspect-ratio:4/5;background:var(--c);
- background:linear-gradient(160deg,color-mix(in srgb,var(--c) 78%,#FFF3D6) 0%,var(--c) 52%,color-mix(in srgb,var(--c) 78%,#1E120C) 100%);
- clip-path:polygon(7% 0,93% 0,100% 6%,100% 100%,0 100%,0 6%);border-radius:0 0 14px 14px;display:grid;place-items:center;color:#FFF3D6}
-.sb::before{content:"";position:absolute;left:0;right:0;top:10%;border-top:2px dashed rgba(255,243,214,.45)}
-.sb-t{position:absolute;top:15%;left:0;right:0;text-align:center;font:600 .62rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;opacity:.92}
-.sb-l{width:76%;background:#FFF3D6;color:#3A2418;border-radius:8px;padding:12px 8px 10px;display:grid;gap:4px;text-align:center;margin-top:12%}
-.sb-l b{font:800 1.25rem/1 var(--display);letter-spacing:.02em;color:#4A2C1A}
+ background:linear-gradient(90deg,rgba(30,18,12,.22),rgba(30,18,12,0) 9%,rgba(255,243,214,.1) 15%,rgba(255,243,214,0) 26%,rgba(255,243,214,0) 74%,rgba(30,18,12,.1) 88%,rgba(30,18,12,.26)),
+  linear-gradient(180deg,rgba(30,18,12,0) 92%,rgba(30,18,12,.16) 92.6%,rgba(255,243,214,.07) 93.4%),
+  linear-gradient(160deg,color-mix(in srgb,var(--c) 80%,#FFF3D6) 0%,var(--c) 50%,color-mix(in srgb,var(--c) 80%,#1E120C) 100%);
+ clip-path:polygon(5% 0,95% 0,100% 4.5%,100% 100%,0 100%,0 4.5%);border-radius:0 0 12px 12px;display:grid;place-items:center;color:#FFF3D6}
+.sb::before{content:"";position:absolute;left:0;right:0;top:0;height:8.5%;border-bottom:1px solid rgba(255,243,214,.3);
+ background:repeating-linear-gradient(90deg,rgba(255,243,214,.2) 0 2px,rgba(30,18,12,.1) 2px 4px)}
+.sb::after{content:"";position:absolute;top:25%;left:50%;width:7%;aspect-ratio:1;border-radius:50%;transform:translateX(-50%);
+ background:radial-gradient(circle,rgba(30,18,12,.5) 0 24%,rgba(255,243,214,.5) 30% 44%,rgba(30,18,12,.2) 50%);box-shadow:0 0 0 1px rgba(255,243,214,.28)}
+.sb-t{position:absolute;top:13%;left:0;right:0;text-align:center;font:600 .62rem/1 var(--body);letter-spacing:.18em;text-transform:uppercase;opacity:.92}
+.sb-l{width:74%;background:#FFF3D6;color:#3A2418;border-radius:6px;padding:13px 8px 11px;display:grid;gap:4px;text-align:center;margin-top:17%;
+ box-shadow:inset 0 0 0 3px #FFF3D6,inset 0 0 0 4px rgba(141,78,34,.45),0 1px 2px rgba(30,18,12,.22)}
+.sb-l b{font:800 1.25rem/1 var(--display);letter-spacing:.04em;color:#4A2C1A}
+.sb-l b::after{content:"";display:block;width:28%;height:1px;margin:5px auto 1px;background:rgba(141,78,34,.55)}
 .sb-l i{font:600 .78rem/1.25 var(--body);font-style:normal;overflow-wrap:anywhere}
 .sb-l small{font:600 .6rem/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#8D4E22}
 .sb.big{max-width:320px}.sb.big .sb-l{padding:16px 10px 14px}.sb.big .sb-l b{font-size:1.7rem}.sb.big .sb-l i{font-size:1rem}.sb.big .sb-t{font-size:.72rem}
 /* thanh lọc */
-.sh-tool{display:grid;gap:12px;background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:14px 16px;position:sticky;top:calc(53px + env(safe-area-inset-top,0px));z-index:5}
+.sh-tool{display:grid;gap:12px;background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:14px 16px;position:sticky;top:calc(var(--mhh,57px) + 10px + env(safe-area-inset-top,0px));z-index:5;box-shadow:var(--sh1,none)}
 .sh-s{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:999px;padding:0 14px;background:var(--bg)}
 .sh-s svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round}
 .sh-s input{border:0;background:transparent;color:var(--ink);font:500 1rem var(--body);padding:10px 0;width:100%;min-width:0;outline:none}
@@ -268,11 +278,21 @@ CSS = r'''
 .sh-row label{display:flex;align-items:center;gap:6px;font:600 .84rem var(--body);color:var(--muted)}
 .sh-row select{font:500 .9rem var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:6px 8px}
 .sh-n{margin:0 0 0 auto;font:500 .84rem var(--body);color:var(--muted)}
+.sh-clr{display:inline-flex;align-items:center;gap:6px;font:600 .84rem/1.2 var(--body);color:var(--accent);background:var(--tint);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-radius:999px;padding:6px 12px;cursor:pointer}
+.sh-clr svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.sh-clr:hover{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 /* thẻ sản phẩm */
 .sh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
-.sh-card{display:grid;grid-template-rows:auto 1fr;background:var(--panel);border:1px solid var(--rule);border-radius:16px;overflow:hidden;min-width:0}
+.sh-card{position:relative;display:grid;grid-template-rows:auto 1fr;background:var(--panel);border:1px solid var(--line,var(--rule));border-radius:18px;overflow:hidden;min-width:0;box-shadow:var(--sh1,none);transition:transform .35s var(--ease,ease),box-shadow .35s var(--ease,ease),border-color .35s}
+@media (hover:hover){.sh-card:hover{transform:translateY(-3px);box-shadow:var(--sh2,none);border-color:color-mix(in srgb,var(--accent) 30%,var(--rule))}.sh-card:hover .sbw{transform:translateY(-4px) rotate(-1deg)}}
+@media (prefers-reduced-motion:reduce){.sh-card,.sh-card .sbw{transition:none!important;transform:none!important}}
+.sh-card .sbw{transition:transform .5s var(--ease,ease)}
+.sh-h a::after{content:"";position:absolute;inset:0;z-index:1}
+.sh-a,.sh-bd{position:relative;z-index:2}
+.sh-card:has(.sh-h a:focus-visible){outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:2px}
+.sh-h a:focus-visible{outline:none}
 .sh-card[hidden]{display:none}
-.sh-img{display:block;background:var(--tint);padding:18px 18px 14px;text-decoration:none;color:inherit}
+.sh-img{display:block;background:radial-gradient(120% 95% at 50% 28%,color-mix(in srgb,var(--tint) 35%,var(--panel)) 0%,var(--tint) 72%);padding:22px 18px 18px;text-decoration:none;color:inherit}
 .sh-img .sb{max-width:150px}
 .sh-b{display:flex;flex-direction:column;gap:5px;padding:12px 14px 14px;min-width:0}
 .sh-bd{align-self:flex-start;font:700 .66rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:var(--tint);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 8px}
@@ -282,10 +302,10 @@ CSS = r'''
 .sh-t{margin:0;font-size:.9rem;line-height:1.45}
 .sh-u{margin:0;font-size:.8rem;color:var(--muted)}
 .sh-f{margin-top:auto;padding-top:8px;display:grid;gap:8px}
-.sh-p{font:700 1rem var(--mono);color:var(--ink)}
+.sh-p{font:700 1.08rem var(--body);font-variant-numeric:tabular-nums;letter-spacing:-.005em;color:var(--ink)}
 .sh-p small{font:500 .76rem var(--body);color:var(--muted);margin-left:2px;white-space:nowrap}
 .sh-a{display:flex;flex-wrap:wrap;gap:6px}
-.sh-a .btn{flex:1 1 auto}
+.sh-a .btn{flex:1 1 auto;text-align:center;justify-content:center}
 .sh-empty{text-align:center;color:var(--muted);margin:10px 0}
 .sh-empty button{background:none;border:0;font:inherit;cursor:pointer;padding:0}
 .sh-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
@@ -297,7 +317,7 @@ CSS = r'''
 .sh-dlg{border:0;border-radius:18px;padding:0;max-width:min(760px,calc(100vw - 24px));width:100%;background:var(--panel);color:var(--ink);box-shadow:0 24px 60px rgba(30,18,12,.35)}
 .sh-dlg::backdrop{background:rgba(30,18,12,.55)}
 .sh-dw{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px;padding:22px;position:relative}
-.sh-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--panel);color:var(--ink);font:500 1.3rem/1 var(--body);cursor:pointer}
+.sh-x{position:absolute;z-index:3;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--panel);color:var(--ink);font:500 1.3rem/1 var(--body);cursor:pointer}
 @media (max-width:620px){.sh-dw{grid-template-columns:minmax(0,1fr);padding:18px}.sh-dw .sb{max-width:150px}}
 .sh-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:80;background:var(--ink);color:var(--panel);border-radius:999px;padding:10px 18px;font:500 .9rem var(--body);box-shadow:0 10px 26px rgba(30,18,12,.3);max-width:calc(100vw - 24px)}
 .sh-toast a{color:inherit;font-weight:700}
@@ -305,7 +325,7 @@ CSS = r'''
 .pd-bc{font-size:.86rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 8px}
 .pd-bc a{color:var(--muted)}.pd-bc span{color:var(--ink)}
 .pd-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px;align-items:start}
-.pd-fig{background:var(--tint);border-radius:22px;padding:34px 24px;position:sticky;top:calc(72px + env(safe-area-inset-top,0px))}
+.pd-fig{background:radial-gradient(110% 90% at 50% 30%,color-mix(in srgb,var(--tint) 30%,var(--panel)) 0%,var(--tint) 74%);border-radius:24px;padding:46px 24px 40px;position:sticky;top:calc(var(--mhh,57px) + 18px + env(safe-area-inset-top,0px))}
 .pd-info{display:grid;gap:12px;min-width:0}
 .pd-h{font:800 clamp(2.2rem,5vw,3.4rem)/1.05 var(--display);margin:0;text-wrap:balance}
 .pd-tag{font:italic 600 1.2rem/1.35 var(--sign);margin:0;color:var(--accent)}
@@ -314,7 +334,7 @@ CSS = r'''
 .pd-dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0;font-size:.95rem}
 .pd-dl dt{font-weight:600;color:var(--muted)}.pd-dl dd{margin:0}
 .pd-pr{display:grid;gap:4px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0}
-.pd-pr b{font:700 1.5rem var(--mono)}
+.pd-pr b{font:700 1.75rem/1.15 var(--body);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .pd-pr small{color:var(--muted);font-size:.86rem}
 .pd-form{display:grid;gap:12px}
 .pd-form fieldset{border:0;margin:0;padding:0;min-width:0}
@@ -325,8 +345,39 @@ CSS = r'''
 .pd-st{display:inline-flex;align-items:center;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
 .pd-st button{width:38px;height:38px;border:0;background:transparent;color:var(--ink);font:600 1.2rem/1 var(--body);cursor:pointer}
 .pd-st button:hover{background:var(--tint)}
-.pd-st output{min-width:30px;text-align:center;font:700 1rem var(--mono)}
-.pd-sum{margin:0;font-size:.95rem}.pd-sum b{font:700 1.05rem var(--mono)}.pd-sum small{display:block;color:var(--muted);font-size:.8rem}
+.pd-st output{min-width:30px;text-align:center;font:700 1rem var(--body);font-variant-numeric:tabular-nums}
+.pd-sum{margin:0;font-size:.95rem}.pd-sum b{font:700 1.1rem var(--body);font-variant-numeric:tabular-nums}.pd-sum small{display:block;color:var(--muted);font-size:.8rem}
+/* nút mua: Thêm vào giỏ, Mua ngay (thêm rồi sang giỏ), Hỏi qua Zalo */
+.pd-cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:560px}
+.pd-cta .btn{min-height:50px;font-size:1rem;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center}
+.pd-cta .btn svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pd-cta .btn.alt{background:var(--tint);border-color:color-mix(in srgb,var(--accent) 50%,transparent);color:var(--accent)}
+@media (hover:hover){.pd-cta .btn.alt:hover{background:color-mix(in srgb,var(--accent) 12%,var(--tint));border-color:var(--accent)}}
+.pd-cta .btn:only-child,.pd-cta .btn.wide{grid-column:1/-1}
+.pd-zl{display:inline-flex;align-items:center;gap:8px;justify-self:start;min-height:40px;color:var(--ink);font:600 .92rem var(--body);text-decoration:none;border-bottom:1px solid transparent}
+.pd-zl svg{width:18px;height:18px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+.pd-zl:hover{color:var(--accent)}
+/* cam kết mua hàng (chỉ ghi chính sách đã có ở trang Giao hàng & đổi trả, Chính sách MeDili) */
+.tru{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--line,var(--rule));display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;max-width:640px}
+.p-form .tru{grid-template-columns:minmax(0,1fr);gap:10px}
+.tru li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:start;font-size:.86rem;line-height:1.35}
+.tru svg.pi{grid-row:1/3;width:22px;height:22px;color:var(--accent);margin-top:1px}
+.tru b{font-weight:600;color:var(--ink)}.tru span{color:var(--muted);font-size:.8rem}
+.tru-l{grid-column:1/-1;font-size:.84rem}
+.tru-l a{display:inline-flex;align-items:center;min-height:32px}
+/* thanh mua dính đáy màn hình điện thoại khi nút mua đã ra khỏi màn hình (29/11/2026) */
+.pd-dock{display:none}
+@media (max-width:760px){
+ .pd-dock{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:46;background:color-mix(in srgb,var(--panel) 94%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line,var(--rule));box-shadow:0 -12px 30px -22px rgba(74,44,26,.6);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));transform:translateY(110%);transition:transform .3s var(--ease,ease),visibility 0s linear .3s;visibility:hidden}
+ .pd-dock.on{transform:none;visibility:visible;transition:transform .3s var(--ease,ease),visibility 0s}
+ .pd-dock-t{display:grid;min-width:0;flex:1;line-height:1.25}
+ .pd-dock-n{font:700 .95rem var(--body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .pd-dock-p{font:600 .84rem var(--body);color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .pd-dock .btn{flex:none;min-height:46px;display:inline-flex;align-items:center;padding-inline:18px}
+ body.pd-on .fl-c{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+ body.pd-on .sh-toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+ body.pd-on footer.mf{padding-bottom:calc(196px + env(safe-area-inset-bottom,0px))}}
+@media (prefers-reduced-motion:reduce){.pd-dock{transition:none}}
 .pd-note{margin:0;padding:10px 12px;border-radius:10px;background:var(--tint);font-size:.88rem}
 .pd-bars{display:grid;gap:8px;max-width:520px}
 .pd-bar{display:grid;grid-template-columns:90px minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:.88rem}
@@ -343,17 +394,20 @@ CSS = r'''
 .ct-wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px;align-items:start}
 .ct-list{display:grid;gap:10px}
 .ct-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:6px 12px;align-items:center;background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:12px}
-.ct-sw{width:44px;height:54px;border-radius:4px 4px 8px 8px;background:var(--c);clip-path:polygon(10% 0,90% 0,100% 8%,100% 100%,0 100%,0 8%)}
+/* túi nhỏ trong giỏ: cùng màu, mép hàn và nhãn kem như túi ở Cửa hàng */
+.ct-sw{position:relative;width:44px;height:54px;border-radius:0 0 6px 6px;clip-path:polygon(8% 0,92% 0,100% 7%,100% 100%,0 100%,0 7%);background:linear-gradient(90deg,rgba(30,18,12,.22),rgba(30,18,12,0) 14%,rgba(30,18,12,0) 84%,rgba(30,18,12,.26)),linear-gradient(160deg,color-mix(in srgb,var(--c) 80%,#FFF3D6),var(--c) 55%,color-mix(in srgb,var(--c) 80%,#1E120C))}
+.ct-sw::before{content:"";position:absolute;left:0;right:0;top:0;height:10%;background:repeating-linear-gradient(90deg,rgba(255,243,214,.22) 0 1px,rgba(30,18,12,.12) 1px 2px)}
+.ct-sw::after{content:"";position:absolute;left:20%;right:20%;top:40%;height:34%;border-radius:2px;background:#FFF3D6;box-shadow:inset 0 0 0 1px rgba(141,78,34,.4)}
 .ct-n{min-width:0}.ct-n a{color:var(--ink);font-weight:700;text-decoration:none}.ct-n a:hover{color:var(--accent)}
 .ct-n small{display:block;color:var(--muted);font-size:.82rem}
 .ct-n select{font:500 .82rem var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:3px 4px;margin:4px 4px 0 0;max-width:100%}
 .ct-r{display:grid;justify-items:end;gap:6px}
-.ct-r b{font:700 .95rem var(--mono);white-space:nowrap}
+.ct-r b{font:700 1rem var(--body);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ct-rm{background:none;border:0;color:var(--muted);font:500 .8rem var(--body);text-decoration:underline;cursor:pointer;padding:0}
 .ct-side{display:grid;gap:14px;position:sticky;top:calc(72px + env(safe-area-inset-top,0px))}
 .ct-tot{display:grid;gap:6px}
 .ct-tot p{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:.92rem}
-.ct-tot p b{font-family:var(--mono)}
+.ct-tot p b{font-family:var(--body);font-variant-numeric:tabular-nums}
 #ct-tier{font-family:var(--body)}
 .ct-tot .big{font-size:1.05rem;border-top:1px solid var(--rule);padding-top:8px}
 .ct-tot .big b{font-size:1.25rem}
@@ -361,6 +415,9 @@ CSS = r'''
 .ct-send{display:grid;gap:8px}
 .ct-send .btn{text-align:center}
 .ct-err{color:var(--bad);font-weight:600;margin:0}
+/* báo lỗi ngay dưới ô nhập (form có novalidate: trình duyệt không chặn, MeDili tự báo bằng tiếng của trang) */
+.ct-fe{display:block;color:var(--bad);font:600 .84rem/1.35 var(--body)}
+.ct-fe[hidden]{display:none}
 .ct-pt{border:0;margin:2px 0 0;padding:0;display:grid;gap:8px;min-width:0}
 .ct-pt legend{padding:0;margin-bottom:6px}
 .ct-op{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--rule);border-radius:12px;padding:10px 12px;cursor:pointer;background:var(--bg)}
@@ -408,7 +465,8 @@ function buyHTML(x,k){
  <label class="pd-l">${x.grinds?'Bản và độ xay':'Độ xay'}<select name="g">${GR(x).map(g=>`<option>${g}</option>`).join('')}</select></label>
  <div class="pd-q"><span>Số lượng</span><div class="pd-st"><button type="button" data-d="-1" aria-label="Bớt một">−</button><output aria-live="polite">1</output><button type="button" data-d="1" aria-label="Thêm một">+</button></div></div>
  <p class="pd-sum" aria-live="polite"></p>
- <div class="cta" style="margin:0">${x.st==='het'?'<button type="button" class="btn main" data-act="add" disabled>Tạm hết hàng</button>':`<button type="button" class="btn main" data-act="add">${ban?'Thêm vào giỏ':'Thêm vào giỏ để hỏi giá'}</button>`}<a class="btn" href="${ZALO}" target="_blank" rel="noopener" data-act="zalo">Hỏi qua Zalo</a></div></div>`}
+ <div class="pd-cta">${x.st==='het'?'<button type="button" class="btn main" data-act="add" disabled>Tạm hết hàng</button>':ban?'<button type="button" class="btn alt" data-act="add">Thêm vào giỏ</button><button type="button" class="btn main" data-act="buy">Mua ngay</button>':'<button type="button" class="btn main" data-act="add">Thêm vào giỏ để hỏi giá</button>'}</div>
+ <a class="pd-zl" href="${ZALO}" target="_blank" rel="noopener" data-act="zalo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.5H9.5L5.5 19.5V16H4z"/></svg>Hỏi qua Zalo</a></div>`}
 function wireBuy(root){
  const f=root.querySelector('[data-buy]');if(!f)return;const x=byId[f.dataset.buy],out=f.querySelector('output');
  const st=()=>({w:+f.querySelector('input[type=radio]:checked').value,g:f.querySelector('select').value,q:+out.textContent});
@@ -416,13 +474,14 @@ function wireBuy(root){
  f.addEventListener('change',sum);
  f.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{out.textContent=Math.max(1,Math.min(99,+out.textContent+ +b.dataset.d));sum()}));
  f.querySelector('[data-act=add]').addEventListener('click',()=>{const s=st();addCart(x.id,s.w,s.g,s.q)});
+ const nb=f.querySelector('[data-act=buy]');if(nb)nb.addEventListener('click',()=>{const s=st();MDC.add({id:x.id,w:s.w,g:s.g,q:s.q});location.href='gio-hang.html'});
  f.querySelector('[data-act=zalo]').addEventListener('click',async()=>{const s=st();const t=`Chào MeDili, mình muốn hỏi về ${x.n}, gói ${wlab(s.w)}, ${s.g.toLowerCase()}, số lượng ${s.q}.`;
   try{await navigator.clipboard.writeText(t);toast('Đã sao chép câu hỏi. Dán vào Zalo MeDili để gửi.')}catch(e){}});
  sum()}
 '''
 
 SHOP_PAGE_JS = r'''
-(()=>{const grid=document.getElementById('sh-grid'),cards=[...grid.children],q=document.getElementById('sh-q'),pk=document.getElementById('sh-pk'),so=document.getElementById('sh-sort'),
+(()=>{const grid=document.getElementById('sh-grid'),cards=[...grid.children],q=document.getElementById('sh-q'),pk=document.getElementById('sh-pk'),so=document.getElementById('sh-sort'),clr=document.getElementById('sh-clr'),
  tabs=[...document.querySelectorAll('.sh-tabs button')],n=document.getElementById('sh-n'),empty=document.getElementById('sh-empty');
  const N=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[đĐ]/g,'d').toLowerCase();
  const TXT=Object.fromEntries(D.map(x=>[x.id,N([x.n,x.tier,x.line,x.taste,x.use,x.fit,x.head,x.oshort,x.pk.join(' '),x.brews.map(b=>BREW[b]).join(' ')].join(' '))]));
@@ -436,18 +495,20 @@ SHOP_PAGE_JS = r'''
   else if(so.value==='n')order.sort((a,b)=>byId[a.dataset.id].n.localeCompare(byId[b.dataset.id].n,'vi'));
   order.forEach(c=>{const x=byId[c.dataset.id],ok=F[tab](x)&&(!pk.value||x.pk.includes(pk.value))&&terms.every(t=>TXT[x.id].includes(t));c.hidden=!ok;if(ok)shown++;grid.append(c)});
   n.textContent=shown+' dòng cà phê';empty.hidden=!!shown;tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===tab));
+  clr.hidden=tab==='all'&&!q.value.trim()&&!pk.value;
   const u=new URLSearchParams();if(tab!=='all')u.set('loai',tab);if(q.value.trim())u.set('q',q.value.trim());if(pk.value)u.set('so-che',pk.value);
   try{history.replaceState(null,'',u.toString()?'?'+u:location.pathname)}catch(e){}}
  tabs.forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.f;apply()}));
  q.addEventListener('input',apply);pk.addEventListener('change',apply);so.addEventListener('change',apply);
- document.getElementById('sh-reset').addEventListener('click',()=>{tab='all';q.value='';pk.value='';apply()});
+ const reset=()=>{tab='all';q.value='';pk.value='';apply()};
+ document.getElementById('sh-reset').addEventListener('click',reset);clr.addEventListener('click',()=>{reset();q.focus({preventScroll:true})});
  grid.addEventListener('click',e=>{const a=e.target.closest('[data-add]'),v=e.target.closest('[data-quick]');
   if(a){const x=byId[a.dataset.add];addCart(x.id,x.packs.includes(500)?500:x.packs[0],GR(x)[0],1)}
   if(v)quick(byId[v.dataset.quick])});
  const dlg=document.getElementById('sh-dlg'),dw=document.getElementById('sh-dw');
  function quick(x){
   dw.innerHTML=`<button type="button" class="sh-x" aria-label="Đóng">×</button>
-  <div>${document.querySelector(`.sh-card[data-id="${x.id}"] .sb`).outerHTML}</div>
+  <div>${document.querySelector(`.sh-card[data-id="${x.id}"] .sbw`).outerHTML}</div>
   <div class="pd-info"><p class="eye">${esc(x.kline)}</p><h2 class="pd-h" id="sh-dt" style="font-size:2rem">${esc(x.n)}</h2>
   ${x.head?`<p class="pd-tag">${esc(x.head)}</p>`:''}<p style="margin:0">${esc(x.taste)}</p><p class="note">Pha: ${x.brews.map(b=>BREW[b]).join(' · ')}. Phù hợp với: ${esc(x.fit)}.</p>
   <div class="pd-pr"><b>${ptxt(x)}</b>${x.p&&x.p[1]?`<small>Sỉ 5–20 kg/tháng ${fmt(x.p[1]*1000)} đ/kg · trên 20 kg ${fmt(x.p[2]*1000)} đ/kg</small>`:x.p&&tuiJ(x)?`<small>Tương đương ${fmt(x.p[0]*1000)} đ/kg</small>`:''}</div>
@@ -507,10 +568,12 @@ CART_JS = r'''
   it[s.dataset.k]=s.dataset.k==='w'?+s.value:s.value;const j=c.findIndex((o,k)=>k!==+row.dataset.i&&o.id===it.id&&o.w===it.w&&o.g===it.g);
   if(j>=0){c[j].q=Math.min(99,c[j].q+it.q);c.splice(+row.dataset.i,1)}MDC.set(c);render()});
  const save=()=>{const o={};['ten','sdt','dc','ai','gc','pt'].forEach(k=>o[k]=f.elements[k].value);try{localStorage.setItem(K2,JSON.stringify(o))}catch(e){}};
- f.addEventListener('input',()=>{save();render();err.hidden=true});f.addEventListener('change',()=>{save();render()});
+ const clrE=el=>{el.removeAttribute('aria-invalid');const fe=$('fe-'+el.name);if(fe)fe.hidden=true};
+ f.addEventListener('input',e=>{save();render();err.hidden=true;if(e.target.name)clrE(e.target)});f.addEventListener('change',()=>{save();render()});
  const ok=()=>{const v=f.elements,t=v.ten.value.trim(),p=v.sdt.value.replace(/[\s.()-]/g,''),a=v.dc.value.trim();
   const m=!t?['Vui lòng nhập tên người nhận.',v.ten]:!/^(0\d{9,10}|\+\d{8,15})$/.test(p)?['Vui lòng nhập số điện thoại đúng (ví dụ 0901234567 hoặc +84 901 234 567).',v.sdt]:a.length<6?['Vui lòng nhập địa chỉ giao. Nhận tại quán thì ghi “Nhận tại quán”.',v.dc]:null;
-  if(m){err.hidden=false;err.textContent=m[0];m[1].focus();return false}return true};
+  ['ten','sdt','dc'].forEach(k=>clrE(v[k]));
+  if(m){err.hidden=false;err.textContent=m[0];m[1].setAttribute('aria-invalid','true');const fe=$('fe-'+m[1].name);if(fe){fe.textContent=m[0];fe.hidden=false}m[1].focus();return false}return true};
  // Đặt hàng: gửi đơn thẳng cho MeDili (Google Form), lưu đơn trên máy, sang trang Thanh toán
  let busy=false;
  f.addEventListener('submit',async e=>{e.preventDefault();if(busy||!ok())return;const r=calc();if(!r.c.length)return;
@@ -581,6 +644,7 @@ def shop_page(L):
  <div class="sh-row">
   <label>Sơ chế <select id="sh-pk"><option value="">Tất cả</option><option value="natural">Natural</option><option value="honey">Honey</option><option value="washed">Washed</option><option value="lot">Theo lô</option></select></label>
   <label>Sắp xếp <select id="sh-sort"><option value="">Gợi ý MeDili</option><option value="pa">Giá thấp đến cao</option><option value="pd">Giá cao đến thấp</option><option value="n">Tên A đến Z</option></select></label>
+  <button type="button" class="sh-clr" id="sh-clr" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Xóa lọc</button>
   <p class="sh-n" id="sh-n" aria-live="polite">{len(L)} dòng cà phê</p>
  </div>
 </section>
@@ -597,6 +661,22 @@ def shop_page(L):
                'Cửa hàng cà phê rang mộc MeDili: Robusta Di Linh, Arabica Cầu Đất, blend pha máy, Culi, Catimor. '
                'Giá theo kg, giá sỉ từ 5 kg, gửi đơn qua Zalo, Google Form hoặc email.',
                body, css=CSS, js=js_head(L) + SHOP_JS + SHOP_PAGE_JS, wrap_cls='wrap pg')
+
+
+# Cam kết mua hàng (29/11/2026). Chỉ ghi chính sách đã đăng ở trang Giao hàng & đổi trả và Chính sách MeDili:
+# giao toàn quốc, miễn phí giao từ 10 kg; kiểm hàng cùng người giao trước khi nhận; đổi trả 7 ngày khi lỗi sản xuất, lỗi đóng gói,
+# hư hỏng khi vận chuyển hoặc giao sai loại; chuyển khoản mã QR hoặc tiền mặt khi nhận. Không thêm cam kết mới.
+TRUST = [('xe', 'Giao toàn quốc', 'Miễn phí giao cho đơn từ 10 kg'),
+         ('khien', 'Kiểm hàng khi nhận', 'Mở xem cùng người giao trước khi nhận'),
+         ('doi', 'Đổi trả trong 7 ngày', 'Khi hàng lỗi hoặc giao sai loại'),
+         ('the', 'Thanh toán linh hoạt', 'Chuyển khoản QR hoặc tiền mặt khi nhận')]
+
+
+def trust(keys=None):
+    items = [t for t in TRUST if keys is None or t[0] in keys]
+    return ('<ul class="tru" aria-label="Mua hàng tại MeDili">' +
+            ''.join(f'<li>{icon(k)}<b>{t}</b><span>{d}</span></li>' for k, t, d in items) +
+            '<li class="tru-l"><a class="lnk" href="giao-hang.html">Giao hàng và đổi trả</a></li></ul>')
 
 
 def _ld(x):
@@ -629,6 +709,9 @@ def product_page(x, L):
     brew_links.append('<a class="btn" href="tim-gu.html">Tìm gu cà phê</a>')
     rel = sorted((y for y in L if y['id'] != x['id']),
                  key=lambda y: (y['line'] != x['line'], y['st'] != 'ban', not (set(y['brews']) & set(x['brews'])), ORDER.index(y['id'])))[:4]
+    bar_btn = (f'<a class="btn main" href="{ZALO}" target="_blank" rel="noopener" tabindex="-1">Hỏi qua Zalo</a>' if x['st'] == 'het' else
+               f'<button type="button" class="btn main" tabindex="-1">{"Thêm vào giỏ" if x["st"] == "ban" else "Hỏi giá"}</button>')
+    bar = (f'<div class="pd-dock" id="pd-dock" aria-hidden="true"><div class="pd-dock-t"><div class="pd-dock-n">{esc(x["n"])}</div><div class="pd-dock-p">{price_txt(x)}</div></div>{bar_btn}</div>')
     body = f'''{_ld(x)}
 <nav class="pd-bc" aria-label="Vị trí trang"><a href="./">Trang chủ</a>/<a href="cua-hang.html">Cửa hàng</a>/<span aria-current="page">{esc(x['n'])}</span></nav>
 <section class="pd-top">
@@ -642,8 +725,10 @@ def product_page(x, L):
   <div class="pd-pr">{pr}</div>
   {f'<p class="pd-note">{esc(x["note"])}</p>' if x['note'] else ''}
   <div id="pd-buy"><noscript><p>Đặt hàng qua Zalo {PHONE} hoặc email {EMAIL}.</p></noscript></div>
+  {trust()}
  </div>
 </section>
+{bar}
 <section class="p-sec">
  <p class="eye">Hồ sơ vị</p>
  <h2 class="p-h2">Uống thế nào, <em>phù hợp với ai.</em></h2>
@@ -665,9 +750,21 @@ def product_page(x, L):
 '''
     js = (js_head(L) + SHOP_JS +
           "document.getElementById('pd-buy').innerHTML=buyHTML(byId[%s],'p');wireBuy(document.getElementById('pd-buy'));\n" % json.dumps(x['id']) +
-          REL_JS)
+          REL_JS + BAR_JS)
     desc = f'{x["n"]}{"" if "MeDili" in x["n"] else " MeDili"}: {x["head"] + ". " if x["head"] else ""}{x["taste"]}. Pha {", ".join(BREW[b].lower() for b in x["brews"])}. {price_txt(x) if x["p"] else "Giá liên hệ"}.'
     return doc(x['file'], f'{x["n"]} · Cà phê MeDili', desc, body, css=CSS, js=js, wrap_cls='wrap pg')
+
+
+# Thanh mua dính đáy màn hình điện thoại (≤ 760px): hiện khi nút Thêm vào giỏ chính không nằm trong màn hình.
+# Bấm nút trên thanh = bấm nút Thêm vào giỏ chính (theo gói, độ xay, số lượng đang chọn). Nút Zalo/FB nổi lên trên thanh.
+BAR_JS = r'''
+(()=>{const bar=document.getElementById('pd-dock'),cta=document.querySelector('#pd-buy .pd-cta');if(!bar||!cta||!('IntersectionObserver' in window))return;
+ const b=bar.querySelector('button');if(b)b.addEventListener('click',()=>{const a=document.querySelector('#pd-buy [data-act=add]');if(a&&!a.disabled)a.click()});
+ const mq=matchMedia('(max-width:760px)');let vis=true;
+ const upd=()=>{const on=mq.matches&&!vis;bar.classList.toggle('on',on);document.body.classList.toggle('pd-on',on)};
+ new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;upd()}).observe(cta);
+ if(mq.addEventListener)mq.addEventListener('change',upd);else if(mq.addListener)mq.addListener(upd)})();
+'''
 
 
 # nút trên thẻ "Cùng kệ" ở trang sản phẩm: thêm vào giỏ, xem nhanh thì mở trang dòng đó
@@ -691,11 +788,11 @@ def cart_page(L):
    <p><span>Tạm tính</span><b id="ct-sum">0 đ</b></p><p><span>VAT 8%</span><b id="ct-vat">0 đ</b></p>
    <p class="big"><span>Cần thanh toán</span><b id="ct-pay">0 đ</b></p><p class="note" id="ct-hint" style="display:block"></p>
    <p class="note" id="ct-ship" style="display:block"></p></div>
-  <form class="box p-form" id="ct-f" autocomplete="on">
+  <form class="box p-form" id="ct-f" autocomplete="on" novalidate>
    <p class="eye">Người nhận</p>
-   <label>Họ và tên<input name="ten" autocomplete="name" required></label>
-   <label>Số điện thoại hoặc Zalo<input name="sdt" type="tel" inputmode="tel" autocomplete="tel" required></label>
-   <label>Địa chỉ giao <small>số nhà, đường, phường, tỉnh</small><input name="dc" autocomplete="street-address" required></label>
+   <label>Họ và tên<input name="ten" autocomplete="name" required aria-describedby="fe-ten"><span class="ct-fe" id="fe-ten" hidden></span></label>
+   <label>Số điện thoại hoặc Zalo<input name="sdt" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="fe-sdt"><span class="ct-fe" id="fe-sdt" hidden></span></label>
+   <label>Địa chỉ giao <small>số nhà, đường, phường, tỉnh</small><input name="dc" autocomplete="street-address" required aria-describedby="fe-dc"><span class="ct-fe" id="fe-dc" hidden></span></label>
    <label>Mua cho<select name="ai"><option>Gia đình</option><option>Quán cà phê</option><option>Nhà hàng, khách sạn</option><option>Văn phòng</option><option>Quà tặng</option></select></label>
    <label>Ghi chú <small>giờ nhận, xuất hóa đơn, đóng gói</small><textarea name="gc" rows="2"></textarea></label>
    <fieldset class="ct-pt"><legend class="eye">Cách thanh toán</legend>
@@ -704,6 +801,7 @@ def cart_page(L):
    </fieldset>
    <p class="ct-err" id="ct-err" role="alert" hidden></p>
    <div class="ct-send"><button type="submit" class="btn main" id="ct-go">Đặt hàng và thanh toán</button></div>
+   {trust(("khien", "doi"))}
    <p class="note">Hoặc gửi đơn qua <a class="lnk" id="ct-zl" href="{ZALO}" target="_blank" rel="noopener">Zalo MeDili</a> hay <a class="lnk" id="ct-em" href="mailto:{EMAIL}">email</a>.</p>
    <p class="note">Thông tin chỉ dùng để giao đơn này, xem <a class="lnk" href="bao-mat.html">Chính sách bảo mật</a>. Hỗ trợ: Zalo {PHONE}.</p>
   </form>
@@ -712,7 +810,7 @@ def cart_page(L):
 </div>
 '''
     return doc('gio-hang.html', 'Giỏ hàng · MeDili', 'Giỏ cà phê MeDili: kiểm tra gói, độ xay, số lượng rồi đặt hàng, chuyển khoản bằng mã QR hoặc trả tiền mặt khi nhận hàng.',
-               body, css=CSS, js=js_head(L) + SHOP_JS + CART_JS, wrap_cls='wrap pg', contact=False)
+               body, css=CSS + FLOAT_OFF_M, js=js_head(L) + SHOP_JS + CART_JS, wrap_cls='wrap pg', contact=False)
 
 
 def search_page():

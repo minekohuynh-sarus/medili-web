@@ -265,7 +265,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* menu */
 .mh{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--panel);border-bottom:1px solid var(--rule)}
 .mh-in{max-width:1560px;margin:auto;display:flex;align-items:center;gap:8px 14px;padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.mh-b{font:700 1rem var(--body);color:var(--accent);text-decoration:none;white-space:nowrap;margin-right:auto}
+.mh-b{display:flex;align-items:center;min-height:44px;flex:none;margin-right:auto;padding-right:6px;text-decoration:none}
+.mh-lg{display:block;width:auto;height:30px}
+.mh-lg.d{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mh-lg{display:none}:root:not([data-theme="light"]) .mh-lg.d{display:block}}
+:root[data-theme="dark"] .mh-lg{display:none}:root[data-theme="dark"] .mh-lg.d{display:block}
 .mh-p{display:flex;align-items:center;gap:4px 18px;font:600 .88rem/1.3 var(--body);min-width:0;flex:0 1 auto;overflow:hidden}
 .mh-p a{color:var(--ink);text-decoration:none;white-space:nowrap;padding:5px 1px;border-bottom:2px solid transparent;line-height:1.3}
 .mh-p a:hover{color:var(--accent)}
@@ -291,7 +295,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .mh-cn{position:absolute;top:-6px;right:-7px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:var(--accent);color:var(--on-accent);font:700 .68rem/19px var(--body);text-align:center;box-shadow:0 0 0 2px var(--panel)}
 @media (max-width:1023px){.mh-p{display:none}}
 @media (max-width:980px){.mh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.mh-grid{grid-template-columns:minmax(0,1fr);gap:14px}.mh-c a{padding:8px 0;font-size:1rem}.mh-b{font-size:.95rem}}
+@media (max-width:560px){.mh-grid{grid-template-columns:minmax(0,1fr);gap:14px}.mh-c a{padding:8px 0;font-size:1rem}.mh-lg{height:26px}}
 @media (max-width:430px){.mh-in{gap:6px}.mh-m>summary{padding:8px 10px}.mh-m>summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.mh-go{padding:7px 11px}}
 
 /* chân trang */
@@ -386,7 +390,6 @@ body{font-size:16px}
 @media (min-width:821px){.meta span,.meta b{font-size:12px}}
 .warn b,#verdict.warn b{color:var(--warn-t)}
 .chain .nd span{color:var(--band-t)}
-.mh-b{padding-block:8px}
 .pd-bc a,.pd-bc span{display:inline-block;padding-block:4px}
 .sh-h a{display:inline-block;padding-block:3px}
 :where(details)>summary{padding-block:3px}
@@ -405,7 +408,7 @@ section.card>p,.p-sec>p,.mnote,.note,.src,.tt-art>p,p.lead{max-width:68ch}
  .pd-st button{width:44px;height:44px}
  input[type=range]{min-height:44px}
  input[type=checkbox],input[type=radio]{width:22px;height:22px}
- .tt-cp{min-height:32px;min-width:44px}
+ .tt-cp{min-height:44px;min-width:44px}
  .lnks a,.mf-col>a{min-height:44px;display:flex;align-items:center}
  .pd-l select,.zalo a,.zalo button,[data-copy]{min-height:44px}
  .mh-i,.mh-m>summary,.mh-l>summary,.mh-go{position:relative}
@@ -418,7 +421,93 @@ section.card>p,.p-sec>p,.mnote,.note,.src,.tt-art>p,p.lead{max-width:68ch}
 .fl-b::after{left:auto;right:calc(100% + 10px);transform:translate(4px,-50%)}
 @media (hover:hover){.fl-b:hover::after,.fl-b:focus-visible::after{transform:translate(0,-50%)}}
 @media (min-width:601px){.mf-base{padding-left:0;padding-right:76px}}
-</style><link rel="alternate" hreflang="vi" href="https://www.medili.vn/mua-hang.html"><link rel="alternate" hreflang="en" href="https://www.medili.vn/en/mua-hang.html"><link rel="alternate" hreflang="ja" href="https://www.medili.vn/ja/mua-hang.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.medili.vn/zh/mua-hang.html"><link rel="alternate" hreflang="x-default" href="https://www.medili.vn/en/mua-hang.html"></head><body><div class="mh"><div class="mh-in"><a class="mh-b" href="./">MeDili Café</a><nav class="mh-p" aria-label="Main sections"><a href="cau-chuyen.html" data-p="7">Story</a><details class="mh-d" data-p="4"><summary><span>Growing Area</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><div class="mh-dd"><p class="mh-g">Growing & Production</p><ul><li><a href="vung-trong.html">Di Linh Growing Area</a></li><li><a href="anh-vuon.html">Farm Photos</a></li><li><a href="vuon.html">The Farm in 12 Months</a></li><li><a href="trai-ca-phe.html">Cherry Anatomy</a></li><li><a href="len-men-men-bia.html">Fermentation with Brewer's Yeast</a></li><li><a href="len-men-trai-cay.html">Co-fermentation with Fruit</a></li><li><a href="len-men-tu-than.html">Native Fermentation</a></li></ul></div></details><a href="anh-vuon.html" data-p="1">Farm Photos</a><a href="xuong-rang.html" data-p="2">Roastery</a><a href="horeca.html" data-p="8">HORECA</a><a href="quan-medili.html" data-p="3">Our Café</a><a href="journal.html" data-p="6">Knowledge</a><a href="tin-tuc.html" data-p="5">News</a><a href="gia-ca-phe.html" data-p="9">Coffee Prices</a></nav><details class="mh-m" id="mhm"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></summary><nav class="mh-pan" aria-label="All pages"><div class="mh-grid"><div class="mh-c"><p class="mh-g">MeDili</p><ul><li><a href="./">Home</a></li><li><a href="cau-chuyen.html">The MeDili Story</a></li><li><a href="doi-ngu.html">Team</a></li><li><a href="quan-medili.html">MeDili Café</a></li><li><a href="lien-he.html">Contact</a></li></ul></div><div class="mh-c"><p class="mh-g">Growing & Production</p><ul><li><a href="vung-trong.html">Di Linh Growing Area</a></li><li><a href="anh-vuon.html">Farm Photos</a></li><li><a href="vuon.html">The Farm in 12 Months</a></li><li><a href="trai-ca-phe.html">Cherry Anatomy</a></li><li><a href="len-men-men-bia.html">Fermentation with Brewer's Yeast</a></li><li><a href="len-men-trai-cay.html">Co-fermentation with Fruit</a></li><li><a href="len-men-tu-than.html">Native Fermentation</a></li></ul></div><div class="mh-c"><p class="mh-g">Roasting & Brewing</p><ul><li><a href="xuong-rang.html">Roastery & Capacity</a></li><li><a href="rang.html">Roasting Room</a></li><li><a href="huong-dan-pha.html">Brewing Guide</a></li><li><a href="quay-pha.html">Brew Bar</a></li><li><a href="cong-thuc-pha.html">Brew Recipe Machine</a></li><li><a href="cold-brew.html">Cold Brew Machine</a></li><li><a href="tim-gu.html">Find Your Coffee Taste</a></li></ul></div><div class="mh-c"><p class="mh-g">Buy & Partner</p><ul><li><a href="cua-hang.html">Coffee Store</a></li><li><a href="mua-hang.html" aria-current="page">Buying Room</a></li><li><a href="horeca.html">HORECA Solutions</a></li><li><a href="dong-hanh-cung-quan.html">Partnering with Cafés</a></li><li><a href="nhan-xanh.html">Choose Green Coffee · Wholesale</a></li><li><a href="gia-ca-phe.html">Coffee Prices Today</a></li><li><a href="chinh-sach.html">MeDili Policies</a></li><li><a href="giao-hang.html">Delivery & Returns</a></li><li><a href="gio-hang.html">Cart</a></li><li><a href="thanh-toan.html">Payment</a></li><li><a href="tim-kiem.html">Search</a></li></ul></div><div class="mh-c"><p class="mh-g">Coffee Knowledge</p><ul><li><a href="journal.html">All articles</a></li><li><a href="tin-tuc.html">Daily News</a></li><li><a href="chiet-xuat.html">Extraction Machine</a></li><li><a href="phan-biet-ca-phe.html">Coffee Identification Machine</a></li><li><a href="trai-chin.html">Ripe Cherry Machine</a></li><li><a href="vi-sinh.html">Microbe Machine</a></li><li><a href="tien-chat-huong.html">Aroma Precursor Machine</a></li><li><a href="banh-xe-huong.html">MeDili Flavor Wheel</a></li><li><a href="journal-phin.html">The Phin and the Falling Rhythm of Time</a></li><li><a href="journal-tu-qua.html">From Coffee Cherry to Flavor</a></li><li><a href="journal-di-linh.html">Di Linh in a Cup of Coffee</a></li><li><a href="tu-vuon-den-ly.html">From Farm to Cup</a></li><li><a href="suc-khoe.html">Coffee and the Body</a></li></ul></div></div></nav></details><details class="mh-l"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.3 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.3-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg><span>EN</span></summary><div class="mh-lp"><a href="../mua-hang.html" hreflang="vi" lang="vi">Tiếng Việt</a><a href="mua-hang.html" hreflang="en" lang="en" aria-current="true">English</a><a href="../ja/mua-hang.html" hreflang="ja" lang="ja">日本語</a><a href="../zh/mua-hang.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></details><a class="mh-i" href="tim-kiem.html" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a><a class="mh-i" href="gio-hang.html" aria-label="Cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1.2 11.5H6.7z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span class="mh-cn" hidden></span></a><a class="mh-go" href="cua-hang.html">Shop</a></div></div>
+
+:root{--mhh:57px;--ease:cubic-bezier(.22,.7,.2,1);--line:color-mix(in srgb,var(--rule) 68%,var(--panel));
+ --fld:color-mix(in srgb,var(--ink) 56%,var(--panel));
+ --sh1:0 1px 2px rgba(74,44,26,.05),0 12px 28px -20px rgba(74,44,26,.36);
+ --sh2:0 2px 6px rgba(74,44,26,.06),0 26px 48px -26px rgba(74,44,26,.5)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sh1:0 1px 2px rgba(14,7,3,.3),0 12px 28px -18px rgba(14,7,3,.62);--sh2:0 2px 6px rgba(14,7,3,.3),0 26px 48px -24px rgba(14,7,3,.78)}}
+:root[data-theme="dark"]{--sh1:0 1px 2px rgba(14,7,3,.3),0 12px 28px -18px rgba(14,7,3,.62);--sh2:0 2px 6px rgba(14,7,3,.3),0 26px 48px -24px rgba(14,7,3,.78)}
+html{scroll-padding-top:calc(var(--mhh) + 14px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::selection{background:#EBC793;color:#4A2C1A}
+/* đầu trang */
+.mh{background:var(--panel);border-bottom-color:var(--line);transition:box-shadow .3s var(--ease)}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+ .mh{background:color-mix(in srgb,var(--panel) 84%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(16px);backdrop-filter:saturate(1.6) blur(16px)}}
+.mh.sc{box-shadow:0 14px 34px -26px rgba(74,44,26,.7)}
+.mh-in{padding-block:6px}
+.mh-pan{max-height:calc(100vh - var(--mhh) - env(safe-area-inset-top,0px))}
+.mh-p{gap:4px 20px}
+.mh-p a,.mh-d>summary,.mh-i,.mh-m>summary,.mh-l>summary{transition:color .2s,border-color .2s,background-color .2s}
+.mh-m>summary,.mh-l>summary{min-height:36px}
+.mh-go{box-shadow:0 8px 16px -10px rgba(158,59,38,.8);transition:background-color .2s,box-shadow .2s}
+@media (min-width:431px){.mh-go{padding:8px 16px}}
+@media (hover:hover){.mh-go:hover{background:color-mix(in srgb,var(--accent) 85%,#2A1208)}}
+.cs-tabs{top:calc(var(--mhh) + env(safe-area-inset-top,0px))}
+/* đầu trang trên điện thoại: logo, Menu, ngôn ngữ, tìm, giỏ, Cửa hàng vừa một hàng từ 320px (đo 375, 390: trước đó nút Cửa hàng sát/lố mép phải) */
+@media (max-width:430px){.mh-in{gap:4px}.mh-b{padding-right:0}.mh-lg{height:24px}.mh-i{width:34px;height:34px}.mh-go{padding:7px 10px;font-size:.82rem}}
+@media (max-width:374px){.mh-lg{height:22px}.mh-m>summary,.mh-l>summary{padding-inline:7px}.mh-go{padding:7px 9px}}
+@media (max-width:340px){.mh-i[href$="tim-kiem.html"]{display:none}}
+/* nút */
+.btn,.pill{transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),box-shadow .25s var(--ease),transform .2s var(--ease)}
+.btn{padding:10px 18px}
+.btn.small{padding:7px 13px}
+.btn.main{box-shadow:0 10px 20px -12px rgba(158,59,38,.85)}
+@media (hover:hover){
+ .btn.main:hover{background:color-mix(in srgb,var(--accent) 85%,#2A1208);border-color:color-mix(in srgb,var(--accent) 85%,#2A1208);box-shadow:0 14px 26px -14px rgba(158,59,38,.9)}
+ :where(.btn:not(.main)):hover{border-color:var(--accent);color:var(--accent)}}
+.btn:active{transform:translateY(1px)}
+:where(a,button,summary,.btn):focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:2px}
+/* thẻ, ảnh */
+.box,.card,.pst>li,.jcards a,.trip a,.sr-list a{border-color:var(--line)}
+.box,.wrap>.card,.wrap>section.card,.jcards a,.trip a,.sr-list a{box-shadow:var(--sh1)}
+.box .box{box-shadow:none}
+.pf img,.split img{border-color:transparent}
+.pf img{border-radius:16px}
+.trip img,.jcards .th svg{transition:transform .6s var(--ease)}
+@media (hover:hover){
+ a.box,.jcards a,.trip a,.sr-list a{transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+ a.box:hover,.jcards a:hover,.trip a:hover,.sr-list a:hover{transform:translateY(-3px);box-shadow:var(--sh2);border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+ .trip a:hover img,.jcards a:hover .th svg{transform:scale(1.04)}}
+@media (prefers-reduced-motion:reduce){a.box,.jcards a,.trip a,.sr-list a,.trip img,.jcards .th svg{transition:none!important;transform:none!important}}
+/* chữ, khoảng cách */
+.p-h2,section>h2{font-size:clamp(1.8rem,1.1rem + 2.1vw,2.7rem);line-height:1.08}
+.eye{letter-spacing:.11em}
+.wrap{gap:clamp(20px,2.2vw,30px)}
+.wrap.hm{gap:clamp(36px,4.4vw,64px)}
+.p-head .lgw,.wrap>header>.lgw,.wrap>article header>.lgw{display:none}
+.wrap>.p-head:first-child,.wrap>header:first-child{padding-top:clamp(4px,1.4vw,20px)}
+/* ô nhập */
+.p-form input,.p-form select,.p-form textarea,.pd-l select,.sh-row select,.ct-n select,.sh-s{border-color:var(--fld)}
+.p-form input,.p-form select,.p-form textarea,.pd-l select,.sh-row select,.ct-n select{transition:border-color .2s,box-shadow .2s}
+.p-form :is(input,select,textarea):focus,.pd-l select:focus,.sh-row select:focus,.ct-n select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)}
+.p-form [aria-invalid="true"]{border-color:var(--bad);box-shadow:0 0 0 3px color-mix(in srgb,var(--bad) 16%,transparent)}
+/* điện thoại: dãy thẻ vuốt ngang, chừa chỗ cho nút Zalo/FB */
+@media (max-width:640px){
+ .hm .g4,.hm .jcards,.trip{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;gap:12px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:4px max(16px,env(safe-area-inset-left,0px)) 16px;scroll-padding-inline:max(16px,env(safe-area-inset-left,0px))}
+ .hm .g4>*,.hm .jcards>*,.trip>li{scroll-snap-align:start;min-width:0}
+ .hm .g4::-webkit-scrollbar,.hm .jcards::-webkit-scrollbar,.trip::-webkit-scrollbar{display:none}}
+@media (max-width:600px){.phero .tick{margin-right:58px}}
+@media (pointer:coarse){
+ .pd-bc a{display:inline-flex;align-items:center;min-height:44px;padding:0 5px;margin-inline:-5px}
+ .opts label{min-height:44px}
+ :where(details)>summary{padding-block:11px}
+ .cs-tab{min-height:44px}
+ select{min-height:44px}
+ .ct-n select{min-height:44px;padding:6px 8px}
+ .pd-zl,.tru-l a{min-height:44px}
+ .rx-bal button{min-height:44px}.rx-st button{width:44px;height:44px}
+ .mh-i::after,.mh-m>summary::after,.mh-l>summary::after,.mh-go::after{inset:-7px -5px}
+ :where(details:not(.mh-m,.mh-l,.mh-d))>summary{min-height:44px}
+ label.pk,label.op{min-height:44px}}
+@media (pointer:coarse) and (max-width:374px){.mh-m>summary::after,.mh-l>summary::after{inset:-7px -6px}}
+.brandbar a{display:inline-block;padding-block:4px}
+/* chữ nhỏ còn sót dưới 12px ở các cỗ máy (đo 29/11/2026). Giữ cỡ cũ cho chữ trong thanh mốc thời gian Trái chín (.tl2): ô hẹp, chữ to hơn bị cắt. */
+:root :is(.dt span,.hd-jump a small,.pX b,.signs em,.r small,th.n>small,.tlx,.stk i){font-size:12px}
+:root #mix .stk i{font-size:12px}
+</style><link rel="alternate" hreflang="vi" href="https://www.medili.vn/mua-hang.html"><link rel="alternate" hreflang="en" href="https://www.medili.vn/en/mua-hang.html"><link rel="alternate" hreflang="ja" href="https://www.medili.vn/ja/mua-hang.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.medili.vn/zh/mua-hang.html"><link rel="alternate" hreflang="x-default" href="https://www.medili.vn/en/mua-hang.html"></head><body><div class="mh"><div class="mh-in"><a class="mh-b" href="./"><img class="mh-lg" src="../assets/logo-chu-mau.png" alt="MeDili Café" width="120" height="30"><img class="mh-lg d" src="../assets/logo-chu-kem.png" alt="MeDili Café" width="120" height="30"></a><nav class="mh-p" aria-label="Main sections"><a href="cau-chuyen.html" data-p="7">Story</a><details class="mh-d" data-p="4"><summary><span>Growing Area</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><div class="mh-dd"><p class="mh-g">Growing & Production</p><ul><li><a href="vung-trong.html">Di Linh Growing Area</a></li><li><a href="anh-vuon.html">Farm Photos</a></li><li><a href="vuon.html">The Farm in 12 Months</a></li><li><a href="trai-ca-phe.html">Cherry Anatomy</a></li><li><a href="len-men-men-bia.html">Fermentation with Brewer's Yeast</a></li><li><a href="len-men-trai-cay.html">Co-fermentation with Fruit</a></li><li><a href="len-men-tu-than.html">Native Fermentation</a></li></ul></div></details><a href="anh-vuon.html" data-p="1">Farm Photos</a><a href="xuong-rang.html" data-p="2">Roastery</a><a href="horeca.html" data-p="8">HORECA</a><a href="quan-medili.html" data-p="3">Our Café</a><a href="journal.html" data-p="6">Knowledge</a><a href="tin-tuc.html" data-p="5">News</a><a href="gia-ca-phe.html" data-p="9">Coffee Prices</a></nav><details class="mh-m" id="mhm"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></summary><nav class="mh-pan" aria-label="All pages"><div class="mh-grid"><div class="mh-c"><p class="mh-g">MeDili</p><ul><li><a href="./">Home</a></li><li><a href="cau-chuyen.html">The MeDili Story</a></li><li><a href="doi-ngu.html">Team</a></li><li><a href="quan-medili.html">MeDili Café</a></li><li><a href="lien-he.html">Contact</a></li></ul></div><div class="mh-c"><p class="mh-g">Growing & Production</p><ul><li><a href="vung-trong.html">Di Linh Growing Area</a></li><li><a href="anh-vuon.html">Farm Photos</a></li><li><a href="vuon.html">The Farm in 12 Months</a></li><li><a href="trai-ca-phe.html">Cherry Anatomy</a></li><li><a href="len-men-men-bia.html">Fermentation with Brewer's Yeast</a></li><li><a href="len-men-trai-cay.html">Co-fermentation with Fruit</a></li><li><a href="len-men-tu-than.html">Native Fermentation</a></li></ul></div><div class="mh-c"><p class="mh-g">Roasting & Brewing</p><ul><li><a href="xuong-rang.html">Roastery & Capacity</a></li><li><a href="rang.html">Roasting Room</a></li><li><a href="huong-dan-pha.html">Brewing Guide</a></li><li><a href="quay-pha.html">Brew Bar</a></li><li><a href="cong-thuc-pha.html">Brew Recipe Machine</a></li><li><a href="cold-brew.html">Cold Brew Machine</a></li><li><a href="tim-gu.html">Find Your Coffee Taste</a></li></ul></div><div class="mh-c"><p class="mh-g">Buy & Partner</p><ul><li><a href="cua-hang.html">Coffee Store</a></li><li><a href="mua-hang.html" aria-current="page">Buying Room</a></li><li><a href="horeca.html">HORECA Solutions</a></li><li><a href="dong-hanh-cung-quan.html">Partnering with Cafés</a></li><li><a href="nhan-xanh.html">Choose Green Coffee · Wholesale</a></li><li><a href="gia-ca-phe.html">Coffee Prices Today</a></li><li><a href="chinh-sach.html">MeDili Policies</a></li><li><a href="giao-hang.html">Delivery & Returns</a></li><li><a href="gio-hang.html">Cart</a></li><li><a href="thanh-toan.html">Payment</a></li><li><a href="tim-kiem.html">Search</a></li></ul></div><div class="mh-c"><p class="mh-g">Coffee Knowledge</p><ul><li><a href="journal.html">All articles</a></li><li><a href="tin-tuc.html">Daily News</a></li><li><a href="chiet-xuat.html">Extraction Machine</a></li><li><a href="phan-biet-ca-phe.html">Coffee Identification Machine</a></li><li><a href="trai-chin.html">Ripe Cherry Machine</a></li><li><a href="vi-sinh.html">Microbe Machine</a></li><li><a href="tien-chat-huong.html">Aroma Precursor Machine</a></li><li><a href="banh-xe-huong.html">MeDili Flavor Wheel</a></li><li><a href="journal-phin.html">The Phin and the Falling Rhythm of Time</a></li><li><a href="journal-tu-qua.html">From Coffee Cherry to Flavor</a></li><li><a href="journal-di-linh.html">Di Linh in a Cup of Coffee</a></li><li><a href="tu-vuon-den-ly.html">From Farm to Cup</a></li><li><a href="suc-khoe.html">Coffee and the Body</a></li></ul></div></div></nav></details><details class="mh-l"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.3 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.3-3.8-8.5s1.2-6.1 3.8-8.5z"/></svg><span>EN</span></summary><div class="mh-lp"><a href="../mua-hang.html" hreflang="vi" lang="vi">Tiếng Việt</a><a href="mua-hang.html" hreflang="en" lang="en" aria-current="true">English</a><a href="../ja/mua-hang.html" hreflang="ja" lang="ja">日本語</a><a href="../zh/mua-hang.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></details><a class="mh-i" href="tim-kiem.html" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a><a class="mh-i" href="gio-hang.html" aria-label="Cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1.2 11.5H6.7z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span class="mh-cn" hidden></span></a><a class="mh-go" href="cua-hang.html">Shop</a></div></div>
 
 <div class="wrap">
 <header class="shophead">
@@ -681,6 +770,7 @@ const set=c=>{mem=c;try{localStorage.setItem(K,JSON.stringify(c))}catch(e){}badg
 const add=it=>{const c=get(),f=c.find(x=>x.id===it.id&&x.w===it.w&&x.g===it.g);if(f)f.q=Math.min(99,f.q+it.q);else c.push(it);set(c)};
 badge();addEventListener('storage',e=>{if(e.key===K)badge()});return {get,set,add,badge}})();
 (()=>{const n=document.querySelector('.mh-p');if(!n)return;const it=[...n.children].sort((a,b)=>(+a.dataset.p||0)-(+b.dataset.p||0));const fit=()=>{it.forEach(a=>a.hidden=false);if(!n.offsetWidth)return;for(const a of it){if(n.scrollWidth<=n.clientWidth+1)break;a.hidden=true}};fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit)})();
+(()=>{const h=document.querySelector('.mh');if(!h)return;let s=-1;const f=()=>{const v=scrollY>4;if(v!==s){s=v;h.classList.toggle('sc',v)}};f();addEventListener('scroll',f,{passive:true})})();
 (()=>{const m={'zh-Hans':'zh'},set=v=>{try{localStorage.setItem('medili-lang',m[v]||v)}catch(e){}};const a=document.querySelector('.mh-l a[aria-current]');if(a&&!window.MD_GO)set(a.hreflang);document.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('.mh-l a[hreflang]');if(x)set(x.hreflang)},true)})();
 window.MDO=(()=>{const K='medili-don',U="https://docs.google.com/forms/d/e/1FAIpQLSfFnK1eOB8u1UJg-5mIVS_k9h7ElULoxnmVDvCEYVjeSLWS_w/formResponse",F={"name": "entry.1445823936", "phone": "entry.907299194", "txt": "entry.730970220"};const all=()=>{try{const v=JSON.parse(localStorage.getItem(K)||'{}');if(v&&typeof v==='object')return v}catch(e){}return {}};const live=()=>/(^|[.])medili[.]vn$/.test(location.hostname);const code=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return 'MD'+p(d.getDate())+p(d.getMonth()+1)+(1000+Math.floor(Math.random()*9000))};const send=a=>{if(!live())return Promise.resolve('demo');const b=new URLSearchParams();b.append(F.name,a.name);b.append(F.phone,a.phone);b.append(F.txt,a.txt);const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);return fetch(U,{method:'POST',mode:'no-cors',body:b,signal:c.signal}).then(()=>'ok').finally(()=>clearTimeout(t))};const keep=(k,o)=>{const v=all();v[k]=Object.assign({ts:Date.now()},o);Object.keys(v).sort((x,y)=>v[y].ts-v[x].ts).slice(12).forEach(x=>delete v[x]);try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}};return {code,live,send,keep,get:k=>all()[k]||null}})();
 </script>

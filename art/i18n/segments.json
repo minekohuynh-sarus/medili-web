@@ -18,7 +18,7 @@
 },
 "a90530209": {
 "s": "MeDili Café",
-"k": "h",
+"k": "a",
 "f": [
 "anh-vuon.html",
 "banh-xe-huong.html",
@@ -103,7 +103,7 @@
 "vuon.html",
 "xuong-rang.html"
 ],
-"c": "MeDili Café"
+"c": ""
 },
 "f7e5a31d9": {
 "s": "Mục chính",
@@ -6112,7 +6112,6 @@
 "dong-hanh-cung-quan.html",
 "gia-ca-phe.html",
 "giao-hang.html",
-"gio-hang.html",
 "horeca.html",
 "huong-dan-pha.html",
 "index.html",
@@ -6123,7 +6122,6 @@
 "len-men-men-bia.html",
 "len-men-trai-cay.html",
 "len-men-tu-than.html",
-"lien-he.html",
 "mua-hang.html",
 "nhan-xanh.html",
 "phan-biet-ca-phe.html",
@@ -6156,11 +6154,8 @@
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
 "sp-signature-coffee.html",
-"suc-khoe.html",
-"thanh-toan.html",
 "tien-chat-huong.html",
 "tim-gu.html",
-"tim-kiem.html",
 "tin-tuc-caffeine-trong-ca-phe-va-nghien-cuu-sa-sut-tri-nho-2711.html",
 "tin-tuc-cao-diem-thu-hoach-ca-phe-thieu-nguoi-hai-gia-giam-2711.html",
 "tin-tuc-colombia-giam-du-bao-xuat-khau-ca-phe-2811.html",
@@ -20124,7 +20119,9 @@
 "s": "280.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-may-robusta-classic.html",
+"sp-phin-robusta-classic.html"
 ],
 "c": "280.000 đ/kg"
 },
@@ -20132,7 +20129,9 @@
 "s": "320.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-may-robusta-premium.html",
+"sp-phin-robusta-premium.html"
 ],
 "c": "320.000 đ/kg"
 },
@@ -20140,7 +20139,10 @@
 "s": "550.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-may-arabica-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-phin-arabica-premium.html"
 ],
 "c": "550.000 đ/kg"
 },
@@ -20148,7 +20150,8 @@
 "s": "345.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-may-blend-premium-9-1.html"
 ],
 "c": "345.000 đ/kg"
 },
@@ -20156,7 +20159,8 @@
 "s": "365.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-may-blend-premium-8-2.html"
 ],
 "c": "365.000 đ/kg"
 },
@@ -20164,7 +20168,8 @@
 "s": "389.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-may-blend-premium-7-3.html"
 ],
 "c": "389.000 đ/kg"
 },
@@ -20172,7 +20177,8 @@
 "s": "435.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-may-blend-premium-5-5.html"
 ],
 "c": "435.000 đ/kg"
 },
@@ -20180,7 +20186,9 @@
 "s": "400.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-blend-medili.html",
+"sp-catimor.html"
 ],
 "c": "400.000 đ/kg"
 },
@@ -20188,7 +20196,8 @@
 "s": "350.000 đ/kg",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-culi.html"
 ],
 "c": "350.000 đ/kg"
 },
@@ -20196,7 +20205,8 @@
 "s": "112.500 đ/túi 250 g",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-ngu-hanh-suong.html"
 ],
 "c": "112.500 đ/túi 250 g"
 },
@@ -20204,7 +20214,9 @@
 "s": "87.500 đ/túi 250 g",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-rung.html"
 ],
 "c": "87.500 đ/túi 250 g"
 },
@@ -20212,7 +20224,9 @@
 "s": "100.000 đ/túi 250 g",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-suoi.html"
 ],
 "c": "100.000 đ/túi 250 g"
 },
@@ -20220,7 +20234,8 @@
 "s": "105.000 đ/túi 250 g",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"sp-ngu-hanh-may.html"
 ],
 "c": "105.000 đ/túi 250 g"
 },
@@ -21368,6 +21383,14 @@
 "cua-hang.html"
 ],
 "c": "Tên A đến Z"
+},
+"9729f0861": {
+"s": "Xóa lọc",
+"k": "h",
+"f": [
+"cua-hang.html"
+],
+"c": "Xóa lọc"
 },
 "d6aae80f9": {
 "s": "26 dòng cà phê",
@@ -23139,8 +23162,11 @@
 "sp-arabica-cau-dat.html",
 "sp-arabica-natural-cau-dat.html",
 "sp-arabica-washed-cau-dat.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
 "sp-may-arabica-premium.html",
-"sp-phin-arabica-premium.html"
+"sp-phin-arabica-premium.html",
+"sp-signature-coffee.html"
 ],
 "c": "Hỏi giá"
 },
@@ -23422,7 +23448,34 @@
 "s": "Mua hàng tại MeDili",
 "k": "a",
 "f": [
-"cua-hang.html"
+"cua-hang.html",
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
 ],
 "c": ""
 },
@@ -26773,6 +26826,41 @@
 ],
 "c": "Tạm hết hàng"
 },
+"77e785cc5": {
+"s": "Mua ngay",
+"k": "j",
+"f": [
+"cua-hang.html",
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Mua ngay"
+},
 "5651f4847": {
 "s": "Thêm vào giỏ để hỏi giá",
 "k": "j",
@@ -26950,8 +27038,8 @@
 ],
 "c": ""
 },
-"85e270752": {
-"s": "{1}<1>Hỏi qua Zalo</1>",
+"ea3d4957a": {
+"s": "Hỏi qua Zalo",
 "k": "j",
 "f": [
 "cua-hang.html",
@@ -26983,7 +27071,7 @@
 "sp-phin-robusta-premium.html",
 "sp-signature-coffee.html"
 ],
-"c": "\u00005\u0000<a class=\"btn\" href=\"\u00006\u0000\" target=\"_blank\" rel=\"noopener\" data-act=\"zalo\">Hỏi "
+"c": "Hỏi qua Zalo"
 },
 "b56d8858b": {
 "s": "<1>Tạm hết hàng</1><2>Nhắn Zalo để MeDili báo khi có hàng lại.</2>",
@@ -29567,6 +29655,108 @@
 "gio-hang.html"
 ],
 "c": "Đặt hàng và thanh toán"
+},
+"095eb6dca": {
+"s": "<1>Kiểm hàng khi nhận</1><2>Mở xem cùng người giao trước khi nhận</2>",
+"k": "h",
+"f": [
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "<b>Kiểm hàng khi nhận</b><span>Mở xem cùng người giao trước khi nhận</span>"
+},
+"f68fb26ca": {
+"s": "<1>Đổi trả trong 7 ngày</1><2>Khi hàng lỗi hoặc giao sai loại</2>",
+"k": "h",
+"f": [
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "<b>Đổi trả trong 7 ngày</b><span>Khi hàng lỗi hoặc giao sai loại</span>"
+},
+"abb409a53": {
+"s": "Giao hàng và đổi trả",
+"k": "h",
+"f": [
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Giao hàng và đổi trả"
 },
 "0093a8094": {
 "s": "Hoặc gửi đơn qua <1>Zalo MeDili</1> hay <2>email</2>.",
@@ -51871,6 +52061,72 @@
 "sp-signature-coffee.html"
 ],
 "c": "Đặt hàng qua Zalo 0966 770 788 hoặc email cafe@medili.vn."
+},
+"b22992c5f": {
+"s": "<1>Giao toàn quốc</1><2>Miễn phí giao cho đơn từ 10 kg</2>",
+"k": "h",
+"f": [
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "<b>Giao toàn quốc</b><span>Miễn phí giao cho đơn từ 10 kg</span>"
+},
+"1e85e0bf4": {
+"s": "<1>Thanh toán linh hoạt</1><2>Chuyển khoản QR hoặc tiền mặt khi nhận</2>",
+"k": "h",
+"f": [
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "<b>Thanh toán linh hoạt</b><span>Chuyển khoản QR hoặc tiền mặt khi nhận</span>"
 },
 "7ac9b797f": {
 "s": "Hồ sơ vị",
