@@ -146,7 +146,7 @@ for f in OLD:
     if f == 'mua-hang.html':
         s = sanpham.inject(price_fix(s), LINE_OV)
         assert s.count('Từ gốc Cà Sẻ. Đến nghệ thuật rang.') == 1
-        s = s.replace('Từ gốc Cà Sẻ. Đến nghệ thuật rang.', 'Từ cây Cà Sẻ xưa. Đến ly đúng gu bạn.')   # câu chủ đề mới (chị Ngân 02/12/2026)
+        s = s.replace('Từ gốc Cà Sẻ. Đến nghệ thuật rang.', 'Từ hồn Cà Sẻ xưa. Đến gu riêng của bạn.')   # câu chủ đề mới (chị Ngân 02/12/2026)
         assert s.count("col:'#2F6B4A'") == 2 and s.count("col:'#3F7F5A'") == 1
         s = s.replace("col:'#2F6B4A'", "col:'#B5832F'").replace("col:'#3F7F5A'", "col:'#C9A15B'")
         assert s.count('</header>') == 1
@@ -217,8 +217,8 @@ BAND_KHO = anhvuon.band('bg-trong-kho', 'Xe xúc làm việc trong kho cà phê 
 # rang theo gu từng người; tinh thần từ vườn đến ly (farm to cup). Thay câu cũ "Từ gốc Cà Sẻ. Đến nghệ thuật rang."
 HOME_BODY = f'''{header('index.html')}
 {anhvuon.hero_slides(anhvuon.TC_SLIDES, 'Những chùm cà phê chín đỏ mọng trên cành, nền lá xanh', f"""{anhvuon.logo_kem()}<p class="eye">Chương 01 · Nhà rang cà phê chuyên nghiệp</p>
-  <h1>Từ cây Cà Sẻ xưa.<br><em>Đến ly đúng gu bạn.</em></h1>
-  <p class="sub">Cà Sẻ là giống Robusta cổ có từ thời Pháp, đặc trưng của Di Linh. MeDili hái chọn từng trái chín, sơ chế theo quy trình cà phê đặc sản, rồi rang theo gu thưởng thức của từng người.</p>
+  <h1>Từ hồn Cà Sẻ xưa.<br><em>Đến gu riêng của bạn.</em></h1>
+  <p class="sub">Cà Sẻ, giống Robusta cổ có từ thời Pháp, vẫn bám rễ trên cao nguyên Di Linh. MeDili nâng niu từng trái chín, sơ chế theo quy trình cà phê đặc sản, rồi rang vừa vặn với gu thưởng thức của mỗi người. Trọn hành trình, từ vườn đến ly.</p>
   <div class="cta"><a class="btn main" href="cua-hang.html">Chọn cà phê</a><a class="btn" href="tim-gu.html">Tìm gu của bạn</a><a class="btn" href="horeca.html">Giải pháp HORECA</a></div>
   <a class="tick" href="gia-ca-phe.html"><span class="k">Giá cà phê <span id="tk-d" translate="no">{ddmm(dl['date'])}</span></span><span>Nhân xô Lâm Đồng <b><span id="tk-v" translate="no">{fm(dl['vn']['lamdong'])}</span> đ/kg</b></span><span>Robusta London <b><span id="tk-r" translate="no">{fm(dw['world']['robusta'])}</span> USD/tấn</b></span><i>Xem bảng giá</i></a>""")}
 <div class="wrap hm">
