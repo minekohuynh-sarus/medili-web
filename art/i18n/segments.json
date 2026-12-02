@@ -70008,16 +70008,16 @@
 ],
 "c": "Một mùa <em>ở vườn Di Linh.</em>"
 },
-"1fb89ae21": {
-"s": "Hoa nở trắng cành, chùm trái chín không đều, người vườn nhặt cành lá trên bạt và đồi cà phê trong sương. Một clip 40 giây ghép từ sáu cảnh quay tại vườn, không có tiếng. Bấm vào một cảnh để xem lại cảnh đó.",
+"3f706d462": {
+"s": "Một mùa thu hoạch ở vườn MeDili trong 62 giây, qua năm công đoạn: trái chín trên cành, hái tay, lựa trái chín, đóng bao và chở bao rời vườn. Chỉ trái chín được giữ lại làm cà phê specialty, trái xanh được lựa ra riêng. Nhạc nền là bản không lời của bài “Mê Vị Di Linh”. Bấm vào một công đoạn để xem lại đoạn đó.",
 "k": "h",
 "f": [
 "vung-trong.html"
 ],
-"c": "Hoa nở trắng cành, chùm trái chín không đều, người vườn nhặt cành lá trên bạt và"
+"c": "Một mùa thu hoạch ở vườn MeDili trong 62 giây, qua năm công đoạn: trái chín trên"
 },
-"99a4d6773": {
-"s": "Clip ghép một mùa ở vườn MeDili: hoa cà phê nở, nắng qua tán, những chùm Robusta chín, người vườn nhặt cành lá trên bạt và đồi cà phê trong sương",
+"999ba74e6": {
+"s": "Phim một mùa thu hoạch ở vườn MeDili: trái chín trên cành, hái tay từng chùm, lựa riêng trái xanh và cành lá trên bạt, chỉ trái chín vào bao và chở bao cà phê rời vườn",
 "k": "a",
 "f": [
 "vung-trong.html"
@@ -70048,6 +70048,14 @@
 ],
 "c": ""
 },
+"92bc2f8cd": {
+"s": "Bật tiếng",
+"k": "a",
+"f": [
+"vung-trong.html"
+],
+"c": ""
+},
 "7614b6b3a": {
 "s": "Các cảnh trong clip",
 "k": "a",
@@ -70056,53 +70064,45 @@
 ],
 "c": ""
 },
-"381747b6f": {
-"s": "<1>01</1><2>Hoa cà phê nở trắng trên cành.</2>",
+"a4220d4b6": {
+"s": "<1>01</1><2>Trái chín dần trên cành.</2>",
 "k": "h",
 "f": [
 "vung-trong.html"
 ],
-"c": "<b>01</b><span>Hoa cà phê nở trắng trên cành.</span>"
+"c": "<b>01</b><span>Trái chín dần trên cành.</span>"
 },
-"f2d16125c": {
-"s": "<1>02</1><2>Nắng xuyên qua tán cà phê.</2>",
+"1d3c5737c": {
+"s": "<1>02</1><2>Trải bạt, hái tay từng chùm chín.</2>",
 "k": "h",
 "f": [
 "vung-trong.html"
 ],
-"c": "<b>02</b><span>Nắng xuyên qua tán cà phê.</span>"
+"c": "<b>02</b><span>Trải bạt, hái tay từng chùm chín.</span>"
 },
-"279bda2dc": {
-"s": "<1>03</1><2>Những chùm Robusta chín đỏ.</2>",
+"a032c54e0": {
+"s": "<1>03</1><2>Lựa riêng trái xanh, nhặt cành lá, chỉ giữ trái chín.</2>",
 "k": "h",
 "f": [
 "vung-trong.html"
 ],
-"c": "<b>03</b><span>Những chùm Robusta chín đỏ.</span>"
+"c": "<b>03</b><span>Lựa riêng trái xanh, nhặt cành lá, chỉ giữ trái chín.</span>"
 },
-"d62bc7f9d": {
-"s": "<1>04</1><2>Một chùm, nhiều độ chín.</2>",
+"fdc42f67a": {
+"s": "<1>04</1><2>Chỉ trái chín vào bao, buộc miệng bao ngay tại vườn.</2>",
 "k": "h",
 "f": [
 "vung-trong.html"
 ],
-"c": "<b>04</b><span>Một chùm, nhiều độ chín.</span>"
+"c": "<b>04</b><span>Chỉ trái chín vào bao, buộc miệng bao ngay tại vườn.</span>"
 },
-"df60851e2": {
-"s": "<1>05</1><2>Nhặt cành lá lẫn trong trái trên bạt.</2>",
+"d47a95304": {
+"s": "<1>05</1><2>Chất bao lên xe, chở bao rời vườn.</2>",
 "k": "h",
 "f": [
 "vung-trong.html"
 ],
-"c": "<b>05</b><span>Nhặt cành lá lẫn trong trái trên bạt.</span>"
-},
-"2d5cebefc": {
-"s": "<1>06</1><2>Đồi cà phê, sương trên núi xa.</2>",
-"k": "h",
-"f": [
-"vung-trong.html"
-],
-"c": "<b>06</b><span>Đồi cà phê, sương trên núi xa.</span>"
+"c": "<b>05</b><span>Chất bao lên xe, chở bao rời vườn.</span>"
 },
 "57d508851": {
 "s": "Vào mùa <1>ở vườn MeDili.</1>",

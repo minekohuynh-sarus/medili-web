@@ -6,6 +6,8 @@
 # chuyển động hoặc tiết kiệm dữ liệu. Có nút Phát/Dừng và Toàn màn hình (WCAG 2.2.2). Màn hình rộng tải bản 1280×720,
 # điện thoại tải bản 854×480 để nhẹ dữ liệu.
 # Dữ liệu clip (tệp video, ảnh chờ, lời giới thiệu, tên và mốc giây từng cảnh) nằm trong art/data/clip-vuon.json (27/11/2026),
+# "tieng": true khi clip có nhạc (02/12/2026, phim giới thiệu vườn 62 giây có nhạc "Mê Vị Di Linh"): thêm nút Bật tiếng,
+# clip vẫn tự chạy ở chế độ tắt tiếng, khách bấm nút mới nghe nhạc.
 # sửa được ở trang quản trị medili.vn/quan-tri. make_montage.py dựng lại clip thì ghi lại mốc cảnh vào file này.
 from kit import *
 
@@ -33,7 +35,8 @@ def load():
         if isinstance(c, dict) and isinstance(c.get('t'), (int, float)) and isinstance(c.get('s'), (int, float)) and _t(c.get('cap'), 90) and _f(c.get('anh')):
             canh.append(dict(t=round(float(c['t']), 2), s=round(float(c['s']), 2), cap=_t(c['cap'], 90), anh=c['anh']))
     return dict(hd=d['hd'], sd=_f(d.get('sd')) or d['hd'], poster=d['poster'], w=int(d.get('w') or 1280), h=int(d.get('h') or 720),
-                lead=_t(d.get('lead'), 400), label=_t(d.get('label'), 300) or 'Clip quay tại vườn MeDili', canh=sorted(canh, key=lambda c: c['s'])[:8])
+                lead=_t(d.get('lead'), 400), label=_t(d.get('label'), 300) or 'Clip quay tại vườn MeDili', canh=sorted(canh, key=lambda c: c['s'])[:8],
+                tieng=d.get('tieng') is True)
 
 CSS = r'''
 /* Clip ghép từ vườn: khung 16:9 + danh sách cảnh. Nút tròn góc dưới trái (logo chìm nằm góc dưới phải). */
@@ -45,9 +48,10 @@ CSS = r'''
 .vm-bar i{display:block;height:100%;background:#F4B47C;transform-origin:0 50%;transform:scaleX(0);transition:transform .25s linear}
 .vc-b{position:absolute;bottom:14px;display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:999px;
   border:1px solid rgba(255,243,228,.62);background:rgba(42,24,14,.58);color:#FFF3E4;cursor:pointer;transition:background .2s}
-.vc-p{left:14px}.vc-x{left:66px}
+.vc-p{left:14px}.vc-x{left:66px}.vc-s{left:118px}
 .vc-b svg{width:19px;height:19px}
 .vc-p .i-pa,.vc-p.on .i-pl{display:none}.vc-p.on .i-pa{display:block}
+.vc-s .i-on,.vc-s.on .i-off{display:none}.vc-s.on .i-on{display:block}
 .vc-b .fi{fill:currentColor;stroke:none}.vc-b .st{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .vc-b:hover{background:#B9442A;border-color:#B9442A}
 .vc-b:focus-visible{outline:3px solid #F4CC97;outline-offset:2px}
@@ -65,7 +69,7 @@ CSS = r'''
 .vm-c button:focus-visible{outline:none}.vm-c button:focus-visible::after{outline:3px solid var(--accent);outline-offset:2px}
 @media (max-width:1100px){.vm{grid-template-columns:minmax(0,1fr)}.vm-ch{grid-template-columns:repeat(3,minmax(0,1fr))}
   .vm-c{grid-template-columns:minmax(0,1fr);align-items:start;gap:6px}.vm-c img{width:100%;height:auto;aspect-ratio:16/9}}
-@media (max-width:700px){.vc-b{bottom:12px}.vc-p{left:12px}.vc-x{left:62px}
+@media (max-width:700px){.vc-b{bottom:12px}.vc-p{left:12px}.vc-x{left:62px}.vc-s{left:112px}
   .vm-ch{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:46%;overflow-x:auto;scroll-snap-type:x mandatory;
   overscroll-behavior-x:contain;padding-bottom:6px}.vm-c{scroll-snap-align:start}}
 '''
@@ -88,6 +92,8 @@ b.addEventListener('click',()=>{if(v.paused){v.dataset.u='';go()}else{v.dataset.
 v.addEventListener('click',()=>b.click());
 x.addEventListener('click',()=>{pick();if(v.requestFullscreen)v.requestFullscreen().then(go).catch(()=>{});else if(v.webkitEnterFullscreen){go();v.webkitEnterFullscreen()}});
 v.addEventListener('fullscreenchange',()=>{v.controls=document.fullscreenElement===v});
+const s=f.querySelector('.vc-s');if(s){const ss=()=>{const on=!v.muted;s.classList.toggle('on',on);s.setAttribute('aria-pressed',on?'true':'false')};
+ s.addEventListener('click',()=>{v.muted=!v.muted;ss();if(!v.muted&&v.paused){v.dataset.u='';go()}});v.addEventListener('volumechange',ss);ss()}
 C.forEach(c=>c.btn.addEventListener('click',()=>{v.dataset.u='';pick();
  const seek=()=>{v.currentTime=c.t;mark()};if(v.readyState>=1)seek();else v.addEventListener('loadedmetadata',seek,{once:true});go()}));
 mark();
@@ -100,6 +106,10 @@ if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>
 SVG_PL = '<svg class="i-pl" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M8 5.5v13l10.5-6.5z"/></svg>'
 SVG_PA = '<svg class="i-pa" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>'
 SVG_FS = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="st" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>'
+SVG_MU = ('<svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M3.5 9.2h3.6L12 5v14l-4.9-4.2H3.5z"/>'
+          '<path class="st" d="M15.6 9.4l5 5.2M20.6 9.4l-5 5.2"/></svg>')
+SVG_SO = ('<svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M3.5 9.2h3.6L12 5v14l-4.9-4.2H3.5z"/>'
+          '<path class="st" d="M15.4 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/></svg>')
 
 
 def _num(v):
@@ -122,5 +132,7 @@ def section():
             f'data-hd="assets/{d["hd"]}" data-sd="assets/{d["sd"]}"><source src="assets/{d["sd"]}" type="video/mp4"></video>'
             f'<span class="vm-bar" aria-hidden="true"><i></i></span>'
             f'<button class="vc-b vc-p" type="button" aria-label="Phát clip" data-pl="Phát clip" data-pa="Dừng clip">{SVG_PL}{SVG_PA}</button>'
-            f'<button class="vc-b vc-x" type="button" aria-label="Xem toàn màn hình">{SVG_FS}</button></div>'
+            f'<button class="vc-b vc-x" type="button" aria-label="Xem toàn màn hình">{SVG_FS}</button>'
+            + (f'<button class="vc-b vc-s" type="button" aria-label="Bật tiếng" aria-pressed="false">{SVG_MU}{SVG_SO}</button>' if d['tieng'] else '')
+            + '</div>'
             f'{chap}</div></section>')
