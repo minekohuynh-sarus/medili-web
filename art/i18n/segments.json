@@ -6106,17 +6106,19 @@
 "s": "Những chùm cà phê chín đỏ mọng trên cành, nền lá xanh",
 "k": "a",
 "f": [
-"anh-vuon.html"
+"anh-vuon.html",
+"index.html",
+"vung-trong.html"
 ],
 "c": ""
 },
-"5dd17a3bd": {
-"s": "Ảnh vườn MeDili · 38 ảnh",
+"3934693bf": {
+"s": "Ảnh vườn MeDili · 37 ảnh",
 "k": "h",
 "f": [
 "anh-vuon.html"
 ],
-"c": "Ảnh vườn MeDili · 38 ảnh"
+"c": "Ảnh vườn MeDili · 37 ảnh"
 },
 "fd4422a7d": {
 "s": "Từ cành chín <1>đến sân phơi.</1>",
@@ -6142,13 +6144,13 @@
 ],
 "c": ""
 },
-"3cc439ee9": {
-"s": "<1>Vườn <2>14</2></1><3>Hái <4>13</4></3><5>Thu hoạch <6>4</6></5><7>Phơi & xay <8>7</8></7>",
+"7124498f9": {
+"s": "<1>Vườn <2>13</2></1><3>Hái <4>13</4></3><5>Thu hoạch <6>4</6></5><7>Phơi & xay <8>7</8></7>",
 "k": "h",
 "f": [
 "anh-vuon.html"
 ],
-"c": "<a href=\"#vuon\">Vườn <small>14</small></a><a href=\"#hai\">Hái <small>13</small></"
+"c": "<a href=\"#vuon\">Vườn <small>13</small></a><a href=\"#hai\">Hái <small>13</small></"
 },
 "af50ab9d2": {
 "s": "01 · Vườn",
@@ -6204,7 +6206,8 @@
 "s": "Chùm chín mọng trên cành.",
 "k": "a",
 "f": [
-"anh-vuon.html"
+"anh-vuon.html",
+"vung-trong.html"
 ],
 "c": ""
 },
@@ -6288,25 +6291,6 @@
 "k": "a",
 "f": [
 "anh-vuon.html"
-],
-"c": ""
-},
-"f3694032d": {
-"s": "Chùm chín đỏ, xen trái xanh.",
-"k": "a",
-"f": [
-"anh-vuon.html",
-"vung-trong.html"
-],
-"c": ""
-},
-"737492820": {
-"s": "Nhiều chùm Robusta chín đỏ xen vài trái xanh trên cành",
-"k": "a",
-"f": [
-"anh-vuon.html",
-"index.html",
-"vung-trong.html"
 ],
 "c": ""
 },
@@ -32841,6 +32825,62 @@
 ],
 "c": "<span class=\"k\">Giá cà phê <span id=\"tk-d\" translate=\"no\">02/12</span></span><sp"
 },
+"7c311bd66": {
+"s": "Ảnh đầu trang",
+"k": "a",
+"f": [
+"index.html"
+],
+"c": ""
+},
+"00d8c74e3": {
+"s": "Ảnh 1",
+"k": "a",
+"f": [
+"index.html"
+],
+"c": ""
+},
+"d4c11f0ba": {
+"s": "Ảnh 2",
+"k": "a",
+"f": [
+"index.html"
+],
+"c": ""
+},
+"74998792b": {
+"s": "Ảnh 3",
+"k": "a",
+"f": [
+"index.html"
+],
+"c": ""
+},
+"bc5ac5f39": {
+"s": "Ảnh 4",
+"k": "a",
+"f": [
+"index.html"
+],
+"c": ""
+},
+"566fd40a1": {
+"s": "Ảnh 5",
+"k": "a",
+"f": [
+"index.html"
+],
+"c": ""
+},
+"1d856fd11": {
+"s": "Dừng chuyển ảnh",
+"k": "a",
+"f": [
+"index.html"
+],
+"c": ""
+},
 "7164c1bc7": {
 "s": "Chương 02 · Bộ sưu tập MeDili",
 "k": "h",
@@ -33010,8 +33050,8 @@
 ],
 "c": "Mỗi mùa chín <em>là một câu chuyện.</em>"
 },
-"29122dcaa": {
-"s": "Trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, rồi phơi và xay xát. Trọn mùa vụ trong 38 tấm ảnh.",
+"13df57da4": {
+"s": "Trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, rồi phơi và xay xát. Trọn mùa vụ trong 37 tấm ảnh.",
 "k": "h",
 "f": [
 "index.html"

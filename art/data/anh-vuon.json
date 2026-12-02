@@ -342,7 +342,8 @@
    "x": 0.5,
    "y": 0.5,
    "alt": "Nhiều chùm Robusta chín đỏ xen vài trái xanh trên cành",
-   "cap": "Chùm chín đỏ, xen trái xanh."
+   "cap": "Chùm chín đỏ, xen trái xanh.",
+   "an": true
   },
   {
    "nhom": "vuon",
@@ -462,7 +463,7 @@
   "hai-lung-ao-medili",
   "vuon-ba-mau",
   "hai-gio-trai",
-  "vuon-chum-do-xen",
+  "vuon-chin-mong",
   "vuon-troi-xanh",
   "thu-noi-duoi",
   "vuon-chum-chin",

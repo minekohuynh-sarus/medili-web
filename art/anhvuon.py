@@ -12,8 +12,9 @@ D = lambda p: p            # đường dẫn trong thư mục ảnh Drive đã t
 # thì null), ty_le (tỷ lệ cắt, null = giữ khung gốc), x, y (tâm cắt), alt, cap (chú thích), an (true = ẩn khỏi web).
 # Ảnh đợt 3 (26/11/2026, thư mục Drive "LỌC 10 ẢNH CHỊ NGÂN" và "ĐIỆN THOẠI"): không dùng ảnh có người chụp rõ mặt
 # (IMG_0214, IMG_0220, IMG_0253) và ảnh người nữ đội mũ MeDili.
-# Ảnh đợt 4 (02/12/2026, thư mục Drive "ẢNH CHỌN LỌC", nguồn dot4/): Cành cà phê (bản chỉnh của IMG_0586), Hái cà, Rổ cà phê, Team, 20261114_110244
-# (thay ảnh 110252 cùng cảnh). Không dùng lại IMG_0638: chị Ngân đã xóa khỏi web ngày 27/11/2026. Các ảnh 0582, 0585, 0612, 0614 đã có từ đợt 3.
+# Ảnh đợt 4 (02/12/2026, thư mục Drive "ẢNH CHỌN LỌC", nguồn dot4/): Cành cà phê (bản chỉnh màu của IMG_0582), Hái cà, Rổ cà phê, Team,
+# 20261114_110244 (thay ảnh 110252 cùng cảnh). Không dùng lại IMG_0638: chị Ngân đã xóa khỏi web ngày 27/11/2026. Các ảnh 0582, 0585, 0612, 0614
+# đã có từ đợt 3; ảnh vuon-chum-do-xen (IMG_0582 gốc) ẩn khỏi thư viện vì trùng bản chỉnh vuon-chin-mong. IMG_0586 là cùng chùm trái, không đăng thêm.
 DATA = os.path.join(HERE, 'data', 'anh-vuon.json')
 _J = json.load(open(DATA, encoding='utf8'))
 GROUPS = [(g['ma'], g['ten'], g['h2'], g['lead'], [tuple(l) for l in g['links']]) for g in _J['nhom']]
@@ -37,8 +38,14 @@ VUNG_TRONG = [n for n in _J.get('vung_trong', []) if n in {x[1] for x in GAL}][:
 
 # ảnh nền: tên -> (nguồn, máy tính (tỷ lệ, tâm x, tâm y, rộng ra), điện thoại (...))
 BG = {
-    # đầu trang chủ: chùm Robusta chín đỏ, không có bàn tay (chị Ngân 27/11/2026: ảnh bàn tay hái trước đây bị xấu); tên tệp mới để khách không thấy ảnh cũ còn lưu
-    'bg-trang-chu-2': (D('dot3/IMG_0582.jpg'), (16 / 9, .5, .42, 1920), (3 / 5, .62, .5, 900)),
+    # đầu trang chủ: 5 ảnh nền tự đổi theo hành trình từ vườn đến xưởng rang (chị Ngân 02/12/2026: chọn 5 ảnh đẹp nhất, nền tự đổi ảnh).
+    # Không dùng ảnh bàn tay (chị Ngân 27/11/2026: ảnh bàn tay hái trước đây bị xấu). Máy tính 16:9, chủ thể nằm nửa phải vì chữ ở nửa trái;
+    # điện thoại 3:5, chủ thể đặt ở phần trên khung vì chữ phủ từ khoảng 1/5 chiều cao trở xuống. Số thứ 5 trong cấu hình là độ phóng to.
+    'bg-tc-canh': (D('dot4/canh-ca-phe.jpg'), (16 / 9, .5, .5, 1920), (3 / 5, .52, .5, 900)),
+    'bg-tc-ro': (D('dot4/ro-ca-phe.jpg'), (16 / 9, .38, .5, 1920, 1.33), (3 / 5, .585, .5, 900)),
+    'bg-tc-phoi': (A('ce2fd9de'), (16 / 9, .5, .55, 1920), (3 / 5, .55, .5, 900)),
+    'bg-tc-rang': (A('e9fd1566'), (16 / 9, .5, .56, 1920), (3 / 5, .65, .66, 900, 1.5)),
+    'bg-tc-hat': (A('2149f183'), (16 / 9, .5, .35, 1920), (3 / 5, .53, .51, 900, 1.6)),
     'bg-mua-vu': (A('e7526603'), (12 / 5, .5, .5, 1920), (3 / 4, .55, .5, 900)),
     'bg-trong-kho': (A('b75910ab'), (12 / 5, .5, .62, 1920), (3 / 4, .42, .55, 900)),
     # đầu trang Ảnh vườn (02/12/2026): ảnh "Cành cà phê" trong thư mục Drive "ẢNH CHỌN LỌC" thay ảnh bàn tay; tên tệp mới để khách không thấy ảnh cũ còn lưu
@@ -93,6 +100,83 @@ def _bg(name, alt, first=False):
 def band(name, alt, eye, h2, sub, cta='', label=''):
     return (f'<section class="pband" aria-label="{esc(label or re.sub("<[^>]+>", "", h2))}">{_bg(name, alt)}<div class="ph-in"><div class="ph-txt">'
             f'<p class="eye">{eye}</p><h2>{h2}</h2><p class="sub">{sub}</p>' + (f'<div class="cta">{cta}</div>' if cta else '') + '</div></div></section>')
+
+
+TC_SLIDES = ['bg-tc-canh', 'bg-tc-ro', 'bg-tc-phoi', 'bg-tc-rang', 'bg-tc-hat']   # trái chín, thu hái, phơi, rang, hạt rang
+
+SLIDE_CSS = r'''
+/* Ảnh nền đầu trang chủ tự đổi (02/12/2026): mỗi ảnh 6 giây, chuyển mờ dần, phóng nhẹ; ảnh 2-5 chỉ tải sau khi trang tải xong.
+   Nút chấm chọn ảnh và nút dừng: máy tính ở giữa mép dưới, điện thoại ở góc trên phải (vùng ảnh không có chữ). */
+.phero>.sl-w{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#2A1810}
+.sl-w>.sl{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.sl-w>.sl.on{opacity:1}
+.sl-w picture{display:block;width:100%;height:100%}
+.sl-w img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:100% 100%;transform-origin:100% 100%}
+@media (prefers-reduced-motion:no-preference){.sl-w>.sl.on img{animation:sl-kb 9s ease-out both}}
+@media (prefers-reduced-motion:reduce){.sl-w>.sl{transition:none}}
+@keyframes sl-kb{from{transform:scale(1.06)}to{transform:none}}
+.sl-c{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);display:flex;align-items:center;padding:0 4px;border-radius:999px;
+  background:rgba(42,24,14,.34);border:1px solid rgba(255,243,228,.22);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.sl-d,.sl-p{display:grid;place-items:center;height:40px;min-height:40px;margin:0;padding:0;border:0;border-radius:999px;background:none;color:#FFF3E4;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sl-d{width:26px}
+.sl-d i{display:block;width:7px;height:7px;border-radius:999px;background:rgba(255,243,228,.5);transition:width .45s ease,background .45s ease}
+.sl-d:hover i{background:rgba(255,243,228,.85)}
+.sl-d.on i{width:22px;background:#F4CC97}
+.sl-p{width:38px}
+.sl-p svg{display:block;width:14px;height:14px;fill:currentColor}
+.sl-p .i-pl,.phero.sl-stop .sl-p .i-pa{display:none}
+.phero.sl-stop .sl-p .i-pl{display:block}
+.sl-d:focus-visible,.sl-p:focus-visible{outline:2px solid #F4CC97;outline-offset:-4px}
+@media (max-width:820px){.sl-c{left:auto;right:max(12px,env(safe-area-inset-right,0px));top:12px;bottom:auto;transform:none}}
+'''
+
+SLIDE_JS = r'''
+(()=>{const h=document.querySelector('.phero[data-sl]');if(!h)return;
+const S=[...h.querySelectorAll('.sl-w>.sl')],D=[...h.querySelectorAll('.sl-d')],B=h.querySelector('.sl-p');if(S.length<2||!B)return;
+const RM=matchMedia('(prefers-reduced-motion: reduce)'),SD=!!(navigator.connection&&navigator.connection.saveData),T=6000;
+let i=0,tm=0,stop=RM.matches||SD,inV=true,busy=false;
+const mk=s=>new Promise(r=>{if(s.firstElementChild)return r();
+  const p=document.createElement('picture'),so=document.createElement('source'),im=document.createElement('img');
+  so.media='(max-width:820px)';so.srcset=s.dataset.m;so.setAttribute('width',s.dataset.mw);so.setAttribute('height',s.dataset.mh);
+  im.alt='';im.decoding='async';im.width=+s.dataset.w;im.height=+s.dataset.h;
+  im.onload=()=>(im.decode?im.decode().catch(()=>{}):Promise.resolve()).then(r);im.onerror=r;
+  im.src=s.dataset.d;p.append(so,im);s.append(p)});
+const go=k=>{k=(k+S.length)%S.length;if(k===i||busy)return;busy=true;
+  mk(S[k]).then(()=>{S[i].classList.remove('on');D[i].classList.remove('on');D[i].removeAttribute('aria-current');
+    i=k;S[i].classList.add('on');D[i].classList.add('on');D[i].setAttribute('aria-current','true');busy=false;
+    if(!stop)mk(S[(i+1)%S.length])})};
+const run=()=>{clearTimeout(tm);if(stop||!inV||document.hidden)return;tm=setTimeout(()=>{go(i+1);run()},T)};
+const sync=()=>{B.setAttribute('aria-pressed',stop?'true':'false');h.classList.toggle('sl-stop',stop)};
+D.forEach((d,k)=>d.addEventListener('click',()=>{go(k);run()}));
+B.addEventListener('click',()=>{stop=!stop;sync();if(!stop)mk(S[(i+1)%S.length]);run()});
+document.addEventListener('visibilitychange',run);
+if('IntersectionObserver'in window)new IntersectionObserver(e=>{inV=e[e.length-1].isIntersecting;run()}).observe(h);
+if(RM.addEventListener)RM.addEventListener('change',e=>{if(e.matches){stop=true;sync();run()}});
+sync();
+const start=()=>{if(!stop)mk(S[1]).then(run)};
+if(document.readyState==='complete')setTimeout(start,600);else addEventListener('load',()=>setTimeout(start,600),{once:true});
+})();
+'''
+
+
+def hero_slides(names, alt, inner, label='Ảnh đầu trang'):
+    """Đầu trang có ảnh nền tự đổi. Ảnh đầu tải ngay (ảnh lớn nhất màn hình đầu); các ảnh sau chỉ là chỗ giữ, SLIDE_JS tạo ảnh khi cần."""
+    sl = []
+    for k, name in enumerate(names):
+        w, h = _psize(f'{name}.jpg')
+        wm, hm = _psize(f'{name}-m.jpg')
+        if k == 0:
+            sl.append(f'<div class="sl on"><picture><source media="(max-width:820px)" srcset="assets/{name}-m.jpg" width="{wm}" height="{hm}">'
+                      f'<img src="assets/{name}.jpg" alt="{esc(alt)}" width="{w}" height="{h}" decoding="async" fetchpriority="high"></picture></div>')
+        else:
+            sl.append(f'<div class="sl" data-d="assets/{name}.jpg" data-m="assets/{name}-m.jpg" data-w="{w}" data-h="{h}" data-mw="{wm}" data-mh="{hm}"></div>')
+    dots = ''.join('<button type="button" class="sl-d' + (' on" aria-current="true"' if k == 0 else '"') + f' aria-label="Ảnh {k + 1}"><i></i></button>'
+                   for k in range(len(names)))
+    ctl = (f'<div class="sl-c" role="group" aria-label="{label}">{dots}<button type="button" class="sl-p" aria-pressed="false" aria-label="Dừng chuyển ảnh">'
+           '<svg class="i-pa" viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11" rx="1"/><rect x="9.5" y="2.5" width="3" height="11" rx="1"/></svg>'
+           '<svg class="i-pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.8v10.4c0 .5.5.8.9.5l8-5.2c.4-.3.4-.8 0-1.1l-8-5.2c-.4-.2-.9.1-.9.6z"/></svg></button></div>')
+    return (f'<section class="phero ph-sl" aria-label="Đầu trang" data-sl><div class="sl-w">{"".join(sl)}</div>'
+            f'<div class="ph-in"><div class="ph-txt">{inner}</div></div>{ctl}</section>')
 
 
 def hero(name, alt, inner, cls='phero', first=True):
