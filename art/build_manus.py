@@ -214,12 +214,12 @@ BAND_KHO = anhvuon.band('bg-trong-kho', 'Xe xúc làm việc trong kho cà phê 
                         '<a class="btn main" href="quan-medili.html">Ghé MeDili Café</a><a class="btn" href="lien-he.html">Liên hệ &amp; bản đồ</a>')
 
 # Đầu trang chủ (chị Ngân 02/12/2026): tiêu đề do chị Ngân viết "Gìn giữ Cà Sẻ xưa Di Linh. Đến Cafe chuẩn gu bạn." (giữ đúng chữ "Cafe").
-# Đoạn giới thiệu: Cà Sẻ có từ thời người Pháp đưa cây cà phê lên Di Linh + câu chị chọn cho túi cà phê (tuyển chọn, lên men tự nhiên,
-# phơi giàn, rang mộc) + từ vườn đến ly (farm to cup). Thay câu cũ "Từ gốc Cà Sẻ. Đến nghệ thuật rang."
+# Đoạn giới thiệu: Cà Sẻ là giống Robusta cổ của cao nguyên Di Linh (chị Ngân dặn không ghi "thời Pháp", không ghi mốc năm)
+# + câu chị chọn cho túi cà phê (tuyển chọn, lên men tự nhiên, phơi giàn, rang mộc) + từ vườn đến ly (farm to cup). Thay câu cũ "Từ gốc Cà Sẻ. Đến nghệ thuật rang."
 HOME_BODY = f'''{header('index.html')}
 {anhvuon.hero_slides(anhvuon.TC_SLIDES, 'Những chùm cà phê chín đỏ mọng trên cành, nền lá xanh', f"""{anhvuon.logo_kem()}<p class="eye">Chương 01 · Nhà rang cà phê chuyên nghiệp</p>
   <h1>Gìn giữ Cà\u00a0Sẻ xưa Di\u00a0Linh.<br><em>Đến Cafe chuẩn gu\u00a0bạn.</em></h1>
-  <p class="sub">Cà\u00a0Sẻ, giống Robusta cổ có từ thời người Pháp đưa cây cà phê lên Di\u00a0Linh. Từng trái chín được tuyển chọn, lên men tự nhiên, phơi giàn và rang mộc. Trọn hành trình, từ\u00a0vườn\u00a0đến\u00a0ly.</p>
+  <p class="sub">Cà\u00a0Sẻ là giống Robusta cổ của cao nguyên Di\u00a0Linh. Từng trái chín được tuyển chọn, lên men tự nhiên, phơi giàn và rang mộc. Trọn hành trình, từ\u00a0vườn\u00a0đến\u00a0ly.</p>
   <div class="cta"><a class="btn main" href="cua-hang.html">Chọn cà phê</a><a class="btn" href="tim-gu.html">Tìm gu của bạn</a><a class="btn" href="horeca.html">Giải pháp HORECA</a></div>
   <a class="tick" href="gia-ca-phe.html"><span class="k">Giá cà phê <span id="tk-d" translate="no">{ddmm(dl['date'])}</span></span><span>Nhân xô Lâm Đồng <b><span id="tk-v" translate="no">{fm(dl['vn']['lamdong'])}</span> đ/kg</b></span><span>Robusta London <b><span id="tk-r" translate="no">{fm(dw['world']['robusta'])}</span> USD/tấn</b></span><i>Xem bảng giá</i></a>""")}
 <div class="wrap hm">
