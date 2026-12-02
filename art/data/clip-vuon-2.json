@@ -1,0 +1,51 @@
+{
+ "an": false,
+ "hd": "v-phim-vuon-2-720.mp4",
+ "sd": "v-phim-vuon-2-480.mp4",
+ "poster": "v-phim-vuon-2.jpg",
+ "w": 720,
+ "h": 1280,
+ "dai": 60.0,
+ "tieng": true,
+ "eye": "Sơ chế truyền thống · Gu phin Việt Nam",
+ "h2": "Phơi và xay.",
+ "h2em": "Cà Sẻ Robusta cho ly phin.",
+ "lead": "Cách sơ chế nhân truyền thống của Cà Sẻ Robusta, dành cho gu pha phin Việt Nam: trái phơi nắng nguyên trái trên sân, cào đảo cho khô đều, gom vào bao rồi xay tách vỏ, lấy nhân xanh. Clip dọc 60 giây, nhạc nền chung của MeDili. Bấm vào một công đoạn để xem lại đoạn đó.",
+ "label": "Clip dọc sơ chế truyền thống Cà Sẻ Robusta cho gu phin Việt Nam ở vườn MeDili: hoa cà phê, cây trĩu trái chín, phơi nguyên trái trên sân, cào đảo, gom trái khô vào bao, xay tách vỏ và nhân xanh",
+ "canh": [
+  {
+   "t": 8.0,
+   "s": 0.0,
+   "cap": "Phơi nguyên trái trên sân, cào đảo cho khô đều.",
+   "anh": "v-phim-vuon-2-c1.jpg"
+  },
+  {
+   "t": 24.0,
+   "s": 24.0,
+   "cap": "Gom trái khô vào bao, xếp thành hàng.",
+   "anh": "v-phim-vuon-2-c2.jpg"
+  },
+  {
+   "t": 38.0,
+   "s": 38.0,
+   "cap": "Xay tách vỏ khô, lấy nhân.",
+   "anh": "v-phim-vuon-2-c3.jpg"
+  },
+  {
+   "t": 46.0,
+   "s": 46.0,
+   "cap": "Nhân xanh ra thau, rồi vào bao.",
+   "anh": "v-phim-vuon-2-c4.jpg"
+  }
+ ],
+ "lnks": [
+  {
+   "href": "cua-hang.html?loai=phin",
+   "text": "Cà phê pha phin"
+  },
+  {
+   "href": "huong-dan-pha.html#phin",
+   "text": "Cách pha phin"
+  }
+ ]
+}

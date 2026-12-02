@@ -70104,6 +70104,78 @@
 ],
 "c": "<b>05</b><span>Chất bao lên xe, chở bao rời vườn.</span>"
 },
+"100abe660": {
+"s": "Sơ chế truyền thống · Gu phin Việt Nam",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "Sơ chế truyền thống · Gu phin Việt Nam"
+},
+"0ccc0449d": {
+"s": "Phơi và xay. <1>Cà Sẻ Robusta cho ly phin.</1>",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "Phơi và xay. <em>Cà Sẻ Robusta cho ly phin.</em>"
+},
+"efa9b7b76": {
+"s": "Cách sơ chế nhân truyền thống của Cà Sẻ Robusta, dành cho gu pha phin Việt Nam: trái phơi nắng nguyên trái trên sân, cào đảo cho khô đều, gom vào bao rồi xay tách vỏ, lấy nhân xanh. Clip dọc 60 giây, nhạc nền chung của MeDili. Bấm vào một công đoạn để xem lại đoạn đó.",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "Cách sơ chế nhân truyền thống của Cà Sẻ Robusta, dành cho gu pha phin Việt Nam: "
+},
+"ae7821d83": {
+"s": "Clip dọc sơ chế truyền thống Cà Sẻ Robusta cho gu phin Việt Nam ở vườn MeDili: hoa cà phê, cây trĩu trái chín, phơi nguyên trái trên sân, cào đảo, gom trái khô vào bao, xay tách vỏ và nhân xanh",
+"k": "a",
+"f": [
+"vung-trong.html"
+],
+"c": ""
+},
+"5941a6e80": {
+"s": "<1>01</1><2>Phơi nguyên trái trên sân, cào đảo cho khô đều.</2>",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "<b>01</b><span>Phơi nguyên trái trên sân, cào đảo cho khô đều.</span>"
+},
+"8593a0b6a": {
+"s": "<1>02</1><2>Gom trái khô vào bao, xếp thành hàng.</2>",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "<b>02</b><span>Gom trái khô vào bao, xếp thành hàng.</span>"
+},
+"d93757122": {
+"s": "<1>03</1><2>Xay tách vỏ khô, lấy nhân.</2>",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "<b>03</b><span>Xay tách vỏ khô, lấy nhân.</span>"
+},
+"450d12f8a": {
+"s": "<1>04</1><2>Nhân xanh ra thau, rồi vào bao.</2>",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "<b>04</b><span>Nhân xanh ra thau, rồi vào bao.</span>"
+},
+"fb8b37a64": {
+"s": "<1>Cà phê pha phin</1><2>Cách pha phin</2>",
+"k": "h",
+"f": [
+"vung-trong.html"
+],
+"c": "<a class=\"lnk\" href=\"cua-hang.html?loai=phin\">Cà phê pha phin</a><a class=\"lnk\" "
+},
 "57d508851": {
 "s": "Vào mùa <1>ở vườn MeDili.</1>",
 "k": "h",
