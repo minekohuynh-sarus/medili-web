@@ -1,0 +1,9 @@
+{
+ "Ảnh đầu trang": {"en": "Header photos", "ja": "トップ写真", "zh": "页首图片"},
+ "Ảnh 1": {"en": "Photo 1", "ja": "写真 1", "zh": "图片 1"},
+ "Ảnh 2": {"en": "Photo 2", "ja": "写真 2", "zh": "图片 2"},
+ "Ảnh 3": {"en": "Photo 3", "ja": "写真 3", "zh": "图片 3"},
+ "Ảnh 4": {"en": "Photo 4", "ja": "写真 4", "zh": "图片 4"},
+ "Ảnh 5": {"en": "Photo 5", "ja": "写真 5", "zh": "图片 5"},
+ "Dừng chuyển ảnh": {"en": "Pause slideshow", "ja": "スライドショーを一時停止", "zh": "暂停轮播"}
+}

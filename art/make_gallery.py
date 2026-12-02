@@ -74,8 +74,8 @@ def backgrounds(only=()):
         if only and name not in only:
             continue
         im = open_rgb(src)
-        for suf, (ratio, fx, fy, ow), (k, mx, my) in (('', desk, (.1, .03, .05)), ('-m', mob, (.21, .05, .035))):
-            c = crop(im, ratio, fx, fy)
+        for suf, (ratio, fx, fy, ow, *z), (k, mx, my) in (('', desk, (.1, .03, .05)), ('-m', mob, (.21, .05, .035))):
+            c = crop(im, ratio, fx, fy, *z)   # z (nếu có) > 1: phóng to, khung cắt nhỏ lại z lần
             if c.size[0] > ow:
                 c = c.resize((ow, round(ow / ratio)), Image.LANCZOS)
             c = wm_corner(c, k, mx, my)
