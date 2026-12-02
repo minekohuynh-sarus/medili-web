@@ -68,7 +68,7 @@ PHOTO_CSS = r'''
 .pband h2{font:800 clamp(2rem,4.2vw,3.2rem)/1.1 var(--display);margin:8px 0;color:#FFF3E4;text-wrap:balance;text-shadow:0 2px 22px rgba(24,12,6,.4)}
 .phero h1 em,.pband h2 em{font-style:normal;color:#F4B47C}
 .phero .eye,.pband .eye{color:#F4CC97}
-.phero .sub,.pband p.sub{font-size:1.06rem;line-height:1.62;color:rgba(255,243,228,.93);max-width:56ch;margin:0}
+.phero .sub,.pband p.sub{font-size:1.06rem;line-height:1.62;color:rgba(255,243,228,.93);max-width:56ch;margin:0;text-wrap:pretty}
 .pband .k{color:rgba(255,243,228,.8)}
 .phero .btn,.pband .btn{border-color:rgba(255,243,228,.72);color:#FFF3E4;background:rgba(42,24,14,.28)}
 .phero .btn:hover,.pband .btn:hover{border-color:#FFF3E4;background:rgba(255,243,228,.14)}

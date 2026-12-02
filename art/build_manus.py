@@ -145,6 +145,8 @@ for f in OLD:
         s = s.replace('</header>', f'</header>\n<section class="pgal" aria-label="{t}"><h2>{t}</h2><p>{nb(d)}</p>{strip(items)}{more}</section>', 1)
     if f == 'mua-hang.html':
         s = sanpham.inject(price_fix(s), LINE_OV)
+        assert s.count('Từ gốc Cà Sẻ. Đến nghệ thuật rang.') == 1
+        s = s.replace('Từ gốc Cà Sẻ. Đến nghệ thuật rang.', 'Từ cây Cà Sẻ xưa. Đến ly đúng gu bạn.')   # câu chủ đề mới (chị Ngân 02/12/2026)
         assert s.count("col:'#2F6B4A'") == 2 and s.count("col:'#3F7F5A'") == 1
         s = s.replace("col:'#2F6B4A'", "col:'#B5832F'").replace("col:'#3F7F5A'", "col:'#C9A15B'")
         assert s.count('</header>') == 1
@@ -211,10 +213,12 @@ BAND_KHO = anhvuon.band('bg-trong-kho', 'Xe xúc làm việc trong kho cà phê 
                         'Di Linh origin · Saigon soul. Cà phê đi từ vườn, kho và sân phơi ở Di Linh đến những tách cà phê ở Sài Gòn.',
                         '<a class="btn main" href="quan-medili.html">Ghé MeDili Café</a><a class="btn" href="lien-he.html">Liên hệ &amp; bản đồ</a>')
 
+# Đầu trang chủ (chị Ngân 02/12/2026): Cà Sẻ là giống xưa có từ thời Pháp; hái chọn từng trái, sơ chế theo quy trình cà phê đặc sản,
+# rang theo gu từng người; tinh thần từ vườn đến ly (farm to cup). Thay câu cũ "Từ gốc Cà Sẻ. Đến nghệ thuật rang."
 HOME_BODY = f'''{header('index.html')}
 {anhvuon.hero_slides(anhvuon.TC_SLIDES, 'Những chùm cà phê chín đỏ mọng trên cành, nền lá xanh', f"""{anhvuon.logo_kem()}<p class="eye">Chương 01 · Nhà rang cà phê chuyên nghiệp</p>
-  <h1>Từ gốc Cà Sẻ.<br><em>Đến nghệ thuật rang.</em></h1>
-  <p class="sub">MeDili là nhà rang cà phê trên cao nguyên Di Linh, chọn Cà Sẻ Di Linh làm nguyên liệu gốc. Vùng trồng canh tác từ năm 2010, xưởng rang đặt tại Thôn 11, xã Di Linh. MeDili rang cà phê cho gia đình, quán cà phê, nhà hàng và khách sạn.</p>
+  <h1>Từ cây Cà Sẻ xưa.<br><em>Đến ly đúng gu bạn.</em></h1>
+  <p class="sub">Cà Sẻ là giống Robusta cổ có từ thời Pháp, đặc trưng của Di Linh. MeDili hái chọn từng trái chín, sơ chế theo quy trình cà phê đặc sản, rồi rang theo gu thưởng thức của từng người.</p>
   <div class="cta"><a class="btn main" href="cua-hang.html">Chọn cà phê</a><a class="btn" href="tim-gu.html">Tìm gu của bạn</a><a class="btn" href="horeca.html">Giải pháp HORECA</a></div>
   <a class="tick" href="gia-ca-phe.html"><span class="k">Giá cà phê <span id="tk-d" translate="no">{ddmm(dl['date'])}</span></span><span>Nhân xô Lâm Đồng <b><span id="tk-v" translate="no">{fm(dl['vn']['lamdong'])}</span> đ/kg</b></span><span>Robusta London <b><span id="tk-r" translate="no">{fm(dw['world']['robusta'])}</span> USD/tấn</b></span><i>Xem bảng giá</i></a>""")}
 <div class="wrap hm">
