@@ -139,7 +139,7 @@ def doi_ngu():
   <h2 class="p-h2">Những người <em>giữ lửa cho hương vị.</em></h2>
   <p class="lead">Rang và pha là hai nửa của cùng một ly. MeDili nối hai nửa đó bằng hồ sơ rang: đội rang biết hạt sẽ được pha thế nào, barista biết hạt đã được rang ra sao.</p>
  </div>
- {photo('p-tay-hai-doc.jpg', 'Bàn tay hái từng trái cà phê chín trên cành', 'Hương vị bắt đầu từ bàn tay hái.', cls='pv')}
+ {photo('p-doi-ngu-team.jpg', 'Hai thành viên đội MeDili mặc áo MeDili giơ ngón cái giữa những cây cà phê trĩu trái', 'Đội MeDili giữa vườn vào mùa.')}
 </section>
 
 <section class="p-sec">

@@ -86,6 +86,16 @@
   },
   {
    "nhom": "vuon",
+   "ten": "vuon-chin-mong",
+   "nguon": "dot4/canh-ca-phe.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Những chùm cà phê chín đỏ mọng trên cành, nền lá xanh",
+   "cap": "Chùm chín mọng trên cành."
+  },
+  {
+   "nhom": "vuon",
    "ten": "vuon-trai-ung",
    "nguon": "e7526603",
    "ty_le": null,
@@ -133,6 +143,26 @@
    "y": 0.5,
    "alt": "Những chùm Robusta chín dày trên cành",
    "cap": "Chùm Robusta chín dày."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-gio-dan",
+   "nguon": "dot4/hai-ca.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người mặc áo MeDili hái chùm cà phê chín vào giỏ đan",
+   "cap": "Hái từng chùm chín vào giỏ."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-ro-day",
+   "nguon": "dot4/ro-ca-phe.jpg",
+   "ty_le": 1.3333,
+   "x": 0.38,
+   "y": 0.5,
+   "alt": "Trái cà phê chín đỏ đổ vào rổ đan đầy ắp",
+   "cap": "Trái chín đổ đầy rổ."
   },
   {
    "nhom": "hai",
@@ -406,20 +436,30 @@
   },
   {
    "nhom": "hai",
-   "ten": "hai-ao-medili",
-   "nguon": "dot3/20261114_110252.jpg",
+   "ten": "hai-lung-ao-medili",
+   "nguon": "dot4/20261114_110244.jpg",
    "ty_le": null,
    "x": 0.5,
    "y": 0.5,
    "alt": "Người mặc áo MeDili đứng bên cây cà phê trĩu trái dưới trời xanh",
    "cap": "Người vườn MeDili bên cây trĩu trái."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-doi-medili",
+   "nguon": "dot4/team.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Hai thành viên đội MeDili mặc áo MeDili giơ ngón cái giữa những cây cà phê trĩu trái",
+   "cap": "Đội MeDili giữa vườn vào mùa."
   }
  ],
  "vung_trong": [
   "hai-nang-chum",
   "vuon-chin-khong-deu",
   "thu-chat-bao",
-  "hai-ao-medili",
+  "hai-lung-ao-medili",
   "vuon-ba-mau",
   "hai-gio-trai",
   "vuon-chum-do-xen",

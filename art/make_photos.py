@@ -44,15 +44,19 @@ JOBS2 = {
     'p-mua-chin.jpg': ('src/IMG_0603.jpg', 3 / 2, .5, .58, 1500),
     'p-sq-may-cay.jpg': ('work/H0549.jpg', 1, .5, .62, 900),
     'p-sq-duong-lo.jpg': ('work/H0545.jpg', 1, .5, .55, 900),
+    # Đợt 4 (02/12/2026): thư mục Drive "ẢNH CHỌN LỌC". Ảnh đội MeDili cho trang Đội ngũ, phóng 1,2 lần, lệch phải để logo chìm không đè lên người.
+    'p-doi-ngu-team.jpg': ('dot4/team.jpg', 3 / 2, .6, .65, 1500, 1.2),
 }
 
 
-def crop(im, ratio, fx, fy):
+def crop(im, ratio, fx, fy, z=1):
+    """Khung cắt lớn nhất theo tỷ lệ, tâm (fx, fy); z > 1 phóng to (khung nhỏ lại z lần)."""
     W, H = im.size
     if W / H > ratio:
         w, h = round(H * ratio), H
     else:
         w, h = W, round(W / ratio)
+    w, h = round(w / z), round(h / z)
     x = min(max(round(fx * W - w / 2), 0), W - w)
     y = min(max(round(fy * H - h / 2), 0), H - h)
     return im.crop((x, y, x + w, y + h))
@@ -87,9 +91,9 @@ def watermark(im, ratio):
     return base.convert('RGB')
 
 
-def make(name, path, ratio, fx, fy, ow):
+def make(name, path, ratio, fx, fy, ow, z=1):
     im = ImageOps.exif_transpose(Image.open(path)).convert('RGB')
-    c = crop(im, ratio, fx, fy)
+    c = crop(im, ratio, fx, fy, z)
     oh = round(ow / ratio)
     if c.size[0] > ow:
         c = c.resize((ow, oh), Image.LANCZOS)
@@ -110,8 +114,8 @@ if __name__ == '__main__':
     for name, (src, ratio, fx, fy, ow) in JOBS.items():
         if not only or name in only:
             make(name, os.path.join(SRC, src + '-image.jpg'), ratio, fx, fy, ow)
-    for name, (src, ratio, fx, fy, ow) in JOBS2.items():
+    for name, (src, ratio, fx, fy, ow, *z) in JOBS2.items():
         if not only or name in only:
-            make(name, os.path.join(SRC2, src), ratio, fx, fy, ow)
+            make(name, os.path.join(SRC2, src), ratio, fx, fy, ow, *z)
     names = [n for n in list(JOBS) + list(JOBS2) if not only or n in only]
     print('tổng', sum(os.path.getsize(os.path.join(OUT, n)) for n in names) // 1024, 'KB')

@@ -12,6 +12,8 @@ D = lambda p: p            # đường dẫn trong thư mục ảnh Drive đã t
 # thì null), ty_le (tỷ lệ cắt, null = giữ khung gốc), x, y (tâm cắt), alt, cap (chú thích), an (true = ẩn khỏi web).
 # Ảnh đợt 3 (26/11/2026, thư mục Drive "LỌC 10 ẢNH CHỊ NGÂN" và "ĐIỆN THOẠI"): không dùng ảnh có người chụp rõ mặt
 # (IMG_0214, IMG_0220, IMG_0253) và ảnh người nữ đội mũ MeDili.
+# Ảnh đợt 4 (02/12/2026, thư mục Drive "ẢNH CHỌN LỌC", nguồn dot4/): Cành cà phê (bản chỉnh của IMG_0586), Hái cà, Rổ cà phê, Team, 20261114_110244
+# (thay ảnh 110252 cùng cảnh). Không dùng lại IMG_0638: chị Ngân đã xóa khỏi web ngày 27/11/2026. Các ảnh 0582, 0585, 0612, 0614 đã có từ đợt 3.
 DATA = os.path.join(HERE, 'data', 'anh-vuon.json')
 _J = json.load(open(DATA, encoding='utf8'))
 GROUPS = [(g['ma'], g['ten'], g['h2'], g['lead'], [tuple(l) for l in g['links']]) for g in _J['nhom']]
@@ -39,7 +41,8 @@ BG = {
     'bg-trang-chu-2': (D('dot3/IMG_0582.jpg'), (16 / 9, .5, .42, 1920), (3 / 5, .62, .5, 900)),
     'bg-mua-vu': (A('e7526603'), (12 / 5, .5, .5, 1920), (3 / 4, .55, .5, 900)),
     'bg-trong-kho': (A('b75910ab'), (12 / 5, .5, .62, 1920), (3 / 4, .42, .55, 900)),
-    'bg-anh-vuon': (A('b922b23f'), (12 / 5, .5, .6, 1920), (4 / 5, .64, .5, 900)),
+    # đầu trang Ảnh vườn (02/12/2026): ảnh "Cành cà phê" trong thư mục Drive "ẢNH CHỌN LỌC" thay ảnh bàn tay; tên tệp mới để khách không thấy ảnh cũ còn lưu
+    'bg-anh-vuon-2': (D('dot4/canh-ca-phe.jpg'), (12 / 5, .5, .45, 1920), (4 / 5, .62, .4, 900)),
 }
 
 # ---------- ảnh nền toàn khung ----------
@@ -185,7 +188,7 @@ def counts():
 def page():
     n = counts()
     nav = ''.join(f'<a href="#{g}">{t} <small>{n[g]}</small></a>' for g, t, *_ in GROUPS if n[g])
-    top = hero('bg-anh-vuon', 'Trái cà phê chín gom trong lòng bàn tay người hái',
+    top = hero('bg-anh-vuon-2', 'Những chùm cà phê chín đỏ mọng trên cành, nền lá xanh',
                f'<p class="eye">Ảnh vườn MeDili · {len(GAL)} ảnh</p><h1>Từ cành chín <em>đến sân phơi.</em></h1>'
                + ('<p class="sub">Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, phơi và xay xát, rồi pha cà phê giữa đồi. Bấm vào ảnh để xem lớn.</p>'
                   if n.get('doi') else '<p class="sub">Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, rồi phơi và xay xát. Bấm vào ảnh để xem lớn.</p>') +
