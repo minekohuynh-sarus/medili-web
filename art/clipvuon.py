@@ -3,8 +3,8 @@
 # người vườn nhặt cành lá → đồi cà phê trong sương → logo MeDili. Bên cạnh (điện thoại: bên dưới) là danh sách 6 cảnh,
 # bấm vào cảnh nào thì clip nhảy tới cảnh đó; cảnh đang chiếu được tô đậm.
 # Cách chạy: clip tự chạy (tắt tiếng, lặp lại) khi cuộn tới hơn nửa khung, dừng khi cuộn qua; không tự chạy khi máy bật giảm
-# chuyển động hoặc tiết kiệm dữ liệu. Có nút Phát/Dừng và Toàn màn hình (WCAG 2.2.2). Màn hình rộng tải bản 1280×720,
-# điện thoại tải bản 854×480 để nhẹ dữ liệu.
+# chuyển động hoặc tiết kiệm dữ liệu. Có nút Phát/Dừng và Toàn màn hình (WCAG 2.2.2). Chọn bản tải theo màn hình và mạng: xem
+# ghi chú "Chất lượng phát" ở hàm _player (03/12/2026).
 # Dữ liệu clip (tệp video, ảnh chờ, lời giới thiệu, tên và mốc giây từng cảnh) nằm trong art/data/clip-vuon.json (27/11/2026),
 # "tieng": true khi clip có nhạc (02/12/2026, phim giới thiệu vườn 62 giây có nhạc "Mê Vị Di Linh"): thêm nút Bật tiếng,
 # clip vẫn tự chạy ở chế độ tắt tiếng, khách bấm nút mới nghe nhạc.
@@ -40,7 +40,7 @@ def load(path=DATA):
     for c in d.get('canh') or []:
         if isinstance(c, dict) and isinstance(c.get('t'), (int, float)) and isinstance(c.get('s'), (int, float)) and _t(c.get('cap'), 90) and _f(c.get('anh')):
             canh.append(dict(t=round(float(c['t']), 2), s=round(float(c['s']), 2), cap=_t(c['cap'], 90), anh=c['anh']))
-    return dict(hd=d['hd'], sd=_f(d.get('sd')) or d['hd'], poster=d['poster'], w=int(d.get('w') or 1280), h=int(d.get('h') or 720),
+    return dict(hd=d['hd'], fhd=_f(d.get('fhd')), sd=_f(d.get('sd')) or d['hd'], poster=d['poster'], w=int(d.get('w') or 1280), h=int(d.get('h') or 720),
                 lead=_t(d.get('lead'), 400), label=_t(d.get('label'), 300) or 'Clip quay tại vườn MeDili', canh=sorted(canh, key=lambda c: c['s'])[:8],
                 tieng=d.get('tieng') is True, eye=_t(d.get('eye'), 80), h2=_t(d.get('h2'), 80), h2em=_t(d.get('h2em'), 80),
                 lnks=[(l['href'], _t(l.get('text'), 60)) for l in (d.get('lnks') or [])[:3] if isinstance(l, dict)
@@ -91,9 +91,10 @@ JS = r'''
 (()=>{const V=[...document.querySelectorAll('.vm video')];V.forEach(v=>{v.muted=true;
 const f=v.closest('.vm-f'),b=f.querySelector('.vc-p'),x=f.querySelector('.vc-x'),bar=f.querySelector('.vm-bar i');
 const C=[...v.closest('.vm').querySelectorAll('.vm-c')].map(li=>({li,btn:li.querySelector('button'),t:+li.dataset.t,s:+li.dataset.s}));
-const rm=matchMedia('(prefers-reduced-motion: reduce)'),sd=!!(navigator.connection&&navigator.connection.saveData);
-const auto=()=>!rm.matches&&!sd;let src=false;
-const pick=()=>{if(src)return;src=true;const hd=matchMedia('(min-width: 900px)').matches&&!sd;v.src=hd?v.dataset.hd:v.dataset.sd};
+const rm=matchMedia('(prefers-reduced-motion: reduce)'),cn=navigator.connection||{},et=String(cn.effectiveType||''),sd=!!cn.saveData,slow=sd||/2g/.test(et);
+const auto=()=>!rm.matches&&!sd;let src='';
+const pick=()=>{if(src)return;src=slow?v.dataset.sd:(v.dataset.fhd&&et!=='3g'&&matchMedia('(min-width: 900px)').matches?v.dataset.fhd:v.dataset.hd);v.src=src};
+const up=()=>{const f=v.dataset.fhd;if(!f||slow||src===f)return;const t=v.currentTime;src=f;v.src=f;v.addEventListener('loadedmetadata',()=>{v.currentTime=t},{once:true})};
 const go=()=>{pick();return v.play().catch(()=>{})};
 const sync=()=>{const on=!v.paused;b.classList.toggle('on',on);b.setAttribute('aria-label',on?b.dataset.pa:b.dataset.pl)};
 v.addEventListener('play',()=>{sync();V.forEach(o=>{if(o!==v&&!o.paused)o.pause()})});v.addEventListener('pause',sync);
@@ -103,7 +104,7 @@ const mark=()=>{const t=v.currentTime;let k=0;C.forEach((c,i)=>{if(t>=c.s)k=i});
 v.addEventListener('timeupdate',mark);v.addEventListener('seeked',mark);
 b.addEventListener('click',()=>{if(v.paused){v.dataset.u='';go()}else{v.dataset.u='1';v.pause()}});
 v.addEventListener('click',()=>b.click());
-x.addEventListener('click',()=>{pick();if(v.requestFullscreen)v.requestFullscreen().then(go).catch(()=>{});else if(v.webkitEnterFullscreen){go();v.webkitEnterFullscreen()}});
+x.addEventListener('click',()=>{pick();if(v.requestFullscreen){up();v.requestFullscreen().then(go).catch(()=>{})}else if(v.webkitEnterFullscreen){go();v.webkitEnterFullscreen()}});
 v.addEventListener('fullscreenchange',()=>{v.controls=document.fullscreenElement===v});
 const s=f.querySelector('.vc-s');if(s){const ss=()=>{const on=!v.muted;s.classList.toggle('on',on);s.setAttribute('aria-pressed',on?'true':'false')};
  s.addEventListener('click',()=>{v.muted=!v.muted;ss();if(!v.muted&&v.paused){v.dataset.u='';go()}});v.addEventListener('volumechange',ss);ss()}
@@ -129,26 +130,40 @@ def _num(v):
     return str(float(v))   # 0.0, 7.3 như bản dựng từ make_montage.chapters()
 
 
-def _block(d, sid, eye, h2, h2em, doc=False):
+# Chất lượng phát (chị Ngân 03/12/2026: đưa bản "phim giới thiệu vườn chất lượng cao, 1 phút" lên web, cả trang chủ và trang Vùng trồng):
+# khóa "fhd" trong clip-vuon.json là bản 1920×1080. Màn hình rộng (từ 900px) tải bản 1080, điện thoại tải bản 1280×720 (vừa độ nét
+# màn hình điện thoại), bấm Toàn màn hình thì đổi sang bản 1080 ở đúng giây đang xem. Máy bật tiết kiệm dữ liệu hoặc mạng 2G tải bản
+# 854×480; mạng 3G tải bản 720.
+def _player(d, doc=False):
     items = ''.join(f'<li class="vm-c" data-t="{_num(c["t"])}" data-s="{_num(c["s"])}"><img src="assets/{c["anh"]}" alt="" width="384" height="216" loading="lazy" decoding="async">'
                     f'<button type="button"><b>{k:02d}</b><span>{esc(c["cap"])}</span></button></li>' for k, c in enumerate(d['canh'], 1))
-    label = d['label']
     chap = f'<ol class="vm-ch" aria-label="Các cảnh trong clip">{items}</ol>' if items else ''
     cls = 'vm' + ('' if chap else ' vm-1') + (' vm-d' if doc else '')
-    return (f'<section class="vcg-sec" id="{sid}" aria-labelledby="h-{sid}"><div class="gv-hd"><p class="eye">{esc(eye)}</p>'
-            f'<h2 class="p-h2" id="h-{sid}" style="margin:0">{esc(h2)} <em>{esc(h2em)}</em></h2>'
-            + (f'<p class="lead">{esc(d["lead"])}</p>' if d['lead'] else '') + '</div>'
-            f'<div class="{cls}"><div class="vm-f">'
-            f'<video muted loop playsinline preload="none" poster="assets/{d["poster"]}" width="{d["w"]}" height="{d["h"]}" aria-label="{esc(label)}" '
-            f'data-hd="assets/{d["hd"]}" data-sd="assets/{d["sd"]}"><source src="assets/{d["sd"]}" type="video/mp4"></video>'
+    fhd = f' data-fhd="assets/{d["fhd"]}"' if d.get('fhd') else ''
+    return (f'<div class="{cls}"><div class="vm-f">'
+            f'<video muted loop playsinline preload="none" poster="assets/{d["poster"]}" width="{d["w"]}" height="{d["h"]}" aria-label="{esc(d["label"])}" '
+            f'data-hd="assets/{d["hd"]}"{fhd} data-sd="assets/{d["sd"]}"><source src="assets/{d["hd"]}" type="video/mp4"></video>'
             f'<span class="vm-bar" aria-hidden="true"><i></i></span>'
             f'<button class="vc-b vc-p" type="button" aria-label="Phát clip" data-pl="Phát clip" data-pa="Dừng clip">{SVG_PL}{SVG_PA}</button>'
             f'<button class="vc-b vc-x" type="button" aria-label="Xem toàn màn hình">{SVG_FS}</button>'
             + (f'<button class="vc-b vc-s" type="button" aria-label="Bật tiếng" aria-pressed="false">{SVG_MU}{SVG_SO}</button>' if d['tieng'] else '')
             + '</div>'
-            f'{chap}</div>'
+            f'{chap}</div>')
+
+
+def _block(d, sid, eye, h2, h2em, doc=False):
+    return (f'<section class="vcg-sec" id="{sid}" aria-labelledby="h-{sid}"><div class="gv-hd"><p class="eye">{esc(eye)}</p>'
+            f'<h2 class="p-h2" id="h-{sid}" style="margin:0">{esc(h2)} <em>{esc(h2em)}</em></h2>'
+            + (f'<p class="lead">{esc(d["lead"])}</p>' if d['lead'] else '') + '</div>'
+            + _player(d, doc)
             + (('<div class="lnks" style="margin-top:0">' + ''.join(f'<a class="lnk" href="{h}">{esc(t)}</a>' for h, t in d['lnks']) + '</div>') if d['lnks'] else '')
             + '</section>')
+
+
+def home():
+    """Phim giới thiệu vườn trên trang chủ, chương 04 · Vùng đất Di Linh, ngay dưới lời giới thiệu (chị Ngân 03/12/2026: "cả hai chỗ")."""
+    d = load()
+    return f'<div class="pgal vcg-home"><p class="k">Clip quay tại vườn MeDili</p>{_player(d)}</div>' if d else ''
 
 
 def section():

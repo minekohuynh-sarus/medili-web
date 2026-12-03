@@ -397,6 +397,7 @@ function save_clip($in) {
         if (item_ver($d) !== $v) conflict('Clip');
         if ($name) {
             $d['hd'] = "$name.mp4"; $d['sd'] = "$name.mp4"; $d['poster'] = "$name.jpg";
+            unset($d['fhd']);   // bản 1080 riêng của phim cũ (03/12/2026): clip mới chỉ có một bản
             $d['w'] = $info['w']; $d['h'] = $info['h']; $d['dai'] = $info['dai'];
             $d['canh'] = $canh;
         } elseif ($canh) {

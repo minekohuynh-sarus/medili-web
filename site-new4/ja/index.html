@@ -670,6 +670,45 @@ svg.pi .fi{fill:var(--accent);stroke:none}
  .vhd{align-self:center}
  .vsec .p-h2{font-size:1.45rem}
 }
+
+/* Clip ghép từ vườn: khung 16:9 + danh sách cảnh. Nút tròn góc dưới trái (logo chìm nằm góc dưới phải). */
+.vcg-sec{display:grid;gap:14px;scroll-margin-top:80px}
+.vm{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}.vm.vm-1{grid-template-columns:minmax(0,1fr)}
+.vcg-sec+.vcg-sec{margin-top:8px}
+.vm.vm-d{grid-template-columns:minmax(0,360px) minmax(0,560px);gap:26px;align-items:center}.vm-d .vm-f{aspect-ratio:9/16}
+.vm-d .vm-ch{gap:12px}.vm-d .vm-c{grid-template-columns:150px minmax(0,1fr);gap:16px;padding:8px}.vm-d .vm-c img{width:150px;height:84px}
+.vm-d .vm-c button{font-size:1rem}
+.vm-f{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#231812;border:1px solid var(--rule)}
+.vm-f video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.vm-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,243,228,.22);pointer-events:none}
+.vm-bar i{display:block;height:100%;background:#F4B47C;transform-origin:0 50%;transform:scaleX(0);transition:transform .25s linear}
+.vc-b{position:absolute;bottom:14px;display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:999px;
+  border:1px solid rgba(255,243,228,.62);background:rgba(42,24,14,.58);color:#FFF3E4;cursor:pointer;transition:background .2s}
+.vc-p{left:14px}.vc-x{left:66px}.vc-s{left:118px}
+.vc-b svg{width:19px;height:19px}
+.vc-p .i-pa,.vc-p.on .i-pl{display:none}.vc-p.on .i-pa{display:block}
+.vc-s .i-on,.vc-s.on .i-off{display:none}.vc-s.on .i-on{display:block}
+.vc-b .fi{fill:currentColor;stroke:none}.vc-b .st{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vc-b:hover{background:#B9442A;border-color:#B9442A}
+.vc-b:focus-visible{outline:3px solid #F4CC97;outline-offset:2px}
+.vm-ch{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.vm-c{position:relative;display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center;padding:6px;border:1px solid var(--rule);
+  border-radius:12px;background:var(--panel);transition:border-color .2s,background .2s}
+.vm-c img{display:block;width:112px;height:63px;object-fit:cover;border-radius:8px;background:var(--tint)}
+.vm-c button{display:flex;gap:8px;align-items:baseline;min-height:44px;margin:0;padding:4px 2px;border:0;background:none;color:var(--ink);text-align:left;
+  font:500 .93rem/1.35 var(--body);cursor:pointer}
+.vm-c button::after{content:"";position:absolute;inset:0;border-radius:12px}
+.vm-c button b{font:700 .78rem var(--mono);color:var(--accent);flex:none}
+.vm-c:hover,.vm-c.on{border-color:var(--accent)}
+.vm-c.on{background:var(--tint)}
+.vm-c.on button{font-weight:700}
+.vm-c button:focus-visible{outline:none}.vm-c button:focus-visible::after{outline:3px solid var(--accent);outline-offset:2px}
+@media (max-width:1100px){.vm,.vm.vm-d{grid-template-columns:minmax(0,1fr)}.vm-ch{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .vm-d .vm-f{width:100%;max-width:400px;justify-self:center}.vm-d .vm-ch{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vm-c{grid-template-columns:minmax(0,1fr);align-items:start;gap:6px}.vm-c img{width:100%;height:auto;aspect-ratio:16/9}}
+@media (max-width:700px){.vc-b{bottom:12px}.vc-p{left:12px}.vc-x{left:62px}.vc-s{left:112px}
+  .vm-ch{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:46%;overflow-x:auto;scroll-snap-type:x mandatory;
+  overscroll-behavior-x:contain;padding-bottom:6px}.vm-c{scroll-snap-align:start}}
 </style><style id="md-std">
 :root{--warn-t:#8A5700;--band-t:#5E4F44}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--warn-t:var(--warn);--band-t:var(--muted)}}
@@ -838,6 +877,7 @@ html{scroll-padding-top:calc(var(--mhh) + 14px + env(safe-area-inset-top,0px))}
  <p class="eye">第4章 · Di Linhの大地</p>
  <h2 class="p-h2" style="margin:0">Di Linh。<em>物語が始まる場所。</em></h2>
  <p class="lead" style="margin:0">4つの栽培地の合計面積は17.7 haです。これとは別に、Di Linhに50 haの提携栽培地があり、17.7 haには含めていません。</p>
+ <div class="pgal vcg-home"><p class="k">MeDili農園で撮影した動画</p><div class="vm"><div class="vm-f"><video muted loop playsinline preload="none" poster="../assets/v-phim-vuon.jpg" width="1280" height="720" aria-label="MeDili農園の収穫の季節の映像：枝の上で熟すチェリー、房ごとの手摘み、シートの上で未熟果と枝葉を選り分ける様子、完熟チェリーだけの袋詰め、コーヒー袋を農園から運び出す様子" data-hd="../assets/v-phim-vuon-720.mp4" data-fhd="../assets/v-phim-vuon-1080.mp4" data-sd="../assets/v-phim-vuon-480.mp4"><source src="../assets/v-phim-vuon-720.mp4" type="video/mp4"></video><span class="vm-bar" aria-hidden="true"><i></i></span><button class="vc-b vc-p" type="button" aria-label="動画を再生" data-pl="動画を再生" data-pa="動画を一時停止"><svg class="i-pl" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M8 5.5v13l10.5-6.5z"/></svg><svg class="i-pa" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button><button class="vc-b vc-x" type="button" aria-label="全画面で見る"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="st" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button class="vc-b vc-s" type="button" aria-label="音声をオン" aria-pressed="false"><svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M3.5 9.2h3.6L12 5v14l-4.9-4.2H3.5z"/><path class="st" d="M15.6 9.4l5 5.2M20.6 9.4l-5 5.2"/></svg><svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path class="fi" d="M3.5 9.2h3.6L12 5v14l-4.9-4.2H3.5z"/><path class="st" d="M15.4 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button></div><ol class="vm-ch" aria-label="動画の場面"><li class="vm-c" data-t="8.0" data-s="0.0"><img src="../assets/v-phim-vuon-c1.jpg" alt="" width="384" height="216" loading="lazy" decoding="async"><button type="button"><b>01</b><span>枝の上でゆっくり熟していくチェリー。</span></button></li><li class="vm-c" data-t="24.0" data-s="24.0"><img src="../assets/v-phim-vuon-c2.jpg" alt="" width="384" height="216" loading="lazy" decoding="async"><button type="button"><b>02</b><span>シートを広げ、熟した房を一つずつ手で摘みます。</span></button></li><li class="vm-c" data-t="38.0" data-s="38.0"><img src="../assets/v-phim-vuon-c3.jpg" alt="" width="384" height="216" loading="lazy" decoding="async"><button type="button"><b>03</b><span>未熟果と枝葉を選り分け、完熟チェリーだけを残します。</span></button></li><li class="vm-c" data-t="42.0" data-s="42.0"><img src="../assets/v-phim-vuon-c4.jpg" alt="" width="384" height="216" loading="lazy" decoding="async"><button type="button"><b>04</b><span>完熟チェリーだけを袋に詰め、農園のその場で口を縛ります。</span></button></li><li class="vm-c" data-t="48.0" data-s="48.0"><img src="../assets/v-phim-vuon-c5.jpg" alt="" width="384" height="216" loading="lazy" decoding="async"><button type="button"><b>05</b><span>袋を車に積み込み、農園から運び出します。</span></button></li></ol></div></div>
  <figure class="pf pfw"><img src="../assets/p-san-phoi-wide.jpg" alt="丘に囲まれた乾燥場で乾かすコーヒー" width="1350" height="450" loading="lazy"><figcaption>丘に囲まれてコーヒーを干す。</figcaption></figure>
  <div class="pgal"><p class="k">MeDiliの農園の収穫期</p><div class="pfs"><figure class="pf "><img src="../assets/p-sq-chum-chin.jpg" alt="同じ枝に赤、黄、緑の実がついたコーヒーの房" width="900" height="900" loading="lazy"><figcaption>枝の上で少しずつ熟していく実。</figcaption></figure><figure class="pf "><img src="../assets/p-sq-may-cay.jpg" alt="トラクターに高く積まれたコーヒー袋と、そばに立つMeDiliのシャツを着た2人" width="900" height="900" loading="lazy"><figcaption>コーヒー袋をトラクターに積んで農園を出る。</figcaption></figure><figure class="pf "><img src="../assets/p-sq-duong-lo.jpg" alt="コーヒー袋を積んだトラクターが農道に列をなす" width="900" height="900" loading="lazy"><figcaption>農道に連なるトラクター。</figcaption></figure></div><div class="lnks" style="margin-top:0"><a class="lnk" href="anh-vuon.html">農園の写真をすべて見る</a></div></div>
  <div class="seg" role="img" aria-label="4つの栽培地、合計17.7 ha：Tà Hine 8 ha、Tân Nghĩa 4 ha、Lộc Châu 3 3 ha、Gia Bắc 2 2.7 ha"><i class="s1" style="flex:8.0" title="Tà Hine：8 ha">8 ha</i><i class="s2" style="flex:4.0" title="Tân Nghĩa：4 ha">4 ha</i><i class="s3" style="flex:3.0" title="Lộc Châu 3：3 ha">3 ha</i><i class="s4" style="flex:2.7" title="Gia Bắc 2：2.7 ha">2.7 ha</i></div><div class="areas"><div><b><i class="sw" style="background:var(--seg1)"></i>Tà Hine</b><span>Đức Trọng</span><strong>8 ha<small>45%</small></strong></div><div><b><i class="sw" style="background:var(--seg2)"></i>Tân Nghĩa</b><span>Di Linh</span><strong>4 ha<small>23%</small></strong></div><div><b><i class="sw" style="background:var(--seg3)"></i>Lộc Châu 3</b><span>Bảo Thuận, Di Linh</span><strong>3 ha<small>17%</small></strong></div><div><b><i class="sw" style="background:var(--seg4)"></i>Gia Bắc 2</b><span>Di Linh</span><strong>2.7 ha<small>15%</small></strong></div></div>
@@ -998,5 +1038,33 @@ sync();
 const start=()=>{if(!stop)mk(S[1]).then(run)};
 if(document.readyState==='complete')setTimeout(start,600);else addEventListener('load',()=>setTimeout(start,600),{once:true});
 })();
+
+(()=>{const V=[...document.querySelectorAll('.vm video')];V.forEach(v=>{v.muted=true;
+const f=v.closest('.vm-f'),b=f.querySelector('.vc-p'),x=f.querySelector('.vc-x'),bar=f.querySelector('.vm-bar i');
+const C=[...v.closest('.vm').querySelectorAll('.vm-c')].map(li=>({li,btn:li.querySelector('button'),t:+li.dataset.t,s:+li.dataset.s}));
+const rm=matchMedia('(prefers-reduced-motion: reduce)'),cn=navigator.connection||{},et=String(cn.effectiveType||''),sd=!!cn.saveData,slow=sd||/2g/.test(et);
+const auto=()=>!rm.matches&&!sd;let src='';
+const pick=()=>{if(src)return;src=slow?v.dataset.sd:(v.dataset.fhd&&et!=='3g'&&matchMedia('(min-width: 900px)').matches?v.dataset.fhd:v.dataset.hd);v.src=src};
+const up=()=>{const f=v.dataset.fhd;if(!f||slow||src===f)return;const t=v.currentTime;src=f;v.src=f;v.addEventListener('loadedmetadata',()=>{v.currentTime=t},{once:true})};
+const go=()=>{pick();return v.play().catch(()=>{})};
+const sync=()=>{const on=!v.paused;b.classList.toggle('on',on);b.setAttribute('aria-label',on?b.dataset.pa:b.dataset.pl)};
+v.addEventListener('play',()=>{sync();V.forEach(o=>{if(o!==v&&!o.paused)o.pause()})});v.addEventListener('pause',sync);
+const mark=()=>{const t=v.currentTime;let k=0;C.forEach((c,i)=>{if(t>=c.s)k=i});C.forEach((c,i)=>{const on=i===k;c.li.classList.toggle('on',on);
+ if(on)c.btn.setAttribute('aria-current','true');else c.btn.removeAttribute('aria-current')});
+ if(v.duration)bar.style.transform='scaleX('+(t/v.duration).toFixed(4)+')'};
+v.addEventListener('timeupdate',mark);v.addEventListener('seeked',mark);
+b.addEventListener('click',()=>{if(v.paused){v.dataset.u='';go()}else{v.dataset.u='1';v.pause()}});
+v.addEventListener('click',()=>b.click());
+x.addEventListener('click',()=>{pick();if(v.requestFullscreen){up();v.requestFullscreen().then(go).catch(()=>{})}else if(v.webkitEnterFullscreen){go();v.webkitEnterFullscreen()}});
+v.addEventListener('fullscreenchange',()=>{v.controls=document.fullscreenElement===v});
+const s=f.querySelector('.vc-s');if(s){const ss=()=>{const on=!v.muted;s.classList.toggle('on',on);s.setAttribute('aria-pressed',on?'true':'false')};
+ s.addEventListener('click',()=>{v.muted=!v.muted;ss();if(!v.muted&&v.paused){v.dataset.u='';go()}});v.addEventListener('volumechange',ss);ss()}
+C.forEach(c=>c.btn.addEventListener('click',()=>{v.dataset.u='';pick();
+ const seek=()=>{v.currentTime=c.t;mark()};if(v.readyState>=1)seek();else v.addEventListener('loadedmetadata',seek,{once:true});go()}));
+mark();
+if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{
+ if(e.isIntersecting&&e.intersectionRatio>=.5){if(auto()&&!v.dataset.u&&v.paused)go()}
+ else if(!v.paused&&document.fullscreenElement!==v)v.pause()}),{threshold:[0,.5]}).observe(v)}
+})})();
 </script>
 </body></html>

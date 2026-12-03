@@ -4,6 +4,7 @@ import os, re, json, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
 import ill, pages_a, pages_b, chiet, coldbrew, traichin, visinh, huong, banhxe, phanbiet, nhanxanh, cuahang, congthuc, anhvuon, huongdan, donghanh, chinhsach, thanhtoan, tintuc, lenmentuthan
+import clipvuon   # phim giới thiệu vườn trên trang chủ (chị Ngân 03/12/2026)
 import sanpham, caidat   # dữ liệu sửa ở trang quản trị medili.vn/quan-tri: art/data/san-pham.json, cai-dat.json (27/11/2026)
 
 os.makedirs(OUT, exist_ok=True)
@@ -254,6 +255,7 @@ HOME_BODY = f'''{header('index.html')}
  <p class="eye">Chương 04 · Vùng đất Di Linh</p>
  <h2 class="p-h2" style="margin:0">Di Linh. <em>Nơi câu chuyện bắt đầu.</em></h2>
  <p class="lead" style="margin:0">Bốn vùng trồng với tổng diện tích {ha(TOTAL)} ha. Ngoài ra có {LINKED} ha liên kết tại Di Linh, tính riêng, không gộp vào {ha(TOTAL)} ha.</p>
+ {clipvuon.home()}
  {photo('p-san-phoi-wide.jpg', 'Cà phê phơi trên sân giữa đồi', 'Phơi cà phê giữa đồi.', cls='pfw')}
  <div class="pgal"><p class="k">Vào mùa ở vườn MeDili</p>{strip(STRIP_MUAVU)}<div class="lnks" style="margin-top:0"><a class="lnk" href="anh-vuon.html">Xem toàn bộ ảnh vườn</a></div></div>
  {pages_a.seg_block()}
@@ -355,8 +357,8 @@ LANG_GO = ('<script id="md-lang-go">(()=>{const q=new URLSearchParams(location.s
            'try{i=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}'
            'if(s==="vi"||i)return;const t=s==="ja"||s==="zh"?s:"en";window.MD_GO=1;'
            'location.replace(t+"/"+(/(^|[.])medili[.]vn$/.test(location.hostname)?"":"index.html")+location.search+location.hash)})();</script>')
-HOME_HEAD = LANG_GO + head_old + '<style>' + HOME_CSS_OLD + '</style>\n<style>' + CORE_CSS + NEW_CSS + anhvuon.PHOTO_CSS + anhvuon.SLIDE_CSS + HOME_CSS + CLIP_CSS + '</style>' + STD_STYLE
-HOME_TAIL = nb(HOME_BODY) + '<script>' + COMMON_JS + HOME_JS + anhvuon.SLIDE_JS + '</script>\n'
+HOME_HEAD = LANG_GO + head_old + '<style>' + HOME_CSS_OLD + '</style>\n<style>' + CORE_CSS + NEW_CSS + anhvuon.PHOTO_CSS + anhvuon.SLIDE_CSS + HOME_CSS + CLIP_CSS + clipvuon.CSS + '</style>' + STD_STYLE
+HOME_TAIL = nb(HOME_BODY) + '<script>' + COMMON_JS + HOME_JS + anhvuon.SLIDE_JS + clipvuon.JS + '</script>\n'
 HOME = HOME_HEAD + HOME_TAIL
 assert '<div class="mnav">' not in HOME
 
