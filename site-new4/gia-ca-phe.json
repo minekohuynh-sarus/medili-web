@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T19:49:00+07:00",
+ "updated": "2026-12-05T13:44:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -726,6 +726,42 @@
     {
      "name": "Doanh nghiệp Hội nhập",
      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-3122026-gia-ca-phe-tay-nguyen-quay-dau-giam-robusta-va-arabica-dao-chieu-tang-155740.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "vn": {
+    "lamdong": 72200
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 71700,
+    "daklak": 72800,
+    "gialai": 72800,
+    "daknong": 73000
+   },
+   "world": {
+    "robusta": 2872,
+    "robustaChg": -26,
+    "robustaPct": -0.9,
+    "robustaTerm": "03/2027",
+    "arabica": 267.95,
+    "arabicaChg": -3.85,
+    "arabicaPct": -1.42,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-5122026-gia-ca-phe-tay-nguyen-bat-tang-the-gioi-dong-loat-giam-155940.html"
     }
    ]
   }
