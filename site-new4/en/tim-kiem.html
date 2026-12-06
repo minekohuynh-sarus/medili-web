@@ -624,6 +624,7 @@ svg.pi .fi{fill:var(--accent);stroke:none}
 .pd-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px;align-items:start}
 .pd-fig{background:radial-gradient(110% 90% at 50% 30%,color-mix(in srgb,var(--tint) 30%,var(--panel)) 0%,var(--tint) 74%);border-radius:24px;padding:46px 24px 40px;position:sticky;top:calc(var(--mhh,57px) + 18px + env(safe-area-inset-top,0px))}
 .pd-info{display:grid;gap:12px;min-width:0}
+.pd-info>.sh-bd{justify-self:start;max-width:100%}   /* nhãn tình trạng gọn theo chữ, không kéo hết bề ngang (06/12/2026) */
 .pd-h{font:800 clamp(2.2rem,5vw,3.4rem)/1.05 var(--display);margin:0;text-wrap:balance}
 .pd-tag{font:italic 600 1.2rem/1.35 var(--sign);margin:0;color:var(--accent)}
 .pd-en{font:italic 600 .45em var(--sign);color:var(--muted);letter-spacing:0;vertical-align:.25em}

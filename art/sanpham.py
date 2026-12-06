@@ -56,7 +56,9 @@ def price(loai, v, old):
 
 def status(loai, v, has_price):
     if not has_price:
-        return 'sap' if loai == 'sap' else 'lh'
+        if loai == 'sap':   # dòng mới chưa có giá: chọn "Đang bán" thì web ghi "Đang bán · Liên hệ để mua" (chị Ngân 06/12/2026)
+            return {'ban': 'lh', 'het': 'het'}.get(v, 'sap')
+        return 'lh'
     ok = ('ban', 'het', 'sap') if loai == 'sap' else ('ban', 'het')
     return v if v in ok else ('sap' if loai == 'sap' else 'ban')
 

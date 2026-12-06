@@ -211,7 +211,7 @@ function page_products() {
     $groups = array('core' => array('Robusta, Arabica, Blend', 'Giá theo kg: giá lẻ dưới 5 kg, sỉ 5–20 kg/tháng, sỉ trên 20 kg/tháng. Dòng này cần đủ 3 mức giá.'),
                     'le' => array('Blend MeDili và cà phê đặc sản', 'Để trống giá lẻ thì web ghi “Liên hệ”. Giá sỉ nhập đủ hai mức hoặc để trống cả hai.'),
                     'ngu' => array('Bộ sưu tập Ngũ Hành', 'Giá theo túi 250 g.'),
-                    'sap' => array('Sắp mở bán', 'Đổi sang “Đang bán” và nhập giá lẻ theo kg khi mở bán.'));
+                    'sap' => array('Dòng mới', 'Chọn “Đang bán” khi mở bán: nhập giá lẻ theo kg, hoặc để trống giá thì web ghi “Đang bán · Liên hệ để mua”.'));
     foreach ($groups as $g => $info) {
         $rows = '';
         foreach ($sp as $id => $x) {

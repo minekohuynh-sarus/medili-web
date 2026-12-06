@@ -48,7 +48,7 @@ ART = {
 </tbody></table></div>
 <p>Mức rang cũng góp phần. Rang sáng thì nguồn gốc lên tiếng rõ. Rang càng đậm, vị rang càng lấn át dấu ấn vùng đất.</p>
 @@PH_RANG@@
-<p>MeDili làm cả hai. Các dòng single origin sắp mở bán gồm <a class="lnk" href="sp-fine-robusta-di-linh.html">Fine Robusta Di Linh</a>, <a class="lnk" href="sp-fine-robusta-honey-di-linh.html">Robusta Honey Di Linh</a> và <a class="lnk" href="sp-arabica-cau-dat.html">Arabica Cầu Đất</a>. Các dòng blend như <a class="lnk" href="sp-blend-medili.html">Blend MeDili</a> và <a class="lnk" href="sp-may-blend-premium-7-3.html">Máy Blend 7:3</a> cho ly cân bằng, hợp pha máy và pha sữa.</p>
+<p>MeDili làm cả hai. Các dòng single origin đang bán gồm <a class="lnk" href="sp-fine-robusta-di-linh.html">Fine Robusta Di Linh</a>, <a class="lnk" href="sp-fine-robusta-honey-di-linh.html">Robusta Honey Di Linh</a> và <a class="lnk" href="sp-arabica-cau-dat.html">Arabica Cầu Đất</a>, bạn liên hệ MeDili để mua. Các dòng blend như <a class="lnk" href="sp-blend-medili.html">Blend MeDili</a> và <a class="lnk" href="sp-may-blend-premium-7-3.html">Máy Blend 7:3</a> cho ly cân bằng, hợp pha máy và pha sữa.</p>
 <div class="rbox"><h3>Ba mẹo khi nếm single origin</h3><ol>
 <li>Pha phin, pour-over hoặc espresso, rồi nếm đen trước khi thêm đường hay sữa.</li>
 <li>Đọc bao bì: nguồn gốc, cách sơ chế và niên vụ cho biết ly cà phê sẽ ra sao.</li>

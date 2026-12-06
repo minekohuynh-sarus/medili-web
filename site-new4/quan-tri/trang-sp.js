@@ -40,7 +40,6 @@
       if (p[1] != null && p[1] > p[0]) bad('p1', 'giá sỉ 5–20 kg không cao hơn giá lẻ.');
       if (p[2] != null && p[1] != null && p[2] > p[1]) bad('p2', 'giá sỉ trên 20 kg không cao hơn giá sỉ 5–20 kg.');
     }
-    if (loai === 'sap' && st !== 'sap' && p[0] == null) bad('p0', 'mở bán thì cần nhập giá lẻ.');
     const o = { v: c.dataset.v, st, p };
     $$('.qt-more input', c).forEach(e => { o[e.name] = e.value });
     return o;

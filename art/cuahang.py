@@ -211,7 +211,8 @@ def bag(x, cls=''):
 
 
 def badge_html(x):
-    return {'sap': '<span class="sh-bd">Sắp mở bán</span>', 'het': '<span class="sh-bd">Tạm hết hàng</span>'}.get(x['st'], '')
+    return {'sap': '<span class="sh-bd">Sắp mở bán</span>', 'het': '<span class="sh-bd">Tạm hết hàng</span>',
+            'lh': '<span class="sh-bd">Đang bán · Liên hệ để mua</span>'}.get(x['st'], '')
 
 
 def card(x):
@@ -327,6 +328,7 @@ CSS = r'''
 .pd-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px;align-items:start}
 .pd-fig{background:radial-gradient(110% 90% at 50% 30%,color-mix(in srgb,var(--tint) 30%,var(--panel)) 0%,var(--tint) 74%);border-radius:24px;padding:46px 24px 40px;position:sticky;top:calc(var(--mhh,57px) + 18px + env(safe-area-inset-top,0px))}
 .pd-info{display:grid;gap:12px;min-width:0}
+.pd-info>.sh-bd{justify-self:start;max-width:100%}   /* nhãn tình trạng gọn theo chữ, không kéo hết bề ngang (06/12/2026) */
 .pd-h{font:800 clamp(2.2rem,5vw,3.4rem)/1.05 var(--display);margin:0;text-wrap:balance}
 .pd-tag{font:italic 600 1.2rem/1.35 var(--sign);margin:0;color:var(--accent)}
 .pd-en{font:italic 600 .45em var(--sign);color:var(--muted);letter-spacing:0;vertical-align:.25em}
@@ -734,7 +736,7 @@ def product_page(x, L):
  <h2 class="p-h2">Uống thế nào, <em>phù hợp với ai.</em></h2>
  <div class="pd-two">
   <div class="box"><div class="pd-bars" aria-label="Hồ sơ vị, thang 100">{bars}</div>
-   <p class="note" style="margin-top:10px">{'Chỉ số định hướng, MeDili xác nhận theo từng lô.' if x['st'] == 'sap' else 'Thang điểm 100, so sánh giữa các dòng của MeDili.'}</p></div>
+   <p class="note" style="margin-top:10px">{'Chỉ số định hướng, MeDili xác nhận theo từng lô.' if x['id'] in NEW6 else 'Thang điểm 100, so sánh giữa các dòng của MeDili.'}</p></div>
   <div class="box"><p class="eye">Phù hợp với</p><p style="margin:4px 0 0">{esc(x['fit'])}.</p>{f'<ul class="pd-tips">{tips}</ul>' if tips else ''}{story}</div>
  </div>
 </section>

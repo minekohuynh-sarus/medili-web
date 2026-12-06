@@ -119,7 +119,7 @@ function product_input($id, $old, $in) {
     $st = isset($in['st']) ? $in['st'] : $old['st'];
     $ok = $loai === 'sap' ? array('sap', 'ban', 'het') : array('ban', 'het');
     if (!in_array($st, $ok, true)) $st = $old['st'];
-    if ($o['p'] === null) $st = $loai === 'sap' ? 'sap' : 'lh';
+    if ($o['p'] === null) { if ($loai !== 'sap') $st = 'lh'; }   // dòng mới chưa có giá: “Đang bán” = Liên hệ để mua (06/12/2026)
     elseif ($st === 'lh') $st = 'ban';
     $o['st'] = $st;
     foreach (array('taste' => 'Hương vị', 'use' => 'Cách dùng', 'fit' => 'Phù hợp với', 'head' => 'Câu giới thiệu') as $f => $lab) {
