@@ -295,7 +295,7 @@ HOME_BODY = f'''{header('index.html')}
  <p class="eye">Chương 07 · Kiến thức cà phê</p>
  <h2 class="p-h2">Những ghi chép <em>bên tách cà phê.</em></h2>
  {pages_b.feat_chiet()}
- <div class="jcards">{''.join(c for f, c in CARDS)}</div>
+ <div class="jcards">{pages_b.jcards_html(CARDS)}</div>
  <div class="lnks"><a class="lnk" href="journal.html">Mở mục Kiến thức cà phê</a></div>
 </section>
 
@@ -357,7 +357,7 @@ LANG_GO = ('<script id="md-lang-go">(()=>{const q=new URLSearchParams(location.s
            'try{i=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}'
            'if(s==="vi"||i)return;const t=s==="ja"||s==="zh"?s:"en";window.MD_GO=1;'
            'location.replace(t+"/"+(/(^|[.])medili[.]vn$/.test(location.hostname)?"":"index.html")+location.search+location.hash)})();</script>')
-HOME_HEAD = LANG_GO + head_old + '<style>' + HOME_CSS_OLD + '</style>\n<style>' + CORE_CSS + NEW_CSS + anhvuon.PHOTO_CSS + anhvuon.SLIDE_CSS + HOME_CSS + CLIP_CSS + clipvuon.CSS + '</style>' + STD_STYLE
+HOME_HEAD = LANG_GO + head_old + '<style>' + HOME_CSS_OLD + '</style>\n<style>' + CORE_CSS + NEW_CSS + anhvuon.PHOTO_CSS + anhvuon.SLIDE_CSS + HOME_CSS + CLIP_CSS + clipvuon.CSS + pages_b.JNEW_CSS + '</style>' + STD_STYLE
 HOME_TAIL = nb(HOME_BODY) + '<script>' + COMMON_JS + HOME_JS + anhvuon.SLIDE_JS + clipvuon.JS + '</script>\n'
 HOME = HOME_HEAD + HOME_TAIL
 assert '<div class="mnav">' not in HOME

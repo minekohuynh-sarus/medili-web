@@ -99,3 +99,26 @@ def chiet(label='Bốn ống nghiệm đầy dần theo thứ tự chiết xuấ
 <path class="o" d="M226 86h3a9 9 0 0 1 0 18h-5" fill="none"/>
 <ellipse cx="203" cy="79" rx="21.5" ry="4" fill="var(--i-coffee)"/>
 </svg>'''
+
+
+def donnguon(label='Một vườn, một mùa, một ly'):
+    # Bài "Cà phê single origin là gì" (chị Ngân 06/12/2026): đồi có ghim vị trí, cành trái chín, tách cà phê.
+    arrow = lambda x: f'<path d="M{x} 80h16m-6-6 6 6-6 6" fill="none" stroke="var(--muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'
+    return f'''<svg class="ill" viewBox="0 0 240 160" role="img" aria-label="{label}">
+<path class="o" d="M12 104C22 86 32 77 42 77S62 86 72 104z" fill="var(--i-gold)"/>
+<g fill="var(--i-coffee)"><circle cx="28" cy="97" r="3.2"/><circle cx="42" cy="91" r="3.2"/><circle cx="56" cy="97" r="3.2"/><circle cx="35" cy="100" r="2.6"/><circle cx="49" cy="100" r="2.6"/></g>
+<path class="o" d="M42 75C36 67 31 60 31 53a11 11 0 0 1 22 0c0 7-5 14-11 22z" fill="var(--accent)"/>
+<circle cx="42" cy="53" r="4.2" fill="var(--panel)"/>
+{arrow(79)}
+<path d="M100 60c13-5 28-5 44 2" fill="none" stroke="var(--i-brown)" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 59v6M123 57v10M137 59v5" fill="none" stroke="var(--i-brown)" stroke-width="2" stroke-linecap="round"/>
+<circle class="o" cx="110" cy="74" r="9" fill="var(--i-red)"/><circle class="o" cx="123" cy="78" r="9" fill="var(--i-red)"/><circle class="o" cx="137" cy="73" r="9" fill="var(--i-gold)"/>
+<path d="M105 71a6 6 0 0 1 4-4M118 75a6 6 0 0 1 4-4" fill="none" stroke="#F2A48D" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+{arrow(151)}
+<path d="M190 66c-5-6 5-9 0-16M202 66c-5-6 5-9 0-16" fill="none" stroke="var(--muted)" stroke-width="2.2" stroke-linecap="round"/>
+<ellipse class="o" cx="196" cy="104" rx="25" ry="4.5" fill="var(--i-gold2)"/>
+<path class="o" d="M178 72h36l-3.5 25a6 6 0 0 1-6 5h-17a6 6 0 0 1-6-5z" fill="var(--panel)"/>
+<path class="o" d="M213 77h3a7 7 0 0 1 0 14h-5" fill="none"/>
+<ellipse cx="196" cy="73.5" rx="16" ry="3" fill="var(--i-coffee)"/>
+<text x="42" y="130" text-anchor="middle">Một vườn</text><text x="123" y="130" text-anchor="middle">Một mùa</text><text x="196" y="130" text-anchor="middle">Một ly</text>
+</svg>'''

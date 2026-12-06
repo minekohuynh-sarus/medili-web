@@ -60,7 +60,7 @@ GROUPS = [
                        ('gio-hang.html', 'Giỏ hàng'), ('thanh-toan.html', 'Thanh toán'), ('tim-kiem.html', 'Tìm kiếm')]),
     ('Kiến thức cà phê', [('journal.html', 'Tất cả bài viết'), ('tin-tuc.html', 'Tin tức hằng ngày'), ('chiet-xuat.html', 'Cỗ máy Chiết xuất'), ('phan-biet-ca-phe.html', 'Cỗ máy Phân biệt cà phê'), ('trai-chin.html', 'Cỗ máy Trái chín'),
                         ('vi-sinh.html', 'Cỗ máy Vi sinh'), ('tien-chat-huong.html', 'Cỗ máy Tiền chất hương'), ('banh-xe-huong.html', 'Bánh xe hương MeDili'),
-                        ('journal-phin.html', 'Phin và nhịp rơi của thời gian'),
+                        ('journal-single-origin.html', 'Cà phê single origin là gì'), ('journal-phin.html', 'Phin và nhịp rơi của thời gian'),
                         ('journal-tu-qua.html', 'Từ trái cà phê đến hương vị'), ('journal-di-linh.html', 'Di Linh trong một tách cà phê'),
                         ('tu-vuon-den-ly.html', 'Từ vườn đến ly'), ('suc-khoe.html', 'Cà phê và cơ thể')]),
 ]
