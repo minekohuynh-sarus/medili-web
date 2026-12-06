@@ -837,7 +837,7 @@ def pages(P):
 
 
 # ---------------- chỉ mục tìm kiếm, sitemap, robots ----------------
-TOOLS = {'chiet-xuat.html', 'cold-brew.html', 'cong-thuc-pha.html', 'trai-chin.html', 'vi-sinh.html', 'tien-chat-huong.html', 'banh-xe-huong.html',
+TOOLS = {'chiet-xuat.html', 'cold-brew.html', 'cong-thuc-pha.html', 'co-xay.html', 'trai-chin.html', 'vi-sinh.html', 'tien-chat-huong.html', 'banh-xe-huong.html',
          'phan-biet-ca-phe.html', 'tim-gu.html', 'nhan-xanh.html', 'mua-hang.html', 'gia-ca-phe.html', 'len-men-men-bia.html', 'len-men-trai-cay.html'}
 ARTS = {'journal-phin.html', 'journal-tu-qua.html', 'journal-di-linh.html', 'tu-vuon-den-ly.html', 'suc-khoe.html'}
 NOINDEX = {'gio-hang.html', 'tim-kiem.html', 'thanh-toan.html'}

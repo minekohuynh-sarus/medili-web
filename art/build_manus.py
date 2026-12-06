@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
 import ill, pages_a, pages_b, chiet, coldbrew, traichin, visinh, huong, banhxe, phanbiet, nhanxanh, cuahang, congthuc, anhvuon, huongdan, donghanh, chinhsach, thanhtoan, tintuc, lenmentuthan
 import clipvuon   # phim giới thiệu vườn trên trang chủ (chị Ngân 03/12/2026)
+import coxay   # Cỡ xay và định lượng, mục Rang & pha (chị Ngân 06/12/2026)
 import sanpham, caidat   # dữ liệu sửa ở trang quản trị medili.vn/quan-tri: art/data/san-pham.json, cai-dat.json (27/11/2026)
 
 os.makedirs(OUT, exist_ok=True)
@@ -123,6 +124,7 @@ NEW[chinhsach.FILE] = chinhsach.page()   # Chính sách MeDili: khách sỉ, đ�
 NEW.update(tintuc.pages())   # Tin tức hằng ngày, bài đã duyệt trong art/data/tin-tuc.json (24/11/2026)
 NEW[thanhtoan.FILE] = thanhtoan.page()   # Thanh toán: mã VietQR chuyển khoản, link thanh toán, COD (24/11/2026)
 NEW[lenmentuthan.FILE] = lenmentuthan.page()   # Lên men tự thân trái cà phê: clip 3D trong mục Vùng trồng & sản xuất (25/11/2026)
+NEW[coxay.FILE] = coxay.page()   # Cỡ xay và định lượng: 7 cỡ xay, 23 cách pha, tiêu chuẩn đo độ mịn (06/12/2026)
 N_SHELF = sum(x['st'] != 'sap' for x in CATALOG)   # dòng đang bán (kể cả Ngũ Hành)
 
 # ---------- trang cũ: menu, chân trang, màu ----------

@@ -1,0 +1,2412 @@
+{
+ "Cỡ xay & định lượng": {
+  "en": "Grind & Dosing",
+  "ja": "挽き目と分量",
+  "zh": "研磨与用量"
+ },
+ "<1>Câu chuyện MeDili</1><2>Đội ngũ MeDili</2><3>Vùng trồng Di Linh</3><4>Ảnh vườn MeDili</4><5>Xưởng rang & năng lực</5><6>Phòng rang</6><7>Hướng dẫn pha</7><8>Cỡ xay & định lượng</8><9>Quầy pha</9><10>Tìm gu cà phê</10><11>Cỗ máy Công thức pha</11><12>Cỗ máy Chiết xuất</12><13>Cỗ máy Cold Brew</13><14>Kiến thức cà phê</14><15>Tin tức MeDili</15>": {
+  "en": "<1>The MeDili Story</1><2>The MeDili Team</2><3>Di Linh Growing Area</3><4>MeDili Farm Photos</4><5>Roastery & Capacity</5><6>Roasting Room</6><7>Brewing Guide</7><8>Grind & Dosing</8><9>Brew Bar</9><10>Find Your Coffee Taste</10><11>Brew Recipe Machine</11><12>Extraction Machine</12><13>Cold Brew Machine</13><14>Coffee Knowledge</14><15>MeDili News</15>",
+  "ja": "<1>MeDiliの物語</1><2>MeDiliのチーム</2><3>Di Linhの栽培地</3><4>MeDili農園の写真</4><5>焙煎所と生産能力</5><6>焙煎ルーム</6><7>抽出ガイド</7><8>挽き目と分量</8><9>ブリューバー</9><10>好みのコーヒー診断</10><11>抽出レシピマシン</11><12>抽出マシン</12><13>コールドブリューマシン</13><14>コーヒーの知識</14><15>MeDiliニュース</15>",
+  "zh": "<1>MeDili的故事</1><2>MeDili团队</2><3>Di Linh种植区</3><4>MeDili庄园照片</4><5>烘焙厂与产能</5><6>烘焙室</6><7>冲煮指南</7><8>研磨与用量</8><9>冲煮吧台</9><10>寻找您的咖啡口味</10><11>冲煮配方机</11><12>萃取机</12><13>冷萃机</13><14>咖啡知识</14><15>MeDili资讯</15>"
+ },
+ "Chén nhạt, khó chấm điểm.": {
+  "en": "A weak bowl that is hard to score.",
+  "ja": "薄くて評価しにくい。",
+  "zh": "味道淡，难以评分。"
+ },
+ "<1>Vừa mịn đến vừa</1><2>như muối ăn đến cát</2>": {
+  "en": "<1>Medium-fine to medium</1><2>like table salt to sand</2>",
+  "ja": "<1>中細挽き〜中挽き</1><2>食卓塩から砂くらい</2>",
+  "zh": "<1>中细至中</1><2>像食盐到沙子</2>"
+ },
+ "Liều là mốc khởi đầu cho một phần pha. Bấm một hàng để soi cỡ bột và tính liều cho nhiều phần.": {
+  "en": "Doses are starting points for one serving. Tap a row to inspect the grind and scale the dose.",
+  "ja": "分量は1回分の目安です。行をタップすると、粉を観察して何回分かの分量を計算できます。",
+  "zh": "用量为一份的参考起点。点选某一行即可观察粉粒并计算多份用量。"
+ },
+ "Ly nhạt, phải đun lâu mới đủ đậm.": {
+  "en": "A weak cup that needs long boiling to get strong enough.",
+  "ja": "味が薄く、十分な濃さにするには長く煮出す必要がある。",
+  "zh": "味道淡，要煮很久才够浓。"
+ },
+ "như muối hột, tiêu đập dập": {
+  "en": "like rock salt or cracked peppercorns",
+  "ja": "岩塩や砕いた粒こしょうのよう",
+  "zh": "像粗盐、压碎的胡椒粒"
+ },
+ "Độ mịn được <1>đo thế nào?</1>": {
+  "en": "How is fineness <1>measured?</1>",
+  "ja": "細かさは<1>どう測る？</1>",
+  "zh": "细度<1>如何测量？</1>"
+ },
+ "<1>Tỷ lệ chiết xuất</1><2>18–22%</2>": {
+  "en": "<1>Extraction yield</1><2>18–22%</2>",
+  "ja": "<1>抽出収率</1><2>18〜22%</2>",
+  "zh": "<1>萃取率</1><2>18–22%</2>"
+ },
+ "<1>Nhiệt độ trong tách</1><2>67 ± 3 °C</2>": {
+  "en": "<1>Temperature in the cup</1><2>67 ± 3 °C</2>",
+  "ja": "<1>カップ内の温度</1><2>67 ± 3 °C</2>",
+  "zh": "<1>杯中温度</1><2>67 ± 3 °C</2>"
+ },
+ "Phễu nón, giấy lọc, rót tay thành vòng. Giấy giữ dầu và cặn nên ly sạch, rõ hương.": {
+  "en": "A cone dripper, a paper filter and a hand pour in circles. The paper holds back oils and fines, so the cup is clean and aromatic.",
+  "ja": "円すい形のドリッパーとペーパーフィルターで、円を描くように手で注ぎます。紙が油分と微粉を受け止めるので、雑味がなく香りの立つ一杯になります。",
+  "zh": "锥形滤杯、滤纸，手持水壶画圈注水。滤纸拦住油脂和细粉，所以咖啡干净、香气清晰。"
+ },
+ "Pháp, Ý": {
+  "en": "France, Italy",
+  "ja": "フランス、イタリア",
+  "zh": "法国、意大利"
+ },
+ "Cặn lơ lửng lâu, rót ra ly đục.": {
+  "en": "Sediment stays suspended and the cup pours cloudy.",
+  "ja": "おりがなかなか沈まず、注ぐと濁る。",
+  "zh": "渣滓长时间悬浮，倒出来浑浊。"
+ },
+ "<1>Clever Dripper</1><2>Đài Loan</2>": {
+  "en": "<1>Clever Dripper</1><2>Taiwan</2>",
+  "ja": "<1>クレバードリッパー</1><2>台湾</2>",
+  "zh": "<1>聪明杯</1><2>台湾</2>"
+ },
+ "<1>Kalita Wave, Melitta</1><2>Nhật Bản, Đức</2>": {
+  "en": "<1>Kalita Wave, Melitta</1><2>Japan, Germany</2>",
+  "ja": "<1>カリタ ウェーブ、メリタ</1><2>日本、ドイツ</2>",
+  "zh": "<1>Kalita Wave、Melitta</1><2>日本、德国</2>"
+ },
+ "Nhỏ giọt 10–15 phút": {
+  "en": "Drips for 10–15 minutes",
+  "ja": "10〜15分かけて滴下",
+  "zh": "滴滤10–15分钟"
+ },
+ "Hai ngăn inox chồng lên nhau như chiếc phin lớn. Bột thường trộn khoảng 20% rễ chicory rang. Cốt đậm pha với sữa nóng và đường.": {
+  "en": "Two stainless-steel chambers stack like a large phin. The coffee is often blended with about 20% roasted chicory root. The strong decoction is mixed with hot milk and sugar.",
+  "ja": "ステンレスの2つの容器を重ねた、大きなフィンのような器具です。粉には焙煎したチコリの根を20%ほど混ぜることが多く、濃い抽出液を熱いミルクと砂糖で割ります。",
+  "zh": "两个不锈钢容器上下叠放，像一个大号滴滤壶。咖啡粉常混入约20%烘焙菊苣根。浓缩液与热牛奶和糖调配饮用。"
+ },
+ "500–800 µm": {
+  "en": "500–800 µm",
+  "ja": "500〜800 µm",
+  "zh": "500–800 µm"
+ },
+ "Máy pha lọc": {
+  "en": "Drip machine",
+  "ja": "コーヒーメーカー",
+  "zh": "滴滤咖啡机"
+ },
+ "Ly đục, đắng chát vì đun lâu.": {
+  "en": "Cloudy, bitter and astringent from the long boil.",
+  "ja": "長く煮出すため、濁って苦く渋くなる。",
+  "zh": "久煮后浑浊、苦涩。"
+ },
+ "Ấn xong rót hết ra ly để cà phê không chiết tiếp.": {
+  "en": "Pour it all out after pressing so the coffee stops extracting.",
+  "ja": "押し終えたら、抽出が進まないよう全部注ぎ切る。",
+  "zh": "压完后全部倒出，以免继续萃取。"
+ },
+ "<1></1>Nằm trên rây 1,18 mm": {
+  "en": "<1></1>Retained on 1.18 mm",
+  "ja": "<1></1>1.18 mmに残る",
+  "zh": "<1></1>留在1.18 mm筛上"
+ },
+ "Ly loãng, chua.": {
+  "en": "Thin and sour.",
+  "ja": "薄く、酸っぱい。",
+  "zh": "稀且酸。"
+ },
+ "Cà phê Thổ Nhĩ Kỳ (cezve, ibrik)": {
+  "en": "Turkish coffee (cezve, ibrik)",
+  "ja": "トルココーヒー（ジェズベ、イブリック）",
+  "zh": "土耳其咖啡（杰兹维壶、伊布里克壶）"
+ },
+ "ly lớn": {
+  "en": "large cup(s)",
+  "ja": "大カップ",
+  "zh": "大杯"
+ },
+ "Đun nước gần sôi, nhấc khỏi bếp": {
+  "en": "Water heated to just off the boil, then taken off the heat",
+  "ja": "沸騰直前まで温め、火から下ろす",
+  "zh": "水加热至将沸，离火"
+ },
+ "Xay thô hơn, rây bớt bụi mịn.": {
+  "en": "Grind coarser and sift out some of the fines.",
+  "ja": "粗めに挽き、ふるって微粉を減らす。",
+  "zh": "研磨调粗，筛掉部分细粉。"
+ },
+ "Đài Loan": {
+  "en": "Taiwan",
+  "ja": "台湾",
+  "zh": "台湾"
+ },
+ "<1>Thời gian</1><2></2>": {
+  "en": "<1>Time</1><2></2>",
+  "ja": "<1>時間</1><2></2>",
+  "zh": "<1>时间</1><2></2>"
+ },
+ "Nhật Bản": {
+  "en": "Japan",
+  "ja": "日本",
+  "zh": "日本"
+ },
+ "Khe xay": {
+  "en": "Burr gap",
+  "ja": "刃のすき間",
+  "zh": "刀盘间隙"
+ },
+ "Trang này qua các con số": {
+  "en": "This page in numbers",
+  "ja": "数字で見るこのページ",
+  "zh": "本页数字一览"
+ },
+ "Rưới một ít nước lạnh lên mặt giúp bột chìm nhanh hơn.": {
+  "en": "A splash of cold water on top helps the grounds sink faster.",
+  "ja": "表面に少し冷水をかけると、粉が早く沈む。",
+  "zh": "在表面淋一点冷水，可让粉更快沉底。"
+ },
+ "7 g : 70 ml<1>1:10</1>": {
+  "en": "7 g : 70 ml<1>1:10</1>",
+  "ja": "7 g : 70 ml<1>1:10</1>",
+  "zh": "7 g : 70 ml<1>1:10</1>"
+ },
+ "Hạt rang rất sáng, đun lâu trong nồi rồi rót sang bình dallah, uống từng chén nhỏ kèm chà là. Cà phê Ả Rập được UNESCO ghi danh năm 2015.": {
+  "en": "Very lightly roasted beans are simmered at length in a pot, then poured into a dallah and drunk from small cups with dates. Arabic coffee was inscribed by UNESCO in 2015.",
+  "ja": "ごく浅煎りの豆を鍋でじっくり煮出し、ダッラに移して、小さな杯でデーツと一緒に飲みます。アラビアコーヒーは2015年にユネスコの無形文化遺産に登録されました。",
+  "zh": "极浅烘焙的豆子在锅中久煮，再倒入达拉壶，用小杯配椰枣饮用。阿拉伯咖啡于2015年被联合国教科文组织列入名录。"
+ },
+ "Nấc 15 của cối này khác nấc 15 của cối khác, và đĩa xay mòn dần theo thời gian. Muốn khớp cỡ xay giữa hai cối, dùng bộ rây hai lớp hoặc so bột với vật quen trong bếp. Sau cùng, chốt bằng thời gian chảy và vị trong ly.": {
+  "en": "Setting 15 on one grinder is not setting 15 on another, and burrs wear over time. To match the grind between two grinders, use a two-layer sifter or compare the grounds with familiar kitchen items. In the end, settle it by brew time and taste.",
+  "ja": "あるミルの「15」は別のミルの「15」とは違い、刃も時間とともにすり減ります。2台のミルの挽き目を合わせるには、2段のふるいを使うか、台所の身近なものと粉を比べます。最後は抽出時間と味で決めます。",
+  "zh": "这台磨豆机的第15格不同于另一台的第15格，刀盘也会随时间磨损。要让两台磨豆机的研磨度一致，可用双层筛，或把粉与厨房常见之物比较。最后以萃取时间和口味来确定。"
+ },
+ "Hạt to, sờ thấy cạnh.": {
+  "en": "Large grains with edges you can feel.",
+  "ja": "粒が大きく、角が感じられる。",
+  "zh": "颗粒大，摸得到棱角。"
+ },
+ "<1>Mịn đến vừa mịn</1><2>mịn hơn muối ăn</2>": {
+  "en": "<1>Fine to medium-fine</1><2>finer than table salt</2>",
+  "ja": "<1>細挽き〜中細挽き</1><2>食卓塩より細かい</2>",
+  "zh": "<1>细至中细</1><2>比食盐细</2>"
+ },
+ "<1>≈ 70 µm</1><2>độ dày một sợi tóc người</2>": {
+  "en": "<1>≈ 70 µm</1><2>the thickness of a human hair</2>",
+  "ja": "<1>≈ 70 µm</1><2>人の髪の毛1本の太さ</2>",
+  "zh": "<1>≈ 70 µm</1><2>一根人类头发的粗细</2>"
+ },
+ "Cho gia vị sau cùng để giữ mùi. Để lắng vài phút rồi mới rót.": {
+  "en": "Add the spices last to keep their aroma. Let it settle for a few minutes before pouring.",
+  "ja": "香りを保つためスパイスは最後に。数分置いて沈めてから注ぐ。",
+  "zh": "最后再加香料以保留香气。静置几分钟沉淀后再倒。"
+ },
+ "Ấn rất nặng tay, ly đắng.": {
+  "en": "Pressing takes a lot of force; the cup is bitter.",
+  "ja": "押すのにかなり力が要り、苦くなる。",
+  "zh": "按压很费力，咖啡发苦。"
+ },
+ "Liều ở đây là mốc tham khảo. Mỗi nhà một gu, thường pha rất đậm.": {
+  "en": "The dose here is a guide only. Every household has its own taste, usually very strong.",
+  "ja": "ここでの分量は参考値です。家ごとに好みがあり、たいていとても濃く淹れます。",
+  "zh": "此处用量仅供参考。每家口味不同，通常泡得很浓。"
+ },
+ "như muối ăn": {
+  "en": "like table salt",
+  "ja": "食卓塩のよう",
+  "zh": "像食盐"
+ },
+ "Bộ Thương mại Mỹ chuẩn hóa ba cỡ xay bằng hai rây: lỗ 1,18 mm và lỗ khoảng 0,6 mm.": {
+  "en": "The US Department of Commerce standardised three grinds using two sieves: 1.18 mm openings and about 0.6 mm openings.",
+  "ja": "アメリカ商務省は、目開き1.18 mmと約0.6 mmの2つのふるいで3種の挽き目を標準化しました。",
+  "zh": "美国商务部用两种筛网（孔径1.18 mm和约0.6 mm）将三种研磨度标准化。"
+ },
+ "Nước nóng sẵn, lửa nhỏ": {
+  "en": "Pre-heated water, low flame",
+  "ja": "あらかじめ温めた湯、弱火",
+  "zh": "预热的热水，小火"
+ },
+ "1.050–1.500 µm": {
+  "en": "1,050–1,500 µm",
+  "ja": "1,050〜1,500 µm",
+  "zh": "1,050–1,500 µm"
+ },
+ "Espresso Ý được chứng nhận": {
+  "en": "Certified Italian espresso",
+  "ja": "認定イタリアンエスプレッソ",
+  "zh": "认证意式浓缩咖啡"
+ },
+ "Châu Âu, thế kỷ 19": {
+  "en": "Europe, 19th century",
+  "ja": "ヨーロッパ、19世紀",
+  "zh": "欧洲，19世纪"
+ },
+ "Chemex": {
+  "en": "Chemex",
+  "ja": "ケメックス",
+  "zh": "Chemex"
+ },
+ "AeroPress": {
+  "en": "AeroPress",
+  "ja": "エアロプレス",
+  "zh": "爱乐压"
+ },
+ "100–300 µm": {
+  "en": "100–300 µm",
+  "ja": "100〜300 µm",
+  "zh": "100–300 µm"
+ },
+ "<1>Bột cà phê</1><2>7 ± 0,5 g</2>": {
+  "en": "<1>Ground coffee</1><2>7 ± 0.5 g</2>",
+  "ja": "<1>コーヒー粉</1><2>7 ± 0.5 g</2>",
+  "zh": "<1>咖啡粉</1><2>7 ± 0.5 g</2>"
+ },
+ "10 g : 120 ml<1>1:12</1>": {
+  "en": "10 g : 120 ml<1>1:12</1>",
+  "ja": "10 g : 120 ml<1>1:12</1>",
+  "zh": "10 g : 120 ml<1>1:12</1>"
+ },
+ "Ethiopia, Eritrea": {
+  "en": "Ethiopia, Eritrea",
+  "ja": "エチオピア、エリトリア",
+  "zh": "埃塞俄比亚、厄立特里亚"
+ },
+ "Chảy dưới 22 giây, ly chua, mỏng, crema nhạt.": {
+  "en": "Runs under 22 seconds; sour and thin with pale crema.",
+  "ja": "22秒未満で落ちきる。酸っぱく薄く、クレマの色も淡い。",
+  "zh": "不到22秒就流完，酸、单薄，crema颜色浅。"
+ },
+ "Sờ thấy nhám nhẹ, bột hơi vón.": {
+  "en": "Slightly gritty to the touch; tends to clump.",
+  "ja": "触るとわずかにざらつき、少し固まりやすい。",
+  "zh": "摸起来略有颗粒感，粉略结块。"
+ },
+ "03 · Cách pha trên thế giới": {
+  "en": "03 · Brewing around the world",
+  "ja": "03 · 世界の淹れ方",
+  "zh": "03 · 全球冲煮方式"
+ },
+ "<1></1>Lọt rây 0,6 mm": {
+  "en": "<1></1>Passing 0.6 mm",
+  "ja": "<1></1>0.6 mmを通過",
+  "zh": "<1></1>通过0.6 mm筛"
+ },
+ "23 cách pha, <1>một bảng.</1>": {
+  "en": "23 methods, <1>one table.</1>",
+  "ja": "23の淹れ方を<1>一つの表に。</1>",
+  "zh": "23种冲煮方式，<1>一张表。</1>"
+ },
+ "Nước rút quá chậm, ly đắng, khô miệng.": {
+  "en": "Draws down too slowly; bitter and drying.",
+  "ja": "落ちるのが遅すぎ、苦く口の中が乾く感じ。",
+  "zh": "流速过慢，苦涩、发干。"
+ },
+ "Bấm một cách pha để xem cỡ xay nên dùng, lượng cà phê và nước. Kéo thanh cỡ xay để thấy bột đổi trong kính soi và ly sẽ ra sao khi xay lệch.": {
+  "en": "Tap a method to see the grind size to use and the amount of coffee and water. Drag the grind slider to watch the grounds change under the magnifier and see what happens to the cup when the grind is off.",
+  "ja": "淹れ方をタップすると、適した挽き目とコーヒー・湯の量が表示されます。挽き目のスライダーを動かすと、ルーペの中の粉が変わり、挽き目がずれたときに一杯がどうなるかがわかります。",
+  "zh": "点选一种冲煮方式，即可看到应使用的研磨度以及咖啡粉和水的用量。拖动研磨度滑杆，可在放大镜中看到粉粒变化，以及研磨偏差时杯中会怎样。"
+ },
+ "600–1.000 µm": {
+  "en": "600–1,000 µm",
+  "ja": "600〜1,000 µm",
+  "zh": "600–1,000 µm"
+ },
+ "Kính soi bột cà phê phóng to": {
+  "en": "Magnifier showing coffee grounds enlarged",
+  "ja": "コーヒー粉を拡大するルーペ",
+  "zh": "放大咖啡粉的放大镜"
+ },
+ "Sợi tóc ≈ 70 µm": {
+  "en": "Hair ≈ 70 µm",
+  "ja": "髪の毛 ≈ 70 µm",
+  "zh": "头发 ≈ 70 µm"
+ },
+ "30 g : 1 lít<1>1:33,3</1>": {
+  "en": "30 g : 1 L<1>1:33.3</1>",
+  "ja": "30 g：1 L<1>1:33.3</1>",
+  "zh": "30 g : 1 L<1>1:33.3</1>"
+ },
+ "Lắc tròn 2 phút": {
+  "en": "Swirl for 2 minutes",
+  "ja": "2分間回してふるう",
+  "zh": "旋转摇动2分钟"
+ },
+ "Số nấc trên cối không phải chuẩn": {
+  "en": "Grinder settings are not a standard",
+  "ja": "ミルの目盛りは基準ではない",
+  "zh": "磨豆机刻度不是标准"
+ },
+ "18 g : 120 ml<1>1:6,7</1>": {
+  "en": "18 g : 120 ml<1>1:6.7</1>",
+  "ja": "18 g : 120 ml<1>1:6.7</1>",
+  "zh": "18 g : 120 ml<1>1:6.7</1>"
+ },
+ "<1>Lọc vải, vợt</1><2>Mỹ Latinh, Malaysia, Sài Gòn xưa</2>": {
+  "en": "<1>Cloth filter, coffee sock</1><2>Latin America, Malaysia, old Saigon</2>",
+  "ja": "<1>布フィルター、ネル</1><2>ラテンアメリカ、マレーシア、かつてのサイゴン</2>",
+  "zh": "<1>布袋、咖啡袜</1><2>拉丁美洲、马来西亚、旧时西贡</2>"
+ },
+ "Mỗi lần chỉ chỉnh một nấc, giữ nguyên liều bột, lượng nước và nhiệt độ. Xem thêm chất nào vào ly khi đổi cỡ xay ở <1>Cỗ máy Chiết xuất</1>.": {
+  "en": "Change only one step at a time and keep the dose, water and temperature the same. See which compounds reach the cup when the grind changes in the <1>Extraction Machine</1>.",
+  "ja": "一度に変えるのは一段だけにし、粉の量、湯量、温度はそのままに。挽き目を変えるとどの成分がカップに入るかは<1>抽出マシン</1>で見られます。",
+  "zh": "每次只调一格，粉量、水量和温度保持不变。研磨度改变时哪些物质进入杯中，可在<1>萃取机</1>中查看。"
+ },
+ "Siphon": {
+  "en": "Siphon",
+  "ja": "サイフォン",
+  "zh": "虹吸壶"
+ },
+ "Qahwa Ả Rập (bình dallah)": {
+  "en": "Arabic qahwa (dallah pot)",
+  "ja": "アラビアのカフワ（ダッラ）",
+  "zh": "阿拉伯咖啡（达拉壶）"
+ },
+ "Nhật Bản, Đức": {
+  "en": "Japan, Germany",
+  "ja": "日本、ドイツ",
+  "zh": "日本、德国"
+ },
+ "Nước vàng nâu, thơm bạch đậu khấu, không gắt.": {
+  "en": "Golden brown, fragrant with cardamom, never harsh.",
+  "ja": "黄金色がかった茶色で、カルダモンが香り、とげとげしさがない。",
+  "zh": "金褐色，带小豆蔻香气，不刺激。"
+ },
+ "Giỏ đọng nước, có khi tràn, ly đắng.": {
+  "en": "Water pools in the basket, sometimes overflows; the cup is bitter.",
+  "ja": "バスケットに湯がたまり、ときにあふれて苦くなる。",
+  "zh": "粉篮积水，有时溢出，咖啡发苦。"
+ },
+ "<1>Độ đậm TDS</1><2>1,15–1,35%</2>": {
+  "en": "<1>Strength (TDS)</1><2>1.15–1.35%</2>",
+  "ja": "<1>濃度（TDS）</1><2>1.15〜1.35%</2>",
+  "zh": "<1>浓度（TDS）</1><2>1.15–1.35%</2>"
+ },
+ "Cỡ hạt, µm (thang log)": {
+  "en": "Particle size, µm (log scale)",
+  "ja": "粒径、µm（対数目盛）",
+  "zh": "粒径，µm（对数刻度）"
+ },
+ "Quán ngày nay thường pha shot đôi: 18 g bột ra khoảng 36 g.": {
+  "en": "Cafés today usually pull double shots: 18 g of coffee for about 36 g out.",
+  "ja": "今のカフェではダブルショットが一般的で、粉18 gから約36 gを抽出します。",
+  "zh": "如今咖啡馆通常做双份：18 g咖啡粉萃取约36 g。"
+ },
+ "Bột dàn không đều, nén lệch.": {
+  "en": "The coffee is unevenly distributed and tamped crooked.",
+  "ja": "粉のならしが不均一で、タンピングが傾いている。",
+  "zh": "布粉不均，压粉倾斜。"
+ },
+ "Bọt mịn dâng đều trên mặt. Để tách nghỉ khoảng 1 phút, bột lắng gọn xuống đáy.": {
+  "en": "A fine foam rises evenly on top. Let the cup rest for about a minute and the grounds settle neatly to the bottom.",
+  "ja": "きめ細かな泡が表面に均一に立ちます。カップを1分ほど置くと、粉がきれいに底へ沈みます。",
+  "zh": "细腻的泡沫均匀浮在表面。静置约1分钟，咖啡粉便整齐沉到杯底。"
+ },
+ "trên 1.300 µm": {
+  "en": "over 1,300 µm",
+  "ja": "1,300 µm超",
+  "zh": "1,300 µm以上"
+ },
+ "Đức, Mỹ": {
+  "en": "Germany, USA",
+  "ja": "ドイツ、アメリカ",
+  "zh": "德国、美国"
+ },
+ "Phin Nam Ấn": {
+  "en": "South Indian filter",
+  "ja": "南インド式フィルター",
+  "zh": "南印度滤壶"
+ },
+ "Bột thô cho thẳng vào nồi nước nóng, không lọc. Chờ bột chìm hẳn rồi rót nhẹ tay.": {
+  "en": "Coarse grounds go straight into a pot of hot water, unfiltered. Wait until they sink completely, then pour gently.",
+  "ja": "粗挽きの粉を熱い湯の鍋に直接入れ、こさずに淹れます。粉が完全に沈んだら、静かに注ぎます。",
+  "zh": "粗粉直接放入热水锅中，不过滤。等粉完全沉底后，再轻轻倒出。"
+ },
+ "Cold brew (ngâm lạnh)": {
+  "en": "Cold brew (cold steep)",
+  "ja": "コールドブリュー（水出し）",
+  "zh": "冷萃（冷泡）"
+ },
+ "Giấy nghẹt, nước đọng trên bã, ly đắng.": {
+  "en": "The paper clogs, water pools on the grounds, and the cup is bitter.",
+  "ja": "紙が詰まり、粉の上に湯がたまって苦くなる。",
+  "zh": "滤纸堵塞，水积在粉上，咖啡发苦。"
+ },
+ "Soi": {
+  "en": "View",
+  "ja": "見る",
+  "zh": "查看"
+ },
+ "Mảnh vỡ to, thấy rõ cạnh sắc.": {
+  "en": "Big fragments with sharp, visible edges.",
+  "ja": "大きな破片で、鋭い角がはっきり見える。",
+  "zh": "大碎块，棱角锐利清晰。"
+ },
+ "Thô đến rất thô": {
+  "en": "Coarse to extra coarse",
+  "ja": "粗挽き〜極粗挽き",
+  "zh": "粗至极粗"
+ },
+ "<1>Cỡ này hợp với</1> <2></2>": {
+  "en": "<1>This size suits</1> <2></2>",
+  "ja": "<1>この挽き目に合う淹れ方</1> <2></2>",
+  "zh": "<1>此研磨度适合</1> <2></2>"
+ },
+ "Nước rút quá nhanh, ly chua, nhạt.": {
+  "en": "Draws down too fast; sour and weak.",
+  "ja": "落ちるのが速すぎ、酸っぱく薄い。",
+  "zh": "流速过快，酸且淡。"
+ },
+ "<1>Phin</1><2>Việt Nam</2>": {
+  "en": "<1>Phin</1><2>Vietnam</2>",
+  "ja": "<1>フィン</1><2>ベトナム</2>",
+  "zh": "<1>滴滤壶</1><2>越南</2>"
+ },
+ "Nước chảy tuột, ly nhạt.": {
+  "en": "Water rushes straight through; the cup is weak.",
+  "ja": "湯がすぐに抜け、薄い。",
+  "zh": "水一下就流光，咖啡淡。"
+ },
+ "Thường do": {
+  "en": "Usually because",
+  "ja": "よくある原因",
+  "zh": "常见原因"
+ },
+ "bình nhỏ": {
+  "en": "small pot(s)",
+  "ja": "小ポット",
+  "zh": "小壶"
+ },
+ "mịn như bột mì": {
+  "en": "as fine as flour",
+  "ja": "小麦粉のように細かい",
+  "zh": "细如面粉"
+ },
+ "Bột rất mịn cho thẳng vào ly, rót nước sôi, thường thêm đường. Không lọc, uống phần nước phía trên.": {
+  "en": "Very fine grounds go straight into the glass and boiling water is poured over, often with sugar. Nothing is filtered; you drink the coffee above the grounds.",
+  "ja": "とても細かい粉をそのままグラスに入れ、熱湯を注ぎます。砂糖を加えることが多く、こさずに上澄みを飲みます。",
+  "zh": "极细的粉直接放入杯中，冲入沸水，常加糖。不过滤，只喝上层的咖啡。"
+ },
+ "Mỗi lần rót, nước rút xuống trong khoảng 30 giây.": {
+  "en": "Each pour drains in about 30 seconds.",
+  "ja": "1回注ぐごとに、約30秒で落ちる。",
+  "zh": "每次注水约30秒流完。"
+ },
+ "<1>Drip</1> cho bình nhỏ giọt": {
+  "en": "<1>Drip</1> for the drip pot",
+  "ja": "<1>Drip</1>：ドリップポット用",
+  "zh": "<1>Drip</1>：用于滴滤壶"
+ },
+ "<1><2>Siêu mịn</2></1><3><4>Mịn</4></3><5><6>Vừa mịn</6></5><7><8>Vừa</8></7><9><10>Vừa thô</10></9><11><12>Thô</12></11><13><14>Rất thô</14></13>": {
+  "en": "<1><2>Extra fine</2></1><3><4>Fine</4></3><5><6>Medium-fine</6></5><7><8>Medium</8></7><9><10>Medium-coarse</10></9><11><12>Coarse</12></11><13><14>Extra coarse</14></13>",
+  "ja": "<1><2>極細挽き</2></1><3><4>細挽き</4></3><5><6>中細挽き</6></5><7><8>中挽き</8></7><9><10>中粗挽き</10></9><11><12>粗挽き</12></11><13><14>極粗挽き</14></13>",
+  "zh": "<1><2>极细</2></1><3><4>细</4></3><5><6>中细</6></5><7><8>中</8></7><9><10>中粗</10></9><11><12>粗</12></11><13><14>极粗</14></13>"
+ },
+ "như bột mì": {
+  "en": "like flour",
+  "ja": "小麦粉のよう",
+  "zh": "像面粉"
+ },
+ "Mịn hơn khoảng nên dùng cho {1}. Xem dòng “Xay mịn quá”.": {
+  "en": "Finer than the recommended range for {1}. See “Too fine”.",
+  "ja": "{1}の推奨範囲より細かい挽き目です。「細かすぎると」の行を参照。",
+  "zh": "比{1}的建议范围更细。见“磨得太细”一行。"
+ },
+ "Nước chảy qua vải thành dòng nhỏ, đều.": {
+  "en": "Water runs through the cloth in a small, steady stream.",
+  "ja": "湯が布を通って細く一定に流れる。",
+  "zh": "水穿过布袋，成细而稳的水流。"
+ },
+ "250–500 µm": {
+  "en": "250–500 µm",
+  "ja": "250〜500 µm",
+  "zh": "250–500 µm"
+ },
+ "nằm lại: ≤ 15%": {
+  "en": "retained: ≤ 15%",
+  "ja": "残留：15%以下",
+  "zh": "留存：≤ 15%"
+ },
+ "Bụi mịn lọt qua lưới, giấy hoặc lỗ phin.": {
+  "en": "Fines slip through the mesh, the paper or the phin holes.",
+  "ja": "微粉が網や紙、フィンの穴を通り抜けている。",
+  "zh": "细粉穿过滤网、滤纸或滴滤壶的孔。"
+ },
+ "<1>Vừa</1><2>như cát, đường cát</2>": {
+  "en": "<1>Medium</1><2>like sand or granulated sugar</2>",
+  "ja": "<1>中挽き</1><2>砂やグラニュー糖のよう</2>",
+  "zh": "<1>中</1><2>像沙子、砂糖</2>"
+ },
+ "Ấn nhẹ tay, nước xuống hết trong 20–30 giây.": {
+  "en": "Gentle pressure pushes all the water through in 20–30 seconds.",
+  "ja": "軽い力で、20〜30秒ですべて押し切れる。",
+  "zh": "轻轻按压，20–30秒内全部压完。"
+ },
+ "<1></1>Nằm trên rây 0,6 mm": {
+  "en": "<1></1>Retained on 0.6 mm",
+  "ja": "<1></1>0.6 mmに残る",
+  "zh": "<1></1>留在0.6 mm筛上"
+ },
+ "Siêu mịn": {
+  "en": "Extra fine",
+  "ja": "極細挽き",
+  "zh": "极细"
+ },
+ "<1>Phần lọt qua rây 0,56 mm</1><2>không nhỏ hơn 30%</2>": {
+  "en": "<1>Passing the 0.56 mm sieve</1><2>not less than 30%</2>",
+  "ja": "<1>0.56 mmのふるいを通過する量</1><2>30%以上</2>",
+  "zh": "<1>通过0.56 mm筛的部分</1><2>不少于30%</2>"
+ },
+ "bình": {
+  "en": "carafe(s)",
+  "ja": "ポット",
+  "zh": "壶"
+ },
+ "Núm chỉnh": {
+  "en": "Adjustment dial",
+  "ja": "調整ダイヤル",
+  "zh": "调节旋钮"
+ },
+ "Cà phê trào nhanh, ly nhạt và chua.": {
+  "en": "Coffee gushes out fast; weak and sour.",
+  "ja": "コーヒーが勢いよく噴き出し、薄く酸っぱい。",
+  "zh": "咖啡快速涌出，味道淡且酸。"
+ },
+ "Tại quán, tại nhà": {
+  "en": "In the café, at home",
+  "ja": "カフェで、家で",
+  "zh": "在咖啡馆，在家里"
+ },
+ "Indonesia": {
+  "en": "Indonesia",
+  "ja": "インドネシア",
+  "zh": "印度尼西亚"
+ },
+ "Đúng khoảng nên dùng cho {1}.": {
+  "en": "Within the recommended range for {1}.",
+  "ja": "{1}の推奨範囲内です。",
+  "zh": "在{1}的建议范围内。"
+ },
+ "Xay đúng khi": {
+  "en": "Right grind when",
+  "ja": "挽き目が合っている目安",
+  "zh": "研磨合适的表现"
+ },
+ "65 g : 1 lít<1>1:15,4</1>": {
+  "en": "65 g : 1 L<1>1:15.4</1>",
+  "ja": "65 g：1 L<1>1:15.4</1>",
+  "zh": "65 g : 1 L<1>1:15.4</1>"
+ },
+ "Bột chìm gọn xuống đáy ly.": {
+  "en": "The grounds sink neatly to the bottom.",
+  "ja": "粉がきれいにグラスの底へ沈む。",
+  "zh": "粉整齐沉到杯底。"
+ },
+ "Dùng nước nóng sẵn để bột không bị nấu lâu trên bếp.": {
+  "en": "Start with hot water so the coffee doesn’t cook on the stove for long.",
+  "ja": "粉が火にかけられる時間を短くするため、湯は先に温めておく。",
+  "zh": "使用预热的热水，避免咖啡粉在炉上久煮。"
+ },
+ "<1>Cà phê nấu Bắc Âu, cowboy coffee</1><2>Thụy Điển, Na Uy, Phần Lan; miền Tây nước Mỹ</2>": {
+  "en": "<1>Nordic boiled coffee, cowboy coffee</1><2>Sweden, Norway, Finland; the American West</2>",
+  "ja": "<1>北欧の煮出しコーヒー、カウボーイコーヒー</1><2>スウェーデン、ノルウェー、フィンランド、アメリカ西部</2>",
+  "zh": "<1>北欧煮咖啡、牛仔咖啡</1><2>瑞典、挪威、芬兰；美国西部</2>"
+ },
+ "Nước chảy thành dòng, ly nhạt và chua.": {
+  "en": "Water runs through in a stream; the cup is weak and sour.",
+  "ja": "湯が筋になって流れ、薄く酸っぱい。",
+  "zh": "水直接流下，咖啡淡而酸。"
+ },
+ "Ngâm 60–90 giây, tổng 2–3 phút": {
+  "en": "Steep 60–90 seconds, 2–3 minutes in all",
+  "ja": "60〜90秒浸し、全体で2〜3分",
+  "zh": "浸泡60–90秒，总计2–3分钟"
+ },
+ "Đĩa ngoài": {
+  "en": "Outer burr",
+  "ja": "外刃",
+  "zh": "外刀盘"
+ },
+ "Kopi tubruk": {
+  "en": "Kopi tubruk",
+  "ja": "コピ・トゥブルック",
+  "zh": "Kopi tubruk"
+ },
+ "Bột không đều: có cả bụi mịn lẫn mảnh to.": {
+  "en": "An uneven grind, with both fines and big pieces.",
+  "ja": "粉が不ぞろい：微粉と大きな粒が混ざっている。",
+  "zh": "研磨不均：细粉和大块混在一起。"
+ },
+ "Miền Nam Ấn Độ": {
+  "en": "South India",
+  "ja": "南インド",
+  "zh": "印度南部"
+ },
+ "Giữ hương lâu nhất. Hợp với nhà có cối, và với các cách pha cần cỡ riêng: ép Pháp, cold brew, cà phê Thổ Nhĩ Kỳ.": {
+  "en": "Keeps its aroma longest. Best if you have a grinder at home, and for methods that need their own grind: French press, cold brew, Turkish coffee.",
+  "ja": "香りがいちばん長く保たれます。家にミルがある方や、専用の挽き目が必要な淹れ方（フレンチプレス、コールドブリュー、トルココーヒー）に。",
+  "zh": "香气保存最久。适合家里有磨豆机的人，以及需要特定研磨度的冲法：法压壶、冷萃、土耳其咖啡。"
+ },
+ "Lọc dễ, cốt trong, không có bụi bột.": {
+  "en": "Easy to filter, with a clear concentrate and no dust.",
+  "ja": "こしやすく、抽出液が澄んで微粉がない。",
+  "zh": "容易过滤，浓缩液清澈，无粉尘。"
+ },
+ "Thụy Điển, Na Uy, Phần Lan; miền Tây nước Mỹ": {
+  "en": "Sweden, Norway, Finland; the American West",
+  "ja": "スウェーデン、ノルウェー、フィンランド、アメリカ西部",
+  "zh": "瑞典、挪威、芬兰；美国西部"
+ },
+ "Thử nếm SCA": {
+  "en": "SCA cupping",
+  "ja": "SCAカッピング",
+  "zh": "SCA杯测"
+ },
+ "Cỡ xay là một phân bố": {
+  "en": "Grind size is a distribution",
+  "ja": "挽き目は「分布」",
+  "zh": "研磨度是一种分布"
+ },
+ "Nước tụt nhanh trước khi ấn, ly loãng.": {
+  "en": "Water drains through before you press; the cup is thin.",
+  "ja": "押す前に湯が落ちてしまい、薄くなる。",
+  "zh": "还没按压水就流下去，咖啡稀薄。"
+ },
+ "50–200 µm": {
+  "en": "50–200 µm",
+  "ja": "50〜200 µm",
+  "zh": "50–200 µm"
+ },
+ "<1>Pour-over V60</1><2>Nhật Bản</2>": {
+  "en": "<1>Pour-over V60</1><2>Japan</2>",
+  "ja": "<1>ハンドドリップ V60</1><2>日本</2>",
+  "zh": "<1>手冲 V60</1><2>日本</2>"
+ },
+ "V60": {
+  "en": "V60",
+  "ja": "V60",
+  "zh": "V60"
+ },
+ "Bột rất thô phóng to, vạch 1 mm": {
+  "en": "Extra coarse grounds, enlarged, with a 1 mm bar",
+  "ja": "極粗挽きの粉の拡大図（目盛り1 mm）",
+  "zh": "极粗咖啡粉放大图（刻度1 mm）"
+ },
+ "Cà phê : nước · Tỷ lệ": {
+  "en": "Coffee : water · Ratio",
+  "ja": "コーヒー：湯量・比率",
+  "zh": "咖啡 : 水 · 粉水比"
+ },
+ "18 g : 100 ml<1>1:5,6</1>": {
+  "en": "18 g : 100 ml<1>1:5.6</1>",
+  "ja": "18 g : 100 ml<1>1:5.6</1>",
+  "zh": "18 g : 100 ml<1>1:5.6</1>"
+ },
+ "Vừa chua vừa đắng": {
+  "en": "Both sour and bitter",
+  "ja": "酸っぱくて苦い",
+  "zh": "又酸又苦"
+ },
+ "Clever": {
+  "en": "Clever",
+  "ja": "クレバー",
+  "zh": "聪明杯"
+ },
+ "Bột nổi, ly nhạt, uống bị lợn cợn.": {
+  "en": "Grounds float, the cup is weak and feels gritty.",
+  "ja": "粉が浮き、薄く、口にざらつく。",
+  "zh": "粉浮在上面，味道淡，喝起来有颗粒感。"
+ },
+ "05 · Cối xay": {
+  "en": "05 · Grinders",
+  "ja": "05 · ミル",
+  "zh": "05 · 磨豆机"
+ },
+ "1.000–1.400 µm": {
+  "en": "1,000–1,400 µm",
+  "ja": "1,000〜1,400 µm",
+  "zh": "1,000–1,400 µm"
+ },
+ "200–350 µm": {
+  "en": "200–350 µm",
+  "ja": "200〜350 µm",
+  "zh": "200–350 µm"
+ },
+ "<1>Cold brew (ngâm lạnh)</1><2>Nhật Bản, Mỹ</2>": {
+  "en": "<1>Cold brew (cold steep)</1><2>Japan, USA</2>",
+  "ja": "<1>コールドブリュー（水出し）</1><2>日本、アメリカ</2>",
+  "zh": "<1>冷萃（冷泡）</1><2>日本、美国</2>"
+ },
+ "Ly đậm, bột lắng gọn dưới đáy bình, rót ra ít cặn.": {
+  "en": "A strong cup; the grounds settle neatly in the pot and little sediment pours out.",
+  "ja": "濃い一杯。粉はポットの底にきれいに沈み、注いでもおりが少ない。",
+  "zh": "咖啡浓郁，粉末整齐沉在壶底，倒出时渣少。"
+ },
+ "như cát đến muối biển": {
+  "en": "like sand to sea salt",
+  "ja": "砂から海塩くらい",
+  "zh": "像沙子到海盐"
+ },
+ "Nước sôi, đun liu riu": {
+  "en": "Boiling water, then a gentle simmer",
+  "ja": "沸騰させてから、弱火でことこと煮る",
+  "zh": "水煮沸后小火慢煮"
+ },
+ "Nước rút hết trong 2:30–4:00, mặt bã phẳng.": {
+  "en": "All the water drains in 2:30–4:00 and the coffee bed is flat.",
+  "ja": "2分30秒〜4分で落ちきり、粉の表面が平ら。",
+  "zh": "在2:30–4:00内流完，粉床平整。"
+ },
+ "Mịn đến vừa mịn": {
+  "en": "Fine to medium-fine",
+  "ja": "細挽き〜中細挽き",
+  "zh": "细至中细"
+ },
+ "02 · Thang cỡ xay": {
+  "en": "02 · The grind scale",
+  "ja": "02 · 挽き目のスケール",
+  "zh": "02 · 研磨度等级"
+ },
+ "Xay thô quá": {
+  "en": "Too coarse",
+  "ja": "粗すぎると",
+  "zh": "磨得太粗"
+ },
+ "Nước đọng lâu, ly đắng.": {
+  "en": "Water sits too long; the cup is bitter.",
+  "ja": "湯が長くたまり、苦い。",
+  "zh": "水停留太久，咖啡发苦。"
+ },
+ "như muối hột": {
+  "en": "like rock salt",
+  "ja": "岩塩のよう",
+  "zh": "像粗盐"
+ },
+ "100 g : 800 ml<1>1:8</1>": {
+  "en": "100 g : 800 ml<1>1:8</1>",
+  "ja": "100 g : 800 ml<1>1:8</1>",
+  "zh": "100 g : 800 ml<1>1:8</1>"
+ },
+ "Chua gắt, nhạt, hậu ngắn": {
+  "en": "Sharp and sour, weak, short finish",
+  "ja": "酸味がきつく、薄く、余韻が短い",
+  "zh": "酸涩、淡、余韵短"
+ },
+ "<1>6</1>Thô": {
+  "en": "<1>6</1>Coarse",
+  "ja": "<1>6</1>粗挽き",
+  "zh": "<1>6</1>粗"
+ },
+ "shot đôi": {
+  "en": "double shot(s)",
+  "ja": "ダブルショット",
+  "zh": "双份"
+ },
+ "Ly đậm vừa, không đắng khét.": {
+  "en": "Medium strength, without a burnt bitterness.",
+  "ja": "ほどよい濃さで、焦げたような苦味がない。",
+  "zh": "浓度适中，没有焦苦味。"
+ },
+ "Cách pha này cần bột mịn nhất mà cối xay được. Chỉ cần bột đều, không lẫn hạt to.": {
+  "en": "This method needs the finest grind your grinder can make. Just keep it even, with no large particles.",
+  "ja": "この淹れ方には、ミルで挽ける最も細かい粉が必要です。大きな粒が混ざらず、均一であれば十分です。",
+  "zh": "这种冲法需要磨豆机能磨出的最细粉。只要粉粒均匀、不夹杂大颗粒即可。"
+ },
+ "Đĩa côn": {
+  "en": "Conical burr",
+  "ja": "コーン刃",
+  "zh": "锥形刀盘"
+ },
+ "Ấn pít-tông nhẹ, đều, không phải dùng sức.": {
+  "en": "The plunger goes down smoothly and evenly, with no effort.",
+  "ja": "プランジャーが軽く均一に下がり、力が要らない。",
+  "zh": "活塞轻松、均匀地压下，不必用力。"
+ },
+ "Nắp": {
+  "en": "Lid",
+  "ja": "ふた",
+  "zh": "盖子"
+ },
+ "8,25 g : 150 ml<1>1:18,2</1>": {
+  "en": "8.25 g : 150 ml<1>1:18.2</1>",
+  "ja": "8.25 g : 150 ml<1>1:18.2</1>",
+  "zh": "8.25 g : 150 ml<1>1:18.2</1>"
+ },
+ "Lưỡi dao": {
+  "en": "Blade grinder",
+  "ja": "プロペラ式",
+  "zh": "刀片式"
+ },
+ "Thấy từng hạt nhỏ, bột tơi.": {
+  "en": "Small grains visible; loose and free-flowing.",
+  "ja": "小さな粒が見え、さらさらしている。",
+  "zh": "可见细小颗粒，粉质松散。"
+ },
+ "70 đến 75 phần trăm bột lọt qua rây 850 micromet": {
+  "en": "70 to 75 percent of the grounds pass an 850 micron sieve",
+  "ja": "粉の70〜75%が850マイクロメートルのふるいを通過",
+  "zh": "70%至75%的咖啡粉通过850微米筛"
+ },
+ "15 g : 150 ml<1>1:10</1>": {
+  "en": "15 g : 150 ml<1>1:10</1>",
+  "ja": "15 g : 150 ml<1>1:10</1>",
+  "zh": "15 g : 150 ml<1>1:10</1>"
+ },
+ "600–1.050 µm": {
+  "en": "600–1,050 µm",
+  "ja": "600〜1,050 µm",
+  "zh": "600–1,050 µm"
+ },
+ "<1>Kopi tubruk</1><2>Indonesia</2>": {
+  "en": "<1>Kopi tubruk</1><2>Indonesia</2>",
+  "ja": "<1>コピ・トゥブルック</1><2>インドネシア</2>",
+  "zh": "<1>Kopi tubruk</1><2>印度尼西亚</2>"
+ },
+ "Nước sôi tuần hoàn": {
+  "en": "Boiling water, recirculated",
+  "ja": "沸騰した湯を循環させる",
+  "zh": "沸水循环"
+ },
+ "<1>Mịn</1><2>mịn hơn muối ăn một chút</2>": {
+  "en": "<1>Fine</1><2>slightly finer than table salt</2>",
+  "ja": "<1>細挽き</1><2>食卓塩より少し細かい</2>",
+  "zh": "<1>细</1><2>比食盐稍细</2>"
+ },
+ "Xay mịn quá": {
+  "en": "Too fine",
+  "ja": "細かすぎると",
+  "zh": "磨得太细"
+ },
+ "04 · Tiêu chuẩn": {
+  "en": "04 · Standards",
+  "ja": "04 · 基準",
+  "zh": "04 · 标准"
+ },
+ "20 g : 250 ml<1>1:12,5</1>": {
+  "en": "20 g : 250 ml<1>1:12.5</1>",
+  "ja": "20 g : 250 ml<1>1:12.5</1>",
+  "zh": "20 g : 250 ml<1>1:12.5</1>"
+ },
+ "10–20 phút, bạch đậu khấu cho vào 2–3 phút cuối": {
+  "en": "10–20 minutes, cardamom added in the last 2–3 minutes",
+  "ja": "10〜20分。カルダモンは最後の2〜3分で加える",
+  "zh": "10–20分钟，最后2–3分钟加入小豆蔻"
+ },
+ "Giọt đều, không chảy thành dòng, nhỏ hết trong 3–5 phút sau lần rót thứ hai.": {
+  "en": "Steady drops, never a stream, finishing 3–5 minutes after the second pour.",
+  "ja": "一定のリズムで滴り、筋にならない。2回目の注湯から3〜5分で落ちきる。",
+  "zh": "匀速滴落、不成水流，第二次注水后3–5分钟滴完。"
+ },
+ "Mỗi hình phóng to cùng một tỷ lệ, vạch dưới là 1 mm. Tên gọi chỉ là cách nói. Con số micromet mới là thứ để so giữa hai cối, hai quán.": {
+  "en": "Every image is enlarged to the same scale; the bar at the bottom is 1 mm. Names are just a way of speaking. The micron figure is what lets you compare two grinders or two cafés.",
+  "ja": "どの画像も同じ倍率で拡大しており、下の線は1 mmです。呼び名はあくまで言い方の一つ。2台のミル、2軒の店を比べるときはミクロンの数字で見ます。",
+  "zh": "每张图都以同一比例放大，下方的刻度为1 mm。名称只是一种说法，微米数字才是比较两台磨豆机、两家咖啡馆的依据。"
+ },
+ "Viện Espresso Quốc gia Ý (INEI)": {
+  "en": "Italian National Espresso Institute (INEI)",
+  "ja": "イタリア国立エスプレッソ協会（INEI）",
+  "zh": "意大利国家浓缩咖啡协会（INEI）"
+ },
+ "Nước đọng thành vũng trên mặt bột.": {
+  "en": "Water pools on top of the coffee.",
+  "ja": "粉の上に水がたまる。",
+  "zh": "水积在粉层上。"
+ },
+ "Cối đĩa cắt lớp. Vặn núm là đổi khe giữa hai đĩa.": {
+  "en": "Burr grinder in cutaway. Turning the dial changes the gap between the burrs.",
+  "ja": "臼式ミルの断面。ダイヤルを回すと刃のすき間が変わります。",
+  "zh": "磨豆机剖面。转动旋钮即可改变两片刀盘的间隙。"
+ },
+ "Kalita, Melitta": {
+  "en": "Kalita, Melitta",
+  "ja": "カリタ、メリタ",
+  "zh": "Kalita、Melitta"
+ },
+ "D50": {
+  "en": "D50",
+  "ja": "D50",
+  "zh": "D50"
+ },
+ "Đường phân bố cỡ hạt của một mẻ bột xay vừa, có đỉnh nhỏ bụi mịn và đỉnh chính, đánh dấu D10, D50, D90.": {
+  "en": "Particle size distribution of a medium grind, with a small peak of fines and a main peak, marked D10, D50 and D90.",
+  "ja": "中挽きの粉の粒度分布。微粉の小さな山とメインの山があり、D10、D50、D90を示しています。",
+  "zh": "中等研磨的粒径分布曲线，有细粉的小峰和主峰，标出D10、D50、D90。"
+ },
+ "<1>2</1>Mịn": {
+  "en": "<1>2</1>Fine",
+  "ja": "<1>2</1>細挽き",
+  "zh": "<1>2</1>细"
+ },
+ "Bột siêu mịn phóng to, vạch 1 mm": {
+  "en": "Extra fine grounds, enlarged, with a 1 mm bar",
+  "ja": "極細挽きの粉の拡大図（目盛り1 mm）",
+  "zh": "极细咖啡粉放大图（刻度1 mm）"
+ },
+ "So sánh phân bố cỡ hạt: cối đĩa cho đường hẹp và cao, cối lưỡi dao cho đường thấp, trải rộng từ bụi mịn đến mảnh to.": {
+  "en": "Comparison of particle size distributions: a burr grinder gives a narrow, tall curve; a blade grinder gives a low curve spread from fines to large pieces.",
+  "ja": "粒度分布の比較：臼式は細く高い山、プロペラ式は微粉から大きな粒まで広がる低い山になります。",
+  "zh": "粒径分布比较：刀盘式磨豆机曲线窄而高，刀片式曲线低而宽，从细粉一直到大颗粒。"
+ },
+ "Bột lâu lắng, ly đục và đắng.": {
+  "en": "The grounds settle slowly; the cup is cloudy and bitter.",
+  "ja": "粉がなかなか沈まず、濁って苦い。",
+  "zh": "粉沉得慢，咖啡浑浊发苦。"
+ },
+ "Qahwa": {
+  "en": "Qahwa",
+  "ja": "カフワ",
+  "zh": "阿拉伯咖啡"
+ },
+ "<1>AeroPress</1><2>Mỹ</2>": {
+  "en": "<1>AeroPress</1><2>USA</2>",
+  "ja": "<1>エアロプレス</1><2>アメリカ</2>",
+  "zh": "<1>爱乐压</1><2>美国</2>"
+ },
+ "Ly loãng, mùi cà phê mờ, chỉ còn mùi gia vị.": {
+  "en": "Thin, with the coffee faint and only the spice coming through.",
+  "ja": "薄く、コーヒーの香りがぼやけてスパイスばかりになる。",
+  "zh": "稀薄，咖啡味淡，只剩香料味。"
+ },
+ "Nếm rồi <1>chỉnh một nấc.</1>": {
+  "en": "Taste, then <1>adjust one step.</1>",
+  "ja": "味わってから、<1>一段だけ調整。</1>",
+  "zh": "先品尝，<1>再调一格。</1>"
+ },
+ "600–850 µm": {
+  "en": "600–850 µm",
+  "ja": "600〜850 µm",
+  "zh": "600–850 µm"
+ },
+ "Ly loãng dù đun lâu.": {
+  "en": "Thin even after a long boil.",
+  "ja": "長く煮出しても薄い。",
+  "zh": "即使久煮也很稀。"
+ },
+ "Thử nếm chuẩn SCA (cupping)": {
+  "en": "SCA cupping protocol",
+  "ja": "SCA基準のカッピング",
+  "zh": "SCA标准杯测"
+ },
+ "Quy định cho một tách espresso đơn:": {
+  "en": "The specification for a single espresso:",
+  "ja": "シングルエスプレッソ1杯の規定：",
+  "zh": "单份意式浓缩的规定："
+ },
+ "như muối biển": {
+  "en": "like sea salt",
+  "ja": "海塩のよう",
+  "zh": "像海盐"
+ },
+ "Nước không tràn giỏ, rút hết trong 4–8 phút.": {
+  "en": "No overflow in the basket; it drains completely in 4–8 minutes.",
+  "ja": "バスケットからあふれず、4〜8分で落ちきる。",
+  "zh": "粉篮不溢水，4–8分钟内流完。"
+ },
+ "<1>Phần còn lại trên rây 0,25 mm</1><2>không lớn hơn 15%</2>": {
+  "en": "<1>Retained on the 0.25 mm sieve</1><2>not more than 15%</2>",
+  "ja": "<1>0.25 mmのふるいに残る量</1><2>15%以下</2>",
+  "zh": "<1>留在0.25 mm筛上的部分</1><2>不多于15%</2>"
+ },
+ "chén": {
+  "en": "cupping bowl(s)",
+  "ja": "カッピングカップ",
+  "zh": "杯测碗"
+ },
+ "15 g : 200 ml<1>1:13,3</1>": {
+  "en": "15 g : 200 ml<1>1:13.3</1>",
+  "ja": "15 g : 200 ml<1>1:13.3</1>",
+  "zh": "15 g : 200 ml<1>1:13.3</1>"
+ },
+ "<1>Bình moka</1><2>Ý</2>": {
+  "en": "<1>Moka pot</1><2>Italy</2>",
+  "ja": "<1>モカポット（直火式）</1><2>イタリア</2>",
+  "zh": "<1>摩卡壶</1><2>意大利</2>"
+ },
+ "<1>Chất tan trong nước</1><2>không nhỏ hơn 25%</2>": {
+  "en": "<1>Water-soluble solids</1><2>not less than 25%</2>",
+  "ja": "<1>水溶性固形分</1><2>25%以上</2>",
+  "zh": "<1>水溶性物质</1><2>不少于25%</2>"
+ },
+ "Đáy hứng": {
+  "en": "Pan",
+  "ja": "受け皿",
+  "zh": "底盘"
+ },
+ "Jebena": {
+  "en": "Jebena",
+  "ja": "ジェベナ",
+  "zh": "吉贝纳壶"
+ },
+ "như muối ăn hoặc mịn hơn": {
+  "en": "like table salt or finer",
+  "ja": "食卓塩くらいか、それより細かい",
+  "zh": "像食盐或更细"
+ },
+ "Cối xay cà phê bằng đồng, bột cà phê rơi xuống": {
+  "en": "Copper coffee grinder with ground coffee falling from it",
+  "ja": "銅色のコーヒーミルと、落ちていくコーヒー粉",
+  "zh": "铜色咖啡磨豆机，咖啡粉正在落下"
+ },
+ "Máy pha lọc (drip, batch brew)": {
+  "en": "Drip machine (batch brew)",
+  "ja": "コーヒーメーカー（ドリップ、バッチブリュー）",
+  "zh": "滴滤咖啡机（批量冲煮）"
+ },
+ "Xả rất lâu, ly đắng.": {
+  "en": "Drains very slowly; the cup is bitter.",
+  "ja": "落ちるのにとても時間がかかり、苦い。",
+  "zh": "放液很慢，咖啡发苦。"
+ },
+ "Kalita Wave, Melitta": {
+  "en": "Kalita Wave, Melitta",
+  "ja": "カリタ ウェーブ、メリタ",
+  "zh": "Kalita Wave、Melitta"
+ },
+ "Cân bằng gram": {
+  "en": "Weigh in grams",
+  "ja": "グラムで量る",
+  "zh": "用克称量"
+ },
+ "<1>Vừa thô</1><2>như muối biển</2>": {
+  "en": "<1>Medium-coarse</1><2>like sea salt</2>",
+  "ja": "<1>中粗挽き</1><2>海塩のよう</2>",
+  "zh": "<1>中粗</1><2>像海盐</2>"
+ },
+ "Cách người chấm điểm nếm cà phê: bột ngâm thẳng trong chén, hớt bọt rồi húp bằng thìa. Bột xay hơi thô hơn pha lọc: 70–75% lọt qua rây lỗ 850 µm.": {
+  "en": "How graders taste coffee: grounds steep right in the bowl, the foam is skimmed off and the coffee is slurped from a spoon. The grind is slightly coarser than for filter: 70–75% passes an 850 µm sieve.",
+  "ja": "評価者がコーヒーを味わう方法です。粉をカップで直接浸し、泡をすくい取ってからスプーンですすります。挽き目はフィルター用より少し粗く、70〜75%が目開き850 µmのふるいを通ります。",
+  "zh": "这是评分员品鉴咖啡的方法：咖啡粉直接在碗中浸泡，撇去浮沫后用勺子啜吸。研磨比滤泡稍粗：70–75%能通过850 µm的筛网。"
+ },
+ "18 g : 280 ml<1>1:15,6</1>": {
+  "en": "18 g : 280 ml<1>1:15.6</1>",
+  "ja": "18 g : 280 ml<1>1:15.6</1>",
+  "zh": "18 g : 280 ml<1>1:15.6</1>"
+ },
+ "Xả quá nhanh, ly nhạt.": {
+  "en": "Drains too fast; the cup is weak.",
+  "ja": "落ちるのが速すぎて、薄い。",
+  "zh": "放液太快，咖啡淡。"
+ },
+ "Sôi 2–3 lần, lắng vài phút": {
+  "en": "Brought to the boil 2–3 times, then left to settle for a few minutes",
+  "ja": "2〜3回沸騰させ、数分置いて沈める",
+  "zh": "煮沸2–3次，静置几分钟沉淀"
+ },
+ "Việt Nam": {
+  "en": "Vietnam",
+  "ja": "ベトナム",
+  "zh": "越南"
+ },
+ "<1>Cà phê</1><2></2>": {
+  "en": "<1>Coffee</1><2></2>",
+  "ja": "<1>コーヒー</1><2></2>",
+  "zh": "<1>咖啡</1><2></2>"
+ },
+ "5–8 phút, tính cả 2–3 phút ủ": {
+  "en": "5–8 minutes, including a 2–3 minute bloom",
+  "ja": "5〜8分（2〜3分の蒸らしを含む）",
+  "zh": "5–8分钟，含2–3分钟闷蒸"
+ },
+ "Túi lọc treo (drip bag)": {
+  "en": "Drip bag",
+  "ja": "ドリップバッグ",
+  "zh": "挂耳咖啡"
+ },
+ "Cà phê nấu Bắc Âu, cowboy coffee": {
+  "en": "Nordic boiled coffee, cowboy coffee",
+  "ja": "北欧の煮出しコーヒー、カウボーイコーヒー",
+  "zh": "北欧煮咖啡、牛仔咖啡"
+ },
+ "Thô hơn khoảng nên dùng cho {1}. Xem dòng “Xay thô quá”.": {
+  "en": "Coarser than the recommended range for {1}. See “Too coarse”.",
+  "ja": "{1}の推奨範囲より粗い挽き目です。「粗すぎると」の行を参照。",
+  "zh": "比{1}的建议范围更粗。见“磨得太粗”一行。"
+ },
+ "Lớp bột nổi thành vòm. Phá vòm, bột chìm gọn.": {
+  "en": "The grounds float up in a crust. Break it and they sink neatly.",
+  "ja": "粉が浮いて層になり、崩すときれいに沈む。",
+  "zh": "粉浮起形成一层粉盖，破开后粉整齐下沉。"
+ },
+ "Máy đun nước rồi tưới đều lên giỏ bột có giấy lọc. Tỷ lệ chuẩn của SCA là 55 g mỗi lít.": {
+  "en": "The machine heats the water and showers it evenly over a basket of coffee lined with a paper filter. The SCA standard ratio is 55 g per litre.",
+  "ja": "マシンが湯を沸かし、ペーパーフィルターを敷いた粉のバスケットに均一に注ぎます。SCAの標準比率は1リットルあたり55 gです。",
+  "zh": "机器加热水，再均匀淋在铺有滤纸的粉篮上。SCA标准比例为每升55 g。"
+ },
+ "<1>Mỗi chén thử nếm</1><2>8,25 g bột, 150 ml nước</2>": {
+  "en": "<1>Each cupping bowl</1><2>8.25 g coffee, 150 ml water</2>",
+  "ja": "<1>カッピング1カップあたり</1><2>粉8.25 g、湯150 ml</2>",
+  "zh": "<1>每个杯测碗</1><2>8.25 g咖啡粉，150 ml水</2>"
+ },
+ "<1>7</1>Rất thô": {
+  "en": "<1>7</1>Extra coarse",
+  "ja": "<1>7</1>極粗挽き",
+  "zh": "<1>7</1>极粗"
+ },
+ "Túi lọc treo": {
+  "en": "Drip bag",
+  "ja": "ドリップバッグ",
+  "zh": "挂耳包"
+ },
+ "<1>Siêu mịn</1><2>mịn như bột mì</2>": {
+  "en": "<1>Extra fine</1><2>as fine as flour</2>",
+  "ja": "<1>極細挽き</1><2>小麦粉のように細かい</2>",
+  "zh": "<1>极细</1><2>细如面粉</2>"
+ },
+ "<1>3</1>Vừa mịn": {
+  "en": "<1>3</1>Medium-fine",
+  "ja": "<1>3</1>中細挽き",
+  "zh": "<1>3</1>中细"
+ },
+ "Cốt đậy kín trong ngăn mát, dùng trong 3 ngày.": {
+  "en": "Keep the concentrate covered in the fridge and use within 3 days.",
+  "ja": "抽出液は密閉して冷蔵し、3日以内に飲みきる。",
+  "zh": "浓缩液密封冷藏，3天内饮用完。"
+ },
+ "Hạt chính": {
+  "en": "Main particles",
+  "ja": "メインの粒",
+  "zh": "主体颗粒"
+ },
+ "Espresso chảy lệch một bên": {
+  "en": "Espresso runs to one side",
+  "ja": "エスプレッソが片側に偏って流れる",
+  "zh": "意式浓缩出液偏向一侧"
+ },
+ "Xay ngay trước khi pha": {
+  "en": "Grind just before brewing",
+  "ja": "淹れる直前に挽く",
+  "zh": "冲煮前现磨"
+ },
+ "<1>Hàm lượng caffeine</1><2>không nhỏ hơn 1%</2>": {
+  "en": "<1>Caffeine content</1><2>not less than 1%</2>",
+  "ja": "<1>カフェイン含有量</1><2>1%以上</2>",
+  "zh": "<1>咖啡因含量</1><2>不少于1%</2>"
+ },
+ "<1>Chọn cà phê ở Cửa hàng</1><2>Hướng dẫn pha</2><3>Cỗ máy Công thức pha</3>": {
+  "en": "<1>Choose coffee in the Shop</1><2>Brewing Guide</2><3>Brew Recipe Machine</3>",
+  "ja": "<1>ストアでコーヒーを選ぶ</1><2>抽出ガイド</2><3>抽出レシピマシン</3>",
+  "zh": "<1>到商店选购咖啡</1><2>冲煮指南</2><3>冲煮配方机</3>"
+ },
+ "Cốt nhạt, phải ngâm lâu hơn.": {
+  "en": "A weak concentrate that needs a longer steep.",
+  "ja": "抽出液が薄く、もっと長く浸す必要がある。",
+  "zh": "浓缩液淡，需要浸泡更久。"
+ },
+ "<1>Máy pha lọc (drip, batch brew)</1><2>Đức, Mỹ</2>": {
+  "en": "<1>Drip machine (batch brew)</1><2>Germany, USA</2>",
+  "ja": "<1>コーヒーメーカー（ドリップ、バッチブリュー）</1><2>ドイツ、アメリカ</2>",
+  "zh": "<1>滴滤咖啡机（批量冲煮）</1><2>德国、美国</2>"
+ },
+ "Hạt rõ, rời, chảy như cát.": {
+  "en": "Distinct, separate grains that pour like sand.",
+  "ja": "粒がはっきり分かれ、砂のように流れる。",
+  "zh": "颗粒分明、松散，像沙子一样流动。"
+ },
+ "Cách pha · Nơi bắt đầu": {
+  "en": "Method · Origin",
+  "ja": "淹れ方・発祥",
+  "zh": "冲煮方式 · 起源"
+ },
+ "<1>Chọn cách pha</1><2>Bảng 23 cách pha</2><3>Tiêu chuẩn đo độ mịn</3>": {
+  "en": "<1>Choose a brewing method</1><2>Table of 23 methods</2><3>Fineness standards</3>",
+  "ja": "<1>淹れ方を選ぶ</1><2>23の淹れ方一覧</2><3>細かさの測定基準</3>",
+  "zh": "<1>选择冲煮方式</1><2>23种冲煮方式一览</2><3>细度测量标准</3>"
+ },
+ "Thêm một phần": {
+  "en": "One portion more",
+  "ja": "1回分増やす",
+  "zh": "增加一份"
+ },
+ "Bột lọt qua vải, ly có cặn.": {
+  "en": "Grounds get through the cloth and leave sediment in the cup.",
+  "ja": "粉が布を通り抜け、カップにおりが残る。",
+  "zh": "粉穿过布袋，杯中有渣。"
+ },
+ "<1>Siêu mịn đến mịn</1><2>mịn như bột</2>": {
+  "en": "<1>Extra fine to fine</1><2>powder-fine</2>",
+  "ja": "<1>極細挽き〜細挽き</1><2>粉のように細かい</2>",
+  "zh": "<1>极细至细</1><2>细如粉末</2>"
+ },
+ "Ngâm 3–5 phút rồi phá lớp bột": {
+  "en": "Steep 3–5 minutes, then break the crust",
+  "ja": "3〜5分浸してからクラストを崩す",
+  "zh": "浸泡3–5分钟后破渣"
+ },
+ "<1>Chốt bằng</1><2>thời gian chảy và vị</2>": {
+  "en": "<1>Settle it by</1><2>brew time and taste</2>",
+  "ja": "<1>最後の決め手</1><2>抽出時間と味</2>",
+  "zh": "<1>最终依据</1><2>萃取时间与口味</2>"
+ },
+ "450–800 µm": {
+  "en": "450–800 µm",
+  "ja": "450〜800 µm",
+  "zh": "450–800 µm"
+ },
+ "Cà phê rút xuống hết trong 30–60 giây, mặt bã hình vòm.": {
+  "en": "The coffee draws down in 30–60 seconds, leaving a domed bed of grounds.",
+  "ja": "30〜60秒でコーヒーが下りきり、粉がドーム状に残る。",
+  "zh": "咖啡在30–60秒内全部回流，粉床呈圆顶状。"
+ },
+ "Rót chậm để giữ lớp bọt, không khuấy sau khi rót.": {
+  "en": "Pour slowly to keep the foam, and don’t stir after pouring.",
+  "ja": "泡を残すようにゆっくり注ぎ、注いだ後はかき混ぜない。",
+  "zh": "慢慢倒出以保留泡沫，倒完后不要搅拌。"
+ },
+ "Nước tuột nhanh, ly nhạt.": {
+  "en": "Water slips through fast; the cup is weak.",
+  "ja": "湯がすぐ抜けて、薄い。",
+  "zh": "水很快流过，咖啡淡。"
+ },
+ "15 g : 240 ml<1>1:16</1>": {
+  "en": "15 g : 240 ml<1>1:16</1>",
+  "ja": "15 g : 240 ml<1>1:16</1>",
+  "zh": "15 g : 240 ml<1>1:16</1>"
+ },
+ "25–30 giây, áp suất 9 bar": {
+  "en": "25–30 seconds at 9 bar",
+  "ja": "25〜30秒、9気圧",
+  "zh": "25–30秒，9 bar压力"
+ },
+ "Cold drip (nhỏ giọt lạnh)": {
+  "en": "Cold drip (slow drip)",
+  "ja": "ウォータードリップ（水出し）",
+  "zh": "冰滴咖啡（冷水滴滤）"
+ },
+ "Đun lửa vừa và tắt đúng giờ. Đun quá lâu là ly đắng.": {
+  "en": "Use medium heat and stop on time. Too long and the cup turns bitter.",
+  "ja": "中火で、時間どおりに火を止める。煮出しすぎると苦くなる。",
+  "zh": "用中火并准时关火。煮太久会变苦。"
+ },
+ "Bột vừa phóng to, vạch 1 mm": {
+  "en": "Medium grounds, enlarged, with a 1 mm bar",
+  "ja": "中挽きの粉の拡大図（目盛り1 mm）",
+  "zh": "中等研磨咖啡粉放大图（刻度1 mm）"
+ },
+ "2–3 phút, rót 3–4 lần": {
+  "en": "2–3 minutes, in 3–4 pours",
+  "ja": "2〜3分、3〜4回に分けて注ぐ",
+  "zh": "2–3分钟，分3–4次注水"
+ },
+ "Chọn cách pha, <1>soi cỡ bột và tính liều.</1>": {
+  "en": "Pick a method, <1>inspect the grind and work out the dose.</1>",
+  "ja": "淹れ方を選んで、<1>粉を観察し、分量を計算。</1>",
+  "zh": "选择冲煮方式，<1>观察粉粒并计算用量。</1>"
+ },
+ "Ngâm 2–3 phút, xả khoảng 1 phút": {
+  "en": "Steep 2–3 minutes, drain about 1 minute",
+  "ja": "2〜3分浸し、約1分で落とす",
+  "zh": "浸泡2–3分钟，放液约1分钟"
+ },
+ "<1>Thô đến rất thô</1><2>như muối hột, tiêu đập dập</2>": {
+  "en": "<1>Coarse to extra coarse</1><2>like rock salt or cracked peppercorns</2>",
+  "ja": "<1>粗挽き〜極粗挽き</1><2>岩塩や砕いた粒こしょうのよう</2>",
+  "zh": "<1>粗至极粗</1><2>像粗盐、压碎的胡椒粒</2>"
+ },
+ "tách nhỏ": {
+  "en": "small cup(s)",
+  "ja": "小カップ",
+  "zh": "小杯"
+ },
+ "Cà phê nấu": {
+  "en": "Boiled coffee",
+  "ja": "煮出しコーヒー",
+  "zh": "煮咖啡"
+ },
+ "Phin nghẹt, bột lọt lỗ làm ly đục, đắng gắt.": {
+  "en": "The phin clogs, grounds slip through the holes, and the cup is cloudy and harsh.",
+  "ja": "フィンが詰まり、粉が穴から漏れて濁り、苦くとげとげしい。",
+  "zh": "滴滤壶堵塞，粉从孔中漏出，咖啡浑浊苦涩。"
+ },
+ "Rút chậm, lưới bị nghẹt, ly đắng.": {
+  "en": "Slow drawdown, a clogged filter, a bitter cup.",
+  "ja": "下りるのが遅く、フィルターが詰まり、苦くなる。",
+  "zh": "回流慢，滤网堵塞，咖啡发苦。"
+ },
+ "Chiết thiếu: bột quá thô, nước đi qua quá nhanh.": {
+  "en": "Under-extracted: the grind is too coarse and water passes too quickly.",
+  "ja": "抽出不足：粉が粗すぎて、湯が速く通りすぎる。",
+  "zh": "萃取不足：研磨太粗，水通过太快。"
+ },
+ "Bột cho buổi thử nếm xay hơi thô hơn bột pha lọc giấy: 70–75% lọt qua rây cỡ 20, lỗ 850 µm.": {
+  "en": "Coffee for cupping is ground slightly coarser than for paper-filter brewing: 70–75% passes a size 20 sieve with 850 µm openings.",
+  "ja": "カッピング用の粉は、ペーパードリップ用より少し粗く挽きます。70〜75%が20番（目開き850 µm）のふるいを通る細かさです。",
+  "zh": "杯测用粉比滤纸冲煮稍粗：70–75%能通过20号筛（孔径850 µm）。"
+ },
+ "Nước rút nhanh, ly mỏng.": {
+  "en": "Water drains fast; the cup is thin.",
+  "ja": "湯が早く落ち、薄い。",
+  "zh": "水流得快，咖啡单薄。"
+ },
+ "Cân ly ra bằng gram. Giữ nguyên liều bột, chỉ chỉnh độ xay.": {
+  "en": "Weigh the shot in grams. Keep the dose the same and change only the grind.",
+  "ja": "抽出量はグラムで量る。粉の量は変えず、挽き目だけを調整する。",
+  "zh": "用克称量萃取量。粉量不变，只调整研磨度。"
+ },
+ "50 g : 500 ml<1>1:10</1>": {
+  "en": "50 g : 500 ml<1>1:10</1>",
+  "ja": "50 g : 500 ml<1>1:10</1>",
+  "zh": "50 g : 500 ml<1>1:10</1>"
+ },
+ "<1>0</1><2>200</2><3>350</3><4>600</4><5>850</5><6>1.050</6><7>1.300</7><8>1.600 µm</8>": {
+  "en": "<1>0</1><2>200</2><3>350</3><4>600</4><5>850</5><6>1,050</6><7>1,300</7><8>1,600 µm</8>",
+  "ja": "<1>0</1><2>200</2><3>350</3><4>600</4><5>850</5><6>1,050</6><7>1,300</7><8>1,600 µm</8>",
+  "zh": "<1>0</1><2>200</2><3>350</3><4>600</4><5>850</5><6>1,050</6><7>1,300</7><8>1,600 µm</8>"
+ },
+ "Ngâm như ép Pháp, rồi dùng tay ấn nước qua giấy lọc. Xay mịn thì ngâm ngắn, xay vừa thì ngâm lâu hơn.": {
+  "en": "It steeps like a French press, then you press the coffee through a paper filter by hand. A finer grind gets a shorter steep; a medium grind steeps longer.",
+  "ja": "フレンチプレスのように浸してから、手で押してペーパーフィルターに通します。細かく挽けば浸す時間は短く、中挽きなら長めに。",
+  "zh": "像法压壶一样浸泡，再用手将咖啡压过滤纸。研磨较细就缩短浸泡时间，中等研磨则浸泡久一点。"
+ },
+ "như cát, đường cát": {
+  "en": "like sand or granulated sugar",
+  "ja": "砂やグラニュー糖のよう",
+  "zh": "像沙子、砂糖"
+ },
+ "Làm ướt đều mặt bột trước khi mở van.": {
+  "en": "Wet the coffee bed evenly before opening the valve.",
+  "ja": "バルブを開く前に、粉の表面を均一に湿らせる。",
+  "zh": "打开阀门前先均匀润湿粉层。"
+ },
+ "<1>5</1>Vừa thô": {
+  "en": "<1>5</1>Medium-coarse",
+  "ja": "<1>5</1>中粗挽き",
+  "zh": "<1>5</1>中粗"
+ },
+ "Bột xay": {
+  "en": "Grounds",
+  "ja": "挽いた粉",
+  "zh": "咖啡粉"
+ },
+ "25 g : 80 ml<1>1:3,2</1>": {
+  "en": "25 g : 80 ml<1>1:3.2</1>",
+  "ja": "25 g : 80 ml<1>1:3.2</1>",
+  "zh": "25 g : 80 ml<1>1:3.2</1>"
+ },
+ "dưới 200 µm": {
+  "en": "under 200 µm",
+  "ja": "200 µm未満",
+  "zh": "200 µm以下"
+ },
+ "<1>Bình percolator (đun tuần hoàn)</1><2>Pháp, phổ biến ở Mỹ</2>": {
+  "en": "<1>Percolator (recirculating)</1><2>France, popular in the US</2>",
+  "ja": "<1>パーコレーター（循環式）</1><2>フランス発祥、アメリカで普及</2>",
+  "zh": "<1>渗滤壶（循环煮）</1><2>源于法国，盛行于美国</2>"
+ },
+ "Túi giấy lọc đựng sẵn bột, móc lên miệng ly rồi rót nước nóng.": {
+  "en": "A paper filter bag pre-filled with coffee hooks over the rim of the cup, and you pour hot water in.",
+  "ja": "粉の入った紙のフィルター袋をカップの縁に掛け、熱湯を注ぎます。",
+  "zh": "装好咖啡粉的滤纸袋挂在杯口，再注入热水。"
+ },
+ "Kính soi: bột {1} khoảng {2} µm, phóng to": {
+  "en": "Magnifier: {1} grounds, about {2} µm, enlarged",
+  "ja": "ルーペ：{1}、約{2} µmの粉を拡大",
+  "zh": "放大镜：{1}粉粒，约{2} µm，已放大"
+ },
+ "18–24 giờ trong ngăn mát, hoặc 12–16 giờ ở nhiệt độ phòng": {
+  "en": "18–24 hours in the fridge, or 12–16 hours at room temperature",
+  "ja": "冷蔵庫で18〜24時間、または常温で12〜16時間",
+  "zh": "冷藏18–24小时，或室温12–16小时"
+ },
+ "Clever Dripper": {
+  "en": "Clever Dripper",
+  "ja": "クレバードリッパー",
+  "zh": "聪明杯"
+ },
+ "Mỹ, 1948": {
+  "en": "USA, 1948",
+  "ja": "アメリカ、1948年",
+  "zh": "美国，1948年"
+ },
+ "Hiệp hội Cà phê Đặc sản": {
+  "en": "Specialty Coffee Association",
+  "ja": "スペシャルティコーヒー協会",
+  "zh": "精品咖啡协会"
+ },
+ "<1>4</1>Vừa": {
+  "en": "<1>4</1>Medium",
+  "ja": "<1>4</1>中挽き",
+  "zh": "<1>4</1>中"
+ },
+ "Mô hình cối xay đĩa cắt lớp: hạt rơi từ phễu xuống, bị nghiền giữa đĩa côn và đĩa ngoài, khe giữa hai đĩa quyết định cỡ bột.": {
+  "en": "Cutaway model of a burr grinder: beans drop from the hopper and are crushed between the conical burr and the outer burr; the gap between the two burrs sets the grind size.",
+  "ja": "臼式ミルの断面模型：豆はホッパーから落ち、コーン刃と外刃の間で砕かれます。2枚の刃のすき間が挽き目を決めます。",
+  "zh": "刀盘式磨豆机剖面模型：豆子从豆仓落下，在锥形刀盘与外刀盘之间被碾碎，两片刀盘的间隙决定研磨度。"
+ },
+ "Cho máy espresso có tay cầm. Mỗi máy một khác, nên nếm và chỉnh theo thời gian chảy.": {
+  "en": "For espresso machines with a portafilter. Every machine is different, so taste and adjust by shot time.",
+  "ja": "ポルタフィルター付きのエスプレッソマシン用。マシンごとに違うので、味と抽出時間で調整してください。",
+  "zh": "适用于带手柄的意式咖啡机。每台机器不同，请依口味和萃取时间调整。"
+ },
+ "Ly của bạn": {
+  "en": "Your cup",
+  "ja": "あなたの一杯",
+  "zh": "你的咖啡"
+ },
+ "<1>Nước</1><2></2>": {
+  "en": "<1>Water</1><2></2>",
+  "ja": "<1>水</1><2></2>",
+  "zh": "<1>水</1><2></2>"
+ },
+ "Bột thô phóng to, vạch 1 mm": {
+  "en": "Coarse grounds, enlarged, with a 1 mm bar",
+  "ja": "粗挽きの粉の拡大図（目盛り1 mm）",
+  "zh": "粗咖啡粉放大图（刻度1 mm）"
+ },
+ "Khó lọc, cốt đục và gắt dần.": {
+  "en": "Hard to filter; the concentrate is cloudy and grows harsh.",
+  "ja": "こしにくく、濁ってだんだんとげとげしくなる。",
+  "zh": "难以过滤，浓缩液浑浊，并逐渐变得刺激。"
+ },
+ "mịn hơn muối ăn": {
+  "en": "finer than table salt",
+  "ja": "食卓塩より細かい",
+  "zh": "比食盐细"
+ },
+ "Bột vừa thô phóng to, vạch 1 mm": {
+  "en": "Medium-coarse grounds, enlarged, with a 1 mm bar",
+  "ja": "中粗挽きの粉の拡大図（目盛り1 mm）",
+  "zh": "中粗咖啡粉放大图（刻度1 mm）"
+ },
+ "Ly nhạt dù ngâm đủ thời gian.": {
+  "en": "Weak even with a full steep.",
+  "ja": "十分に浸しても薄い。",
+  "zh": "即使浸泡时间足够也很淡。"
+ },
+ "<1>Thời gian chiết</1><2>25 ± 5 giây</2>": {
+  "en": "<1>Extraction time</1><2>25 ± 5 seconds</2>",
+  "ja": "<1>抽出時間</1><2>25 ± 5秒</2>",
+  "zh": "<1>萃取时间</1><2>25 ± 5秒</2>"
+ },
+ "Khoảng 2 phút: ngâm 1 phút, ấn 30 giây": {
+  "en": "About 2 minutes: steep 1 minute, press 30 seconds",
+  "ja": "約2分：1分浸し、30秒かけて押す",
+  "zh": "约2分钟：浸泡1分钟，按压30秒"
+ },
+ "<1>Ép Pháp (French press)</1><2>Pháp, Ý</2>": {
+  "en": "<1>French press</1><2>France, Italy</2>",
+  "ja": "<1>フレンチプレス</1><2>フランス、イタリア</2>",
+  "zh": "<1>法压壶</1><2>法国、意大利</2>"
+ },
+ "Đun, nấu": {
+  "en": "Boiled",
+  "ja": "煮出し",
+  "zh": "熬煮"
+ },
+ "850–1.050 µm": {
+  "en": "850–1,050 µm",
+  "ja": "850〜1,050 µm",
+  "zh": "850–1,050 µm"
+ },
+ "Nước lạnh, đun lửa nhỏ, không để sôi": {
+  "en": "Cold water, heated on low; do not boil",
+  "ja": "水から弱火で温め、沸騰させない",
+  "zh": "冷水小火加热，不要煮沸"
+ },
+ "<1>Nhiệt độ</1><2></2>": {
+  "en": "<1>Temperature</1><2></2>",
+  "ja": "<1>温度</1><2></2>",
+  "zh": "<1>温度</1><2></2>"
+ },
+ "Chuẩn của Hiệp hội Cà phê Đặc sản (SCA)": {
+  "en": "Standard of the Specialty Coffee Association (SCA)",
+  "ja": "スペシャルティコーヒー協会（SCA）の基準",
+  "zh": "精品咖啡协会（SCA）标准"
+ },
+ "1.050–1.300 µm": {
+  "en": "1,050–1,300 µm",
+  "ja": "1,050〜1,300 µm",
+  "zh": "1,050–1,300 µm"
+ },
+ "06 · Chỉnh theo vị": {
+  "en": "06 · Adjust by taste",
+  "ja": "06 · 味で調整する",
+  "zh": "06 · 按口味调整"
+ },
+ "<1>Ra tách, tính cả crema</1><2>25 ± 2,5 ml</2>": {
+  "en": "<1>In the cup, including crema</1><2>25 ± 2.5 ml</2>",
+  "ja": "<1>カップ内の量（クレマを含む）</1><2>25 ± 2.5 ml</2>",
+  "zh": "<1>杯中容量（含crema）</1><2>25 ± 2.5 ml</2>"
+ },
+ "Cỡ xay và định lượng cà phê · MeDili": {
+  "en": "Coffee grind size and dosing · MeDili",
+  "ja": "コーヒーの挽き目と分量 · MeDili",
+  "zh": "咖啡研磨度与用量 · MeDili"
+ },
+ "Nước lọc nguội, ngâm trong ngăn mát": {
+  "en": "Cool filtered water, steeped in the fridge",
+  "ja": "冷ました浄水で、冷蔵庫で浸す",
+  "zh": "凉的过滤水，在冰箱冷藏室浸泡"
+ },
+ "<1>Vừa đến vừa thô</1><2>như cát đến muối biển</2>": {
+  "en": "<1>Medium to medium-coarse</1><2>like sand to sea salt</2>",
+  "ja": "<1>中挽き〜中粗挽き</1><2>砂から海塩くらい</2>",
+  "zh": "<1>中至中粗</1><2>像沙子到海盐</2>"
+ },
+ "Cà phê xả hết trong khoảng 1 phút.": {
+  "en": "The coffee drains completely in about a minute.",
+  "ja": "約1分で落ちきる。",
+  "zh": "约1分钟内流完。"
+ },
+ "Đắng, khô miệng, gắt": {
+  "en": "Bitter, drying, harsh",
+  "ja": "苦く、口が乾き、とげとげしい",
+  "zh": "苦、发干、刺激"
+ },
+ "<1>Nước thử nếm</1><2>93 °C (92,2–94,4 °C)</2>": {
+  "en": "<1>Cupping water</1><2>93 °C (92.2–94.4 °C)</2>",
+  "ja": "<1>カッピングの湯温</1><2>93 °C (92.2〜94.4 °C)</2>",
+  "zh": "<1>杯测水温</1><2>93 °C (92.2–94.4 °C)</2>"
+ },
+ "Nước sôi trào lên ống giữa, tưới lên giỏ bột rồi chảy về đáy, lặp liên tục. Cỡ xay “Regular” trong chuẩn năm 1948 của Mỹ là dành cho bình này.": {
+  "en": "Boiling water rises up a central tube, showers the basket of grounds and drains back to the bottom, over and over. The “Regular” grind in the 1948 US standard was meant for this pot.",
+  "ja": "沸騰した湯が中央の管を上がり、粉のバスケットに降り注いで底に戻る、これを繰り返します。1948年のアメリカの基準にある「Regular」挽きは、このポット用です。",
+  "zh": "沸水沿中央管上升，淋在粉篮上再流回底部，如此反复。1948年美国标准中的“Regular”研磨度就是为这种壶设定的。"
+ },
+ "<1>7</1><2>cỡ xay, từ siêu mịn đến rất thô</2>": {
+  "en": "<1>7</1><2>grind sizes, from extra fine to extra coarse</2>",
+  "ja": "<1>7</1><2>段階の挽き目（極細挽きから極粗挽きまで）</2>",
+  "zh": "<1>7</1><2>种研磨度，从极细到极粗</2>"
+ },
+ "Ý": {
+  "en": "Italy",
+  "ja": "イタリア",
+  "zh": "意大利"
+ },
+ "Tráng túi bằng nước sôi sau mỗi lần pha, không dùng xà phòng, phơi khô.": {
+  "en": "Rinse the bag with boiling water after each brew, without soap, and let it dry.",
+  "ja": "毎回淹れた後は袋を熱湯ですすぎ、洗剤は使わずに乾かす。",
+  "zh": "每次冲煮后用沸水冲洗布袋，不用肥皂，晾干。"
+ },
+ "<1>Chemex</1><2>Mỹ</2>": {
+  "en": "<1>Chemex</1><2>USA</2>",
+  "ja": "<1>ケメックス</1><2>アメリカ</2>",
+  "zh": "<1>Chemex</1><2>美国</2>"
+ },
+ "<1>So bằng mắt</1><2>bột mì, muối ăn, cát, muối hột</2>": {
+  "en": "<1>Compare by eye</1><2>flour, table salt, sand, rock salt</2>",
+  "ja": "<1>目で比べる</1><2>小麦粉、食卓塩、砂、岩塩</2>",
+  "zh": "<1>目测比较</1><2>面粉、食盐、沙子、粗盐</2>"
+ },
+ "Hạt bị nghiền giữa hai đĩa và chỉ lọt ra khi nhỏ hơn khe. Bột đều, chỉnh được từng nấc. Có hai kiểu: đĩa côn như mô hình phía trên, và hai đĩa phẳng úp vào nhau.": {
+  "en": "Beans are crushed between two burrs and only fall through once they are smaller than the gap. The grind is even and adjustable step by step. There are two kinds: conical burrs like the model above, and two flat burrs facing each other.",
+  "ja": "豆は2枚の刃の間で砕かれ、すき間より小さくなって初めて落ちます。粒がそろい、一段ずつ調整できます。上の模型のようなコーン刃と、2枚の平らな刃を向かい合わせたフラット刃の2種類があります。",
+  "zh": "豆子在两片刀盘之间被碾碎，只有比间隙小才会落下。粉粒均匀，可逐格调整。分两种：像上方模型的锥形刀盘，以及两片相对的平刀盘。"
+ },
+ "Rây lỗ 0,56 mm": {
+  "en": "0.56 mm sieve",
+  "ja": "目開き0.56 mm",
+  "zh": "0.56 mm筛"
+ },
+ "07 · Khi mua cà phê MeDili": {
+  "en": "07 · When you buy MeDili coffee",
+  "ja": "07 · MeDiliのコーヒーを買うとき",
+  "zh": "07 · 选购MeDili咖啡时"
+ },
+ "Giọt dưới chảy đều theo nhịp giọt trên.": {
+  "en": "Drops below fall in step with the drops above.",
+  "ja": "下の滴が、上の滴と同じリズムで落ちる。",
+  "zh": "下方滴落的节奏与上方一致。"
+ },
+ "1.000–1.300 µm": {
+  "en": "1,000–1,300 µm",
+  "ja": "1,000〜1,300 µm",
+  "zh": "1,000–1,300 µm"
+ },
+ "như muối ăn đến cát": {
+  "en": "like table salt to sand",
+  "ja": "食卓塩から砂くらい",
+  "zh": "像食盐到沙子"
+ },
+ "Tháp nhỏ giọt: nước đá nhỏ từng giọt lên lớp bột rồi chảy rất chậm xuống bình.": {
+  "en": "A drip tower: ice water falls drop by drop onto the coffee bed and seeps very slowly down into the carafe.",
+  "ja": "点滴式の器具です。氷水が一滴ずつ粉に落ち、ごくゆっくりと下のポットへしみ出します。",
+  "zh": "滴滤塔：冰水一滴一滴落在粉层上，再非常缓慢地流入下方壶中。"
+ },
+ "20 g : 300 ml<1>1:15</1>": {
+  "en": "20 g : 300 ml<1>1:15</1>",
+  "ja": "20 g : 300 ml<1>1:15</1>",
+  "zh": "20 g : 300 ml<1>1:15</1>"
+ },
+ "mịn như bột": {
+  "en": "powder-fine",
+  "ja": "粉のように細かい",
+  "zh": "细如粉末"
+ },
+ "<1>Túi lọc treo (drip bag)</1><2>Nhật Bản</2>": {
+  "en": "<1>Drip bag</1><2>Japan</2>",
+  "ja": "<1>ドリップバッグ</1><2>日本</2>",
+  "zh": "<1>挂耳咖啡</1><2>日本</2>"
+ },
+ "<1>Fine</1> cho bình hút chân không": {
+  "en": "<1>Fine</1> for the vacuum pot",
+  "ja": "<1>Fine</1>：サイフォン（真空式）用",
+  "zh": "<1>Fine</1>：用于真空壶"
+ },
+ "4–6 giờ, khoảng 1 giọt mỗi giây": {
+  "en": "4–6 hours, about one drop per second",
+  "ja": "4〜6時間、1秒に約1滴",
+  "zh": "4–6小时，约每秒1滴"
+ },
+ "Kính soi, cùng một tỷ lệ cho mọi cỡ xay.": {
+  "en": "Magnifier, same scale for every grind.",
+  "ja": "ルーペ。どの挽き目も同じ倍率です。",
+  "zh": "放大镜，所有研磨度使用同一比例。"
+ },
+ "Kiểm tra đĩa xay, hoặc đổi sang cối đĩa.": {
+  "en": "Check the burrs, or switch to a burr grinder.",
+  "ja": "刃を点検するか、臼式ミルに替える。",
+  "zh": "检查刀盘，或换成刀盘式磨豆机。"
+ },
+ "Mịn như bụi, bóp lại thành nắm.": {
+  "en": "Powdery like dust; clumps when squeezed.",
+  "ja": "ほこりのように細かく、握ると固まる。",
+  "zh": "细如粉尘，一捏就成团。"
+ },
+ "Bán đảo Ả Rập": {
+  "en": "Arabian Peninsula",
+  "ja": "アラビア半島",
+  "zh": "阿拉伯半岛"
+ },
+ "3–4 phút, đến khi bọt dâng": {
+  "en": "3–4 minutes, until the foam rises",
+  "ja": "3〜4分、泡が上がってくるまで",
+  "zh": "3–4分钟，直到泡沫涌起"
+ },
+ "Rất thô": {
+  "en": "Extra coarse",
+  "ja": "極粗挽き",
+  "zh": "极粗"
+ },
+ "Phin Nam Ấn (filter kaapi)": {
+  "en": "South Indian filter (filter kaapi)",
+  "ja": "南インド式フィルター（フィルターカーピ）",
+  "zh": "南印度滤壶（filter kaapi）"
+ },
+ "Máy ép nước nóng qua lớp bột nén chặt. Ristretto dừng sớm ở tỷ lệ 1:1–1:1,5, lungo kéo dài tới 1:3.": {
+  "en": "The machine forces hot water through a tightly tamped bed of coffee. A ristretto stops early at 1:1–1:1.5; a lungo runs on to 1:3.",
+  "ja": "マシンが、固く詰めた粉に熱湯を圧力で通します。リストレットは1:1〜1:1.5で早めに止め、ルンゴは1:3まで抽出します。",
+  "zh": "机器以压力将热水压过压实的咖啡粉。Ristretto在1:1–1:1.5时提早停止，lungo则延长到1:3。"
+ },
+ "bình 1 lít": {
+  "en": "pot(s) of 1 L",
+  "ja": "1 Lのポット",
+  "zh": "1升壶"
+ },
+ "Lọc vải": {
+  "en": "Cloth filter",
+  "ja": "ネルドリップ",
+  "zh": "布袋过滤"
+ },
+ "18 g → 36 g<1>1:2</1>": {
+  "en": "18 g → 36 g<1>1:2</1>",
+  "ja": "18 g → 36 g<1>1:2</1>",
+  "zh": "18 g → 36 g<1>1:2</1>"
+ },
+ "<1>Cỡ xay</1><2></2><3></3><4></4>": {
+  "en": "<1>Grind size</1><2></2><3></3><4></4>",
+  "ja": "<1>挽き目</1><2></2><3></3><4></4>",
+  "zh": "<1>研磨度</1><2></2><3></3><4></4>"
+ },
+ "<1>Cold drip (nhỏ giọt lạnh)</1><2>Nhật Bản</2>": {
+  "en": "<1>Cold drip (slow drip)</1><2>Japan</2>",
+  "ja": "<1>ウォータードリップ（水出し）</1><2>日本</2>",
+  "zh": "<1>冰滴咖啡（冷水滴滤）</1><2>日本</2>"
+ },
+ "D90": {
+  "en": "D90",
+  "ja": "D90",
+  "zh": "D90"
+ },
+ "Đun sôi trong bình gốm": {
+  "en": "Boiled in a clay pot",
+  "ja": "土器のポットで沸騰させる",
+  "zh": "在陶壶中煮沸"
+ },
+ "<1>Nước ở đầu pha</1><2>88 ± 2 °C</2>": {
+  "en": "<1>Water at the group head</1><2>88 ± 2 °C</2>",
+  "ja": "<1>グループヘッドの湯温</1><2>88 ± 2 °C</2>",
+  "zh": "<1>冲煮头出水温度</1><2>88 ± 2 °C</2>"
+ },
+ "Dàn bột, nén phẳng trước khi chỉnh cỡ xay.": {
+  "en": "Distribute and tamp level before changing the grind.",
+  "ja": "挽き目を変える前に、粉をならして水平にタンピングする。",
+  "zh": "调整研磨度之前，先布粉并压平。"
+ },
+ "Bột chìm gọn, phần nước phía trên trong.": {
+  "en": "The grounds sink neatly and the coffee above is clear.",
+  "ja": "粉がきれいに沈み、上の液が澄んでいる。",
+  "zh": "粉整齐沉底，上层咖啡清澈。"
+ },
+ "Percolator": {
+  "en": "Percolator",
+  "ja": "パーコレーター",
+  "zh": "渗滤壶"
+ },
+ "lọt qua: ≥ 30%": {
+  "en": "passing: ≥ 30%",
+  "ja": "通過：30%以上",
+  "zh": "通过：≥ 30%"
+ },
+ "<1>Qahwa Ả Rập (bình dallah)</1><2>Bán đảo Ả Rập</2>": {
+  "en": "<1>Arabic qahwa (dallah pot)</1><2>Arabian Peninsula</2>",
+  "ja": "<1>アラビアのカフワ（ダッラ）</1><2>アラビア半島</2>",
+  "zh": "<1>阿拉伯咖啡（达拉壶）</1><2>阿拉伯半岛</2>"
+ },
+ "01 · Cỗ máy cỡ xay": {
+  "en": "01 · The Grind Machine",
+  "ja": "01 · 挽き目マシン",
+  "zh": "01 · 研磨度模拟机"
+ },
+ "<1>Quầy pha: công thức từng món</1><2>Cỗ máy Chiết xuất</2><3>Cỗ máy Cold Brew</3><4>Phòng rang</4><5>Tất cả kiến thức cà phê</5>": {
+  "en": "<1>Brew Bar: recipes for every drink</1><2>Extraction Machine</2><3>Cold Brew Machine</3><4>Roasting Room</4><5>All coffee knowledge</5>",
+  "ja": "<1>ブリューバー：ドリンクごとのレシピ</1><2>抽出マシン</2><3>コールドブリューマシン</3><4>焙煎ルーム</4><5>コーヒーの知識をすべて見る</5>",
+  "zh": "<1>冲煮吧台：每款饮品配方</1><2>萃取机</2><3>冷萃机</3><4>烘焙室</4><5>全部咖啡知识</5>"
+ },
+ "Mỹ": {
+  "en": "USA",
+  "ja": "アメリカ",
+  "zh": "美国"
+ },
+ "500–850 µm": {
+  "en": "500–850 µm",
+  "ja": "500〜850 µm",
+  "zh": "500–850 µm"
+ },
+ "Nước rút nhanh, cốt loãng.": {
+  "en": "Water drains fast and the decoction is thin.",
+  "ja": "湯が早く落ち、抽出液が薄い。",
+  "zh": "水流得快，浓缩液稀薄。"
+ },
+ "<1>Siphon (bình hút chân không)</1><2>Châu Âu, thế kỷ 19</2>": {
+  "en": "<1>Siphon (vacuum pot)</1><2>Europe, 19th century</2>",
+  "ja": "<1>サイフォン（真空式）</1><2>ヨーロッパ、19世紀</2>",
+  "zh": "<1>虹吸壶（真空壶）</1><2>欧洲，19世纪</2>"
+ },
+ "Rót chậm từng ít một để nước không tràn qua mép túi.": {
+  "en": "Pour slowly, a little at a time, so water doesn’t spill over the edge of the bag.",
+  "ja": "袋の縁から湯があふれないよう、少しずつゆっくり注ぐ。",
+  "zh": "少量慢慢注水，避免水溢出袋缘。"
+ },
+ "Đây là mức chung cho cà phê bột bán ra, không chia theo cách pha.": {
+  "en": "These are general limits for ground coffee on sale, not divided by brewing method.",
+  "ja": "これは市販のコーヒー粉全般の基準で、淹れ方ごとには分けていません。",
+  "zh": "这是市售咖啡粉的通用标准，不按冲煮方式区分。"
+ },
+ "Micromet": {
+  "en": "Microns",
+  "ja": "ミクロン",
+  "zh": "微米"
+ },
+ "Chọn cách xay <1>khi đặt hàng.</1>": {
+  "en": "Choose your grind <1>when you order.</1>",
+  "ja": "挽き方は<1>注文時に選べます。</1>",
+  "zh": "研磨方式<1>下单时选择。</1>"
+ },
+ "SCA · Thử nếm và Chuẩn vàng": {
+  "en": "SCA · Cupping and the Golden Cup",
+  "ja": "SCA · カッピングとゴールデンカップ",
+  "zh": "SCA · 杯测与金杯标准"
+ },
+ "Ngưỡng giữa các cỡ là mốc tổng hợp từ nhiều bảng của nghề pha. Mỗi tài liệu chia hơi khác nhau, nên một cách pha có thể nằm vắt qua hai cỡ.": {
+  "en": "The boundaries between sizes are compiled from many brewing charts. Each source divides them a little differently, so one method can straddle two sizes.",
+  "ja": "各段階の境目は、さまざまな抽出チャートをまとめた目安です。資料によって区切りが少しずつ違うため、一つの淹れ方が2段階にまたがることもあります。",
+  "zh": "各级之间的界限是综合多份冲煮表得出的参考值。各资料的划分略有不同，所以一种冲煮方式可能横跨两个级别。"
+ },
+ "200–600 µm": {
+  "en": "200–600 µm",
+  "ja": "200〜600 µm",
+  "zh": "200–600 µm"
+ },
+ "Hơi nước ở ngăn dưới đẩy nước nóng qua giỏ bột lên ngăn trên. Đổ bột đầy giỏ, gạt phẳng, không nén.": {
+  "en": "Steam in the lower chamber pushes hot water up through the basket of coffee into the top chamber. Fill the basket, level it off, and don’t tamp.",
+  "ja": "下の室の蒸気が、熱湯を粉のバスケットに通して上の室へ押し上げます。バスケットに粉を満たして平らにならし、押し固めないこと。",
+  "zh": "下壶的蒸汽把热水推过粉篮，进入上壶。粉篮装满、刮平，不要压实。"
+ },
+ "Chén đục, vị đắng che mất hương.": {
+  "en": "A cloudy bowl where bitterness masks the aroma.",
+  "ja": "濁って、苦味が香りを覆い隠す。",
+  "zh": "杯测碗浑浊，苦味盖过香气。"
+ },
+ "phần cốt": {
+  "en": "batch(es) of decoction",
+  "ja": "回分の濃縮液",
+  "zh": "份浓缩液"
+ },
+ "Xay mịn hơn một nấc.": {
+  "en": "Grind one step finer.",
+  "ja": "一段細かく挽く。",
+  "zh": "研磨调细一格。"
+ },
+ "600–950 µm": {
+  "en": "600–950 µm",
+  "ja": "600〜950 µm",
+  "zh": "600–950 µm"
+ },
+ "Nước khó đi qua, van xả xì hơi, ly đắng khét.": {
+  "en": "Water struggles to pass, the safety valve hisses, and the coffee tastes burnt and bitter.",
+  "ja": "湯が通りにくく、安全弁から蒸気が漏れ、焦げたように苦くなる。",
+  "zh": "水难以通过，安全阀泄气，咖啡有焦苦味。"
+ },
+ "Cối đĩa": {
+  "en": "Burr grinder",
+  "ja": "臼式ミル",
+  "zh": "刀盘式"
+ },
+ "<1>1</1>Siêu mịn": {
+  "en": "<1>1</1>Extra fine",
+  "ja": "<1>1</1>極細挽き",
+  "zh": "<1>1</1>极细"
+ },
+ "Phễu hạt": {
+  "en": "Bean hopper",
+  "ja": "ホッパー",
+  "zh": "豆仓"
+ },
+ "30 g : 500 ml<1>1:16,7</1>": {
+  "en": "30 g : 500 ml<1>1:16.7</1>",
+  "ja": "30 g : 500 ml<1>1:16.7</1>",
+  "zh": "30 g : 500 ml<1>1:16.7</1>"
+ },
+ "Bớt một phần": {
+  "en": "One portion less",
+  "ja": "1回分減らす",
+  "zh": "减少一份"
+ },
+ "Bột ngâm trong nước lạnh rồi lọc bỏ bã, được cốt đậm. Khi uống, pha 1 phần cốt với 1 phần nước, sữa hoặc đá.": {
+  "en": "Grounds steep in cold water and are filtered out, leaving a strong concentrate. To serve, mix 1 part concentrate with 1 part water, milk or ice.",
+  "ja": "粉を冷水に浸してからこし取り、濃い抽出液をつくります。飲むときは、抽出液1に対し水、ミルク、氷を1の割合で合わせます。",
+  "zh": "咖啡粉在冷水中浸泡，滤去渣后得到浓缩液。饮用时以1份浓缩液兑1份水、牛奶或冰。"
+ },
+ "Hạt rang ngay tại chỗ, giã trong cối rồi đun với nước trong bình gốm cổ dài. Cà phê được rót ba lượt: abol, tona, baraka, lượt sau nhạt hơn lượt trước.": {
+  "en": "Beans are roasted on the spot, pounded in a mortar and boiled with water in a long-necked clay pot. The coffee is poured in three rounds, abol, tona and baraka, each lighter than the one before.",
+  "ja": "豆はその場で焙煎し、臼でつぶしてから、首の長い土器のポットで水と一緒に煮出します。コーヒーはアボル、トナ、バラカの3回に分けて注がれ、回を追うごとに薄くなります。",
+  "zh": "豆子现场烘焙，在臼中捣碎，再与水一同在长颈陶壶中煮。咖啡分三轮倒出：abol、tona、baraka，一轮比一轮淡。"
+ },
+ "Cùng một mẻ hạt, xay mịn như bột mì là cà phê Thổ Nhĩ Kỳ, xay thô như muối hột là ép Pháp. Trang này gom 23 cách pha trên thế giới: cỡ xay tính bằng micromet, lượng cà phê, nước, nhiệt độ, thời gian, cách nhận biết xay đúng hay sai, và các tiêu chuẩn đang dùng để đo độ mịn.": {
+  "en": "Grind the same beans as fine as flour and you get Turkish coffee; grind them as coarse as rock salt and you get French press. This page brings together 23 brewing methods from around the world: grind size in microns, coffee dose, water, temperature, time, how to tell a right grind from a wrong one, and the standards used to measure fineness.",
+  "ja": "同じ豆でも、小麦粉のように細かく挽けばトルココーヒーに、岩塩のように粗く挽けばフレンチプレスになります。このページでは世界の23の淹れ方について、ミクロン単位の挽き目、コーヒーの量、湯量、温度、時間、挽き目が合っているかの見分け方、そして細かさを測る基準をまとめました。",
+  "zh": "同样的豆子，磨得像面粉一样细，就是土耳其咖啡；磨得像粗盐一样粗，就是法压壶。本页汇集了全球23种冲煮方式：以微米计的研磨度、咖啡粉量、水量、温度、时间、如何判断研磨是否合适，以及测量细度所用的标准。"
+ },
+ "Bảy cỡ xay, <1>nhìn tận mắt.</1>": {
+  "en": "Seven grind sizes, <1>up close.</1>",
+  "ja": "7段階の挽き目を、<1>この目で。</1>",
+  "zh": "七种研磨度，<1>亲眼看看。</1>"
+ },
+ "Độ mịn đo theo TCVN 10821:2015: rây lỗ 0,56 mm đặt trên, rây lỗ 0,25 mm đặt dưới. Cân 100 g bột, lắc tròn 2 phút, vỗ nhẹ thành rây rồi cân từng phần.": {
+  "en": "Fineness is measured under TCVN 10821:2015: the 0.56 mm sieve on top, the 0.25 mm sieve below. Weigh out 100 g of coffee, swirl for 2 minutes, tap the side of the sieves, then weigh each fraction.",
+  "ja": "細かさはTCVN 10821:2015に従って測ります。目開き0.56 mmのふるいを上、0.25 mmを下に重ね、粉100 gを入れて2分間回してふるい、ふるいの側面を軽くたたいてから、それぞれの量を量ります。",
+  "zh": "细度按TCVN 10821:2015测量：0.56 mm筛在上，0.25 mm筛在下。称取100 g咖啡粉，旋转摇动2分钟，轻拍筛壁，再分别称量各部分。"
+ },
+ "93 °C (92,2–94,4 °C)": {
+  "en": "93 °C (92.2–94.4 °C)",
+  "ja": "93 °C (92.2〜94.4 °C)",
+  "zh": "93 °C (92.2–94.4 °C)"
+ },
+ "<1>23</1><2>cách pha trên thế giới</2>": {
+  "en": "<1>23</1><2>brewing methods from around the world</2>",
+  "ja": "<1>23</1><2>の淹れ方（世界各地）</2>",
+  "zh": "<1>23</1><2>种全球冲煮方式</2>"
+ },
+ "Thổ Nhĩ Kỳ, Hy Lạp, vùng Balkan, Trung Đông": {
+  "en": "Turkey, Greece, the Balkans, the Middle East",
+  "ja": "トルコ、ギリシャ、バルカン地域、中東",
+  "zh": "土耳其、希腊、巴尔干地区、中东"
+ },
+ "Chưa có cách pha phổ biến nào dùng cỡ này.": {
+  "en": "No common brewing method uses this size.",
+  "ja": "この挽き目を使う一般的な淹れ方はありません。",
+  "zh": "没有常见的冲煮方式使用此研磨度。"
+ },
+ "TCVN 5251:2015 · Cà phê bột": {
+  "en": "TCVN 5251:2015 · Ground coffee",
+  "ja": "TCVN 5251:2015 · コーヒー粉",
+  "zh": "TCVN 5251:2015 · 咖啡粉"
+ },
+ "Ba cỡ Regular, Drip, Fine": {
+  "en": "Three grinds: Regular, Drip, Fine",
+  "ja": "Regular、Drip、Fineの3種",
+  "zh": "Regular、Drip、Fine三种研磨度"
+ },
+ "Bình percolator (đun tuần hoàn)": {
+  "en": "Percolator (recirculating)",
+  "ja": "パーコレーター（循環式）",
+  "zh": "渗滤壶（循环煮）"
+ },
+ "Pha mẻ lớn thì xay thô hơn một chút.": {
+  "en": "For a bigger batch, grind a little coarser.",
+  "ja": "多めに淹れるときは、少し粗めに挽く。",
+  "zh": "冲煮量大时，研磨稍粗一些。"
+ },
+ "Ấn rất nặng, bột lọt lưới, ly đục và đắng.": {
+  "en": "The plunger is hard to push, grounds get through the mesh, and the cup is cloudy and bitter.",
+  "ja": "押すのが重く、粉がメッシュを抜けて濁り、苦くなる。",
+  "zh": "活塞很难压，粉穿过滤网，咖啡浑浊发苦。"
+ },
+ "Bột có diện tích tiếp xúc với không khí lớn hơn hạt nguyên rất nhiều nên mất hương nhanh hơn. Chỉ xay đủ dùng cho lần pha.": {
+  "en": "Grounds have far more surface exposed to air than whole beans, so they lose aroma faster. Grind only what you need for each brew.",
+  "ja": "粉は豆のままより空気に触れる面積がはるかに大きく、香りが早く失われます。1回に使う分だけ挽きましょう。",
+  "zh": "咖啡粉接触空气的面积比整豆大得多，香气流失更快。每次只磨当次需要的量。"
+ },
+ "Mỹ Latinh, Malaysia, Sài Gòn xưa": {
+  "en": "Latin America, Malaysia, old Saigon",
+  "ja": "ラテンアメリカ、マレーシア、かつてのサイゴン",
+  "zh": "拉丁美洲、马来西亚、旧时西贡"
+ },
+ "Ly mỏng, nhạt.": {
+  "en": "Thin and weak.",
+  "ja": "薄く、物足りない。",
+  "zh": "单薄、寡淡。"
+ },
+ "<1>Phin Nam Ấn (filter kaapi)</1><2>Miền Nam Ấn Độ</2>": {
+  "en": "<1>South Indian filter (filter kaapi)</1><2>South India</2>",
+  "ja": "<1>南インド式フィルター（フィルターカーピ）</1><2>南インド</2>",
+  "zh": "<1>南印度滤壶（filter kaapi）</1><2>印度南部</2>"
+ },
+ "Nước dâng tràn miệng túi.": {
+  "en": "Water rises and overflows the bag.",
+  "ja": "湯があふれて袋の縁を越える。",
+  "zh": "水涨满溢出袋口。"
+ },
+ "Vừa mịn đến vừa": {
+  "en": "Medium-fine to medium",
+  "ja": "中細挽き〜中挽き",
+  "zh": "中细至中"
+ },
+ "12 g : 180 ml<1>1:15</1>": {
+  "en": "12 g : 180 ml<1>1:15</1>",
+  "ja": "12 g : 180 ml<1>1:15</1>",
+  "zh": "12 g : 180 ml<1>1:15</1>"
+ },
+ "Ly đục, nhiều cặn": {
+  "en": "Cloudy, lots of sediment",
+  "ja": "濁っていて、おりが多い",
+  "zh": "浑浊、渣多"
+ },
+ "Cho phin nhôm, phin inox, pha đen hay pha sữa.": {
+  "en": "For aluminium or stainless-steel phins, black or with milk.",
+  "ja": "アルミやステンレスのフィンで、ブラックでもミルク入りでも。",
+  "zh": "适用于铝制或不锈钢滴滤壶，黑咖啡或加奶皆可。"
+ },
+ "Cà phê chảy đều thành dòng mảnh. Tắt bếp khi bắt đầu xì bọt.": {
+  "en": "Coffee flows in a steady, thin stream. Turn off the heat when it starts to sputter.",
+  "ja": "コーヒーが細く一定に流れ出る。ゴボゴボと泡立ち始めたら火を止める。",
+  "zh": "咖啡以细而稳的液流流出。开始冒泡喷溅时关火。"
+ },
+ "Cỡ Drip có 7% nằm trên rây 1,18 mm. Cỡ “Fine” năm ấy to trung bình khoảng 720 µm, nay chỉ là cỡ vừa. Chữ mịn hay thô trên bao bì mỗi thời, mỗi nơi một khác.": {
+  "en": "The Drip grind has 7% retained on the 1.18 mm sieve. The “Fine” grind of that era averaged about 720 µm, which today counts as medium. What “fine” or “coarse” means on a bag changes with time and place.",
+  "ja": "Dripは7%が1.18 mmのふるいに残ります。当時の「Fine」は平均約720 µmで、今なら中挽きです。袋に書かれた「細挽き」「粗挽き」の意味は、時代や場所によって変わります。",
+  "zh": "Drip研磨有7%留在1.18 mm筛上。当时的“Fine”平均约720 µm，如今只算中等研磨。包装上的“细”或“粗”，因时因地而异。"
+ },
+ "như tiêu đập dập": {
+  "en": "like cracked peppercorns",
+  "ja": "砕いた粒こしょうのよう",
+  "zh": "像压碎的胡椒粒"
+ },
+ "Mảnh to, rời, nhìn rõ từng mảnh.": {
+  "en": "Large, separate pieces, each clearly visible.",
+  "ja": "大きな粒がばらばらで、一つひとつ見分けられる。",
+  "zh": "大块、松散，每块都清晰可见。"
+ },
+ "Phễu có van ở đáy: ngâm như ép Pháp, đặt lên ly thì van mở, cà phê chảy qua giấy lọc.": {
+  "en": "A dripper with a valve in the base: it steeps like a French press, and when you set it on a cup the valve opens and the coffee drains through a paper filter.",
+  "ja": "底に弁のあるドリッパー。フレンチプレスのように浸し、カップにのせると弁が開いてペーパーフィルター越しに落ちます。",
+  "zh": "底部带阀门的滤杯：像法压壶一样浸泡，放到杯上阀门打开，咖啡经过滤纸流下。"
+ },
+ "Hơi nóng đẩy nước lên bầu trên để ngâm bột. Tắt lửa, bầu dưới nguội đi và hút cà phê qua lưới lọc xuống.": {
+  "en": "Heat pushes the water into the upper bowl to steep the coffee. When the flame goes off, the lower bowl cools and draws the coffee back down through the filter.",
+  "ja": "熱で湯が上のロートへ押し上げられ、粉を浸します。火を止めると下のフラスコが冷え、コーヒーをフィルター越しに吸い下ろします。",
+  "zh": "加热把水推进上壶浸泡咖啡粉。关火后下壶冷却，把咖啡经过滤网吸回下方。"
+ },
+ "<1>Thô</1><2>như muối hột</2>": {
+  "en": "<1>Coarse</1><2>like rock salt</2>",
+  "ja": "<1>粗挽き</1><2>岩塩のよう</2>",
+  "zh": "<1>粗</1><2>像粗盐</2>"
+ },
+ "Số phần": {
+  "en": "Number of portions",
+  "ja": "杯数",
+  "zh": "份数"
+ },
+ "350–800 µm": {
+  "en": "350–800 µm",
+  "ja": "350〜800 µm",
+  "zh": "350–800 µm"
+ },
+ "Chưa có một tiêu chuẩn quốc tế chung quy định cỡ xay cho từng cách pha. Mỗi tiêu chuẩn dưới đây đo một việc: bột bán ra, buổi thử nếm, tách espresso, hay phân bố cỡ hạt trong phòng thí nghiệm.": {
+  "en": "There is no single international standard that sets the grind size for each brewing method. Each standard below measures one thing: ground coffee on sale, a cupping session, a cup of espresso, or particle size distribution in the lab.",
+  "ja": "淹れ方ごとの挽き目を定めた、統一された国際基準はまだありません。以下の基準はそれぞれ別のものを測っています。市販のコーヒー粉、カッピング、エスプレッソ1杯、そして実験室での粒度分布です。",
+  "zh": "目前还没有统一的国际标准规定每种冲煮方式的研磨度。以下每项标准测量的是不同的东西：市售咖啡粉、杯测、一杯意式浓缩，或实验室中的粒径分布。"
+ },
+ "Cỡ xay đang soi": {
+  "en": "Grind under the magnifier",
+  "ja": "観察中の挽き目",
+  "zh": "当前观察的研磨度"
+ },
+ "<1>Mịn đến vừa mịn</1><2>như muối ăn hoặc mịn hơn</2>": {
+  "en": "<1>Fine to medium-fine</1><2>like table salt or finer</2>",
+  "ja": "<1>細挽き〜中細挽き</1><2>食卓塩くらいか、それより細かい</2>",
+  "zh": "<1>细至中细</1><2>像食盐或更细</2>"
+ },
+ "Bột, nước lạnh và đường nếu thích được đun chung trong bình nhỏ cán dài. Không lọc: bột lắng ở đáy tách. Văn hóa cà phê Thổ Nhĩ Kỳ được UNESCO ghi danh năm 2013.": {
+  "en": "Grounds, cold water and sugar if you like are heated together in a small long-handled pot. Nothing is filtered: the grounds settle at the bottom of the cup. Turkish coffee culture was inscribed by UNESCO in 2013.",
+  "ja": "コーヒー粉と水、好みで砂糖を、柄の長い小さな鍋で一緒に温めます。こさずに注ぐため、粉はカップの底に沈みます。トルココーヒーの文化は2013年にユネスコの無形文化遺産に登録されました。",
+  "zh": "将咖啡粉、冷水及依喜好加入的糖一同放入长柄小壶加热。不过滤：咖啡粉沉在杯底。土耳其咖啡文化于2013年被联合国教科文组织列入名录。"
+ },
+ "Nghẹt, nước đọng trên bột quá lâu.": {
+  "en": "It clogs, with water sitting on the coffee far too long.",
+  "ja": "詰まって、湯が粉の上に長くたまる。",
+  "zh": "堵塞，水在粉上停留太久。"
+ },
+ "Nước rút hết trong 4–5 phút.": {
+  "en": "Full drawdown in 4–5 minutes.",
+  "ja": "4〜5分で落ちきる。",
+  "zh": "4–5分钟内流完。"
+ },
+ "Phễu đáy phẳng hoặc đáy hẹp có ít lỗ, nước chảy chậm và đều hơn phễu nón. Giấy lọc cà phê ra đời ở Đức năm 1908.": {
+  "en": "Flat-bottomed or narrow-based drippers with only a few holes, so water flows more slowly and evenly than in a cone. The coffee paper filter was invented in Germany in 1908.",
+  "ja": "底が平ら、または狭く、穴の少ないドリッパー。円すい形より湯がゆっくり均一に流れます。コーヒー用のペーパーフィルターは1908年にドイツで生まれました。",
+  "zh": "平底或窄底、孔少的滤杯，水流比锥形滤杯更慢更均匀。咖啡滤纸于1908年在德国诞生。"
+ },
+ "Bột vừa mịn phóng to, vạch 1 mm": {
+  "en": "Medium-fine grounds, enlarged, with a 1 mm bar",
+  "ja": "中細挽きの粉の拡大図（目盛り1 mm）",
+  "zh": "中细咖啡粉放大图（刻度1 mm）"
+ },
+ "Bột mịn phóng to, vạch 1 mm": {
+  "en": "Fine grounds, enlarged, with a 1 mm bar",
+  "ja": "細挽きの粉の拡大図（目盛り1 mm）",
+  "zh": "细咖啡粉放大图（刻度1 mm）"
+ },
+ "<1>Espresso</1><2>Ý</2>": {
+  "en": "<1>Espresso</1><2>Italy</2>",
+  "ja": "<1>エスプレッソ</1><2>イタリア</2>",
+  "zh": "<1>意式浓缩</1><2>意大利</2>"
+ },
+ "Khuấy, chờ 3–4 phút cho bột lắng": {
+  "en": "Stir, then wait 3–4 minutes for the grounds to settle",
+  "ja": "かき混ぜ、粉が沈むまで3〜4分待つ",
+  "zh": "搅拌后等3–4分钟让粉沉淀"
+ },
+ "<1>Tỷ lệ</1><2></2>": {
+  "en": "<1>Ratio</1><2></2>",
+  "ja": "<1>比率</1><2></2>",
+  "zh": "<1>粉水比</1><2></2>"
+ },
+ "Mỗi cách pha, <1>một cỡ xay.</1>": {
+  "en": "Every brew, <1>its own grind.</1>",
+  "ja": "淹れ方ごとに、<1>挽き目がある。</1>",
+  "zh": "每种冲法，<1>各有其研磨度。</1>"
+ },
+ "<1>Cà phê Thổ Nhĩ Kỳ (cezve, ibrik)</1><2>Thổ Nhĩ Kỳ, Hy Lạp, vùng Balkan, Trung Đông</2>": {
+  "en": "<1>Turkish coffee (cezve, ibrik)</1><2>Turkey, Greece, the Balkans, the Middle East</2>",
+  "ja": "<1>トルココーヒー（ジェズベ、イブリック）</1><2>トルコ、ギリシャ、バルカン地域、中東</2>",
+  "zh": "<1>土耳其咖啡（杰兹维壶、伊布里克壶）</1><2>土耳其、希腊、巴尔干地区、中东</2>"
+ },
+ "Xay thô hơn, đặt nắp gài nhẹ tay.": {
+  "en": "Grind coarser and set the press plate gently.",
+  "ja": "粗めに挽き、押さえ板は軽くのせる。",
+  "zh": "研磨调粗，轻放压板。"
+ },
+ "<1>Thử nếm chuẩn SCA (cupping)</1><2>Chuẩn của Hiệp hội Cà phê Đặc sản (SCA)</2>": {
+  "en": "<1>SCA cupping protocol</1><2>Standard of the Specialty Coffee Association (SCA)</2>",
+  "ja": "<1>SCA基準のカッピング</1><2>スペシャルティコーヒー協会（SCA）の基準</2>",
+  "zh": "<1>SCA标准杯测</1><2>精品咖啡协会（SCA）标准</2>"
+ },
+ "Nước chảy quá nhanh, cốt loãng.": {
+  "en": "Water runs through too fast and the concentrate is thin.",
+  "ja": "水が速く抜けすぎ、濃縮液が薄い。",
+  "zh": "水流太快，浓缩液稀薄。"
+ },
+ "Siphon (bình hút chân không)": {
+  "en": "Siphon (vacuum pot)",
+  "ja": "サイフォン（真空式）",
+  "zh": "虹吸壶（真空壶）"
+ },
+ "Ngâm 4 phút, chờ 2–5 phút cho bột lắng": {
+  "en": "Steep 4 minutes, then wait 2–5 minutes for the grounds to settle",
+  "ja": "4分浸し、粉が沈むまで2〜5分待つ",
+  "zh": "浸泡4分钟，再等2–5分钟让粉沉淀"
+ },
+ "Bột lọt qua giỏ, ly đục và đắng.": {
+  "en": "Grounds slip through the basket; the cup is cloudy and bitter.",
+  "ja": "粉がバスケットから漏れ、濁って苦い。",
+  "zh": "粉从粉篮漏出，咖啡浑浊发苦。"
+ },
+ "<1>1 mm</1><2>bằng 1.000 µm (micromet)</2>": {
+  "en": "<1>1 mm</1><2>equals 1,000 µm (microns)</2>",
+  "ja": "<1>1 mm</1><2>＝1,000 µm（マイクロメートル）</2>",
+  "zh": "<1>1 mm</1><2>等于1,000 µm（微米）</2>"
+ },
+ "Chồng rây đo độ mịn theo TCVN 10821:2015: nắp, rây lỗ 0,56 mm, rây lỗ 0,25 mm, đáy hứng.": {
+  "en": "Sieve stack for measuring fineness under TCVN 10821:2015: lid, 0.56 mm sieve, 0.25 mm sieve, collecting pan.",
+  "ja": "TCVN 10821:2015による細かさ測定用のふるいの重ね方：ふた、目開き0.56 mmのふるい、0.25 mmのふるい、受け皿。",
+  "zh": "按TCVN 10821:2015测量细度的筛组：盖子、0.56 mm筛、0.25 mm筛、底盘。"
+ },
+ "Rót khoảng 20 ml nước đầu, ủ 2–3 phút cho bột nở rồi mới rót tiếp.": {
+  "en": "Pour about 20 ml first and let the coffee bloom for 2–3 minutes before pouring the rest.",
+  "ja": "最初に約20 mlを注ぎ、2〜3分蒸らして粉をふくらませてから残りを注ぐ。",
+  "zh": "先倒约20 ml，闷蒸2–3分钟让粉膨胀，再继续注水。"
+ },
+ "Pháp, phổ biến ở Mỹ": {
+  "en": "France, popular in the US",
+  "ja": "フランス発祥、アメリカで普及",
+  "zh": "源于法国，盛行于美国"
+ },
+ "Một mẻ bột luôn có hạt to, hạt nhỏ. Máy nhiễu xạ laser đo hàng nghìn hạt và vẽ thành đường phân bố. D50 là cỡ mà một nửa khối lượng bột nhỏ hơn nó. Đỉnh nhỏ bên trái là bụi mịn, dưới khoảng 100 µm.": {
+  "en": "Every batch of grounds has big and small particles. A laser diffraction analyser measures thousands of them and plots a distribution curve. D50 is the size below which half of the coffee by weight falls. The small peak on the left is fines, under about 100 µm.",
+  "ja": "どの粉にも大きな粒と小さな粒が混ざっています。レーザー回折式の装置が何千もの粒を測り、分布曲線として描きます。D50は、粉の重さの半分がそれより小さくなるサイズです。左の小さな山は約100 µm未満の微粉です。",
+  "zh": "每批咖啡粉都有大颗粒和小颗粒。激光衍射仪测量成千上万颗粒，绘成分布曲线。D50是一半重量的粉都小于它的粒径。左侧的小峰是约100 µm以下的细粉。"
+ },
+ "<1>Độ ẩm</1><2>không lớn hơn 5%</2>": {
+  "en": "<1>Moisture</1><2>not more than 5%</2>",
+  "ja": "<1>水分</1><2>5%以下</2>",
+  "zh": "<1>水分</1><2>不多于5%</2>"
+ },
+ "Nước ngấm qua lớp bột dưới nắp gài rồi nhỏ giọt xuống ly. Phin nắp gài đặt nhẹ dùng bột vừa. Phin nắp vặn ép chặt cần bột vừa thô để nước không nghẹt.": {
+  "en": "Water soaks through the coffee under the press plate and drips into the cup. A loosely placed press plate suits a medium grind. A screw-down plate that packs the coffee tight needs medium-coarse so the water doesn’t choke.",
+  "ja": "湯は押さえ板の下の粉にしみ込み、カップへ滴り落ちます。押さえ板を軽くのせるタイプは中挽きで。ねじで固く押さえるタイプは、湯が詰まらないよう中粗挽きにします。",
+  "zh": "水渗过压板下的咖啡粉，再滴入杯中。轻放压板的滴滤壶用中等研磨；以螺旋压紧的滴滤壶需要中粗研磨，以免堵塞。"
+ },
+ "<1>Áp suất</1><2>9 ± 1 bar</2>": {
+  "en": "<1>Pressure</1><2>9 ± 1 bar</2>",
+  "ja": "<1>圧力</1><2>9 ± 1 bar</2>",
+  "zh": "<1>压力</1><2>9 ± 1 bar</2>"
+ },
+ "Chảy quá 35 giây hoặc chỉ nhỏ giọt, ly đắng gắt.": {
+  "en": "Runs past 35 seconds or only drips; the shot is harsh and bitter.",
+  "ja": "35秒を超える、またはぽたぽたとしか落ちない。苦くとげとげしい。",
+  "zh": "超过35秒或只是滴落，咖啡苦涩刺激。"
+ },
+ "Nhỏ giọt và rót": {
+  "en": "Drip and pour-over",
+  "ja": "ドリップ（透過式）",
+  "zh": "滴滤与手冲"
+ },
+ "<1>Rây hai lớp tại nhà</1><2>giữ phần nằm giữa hai lưới</2>": {
+  "en": "<1>Two-layer sifter at home</1><2>keep what stays between the two meshes</2>",
+  "ja": "<1>家庭用の2段ふるい</1><2>2枚の網の間に残った分を使う</2>",
+  "zh": "<1>家用双层筛</1><2>保留两层筛网之间的部分</2>"
+ },
+ "Ép Pháp (French press)": {
+  "en": "French press",
+  "ja": "フレンチプレス",
+  "zh": "法压壶"
+ },
+ "Mặt bã phẳng, nước rút hết trong 3–4 phút.": {
+  "en": "A flat coffee bed and full drawdown in 3–4 minutes.",
+  "ja": "粉の表面が平らで、3〜4分で落ちきる。",
+  "zh": "粉床平整，3–4分钟流完。"
+ },
+ "<1>Jebena</1><2>Ethiopia, Eritrea</2>": {
+  "en": "<1>Jebena</1><2>Ethiopia, Eritrea</2>",
+  "ja": "<1>ジェベナ</1><2>エチオピア、エリトリア</2>",
+  "zh": "<1>吉贝纳壶</1><2>埃塞俄比亚、厄立特里亚</2>"
+ },
+ "Lọc vải, vợt": {
+  "en": "Cloth filter, coffee sock",
+  "ja": "布フィルター、ネル",
+  "zh": "布袋、咖啡袜"
+ },
+ "Phin nghẹt, không nhỏ giọt": {
+  "en": "Phin clogged, not dripping",
+  "ja": "フィンが詰まって落ちない",
+  "zh": "滴滤壶堵塞，不滴"
+ },
+ "Ngâm bột trong nước nóng rồi ấn lưới kim loại xuống. Lưới để dầu đi qua nên ly đầy đặn, hơi có cặn.": {
+  "en": "Grounds steep in hot water, then a metal mesh is pressed down. The mesh lets oils through, so the cup is full-bodied with a little sediment.",
+  "ja": "粉を熱湯に浸し、金属フィルターを押し下げます。金属は油分を通すので、コクがあり、少しおりの残る一杯になります。",
+  "zh": "咖啡粉浸泡在热水中，再压下金属滤网。滤网让油脂通过，所以咖啡口感饱满，略带细渣。"
+ },
+ "Ít bọt, ly nhạt, bột không lắng hết nên uống thấy sạn.": {
+  "en": "Little foam, a weak cup, and grounds that don’t settle, so the coffee tastes gritty.",
+  "ja": "泡が少なく味が薄い。粉が沈みきらず、口当たりがざらつく。",
+  "zh": "泡沫少、味道淡，咖啡粉沉不下去，喝起来有渣感。"
+ },
+ "20 g : 320 ml<1>1:16</1>": {
+  "en": "20 g : 320 ml<1>1:16</1>",
+  "ja": "20 g : 320 ml<1>1:16</1>",
+  "zh": "20 g : 320 ml<1>1:16</1>"
+ },
+ "<1>70–75% lọt qua</1><2>nằm lại</2>": {
+  "en": "<1>70–75% pass</1><2>retained</2>",
+  "ja": "<1>70〜75%が通過</1><2>残留</2>",
+  "zh": "<1>70–75%通过</1><2>留存</2>"
+ },
+ "Bảy cỡ xay từ siêu mịn đến rất thô, đo bằng micromet. Cỡ xay, lượng cà phê, nước, nhiệt độ và thời gian cho 23 cách pha trên thế giới, từ phin, espresso, pour-over đến cà phê Thổ Nhĩ Kỳ và cold brew. Kèm các tiêu chuẩn đo độ mịn: TCVN, SCA.": {
+  "en": "Seven grind sizes from extra fine to extra coarse, measured in microns. Grind, coffee dose, water, temperature and time for 23 brewing methods from around the world, from phin, espresso and pour-over to Turkish coffee and cold brew. Plus the standards for measuring fineness: TCVN and SCA.",
+  "ja": "極細挽きから極粗挽きまで、ミクロンで測る7段階の挽き目。フィン、エスプレッソ、ハンドドリップからトルココーヒー、コールドブリューまで、世界の23の淹れ方の挽き目、粉の量、湯量、温度、時間。細かさの測定基準（TCVN、SCA）も紹介します。",
+  "zh": "从极细到极粗的七种研磨度，以微米计量。全球23种冲煮方式的研磨度、粉量、水量、温度和时间，从滴滤壶、意式浓缩、手冲到土耳其咖啡和冷萃。另附细度测量标准：TCVN、SCA。"
+ },
+ "55 g : 1 lít<1>1:18,2</1>": {
+  "en": "55 g : 1 L<1>1:18.2</1>",
+  "ja": "55 g：1 L<1>1:18.2</1>",
+  "zh": "55 g : 1 L<1>1:18.2</1>"
+ },
+ "D10": {
+  "en": "D10",
+  "ja": "D10",
+  "zh": "D10"
+ },
+ "Siêu mịn đến mịn": {
+  "en": "Extra fine to fine",
+  "ja": "極細挽き〜細挽き",
+  "zh": "极细至细"
+ },
+ "<1>Vừa mịn</1><2>như muối ăn</2>": {
+  "en": "<1>Medium-fine</1><2>like table salt</2>",
+  "ja": "<1>中細挽き</1><2>食卓塩のよう</2>",
+  "zh": "<1>中细</1><2>像食盐</2>"
+ },
+ "Cùng một muỗng, bột mịn nặng hơn bột thô, cà phê rang đậm nhẹ hơn rang sáng. Cân giúp mỗi lần pha giống nhau.": {
+  "en": "Spoon for spoon, fine grounds weigh more than coarse ones, and dark roasts weigh less than light roasts. A scale keeps every brew the same.",
+  "ja": "同じスプーン1杯でも、細かい粉は粗い粉より重く、深煎りは浅煎りより軽くなります。量ることで、毎回同じように淹れられます。",
+  "zh": "同样一勺，细粉比粗粉重，深烘比浅烘轻。称重能让每次冲煮都一致。"
+ },
+ "Bột quá mịn hoặc nắp gài ép quá chặt.": {
+  "en": "The grind is too fine or the press plate is too tight.",
+  "ja": "粉が細かすぎるか、押さえ板がきつすぎる。",
+  "zh": "研磨太细，或压板压得太紧。"
+ },
+ "Nhật Bản, Mỹ": {
+  "en": "Japan, USA",
+  "ja": "日本、アメリカ",
+  "zh": "日本、美国"
+ },
+ "Lưỡi quay chặt hạt ngẫu nhiên, vừa có bụi mịn vừa có mảnh to trong cùng một mẻ. Xay càng lâu bột càng mịn và nóng lên. Ly dễ vừa chua vừa đắng.": {
+  "en": "A spinning blade chops beans at random, leaving both fines and big chunks in the same batch. The longer you grind, the finer and hotter the coffee gets. The cup easily ends up both sour and bitter.",
+  "ja": "回転する刃が豆を無作為に切るため、同じ粉に微粉と大きな粒が混ざります。長く挽くほど細かく、熱くなります。酸っぱくて苦い一杯になりがちです。",
+  "zh": "旋转的刀片随机切碎豆子，同一批粉里既有细粉也有大块。磨得越久，粉越细、越热。咖啡容易又酸又苦。"
+ },
+ "Cho pour-over, máy pha lọc, túi lọc và AeroPress.": {
+  "en": "For pour-over, drip machines, drip bags and the AeroPress.",
+  "ja": "ハンドドリップ、コーヒーメーカー、ドリップバッグ、エアロプレスに。",
+  "zh": "适用于手冲、滴滤咖啡机、挂耳和爱乐压。"
+ },
+ "Bụi mịn": {
+  "en": "Fines",
+  "ja": "微粉",
+  "zh": "细粉"
+ },
+ "Xay thô hơn một nấc.": {
+  "en": "Grind one step coarser.",
+  "ja": "一段粗く挽く。",
+  "zh": "研磨调粗一格。"
+ },
+ "350–600 µm": {
+  "en": "350–600 µm",
+  "ja": "350〜600 µm",
+  "zh": "350–600 µm"
+ },
+ "mịn hơn muối ăn một chút": {
+  "en": "slightly finer than table salt",
+  "ja": "食卓塩より少し細かい",
+  "zh": "比食盐稍细"
+ },
+ "Thổ Nhĩ Kỳ": {
+  "en": "Turkish",
+  "ja": "トルコ式",
+  "zh": "土耳其式"
+ },
+ "Cốt đặc, nhỏ giọt chậm và đều.": {
+  "en": "A thick decoction dripping slowly and evenly.",
+  "ja": "濃い抽出液が、ゆっくり均一に滴り落ちる。",
+  "zh": "浓缩液浓稠，滴落缓慢均匀。"
+ },
+ "Bột mịn như bụi lơ lửng lâu, ly đục.": {
+  "en": "Dust-fine grounds stay suspended and the cup turns cloudy.",
+  "ja": "ほこりのような微粉がいつまでも浮遊し、濁る。",
+  "zh": "粉尘般的细粉长时间悬浮，咖啡浑浊。"
+ },
+ "2 phút 30 giây đến 4 phút": {
+  "en": "2 min 30 s to 4 minutes",
+  "ja": "2分30秒〜4分",
+  "zh": "2分30秒至4分钟"
+ },
+ "18 g bột ra khoảng 36 g trong 25–30 giây, dòng chảy mảnh như đuôi chuột.": {
+  "en": "18 g of coffee yields about 36 g in 25–30 seconds, in a thin stream like a mouse’s tail.",
+  "ja": "18 gの粉から25〜30秒で約36 g。ネズミのしっぽのような細い流れ。",
+  "zh": "18 g咖啡粉在25–30秒内萃取出约36 g，液流细如鼠尾。"
+ },
+ "Túi vải giữ bột; người pha rót nước qua túi hoặc nhúng túi vào ấm. Vải giữ lại ít dầu hơn giấy nên ly dày vị.": {
+  "en": "A cloth bag holds the coffee; the brewer pours water through it or dips the bag into a kettle. Cloth holds back less oil than paper, so the cup has more body.",
+  "ja": "布の袋に粉を入れ、袋に湯を注ぐか、袋ごとポットに浸して淹れます。布は紙より油分を通すので、コクのある一杯になります。",
+  "zh": "布袋装粉，冲煮者将水倒过布袋，或把布袋浸入壶中。布比纸保留的油脂少，所以咖啡更醇厚。"
+ },
+ "Rây lỗ 0,25 mm": {
+  "en": "0.25 mm sieve",
+  "ja": "目開き0.25 mm",
+  "zh": "0.25 mm筛"
+ },
+ "<1>Regular</1> cho bình percolator": {
+  "en": "<1>Regular</1> for the percolator",
+  "ja": "<1>Regular</1>：パーコレーター用",
+  "zh": "<1>Regular</1>：用于渗滤壶"
+ },
+ "<1>Chuẩn vàng cho ly pha lọc</1><2>55 g bột mỗi lít</2>": {
+  "en": "<1>Golden Cup for filter coffee</1><2>55 g coffee per litre</2>",
+  "ja": "<1>フィルターコーヒーのゴールデンカップ</1><2>1リットルあたり粉55 g</2>",
+  "zh": "<1>滤泡咖啡金杯标准</1><2>每升55 g咖啡粉</2>"
+ },
+ "Kiểu rót 4:6 dùng bột thô hơn, tới khoảng 950 µm.": {
+  "en": "The 4:6 method uses a coarser grind, up to about 950 µm.",
+  "ja": "4:6メソッドではもっと粗く、約950 µmまで挽く。",
+  "zh": "4:6冲法使用更粗的研磨度，约到950 µm。"
+ },
+ "Bình thủy tinh dáng đồng hồ cát. Giấy lọc dày hơn giấy thường nên cần bột thô hơn để nước qua kịp.": {
+  "en": "An hourglass-shaped glass carafe. Its filter paper is thicker than usual, so it needs a coarser grind for the water to pass through in time.",
+  "ja": "砂時計形のガラス容器。フィルターが一般的な紙より厚いため、湯が通るよう粗めに挽きます。",
+  "zh": "沙漏形玻璃壶。滤纸比一般的厚，所以需要较粗的研磨，水才能及时通过。"
+ },
+ "Cối đĩa hay <1>lưỡi dao?</1>": {
+  "en": "Burr or <1>blade?</1>",
+  "ja": "臼式か、<1>プロペラ式か？</1>",
+  "zh": "刀盘式还是<1>刀片式？</1>"
+ },
+ "Chiết quá: bột quá mịn, nước đọng lâu.": {
+  "en": "Over-extracted: the grind is too fine and water sits too long.",
+  "ja": "過抽出：粉が細かすぎて、湯が長くとどまる。",
+  "zh": "过度萃取：研磨太细，水停留太久。"
+ },
+ "400–800 µm": {
+  "en": "400–800 µm",
+  "ja": "400〜800 µm",
+  "zh": "400–800 µm"
+ },
+ "Ly loãng, hương mỏng.": {
+  "en": "Thin cup, faint aroma.",
+  "ja": "薄く、香りも弱い。",
+  "zh": "咖啡稀薄，香气单薄。"
+ },
+ "co-xay.html::Vừa": {
+  "en": "Medium",
+  "ja": "中挽き",
+  "zh": "中"
+ },
+ "co-xay.html::Moka": {
+  "en": "Moka pot",
+  "ja": "モカポット",
+  "zh": "摩卡壶"
+ },
+ "co-xay.html::Nước": {
+  "en": "Water",
+  "ja": "水",
+  "zh": "水"
+ },
+ "co-xay.html::ly": {
+  "en": "cup(s)",
+  "ja": "杯",
+  "zh": "杯"
+ },
+ "co-xay.html::Pha": {
+  "en": "Brew",
+  "ja": "抽出",
+  "zh": "冲煮"
+ },
+ "co-xay.html::Ngâm": {
+  "en": "Immersion",
+  "ja": "浸漬",
+  "zh": "浸泡"
+ },
+ "co-xay.html::Nước lạnh": {
+  "en": "Cold water",
+  "ja": "水出し",
+  "zh": "冷水"
+ }
+}
