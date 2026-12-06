@@ -11889,8 +11889,7 @@
 "banh-xe-huong.html",
 "chiet-xuat.html",
 "phan-biet-ca-phe.html",
-"tien-chat-huong.html",
-"tim-gu.html"
+"tien-chat-huong.html"
 ],
 "c": "Đắng "
 },
@@ -14143,7 +14142,8 @@
 "chiet-xuat.html",
 "co-xay.html",
 "cold-brew.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cỡ xay "
 },
@@ -14165,7 +14165,8 @@
 "huong-dan-pha.html",
 "quay-pha.html",
 "rang.html",
-"suc-khoe.html"
+"suc-khoe.html",
+"tim-gu.html"
 ],
 "c": "Cà phê "
 },
@@ -14180,6 +14181,7 @@
 "len-men-men-bia.html",
 "len-men-trai-cay.html",
 "quay-pha.html",
+"tim-gu.html",
 "vi-sinh.html"
 ],
 "c": "Nước"
@@ -14892,6 +14894,7 @@
 "len-men-men-bia.html",
 "len-men-trai-cay.html",
 "quay-pha.html",
+"tim-gu.html",
 "vi-sinh.html",
 "vuon.html"
 ],
@@ -15001,7 +15004,8 @@
 "chiet-xuat.html",
 "co-xay.html",
 "cong-thuc-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Mịn"
 },
@@ -15014,7 +15018,8 @@
 "cong-thuc-pha.html",
 "huong-dan-pha.html",
 "quay-pha.html",
-"tien-chat-huong.html"
+"tien-chat-huong.html",
+"tim-gu.html"
 ],
 "c": "Espresso"
 },
@@ -15024,7 +15029,8 @@
 "f": [
 "chiet-xuat.html",
 "co-xay.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Vừa mịn"
 },
@@ -15119,7 +15125,8 @@
 "chiet-xuat.html",
 "co-xay.html",
 "cong-thuc-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Thô"
 },
@@ -15216,6 +15223,7 @@
 "sp-phin-robusta-premium.html",
 "sp-signature-coffee.html",
 "tien-chat-huong.html",
+"tim-gu.html",
 "tim-kiem.html",
 "trai-chin.html"
 ],
@@ -15294,7 +15302,8 @@
 "f": [
 "chiet-xuat.html",
 "co-xay.html",
-"tien-chat-huong.html"
+"tien-chat-huong.html",
+"tim-gu.html"
 ],
 "c": "Ép Pháp"
 },
@@ -15328,7 +15337,8 @@
 "f": [
 "chiet-xuat.html",
 "dong-hanh-cung-quan.html",
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Pour-over"
 },
@@ -15402,7 +15412,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Cold brew"
 },
@@ -16013,7 +16024,8 @@
 "chiet-xuat.html",
 "co-xay.html",
 "cong-thuc-pha.html",
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Ra ly"
 },
@@ -16025,6 +16037,7 @@
 "cong-thuc-pha.html",
 "huong-dan-pha.html",
 "quay-pha.html",
+"tim-gu.html",
 "vuon.html"
 ],
 "c": "Tỷ lệ"
@@ -17995,7 +18008,8 @@
 "s": "Máy pha lọc",
 "k": "h",
 "f": [
-"co-xay.html"
+"co-xay.html",
+"tim-gu.html"
 ],
 "c": "Máy pha lọc"
 },
@@ -18053,7 +18067,8 @@
 "k": "h",
 "f": [
 "co-xay.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cold drip"
 },
@@ -18487,7 +18502,8 @@
 "k": "h",
 "f": [
 "co-xay.html",
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"tim-gu.html"
 ],
 "c": "Vừa đến vừa thô"
 },
@@ -18801,7 +18817,8 @@
 "k": "h",
 "f": [
 "co-xay.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Bình moka"
 },
@@ -18825,7 +18842,8 @@
 "s": "Nước nóng sẵn, lửa nhỏ",
 "k": "h",
 "f": [
-"co-xay.html"
+"co-xay.html",
+"tim-gu.html"
 ],
 "c": "Nước nóng sẵn, lửa nhỏ"
 },
@@ -18840,7 +18858,8 @@
 "journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "4–5 phút"
 },
@@ -18896,7 +18915,8 @@
 "s": "Vừa mịn đến vừa",
 "k": "h",
 "f": [
-"co-xay.html"
+"co-xay.html",
+"tim-gu.html"
 ],
 "c": "Vừa mịn đến vừa"
 },
@@ -19125,7 +19145,8 @@
 "s": "2 phút 30 giây đến 4 phút",
 "k": "h",
 "f": [
-"co-xay.html"
+"co-xay.html",
+"tim-gu.html"
 ],
 "c": "2 phút 30 giây đến 4 phút"
 },
@@ -19381,7 +19402,8 @@
 "s": "4–8 phút",
 "k": "h",
 "f": [
-"co-xay.html"
+"co-xay.html",
+"tim-gu.html"
 ],
 "c": "4–8 phút"
 },
@@ -19799,7 +19821,8 @@
 "k": "h",
 "f": [
 "co-xay.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Nước đá lạnh"
 },
@@ -19871,7 +19894,8 @@
 "s": "Thô đến rất thô",
 "k": "h",
 "f": [
-"co-xay.html"
+"co-xay.html",
+"tim-gu.html"
 ],
 "c": "Thô đến rất thô"
 },
@@ -21685,7 +21709,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Nguyên hạt"
 },
@@ -21729,7 +21754,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Xay cho phin"
 },
@@ -21773,7 +21799,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Xay cho máy espresso"
 },
@@ -21817,7 +21844,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Xay pha thủ công"
 },
@@ -24042,7 +24070,8 @@
 "f": [
 "cold-brew.html",
 "huong-dan-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "18–24 giờ"
 },
@@ -27026,7 +27055,8 @@
 "s": "Bạc xỉu",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"tim-gu.html"
 ],
 "c": "Bạc xỉu"
 },
@@ -27099,7 +27129,8 @@
 "k": "j",
 "f": [
 "cong-thuc-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Americano"
 },
@@ -27116,7 +27147,8 @@
 "k": "j",
 "f": [
 "cong-thuc-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Latte"
 },
@@ -27133,7 +27165,8 @@
 "k": "j",
 "f": [
 "cong-thuc-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cappuccino"
 },
@@ -27189,7 +27222,8 @@
 "s": "Cold brew sữa",
 "k": "j",
 "f": [
-"cong-thuc-pha.html"
+"cong-thuc-pha.html",
+"tim-gu.html"
 ],
 "c": "Cold brew sữa"
 },
@@ -27590,6 +27624,7 @@
 "len-men-men-bia.html",
 "len-men-trai-cay.html",
 "quay-pha.html",
+"tim-gu.html",
 "vi-sinh.html"
 ],
 "c": "Nhiệt độ"
@@ -29618,7 +29653,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Định hướng: chua dịu, caramel, trái cây nhẹ"
 },
@@ -30218,7 +30254,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Định hướng: ca cao đen, caramel rang, hạt rang, hậu sạch"
 },
@@ -30293,7 +30330,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Định hướng: ca cao, đường nâu, hạt rang, trái cây khô nhẹ"
 },
@@ -30341,7 +30379,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Định hướng: trái cây sáng nhẹ, cam quýt, caramel, hậu sạch"
 },
@@ -33556,7 +33595,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Ngọt hậu"
 },
@@ -33593,7 +33633,8 @@
 "sp-phin-arabica-premium.html",
 "sp-phin-robusta-classic.html",
 "sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
+"sp-signature-coffee.html",
+"tim-gu.html"
 ],
 "c": "Thơm"
 },
@@ -37932,7 +37973,8 @@
 "k": "h",
 "f": [
 "huong-dan-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "6–8 phút"
 },
@@ -37974,7 +38016,8 @@
 "s": "Rót khoảng 20 ml nước 90–96 °C, ủ 2–3 phút cho bột nở.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót khoảng 20 ml nước 90–96 °C, ủ 2–3 phút cho bột nở."
 },
@@ -38070,7 +38113,8 @@
 "s": "Đặt giấy lọc vào phễu, tráng bằng nước nóng rồi đổ bỏ nước tráng.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Đặt giấy lọc vào phễu, tráng bằng nước nóng rồi đổ bỏ nước tráng."
 },
@@ -38078,7 +38122,8 @@
 "s": "Cho 15 g cà phê xay vừa mịn vào giấy lọc, lắc nhẹ cho mặt bột phẳng.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Cho 15 g cà phê xay vừa mịn vào giấy lọc, lắc nhẹ cho mặt bột phẳng."
 },
@@ -38086,7 +38131,8 @@
 "s": "Rót khoảng 30 ml nước từ tâm ra ngoài cho ướt đều, ủ 30–45 giây.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót khoảng 30 ml nước từ tâm ra ngoài cho ướt đều, ủ 30–45 giây."
 },
@@ -38102,7 +38148,8 @@
 "s": "Để nước chảy hết. Tổng thời gian khoảng 2 phút 30 giây đến 4 phút.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Để nước chảy hết. Tổng thời gian khoảng 2 phút 30 giây đến 4 phút."
 },
@@ -38183,7 +38230,8 @@
 "k": "h",
 "f": [
 "huong-dan-pha.html",
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "25–30 giây"
 },
@@ -38199,7 +38247,8 @@
 "s": "Xay 18 g cà phê mịn ngay trước khi pha.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Xay 18 g cà phê mịn ngay trước khi pha."
 },
@@ -38207,7 +38256,8 @@
 "s": "Dàn đều bột trong tay cầm, nén phẳng, lắp vào máy.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Dàn đều bột trong tay cầm, nén phẳng, lắp vào máy."
 },
@@ -38215,7 +38265,8 @@
 "s": "Chiết khoảng 36 g espresso trong 25–30 giây.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Chiết khoảng 36 g espresso trong 25–30 giây."
 },
@@ -38295,7 +38346,8 @@
 "s": "Ngăn mát",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Ngăn mát"
 },
@@ -38319,7 +38371,8 @@
 "s": "Cho 100 g cà phê xay thô vào bình hoặc túi lọc.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Cho 100 g cà phê xay thô vào bình hoặc túi lọc."
 },
@@ -38327,7 +38380,8 @@
 "s": "Đổ 800 ml nước lọc nguội, khuấy nhẹ cho bột ngấm đều.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Đổ 800 ml nước lọc nguội, khuấy nhẹ cho bột ngấm đều."
 },
@@ -38335,7 +38389,8 @@
 "s": "Đậy kín, ngâm trong ngăn mát tủ lạnh 18–24 giờ.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"tim-gu.html"
 ],
 "c": "Đậy kín, ngâm trong ngăn mát tủ lạnh 18–24 giờ."
 },
@@ -39966,8 +40021,7 @@
 "s": "20–25 g bột xay vừa, nén nhẹ.",
 "k": "h",
 "f": [
-"journal-phin.html",
-"tim-gu.html"
+"journal-phin.html"
 ],
 "c": "20–25 g bột xay vừa, nén nhẹ."
 },
@@ -39975,8 +40029,7 @@
 "s": "Rót 20 ml nước 92–95 °C, ủ 30 giây.",
 "k": "h",
 "f": [
-"journal-phin.html",
-"tim-gu.html"
+"journal-phin.html"
 ],
 "c": "Rót 20 ml nước 92–95 °C, ủ 30 giây."
 },
@@ -39984,8 +40037,7 @@
 "s": "Rót thêm khoảng 60–80 ml, chờ 4–5 phút.",
 "k": "h",
 "f": [
-"journal-phin.html",
-"tim-gu.html"
+"journal-phin.html"
 ],
 "c": "Rót thêm khoảng 60–80 ml, chờ 4–5 phút."
 },
@@ -54407,8 +54459,7 @@
 "s": "Độ đậm",
 "k": "h",
 "f": [
-"quay-pha.html",
-"tim-gu.html"
+"quay-pha.html"
 ],
 "c": "Độ đậm"
 },
@@ -54665,7 +54716,8 @@
 "s": "Tráng phin và ly bằng nước sôi.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Tráng phin và ly bằng nước sôi."
 },
@@ -54673,7 +54725,8 @@
 "s": "Cho cà phê vào phin, lắc phẳng, đặt nắp gài nhẹ.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cho cà phê vào phin, lắc phẳng, đặt nắp gài nhẹ."
 },
@@ -54689,7 +54742,8 @@
 "s": "Rót thêm {1} ml, chờ nhỏ giọt 3–5 phút.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót thêm \u00001\u0000 ml, chờ nhỏ giọt 3–5 phút."
 },
@@ -54729,7 +54783,8 @@
 "s": "Rót {1} ml nước nóng vào ly, thêm espresso lên trên.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót \u00001\u0000 ml nước nóng vào ly, thêm espresso lên trên."
 },
@@ -54737,7 +54792,8 @@
 "s": "Dùng ngay.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Dùng ngay."
 },
@@ -54777,7 +54833,8 @@
 "s": "Đánh {1} ml sữa tươi tới 60–65 °C, tạo nhiều bọt.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Đánh \u00001\u0000 ml sữa tươi tới 60–65 °C, tạo nhiều bọt."
 },
@@ -54785,7 +54842,8 @@
 "s": "Rót sữa và phủ lớp bọt lên espresso.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót sữa và phủ lớp bọt lên espresso."
 },
@@ -54801,7 +54859,8 @@
 "s": "Đánh {1} ml sữa tươi tới 60–65 °C, bọt mịn mỏng.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Đánh \u00001\u0000 ml sữa tươi tới 60–65 °C, bọt mịn mỏng."
 },
@@ -54809,7 +54868,8 @@
 "s": "Rót sữa đều vào giữa ly.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót sữa đều vào giữa ly."
 },
@@ -54817,7 +54877,8 @@
 "s": "Flat White",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Flat White"
 },
@@ -54833,7 +54894,8 @@
 "s": "Đánh {1} ml sữa tươi tới 60–65 °C, bọt thật mịn.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Đánh \u00001\u0000 ml sữa tươi tới 60–65 °C, bọt thật mịn."
 },
@@ -54841,7 +54903,8 @@
 "s": "Rót sữa vào espresso, giữ lớp bọt mỏng.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót sữa vào espresso, giữ lớp bọt mỏng."
 },
@@ -54905,7 +54968,8 @@
 "s": "Đen phin",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Đen phin"
 },
@@ -54945,7 +55009,8 @@
 "s": "Cà phê sữa đá",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cà phê sữa đá"
 },
@@ -54985,7 +55050,8 @@
 "s": "Cho {1} ml sữa đặc, {2} ml sữa tươi vào ly, khuấy đều.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cho \u00001\u0000 ml sữa đặc, \u00002\u0000 ml sữa tươi vào ly, khuấy đều."
 },
@@ -54993,7 +55059,8 @@
 "s": "Thêm {1} g đá.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Thêm \u00001\u0000 g đá."
 },
@@ -55001,7 +55068,8 @@
 "s": "Rót cà phê lên trên, khuấy khi uống.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót cà phê lên trên, khuấy khi uống."
 },
@@ -55081,7 +55149,8 @@
 "s": "Cân {1} g, xay vừa mịn.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cân \u00001\u0000 g, xay vừa mịn."
 },
@@ -55137,7 +55206,8 @@
 "s": "Cân {1} g, xay thô.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cân \u00001\u0000 g, xay thô."
 },
@@ -55145,7 +55215,8 @@
 "s": "Rót {1} ml nước nóng, khuấy nhẹ.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót \u00001\u0000 ml nước nóng, khuấy nhẹ."
 },
@@ -55153,7 +55224,8 @@
 "s": "Đậy nắp, ngâm 4 phút.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Đậy nắp, ngâm 4 phút."
 },
@@ -55161,7 +55233,8 @@
 "s": "Ấn chậm pít-tông xuống đáy.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Ấn chậm pít-tông xuống đáy."
 },
@@ -55169,7 +55242,8 @@
 "s": "Rót hết ra ly ngay.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót hết ra ly ngay."
 },
@@ -55177,7 +55251,8 @@
 "s": "Rót {1} ml nước nóng, khuấy 10 giây.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót \u00001\u0000 ml nước nóng, khuấy 10 giây."
 },
@@ -55185,7 +55260,8 @@
 "s": "Ngâm 1 phút.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Ngâm 1 phút."
 },
@@ -55193,7 +55269,8 @@
 "s": "Ấn nhẹ 30 giây.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Ấn nhẹ 30 giây."
 },
@@ -55241,7 +55318,8 @@
 "s": "Cân {1} g, xay vừa mịn, không mịn bằng espresso.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Cân \u00001\u0000 g, xay vừa mịn, không mịn bằng espresso."
 },
@@ -55249,7 +55327,8 @@
 "s": "Đổ nước dưới van an toàn, cho cà phê đầy giỏ, không nén.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Đổ nước dưới van an toàn, cho cà phê đầy giỏ, không nén."
 },
@@ -55257,7 +55336,8 @@
 "s": "Vặn chặt, đặt lửa nhỏ.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Vặn chặt, đặt lửa nhỏ."
 },
@@ -55265,7 +55345,8 @@
 "s": "Tắt lửa khi cà phê bắt đầu xì bọt.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Tắt lửa khi cà phê bắt đầu xì bọt."
 },
@@ -55273,7 +55354,8 @@
 "s": "Rót ra ly ngay.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Rót ra ly ngay."
 },
@@ -55377,7 +55459,8 @@
 "s": "4–6 giờ",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "4–6 giờ"
 },
@@ -55385,7 +55468,8 @@
 "s": "Làm ướt bã với {1} ml nước, nghỉ 10–15 phút.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Làm ướt bã với \u00001\u0000 ml nước, nghỉ 10–15 phút."
 },
@@ -55393,7 +55477,8 @@
 "s": "Chỉnh van 1 giọt mỗi giây, nhỏ 4–6 giờ.",
 "k": "j",
 "f": [
-"quay-pha.html"
+"quay-pha.html",
+"tim-gu.html"
 ],
 "c": "Chỉnh van 1 giọt mỗi giây, nhỏ 4–6 giờ."
 },
@@ -56347,8 +56432,7 @@
 "s": "Hương thơm",
 "k": "j",
 "f": [
-"quay-pha.html",
-"tim-gu.html"
+"quay-pha.html"
 ],
 "c": "Hương thơm"
 },
@@ -64929,8 +65013,8 @@
 ],
 "c": "\u00001\u0000, \u00002\u0000, pha \u00003\u0000"
 },
-"e253408cc": {
-"s": "Sáu câu hỏi ngắn để tìm dòng cà phê MeDili hợp với cách bạn uống, kèm giá theo lượng dùng và công thức pha phin hoặc máy.",
+"52fbdca13": {
+"s": "Sáu câu hỏi ngắn để tìm dòng cà phê MeDili hợp với cách bạn uống, kèm giá theo lượng dùng và công thức cho chín cách pha: phin, espresso, moka, pour-over, máy pha lọc, ép Pháp, AeroPress, cold brew, cold drip.",
 "k": "a",
 "f": [
 "tim-gu.html"
@@ -64961,8 +65045,8 @@
 ],
 "c": "Tìm gu <em>cà phê của bạn.</em>"
 },
-"bf2b8103a": {
-"s": "Sáu câu hỏi ngắn về cách bạn uống cà phê. Không có đáp án đúng, chỉ có ly cà phê đúng gu. Kết quả gợi ý một dòng cà phê MeDili, kèm giá theo lượng dùng và công thức pha.",
+"3123addb4": {
+"s": "Sáu câu hỏi ngắn về cách bạn uống cà phê. Không có đáp án đúng, chỉ có ly cà phê đúng gu. Kết quả gợi ý một dòng cà phê MeDili, kèm giá theo lượng dùng và công thức theo đúng cách bạn pha: phin, espresso, moka, pour-over, máy pha lọc, ép Pháp, AeroPress, cold brew hay cold drip.",
 "k": "h",
 "f": [
 "tim-gu.html"
@@ -65201,6 +65285,46 @@
 ],
 "c": "Tỷ lệ 5:5 đưa hương Arabica lên rõ nhất trong dòng Blend. Phù hợp với người uống"
 },
+"24bea0144": {
+"s": "IV. Dòng đặc sản",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "IV. Dòng đặc sản"
+},
+"4e7e50673": {
+"s": "Giống Arabica lai, dễ uống, phù hợp với cao nguyên Việt Nam. Dành cho khách muốn Arabica dễ uống.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Giống Arabica lai, dễ uống, phù hợp với cao nguyên Việt Nam. Dành cho khách muốn"
+},
+"64918d242": {
+"s": "Robusta Di Linh thân rõ, ngọt rang. Dành cho quán và người pha cần một dòng Robusta cao cấp dễ lên công thức.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Robusta Di Linh thân rõ, ngọt rang. Dành cho quán và người pha cần một dòng Robu"
+},
+"6afc1200c": {
+"s": "Robusta sơ chế Honey, thân dày, hậu ngọt. Dành cho người uống hằng ngày thích Robusta đậm, hậu ngọt.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Robusta sơ chế Honey, thân dày, hậu ngọt. Dành cho người uống hằng ngày thích Ro"
+},
+"ef0741124": {
+"s": "Arabica Cầu Đất chua thanh vừa, ngọt sạch. Dành cho khách muốn Arabica Cầu Đất cân bằng, dễ đổi cách pha.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Arabica Cầu Đất chua thanh vừa, ngọt sạch. Dành cho khách muốn Arabica Cầu Đất c"
+},
 "02de63002": {
 "s": "Bạn pha cà phê bằng gì?",
 "k": "j",
@@ -65209,13 +65333,13 @@
 ],
 "c": "Bạn pha cà phê bằng gì?"
 },
-"78f449edf": {
-"s": "MeDili rang riêng cho phin và cho máy.",
+"3032ef07e": {
+"s": "Mỗi cách pha cần cỡ xay và công thức riêng.",
 "k": "j",
 "f": [
 "tim-gu.html"
 ],
-"c": "MeDili rang riêng cho phin và cho máy."
+"c": "Mỗi cách pha cần cỡ xay và công thức riêng."
 },
 "cdd1c3ad7": {
 "s": "Pha phin truyền thống",
@@ -65232,6 +65356,54 @@
 "tim-gu.html"
 ],
 "c": "Ở nhà, văn phòng hoặc quầy pha"
+},
+"1ca610207": {
+"s": "Pha trên bếp, kiểu Ý",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Pha trên bếp, kiểu Ý"
+},
+"47193303c": {
+"s": "Pha cả bình cho văn phòng, khách sạn",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Pha cả bình cho văn phòng, khách sạn"
+},
+"40d863207": {
+"s": "French press, ngâm rồi ấn",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "French press, ngâm rồi ấn"
+},
+"663fe1522": {
+"s": "Ngâm rồi ấn qua giấy lọc",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Ngâm rồi ấn qua giấy lọc"
+},
+"7dfa0aacb": {
+"s": "Ngâm lạnh qua đêm",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Ngâm lạnh qua đêm"
+},
+"e6e559ce0": {
+"s": "Nhỏ giọt lạnh nhiều giờ",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Nhỏ giọt lạnh nhiều giờ"
 },
 "0fc2773fe": {
 "s": "Bạn thích ly cà phê đậm cỡ nào?",
@@ -65537,37 +65709,341 @@
 ],
 "c": "Giá sỉ cấp 2 · trên 20 kg/tháng"
 },
-"53a6a3be4": {
-"s": "18 g bột xay mịn, nén đều.",
+"c7ac6e520": {
+"s": "Mốc của Hướng dẫn pha MeDili: 25 g cà phê, 80 ml nước, tỷ lệ 1:3,2.",
 "k": "j",
 "f": [
 "tim-gu.html"
 ],
-"c": "18 g bột xay mịn, nén đều."
+"c": "Mốc của Hướng dẫn pha MeDili: 25 g cà phê, 80 ml nước, tỷ lệ 1:3,2."
 },
-"fddc0054c": {
-"s": "Chiết 36 g trong 25–30 giây.",
+"4841c5396": {
+"s": "Mốc phổ biến của espresso hiện nay: 18 g bột ra 36 g, tỷ lệ 1:2, trong 25–30 giây, áp suất 9 bar.",
 "k": "j",
 "f": [
 "tim-gu.html"
 ],
-"c": "Chiết 36 g trong 25–30 giây."
+"c": "Mốc phổ biến của espresso hiện nay: 18 g bột ra 36 g, tỷ lệ 1:2, trong 25–30 giâ"
 },
-"bf895ebc9": {
-"s": "Vị gắt thì xay thô hơn, vị nhạt thì xay mịn hơn.",
+"714074c70": {
+"s": "Mốc của Quầy pha MeDili: 18 g cà phê, 120 ml nước. Bình cỡ khác vẫn giữ nguyên tắc: bột đầy giỏ, nước dưới van an toàn.",
 "k": "j",
 "f": [
 "tim-gu.html"
 ],
-"c": "Vị gắt thì xay thô hơn, vị nhạt thì xay mịn hơn."
+"c": "Mốc của Quầy pha MeDili: 18 g cà phê, 120 ml nước. Bình cỡ khác vẫn giữ nguyên t"
 },
-"f4756b9e7": {
-"s": "Thân vị",
+"2f4579445": {
+"s": "Mốc của Hướng dẫn pha MeDili: 15 g cà phê, 240 ml nước, tỷ lệ 1:16. Chuẩn vàng SCA cho cà phê lọc là 55 g mỗi lít, khoảng 1:18.",
 "k": "j",
 "f": [
 "tim-gu.html"
 ],
-"c": "Thân vị"
+"c": "Mốc của Hướng dẫn pha MeDili: 15 g cà phê, 240 ml nước, tỷ lệ 1:16. Chuẩn vàng S"
+},
+"b8611838c": {
+"s": "Chuẩn vàng SCA: 55 g cà phê mỗi lít nước, nước 92–96 °C.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Chuẩn vàng SCA: 55 g cà phê mỗi lít nước, nước 92–96 °C."
+},
+"6a2e04bb4": {
+"s": "Mốc của Quầy pha MeDili: 20 g cà phê, 300 ml nước, tỷ lệ 1:15.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Mốc của Quầy pha MeDili: 20 g cà phê, 300 ml nước, tỷ lệ 1:15."
+},
+"2d1be04ac": {
+"s": "Khoảng 2 phút",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khoảng 2 phút"
+},
+"8e3107b79": {
+"s": "Mốc của Quầy pha MeDili: 15 g cà phê, 200 ml nước, khoảng 1:13.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Mốc của Quầy pha MeDili: 15 g cà phê, 200 ml nước, khoảng 1:13."
+},
+"64820acca": {
+"s": "Mốc của Hướng dẫn pha MeDili: cốt 1:8, khi uống pha 1 phần cốt với 1 phần nước. Cốt đậy kín trong ngăn mát, dùng trong 3 ngày.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Mốc của Hướng dẫn pha MeDili: cốt 1:8, khi uống pha 1 phần cốt với 1 phần nước. "
+},
+"30691c8d6": {
+"s": "Mốc của Quầy pha MeDili: tỷ lệ 1:10, khoảng 1 giọt mỗi giây.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Mốc của Quầy pha MeDili: tỷ lệ 1:10, khoảng 1 giọt mỗi giây."
+},
+"385d6937f": {
+"s": "Thêm đường tùy gu, khuấy tan khi cà phê còn nóng.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Thêm đường tùy gu, khuấy tan khi cà phê còn nóng."
+},
+"7a3e585b4": {
+"s": "35–45 giây",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "35–45 giây"
+},
+"a8cbee79a": {
+"s": "20–25 giây",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "20–25 giây"
+},
+"b950f68d0": {
+"s": "Lungo",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Lungo"
+},
+"46393c863": {
+"s": "Ristretto",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Ristretto"
+},
+"1d3609304": {
+"s": "Cà phê sữa máy",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Cà phê sữa máy"
+},
+"65a0b01f9": {
+"s": "Chiết khoảng {1} g espresso trong {2}.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Chiết khoảng \u00001\u0000 g espresso trong \u00002\u0000."
+},
+"74a8ecaed": {
+"s": "Khuấy espresso với 25–30 ml sữa đặc. Uống đá thì rót vào ly có khoảng 120 g đá.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khuấy espresso với 25–30 ml sữa đặc. Uống đá thì rót vào ly có khoảng 120 g đá."
+},
+"9d4a3b923": {
+"s": "Mốc của Quầy pha MeDili cho bạc xỉu: 20 g cà phê, 60 ml nước, 40 ml sữa đặc, 80 ml sữa tươi, khoảng 120 g đá.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Mốc của Quầy pha MeDili cho bạc xỉu: 20 g cà phê, 60 ml nước, 40 ml sữa đặc, 80 "
+},
+"1360e42aa": {
+"s": "Cho khoảng 30 ml sữa đặc vào ly trước khi đặt phin.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Cho khoảng 30 ml sữa đặc vào ly trước khi đặt phin."
+},
+"728de96ea": {
+"s": "Khuấy đều, rót vào ly có khoảng 120 g đá.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khuấy đều, rót vào ly có khoảng 120 g đá."
+},
+"71f2b1528": {
+"s": "Uống nóng thì dùng khoảng 25 ml sữa đặc, không cần đá.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Uống nóng thì dùng khoảng 25 ml sữa đặc, không cần đá."
+},
+"7c639bffc": {
+"s": "Lọc bỏ bã, giữ lạnh.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Lọc bỏ bã, giữ lạnh."
+},
+"670ab084b": {
+"s": "Khi uống: 100 ml cốt, 100 ml sữa tươi, khoảng 100 g đá.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khi uống: 100 ml cốt, 100 ml sữa tươi, khoảng 100 g đá."
+},
+"7d40b2ca5": {
+"s": "Khi uống: 100 ml cốt, {1} ml nước, khoảng 100 g đá.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khi uống: 100 ml cốt, \u00001\u0000 ml nước, khoảng 100 g đá."
+},
+"f23b660c8": {
+"s": "Khi uống: rót 100 ml cốt lên khoảng 100 g đá, không pha thêm nước.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khi uống: rót 100 ml cốt lên khoảng 100 g đá, không pha thêm nước."
+},
+"2fb738235": {
+"s": "Khuấy cốt với 20–30 ml sữa đặc trước khi thêm đá.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khuấy cốt với 20–30 ml sữa đặc trước khi thêm đá."
+},
+"8101b7151": {
+"s": "Thích nhẹ hơn thì thêm khoảng 60 ml nước nóng.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Thích nhẹ hơn thì thêm khoảng 60 ml nước nóng."
+},
+"b00c19f88": {
+"s": "Muốn đậm hơn, tắt lửa sớm khi được khoảng 90 ml.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Muốn đậm hơn, tắt lửa sớm khi được khoảng 90 ml."
+},
+"160a979e6": {
+"s": "Rót cà phê vào 120 ml sữa tươi đánh nóng 60–65 °C.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Rót cà phê vào 120 ml sữa tươi đánh nóng 60–65 °C."
+},
+"8086adc07": {
+"s": "Đặt giấy lọc vào giỏ, tráng bằng nước nóng.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Đặt giấy lọc vào giỏ, tráng bằng nước nóng."
+},
+"803a93c9c": {
+"s": "Cho {1} g cà phê, lắc nhẹ cho mặt bột phẳng.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Cho \u00001\u0000 g cà phê, lắc nhẹ cho mặt bột phẳng."
+},
+"3374b1762": {
+"s": "Đổ 1 lít nước vào bình chứa, bấm pha.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Đổ 1 lít nước vào bình chứa, bấm pha."
+},
+"7545c34de": {
+"s": "Pha xong, lắc nhẹ bình cho đều rồi rót ra ly.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Pha xong, lắc nhẹ bình cho đều rồi rót ra ly."
+},
+"bc7d8dce4": {
+"s": "Tỷ lệ này đậm hơn Chuẩn vàng SCA, hợp với khách quen ly đậm.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Tỷ lệ này đậm hơn Chuẩn vàng SCA, hợp với khách quen ly đậm."
+},
+"bc74d0d29": {
+"s": "Chưa uống ngay thì rót sang bình giữ nhiệt, không để lâu trên đế hâm.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Chưa uống ngay thì rót sang bình giữ nhiệt, không để lâu trên đế hâm."
+},
+"e62556946": {
+"s": "Rót chậm theo vòng xoắn ốc, chia 2–3 lần cho đủ {1} ml.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Rót chậm theo vòng xoắn ốc, chia 2–3 lần cho đủ \u00001\u0000 ml."
+},
+"11c4daafb": {
+"s": "Cho {1} ml nước đá vào ngăn trên.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Cho \u00001\u0000 ml nước đá vào ngăn trên."
+},
+"bdf7a0000": {
+"s": "Rót lên đá, dùng lạnh.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Rót lên đá, dùng lạnh."
+},
+"d70cf1580": {
+"s": "Mỗi ly thêm 20–30 ml sữa đặc, khuấy tan.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Mỗi ly thêm 20–30 ml sữa đặc, khuấy tan."
+},
+"adc12620c": {
+"s": "Pha 1 phần cold drip với 1 phần sữa tươi lạnh.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Pha 1 phần cold drip với 1 phần sữa tươi lạnh."
+},
+"6dc528187": {
+"s": "Thêm sữa tươi nóng bằng lượng cà phê.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Thêm sữa tươi nóng bằng lượng cà phê."
 },
 "d5924d294": {
 "s": "Chưa chọn câu nào",
@@ -65625,6 +66101,30 @@
 ],
 "c": "TÌM GU MEDILI\nPhù hợp nhất: \u00001\u0000 (\u00002\u0000%)\nLựa chọn thứ hai: \u00003\u0000 (\u00004\u0000%)\nCách pha: \u00005"
 },
+"ea34491c0": {
+"s": "<1>{1}</1><2>{2} đ/kg</2><3>Chưa gồm 8% VAT và phí vận chuyển. Túi 1 kg hoặc 5 kg.</3>",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "<span class=\"k\">\u00001\u0000</span><b>\u00002\u0000 đ/kg</b><span class=\"note\">Chưa gồm 8% VAT và p"
+},
+"35ff8aefb": {
+"s": "<1>Giá lẻ · dưới 5 kg</1><2>{1} đ/kg</2><3>Chưa gồm 8% VAT và phí vận chuyển. Chưa có giá sỉ, MeDili sẽ báo giá khi đặt hàng.</3>",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "<span class=\"k\">Giá lẻ · dưới 5 kg</span><b>\u00001\u0000 đ/kg</b><span class=\"note\">Chưa "
+},
+"3af205310": {
+"s": "<1>Đang bán · Liên hệ để mua</1><2>Giá theo từng lô, MeDili sẽ báo giá khi đặt hàng.</2>",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "<span class=\"k\">Đang bán · Liên hệ để mua</span><span class=\"note\">Giá theo từng"
+},
 "1b395b852": {
 "s": "{1} trên 5",
 "k": "a",
@@ -65632,6 +66132,22 @@
 "tim-gu.html"
 ],
 "c": ""
+},
+"6e600dbdb": {
+"s": "Khi đặt hàng, chọn <1>{1}</1> và xay tại nhà theo cỡ xay ở trên.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khi đặt hàng, chọn <b>\u00001\u0000</b> và xay tại nhà theo cỡ xay ở trên."
+},
+"184d9dc68": {
+"s": "Khi đặt hàng, chọn <1>{1}</1>.",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "Khi đặt hàng, chọn <b>\u00001\u0000</b>."
 },
 "15f542b16": {
 "s": "Gu của bạn",
@@ -65649,21 +66165,13 @@
 ],
 "c": "<strong>\u00002\u0000%</strong> hợp với câu trả lời của bạn"
 },
-"ea34491c0": {
-"s": "<1>{1}</1><2>{2} đ/kg</2><3>Chưa gồm 8% VAT và phí vận chuyển. Túi 1 kg hoặc 5 kg.</3>",
-"k": "j",
-"f": [
-"tim-gu.html"
-],
-"c": "<span class=\"k\">\u00006\u0000</span><b>\u00007\u0000 đ/kg</b><span class=\"note\">Chưa gồm 8% VAT và p"
-},
 "becbe71be": {
 "s": "Lựa chọn thứ hai: {1} ({2}%)",
 "k": "j",
 "f": [
 "tim-gu.html"
 ],
-"c": "Lựa chọn thứ hai: \u00008\u0000 (\u00009\u0000%)"
+"c": "Lựa chọn thứ hai: \u00007\u0000 (\u00008\u0000%)"
 },
 "4b04f6149": {
 "s": "Công thức {1}",
@@ -65671,7 +66179,15 @@
 "f": [
 "tim-gu.html"
 ],
-"c": "Công thức \u000010\u0000"
+"c": "Công thức \u00009\u0000"
+},
+"02a6a19aa": {
+"s": "<1>Xem cỡ xay chi tiết</1><2>Quầy pha MeDili</2>",
+"k": "j",
+"f": [
+"tim-gu.html"
+],
+"c": "<a class=\"lnk\" href=\"\u000015\u0000\">Xem cỡ xay chi tiết</a><a class=\"lnk\" href=\"quay-pha."
 },
 "9bfa0e60b": {
 "s": "Nhận tư vấn và đặt hàng",
@@ -65681,13 +66197,13 @@
 ],
 "c": "Nhận tư vấn và đặt hàng"
 },
-"6e10935c9": {
-"s": "Xem ở Phòng chọn mua",
+"c0e77688f": {
+"s": "<1>Xem trang sản phẩm</1><2>Xem ở Phòng chọn mua</2>",
 "k": "j",
 "f": [
 "tim-gu.html"
 ],
-"c": "Xem ở Phòng chọn mua"
+"c": "<a class=\"btn\" href=\"\u000017\u0000\">Xem trang sản phẩm</a><a class=\"btn\" href=\"mua-hang.h"
 },
 "5f4f8371e": {
 "s": "Khách: {1}{2}",

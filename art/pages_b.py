@@ -267,7 +267,7 @@ function paintCup(){const s=st.ans[1]===undefined?.6:QUESTIONS[1].opts[st.ans[1]
 const c=mix(mix([176,120,66],[58,30,16],s),[226,196,160],mk),cr=mix([214,170,112],[150,96,50],s);
 const cup=$('cup');cup.style.setProperty('--coffee',`rgb(${c})`);cup.style.setProperty('--crema',`rgb(${cr})`)}
 function renderPicks(){$('picks').innerHTML=st.ans.length?st.ans.map((a,i)=>`<li>${escH(QUESTIONS[i].opts[a].t)}</li>`).join(''):'<li class="em">Chưa chọn câu nào</li>'}
-function renderTable(top){let g='',rows='';PRODUCTS.forEach(p=>{if(p.group!==g){g=p.group;rows+=`<tr class="grp"><td colspan="4">${escH(g)}</td></tr>`}
+function renderTable(top){let g='',rows='';PRODUCTS.filter(p=>p.prices&&p.prices[1]!=null).forEach(p=>{if(p.group!==g){g=p.group;rows+=`<tr class="grp"><td colspan="4">${escH(g)}</td></tr>`}
 rows+=`<tr class="${p.id===top?'top':''}"><th scope="row">${p.id===top?'★ ':''}${escH(p.name)}</th><td class="n">${money(p.prices[0])}</td><td class="n">${money(p.prices[1])}</td><td class="n">${money(p.prices[2])}</td></tr>`});
 $('price-table').innerHTML=`<thead><tr><th scope="col">Sản phẩm</th><th scope="col" class="n">Giá lẻ<small>dưới 5 kg</small></th><th scope="col" class="n">Sỉ cấp 1<small>5–20 kg/tháng</small></th><th scope="col" class="n">Sỉ cấp 2<small>trên 20 kg/tháng</small></th></tr></thead><tbody>${rows}</tbody>`}
 function renderQuestion(){const q=QUESTIONS[st.i];
@@ -281,20 +281,30 @@ function choose(n){st.ans[st.i]=n;renderPicks();if(st.i===1||st.i===3)paintCup()
 $('panel').querySelectorAll('.qopt').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===n)));
 setTimeout(()=>{st.i++;if(st.i<QUESTIONS.length){renderQuestion();$('panel').querySelector('.qopt').focus()}else renderResult()},170)}
 function renderResult(){const R=scoreAnswers(st.ans),b=R[0],s2=R[1],p=b.p,brew=QUESTIONS[0].opts[st.ans[0]].t,vi=st.ans[5],vol=QUESTIONS[5].opts[vi];
+const C=recipe(QUESTIONS[0].opts[st.ans[0]].v,st.ans[1],st.ans[3]),pr=p.prices?p.prices[vi]:null,dots=v=>Math.round(v/20);
 const txt=`TÌM GU MEDILI\nPhù hợp nhất: ${p.name} (${b.pct}%)\nLựa chọn thứ hai: ${s2.p.name} (${s2.pct}%)\nCách pha: ${brew}\nNhu cầu: ${vol.t}/tháng\nTrả lời: ${st.ans.map((a,i)=>QUESTIONS[i].opts[a].t).join(', ')}`;
+const quote=pr!=null?`<div class="quote2"><span class="k">${escH(vol.label)}</span><b>${money(pr)} đ/kg</b><span class="note">Chưa gồm 8% VAT và phí vận chuyển. Túi 1 kg hoặc 5 kg.</span></div>`
+:p.prices?`<div class="quote2"><span class="k">Giá lẻ · dưới 5 kg</span><b>${money(p.prices[0])} đ/kg</b><span class="note">Chưa gồm 8% VAT và phí vận chuyển. Chưa có giá sỉ, MeDili sẽ báo giá khi đặt hàng.</span></div>`
+:`<div class="quote2"><span class="k">Đang bán · Liên hệ để mua</span><span class="note">Giá theo từng lô, MeDili sẽ báo giá khi đặt hàng.</span></div>`;
 $('panel').innerHTML=`<p class="k">Gu của bạn</p><h2 class="p-h2" style="margin:4px 0 2px">${escH(p.name)}</h2>
 <p class="match"><strong>${b.pct}%</strong> hợp với câu trả lời của bạn</p><p><b>${escH(p.notes)}.</b> ${escH(p.why)}</p>
-<dl class="prof">${Object.entries(profile(p)).map(([k,v])=>`<div><dt>${escH(k)}</dt><dd aria-label="${v} trên 5">${[1,2,3,4,5].map(n=>`<i class="${n<=v?'on':''}"></i>`).join('')}</dd></div>`).join('')}</dl>
-<div class="quote2"><span class="k">${escH(vol.label)}</span><b>${money(p.prices[vi])} đ/kg</b><span class="note">Chưa gồm 8% VAT và phí vận chuyển. Túi 1 kg hoặc 5 kg.</span></div>
+<dl class="prof">${p.bars.map((v,i)=>`<div><dt>${escH(BAR_N[i])}</dt><dd aria-label="${dots(v)} trên 5">${[1,2,3,4,5].map(n=>`<i class="${n<=dots(v)?'on':''}"></i>`).join('')}</dd></div>`).join('')}</dl>
+${quote}
 <p class="note">Lựa chọn thứ hai: ${escH(s2.p.name)} (${s2.pct}%)</p>
-<div class="rc"><p class="k">Công thức ${escH(brew.toLowerCase())}</p><ol>${RECIPES[p.brew].map(x=>`<li>${escH(x)}</li>`).join('')}</ol></div>
+<div class="rc"><p class="k">Công thức ${escH(C.t)}</p>
+<dl class="rkv">${C.kv.map(([a,v])=>`<div><dt>${escH(a)}</dt><dd>${escH(v)}</dd></div>`).join('')}</dl>
+<ol>${C.st.map(x=>`<li>${escH(x)}</li>`).join('')}</ol>
+${C.add.length?`<ul class="radd">${C.add.map(x=>`<li>${escH(x)}</li>`).join('')}</ul>`:''}
+<p class="std">${escH(C.std)}</p>
+${C.wb?`<p class="note">Khi đặt hàng, chọn <b>${escH(C.g)}</b> và xay tại nhà theo cỡ xay ở trên.</p>`:`<p class="note">Khi đặt hàng, chọn <b>${escH(C.g)}</b>.</p>`}
+<div class="lnks"><a class="lnk" href="${C.u}">Xem cỡ xay chi tiết</a><a class="lnk" href="quay-pha.html">Quầy pha MeDili</a></div></div>
 <div class="order"><p class="k">Nhận tư vấn và đặt hàng</p><div class="p-form"><div class="row2">
 <label for="ld-n">Họ tên<input id="ld-n" autocomplete="name" maxlength="80"></label>
 <label for="ld-p">Số điện thoại hoặc Zalo<input id="ld-p" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="0901234567"></label></div>
 <pre class="msg" id="ld-msg"></pre>
 <div class="cta" style="margin-top:0"><a class="btn main off" id="ld-gf" target="_blank" rel="noopener" aria-disabled="true">Mở phiếu gửi MeDili</a><button class="btn" type="button" id="ld-cp">Sao chép tin nhắn</button><a class="btn" href="${ZALO}" target="_blank" rel="noopener">Nhắn Zalo</a></div>
 <p class="fstat" id="ld-st" role="status"></p></div></div>
-<div class="cta"><a class="btn" href="mua-hang.html">Xem ở Phòng chọn mua</a><button type="button" class="btn ghost" id="again">Làm lại</button></div>`;
+<div class="cta"><a class="btn" href="${p.f}">Xem trang sản phẩm</a><a class="btn" href="mua-hang.html">Xem ở Phòng chọn mua</a><button type="button" class="btn ghost" id="again">Làm lại</button></div>`;
 renderTable(p.id);$('panel').querySelector('h2').setAttribute('tabindex','-1');$('panel').querySelector('h2').focus();
 const sync=()=>{const nm=$('ld-n').value.trim(),ph=$('ld-p').value.replace(/[\s.()-]/g,''),full=txt+(nm?`\nKhách: ${nm}${ph?' | '+ph:''}`:'');$('ld-msg').textContent=full;
 const g=$('ld-gf');if(nm&&/^(0\d{9,10}|\+\d{8,15})$/.test(ph)){const q=encodeURIComponent;g.href=FORM+'&'+FN.name+'='+q(nm)+'&'+FN.phone+'='+q(ph)+'&'+FN.txt+'='+q(full);g.classList.remove('off');g.removeAttribute('aria-disabled')}else{g.removeAttribute('href');g.classList.add('off');g.setAttribute('aria-disabled','true')}};
@@ -325,8 +335,16 @@ TG_CSS = '''
 .match{margin:0;color:var(--muted)}.match strong{font:800 1.6rem var(--display);color:var(--accent);margin-right:4px}
 .prof{display:grid;gap:4px;margin:4px 0}.prof div{display:grid;grid-template-columns:110px auto;gap:10px;align-items:center}
 .prof dt{font-size:.88rem;color:var(--muted)}.prof dd{margin:0;display:flex;gap:4px}.prof dd i{width:22px;height:8px;border-radius:4px;background:var(--tint)}.prof dd i.on{background:var(--accent)}
-.quote2{display:grid;gap:2px;background:var(--tint);border-radius:12px;padding:12px 14px}.quote2 b{font:800 2rem var(--display);color:var(--accent)}
+.quote2{display:grid;gap:2px;background:var(--tint);border-radius:12px;padding:12px 14px}.quote2 b{font:800 clamp(1.5rem,7.2vw,2rem) var(--display);color:var(--accent);word-break:keep-all}
 .rc ol{margin:4px 0 0;padding-left:20px}.rc li{margin-bottom:3px}
+.rc{display:grid;gap:6px}.rc>*{min-width:0}
+.rkv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:2px 0}
+@media (max-width:560px){.rkv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rkv div{background:var(--tint);border-radius:10px;padding:8px 10px;display:grid;gap:1px;align-content:start;min-width:0}
+.rkv dt{font-size:.76rem;color:var(--muted)}.rkv dd{margin:0;font-weight:700;font-size:.92rem;line-height:1.35;overflow-wrap:anywhere}
+.radd{margin:0;padding-left:20px}.radd li{margin-bottom:3px}
+.rc .std{margin:2px 0;font-size:.86rem;color:var(--muted);border-left:3px solid var(--accent);padding-left:10px}
+.rc .lnks{margin:0}
 .order{border-top:1px solid var(--rule);padding-top:10px;margin-top:4px;display:grid;gap:8px}
 .btn.off{opacity:.55;cursor:not-allowed}
 .ptab th small{display:block;font-weight:400;color:var(--muted);font-size:.74rem}
@@ -340,7 +358,7 @@ TG_CSS = '''
 
 def tim_gu(tg_js_data):
     body = head('MeDili · Tìm gu cà phê', 'Tìm gu <em>cà phê của bạn.</em>',
-                'Sáu câu hỏi ngắn về cách bạn uống cà phê. Không có đáp án đúng, chỉ có ly cà phê đúng gu. Kết quả gợi ý một dòng cà phê MeDili, kèm giá theo lượng dùng và công thức pha.')
+                'Sáu câu hỏi ngắn về cách bạn uống cà phê. Không có đáp án đúng, chỉ có ly cà phê đúng gu. Kết quả gợi ý một dòng cà phê MeDili, kèm giá theo lượng dùng và công thức theo đúng cách bạn pha: phin, espresso, moka, pour-over, máy pha lọc, ép Pháp, AeroPress, cold brew hay cold drip.')
     body += '''
 <section class="quizw">
  <div class="box qp" id="panel" aria-live="polite"></div>
@@ -361,7 +379,7 @@ def tim_gu(tg_js_data):
     js = (f"const ZALO={ZALO!r},FORM={FORM!r},FN={{name:{FORM_F['name']!r},phone:{FORM_F['phone']!r},txt:{FORM_F['txt']!r}}};\n"
           + tg_js_data + TG_UI)
     return doc('tim-gu.html', 'Tìm gu cà phê MeDili',
-               'Sáu câu hỏi ngắn để tìm dòng cà phê MeDili hợp với cách bạn uống, kèm giá theo lượng dùng và công thức pha phin hoặc máy.',
+               'Sáu câu hỏi ngắn để tìm dòng cà phê MeDili hợp với cách bạn uống, kèm giá theo lượng dùng và công thức cho chín cách pha: phin, espresso, moka, pour-over, máy pha lọc, ép Pháp, AeroPress, cold brew, cold drip.',
                body, css=TG_CSS, js=js, wrap_cls='wrap pg')
 
 

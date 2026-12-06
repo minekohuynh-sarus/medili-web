@@ -1,0 +1,307 @@
+{
+ "<1>Xem cỡ xay chi tiết</1><2>Quầy pha MeDili</2>": {
+  "en": "<1>See grind size in detail</1><2>MeDili Brew Bar</2>",
+  "ja": "<1>挽き目を詳しく見る</1><2>MeDiliブリューバー</2>",
+  "zh": "<1>查看研磨度详情</1><2>MeDili冲煮吧台</2>"
+ },
+ "Cho {1} ml nước đá vào ngăn trên.": {
+  "en": "Put {1} ml of ice water in the top chamber.",
+  "ja": "上段に氷水を{1} ml入れる。",
+  "zh": "在上壶加入{1} ml冰水。"
+ },
+ "Cho khoảng 30 ml sữa đặc vào ly trước khi đặt phin.": {
+  "en": "Put about 30 ml of condensed milk in the glass before setting the phin on top.",
+  "ja": "フィンをのせる前に、グラスに練乳を約30 ml入れる。",
+  "zh": "放上滴滤壶之前，先在杯中加入约30 ml炼乳。"
+ },
+ "Rót cà phê vào 120 ml sữa tươi đánh nóng 60–65 °C.": {
+  "en": "Pour the coffee into 120 ml of fresh milk steamed to 60–65 °C.",
+  "ja": "60〜65 °Cに温めた牛乳120 mlにコーヒーを注ぐ。",
+  "zh": "将咖啡倒入加热至60–65 °C的120 ml鲜奶中。"
+ },
+ "Khi đặt hàng, chọn <1>{1}</1>.": {
+  "en": "When ordering, choose <1>{1}</1>.",
+  "ja": "ご注文の際は<1>{1}</1>をお選びください。",
+  "zh": "下单时请选择<1>{1}</1>。"
+ },
+ "Pha trên bếp, kiểu Ý": {
+  "en": "Brewed on the stove, Italian style",
+  "ja": "コンロで淹れるイタリア式",
+  "zh": "在炉上煮，意式风格"
+ },
+ "Cà phê sữa máy": {
+  "en": "Espresso with condensed milk",
+  "ja": "練乳入りエスプレッソ",
+  "zh": "炼乳意式咖啡"
+ },
+ "IV. Dòng đặc sản": {
+  "en": "IV. Specialty line",
+  "ja": "IV. スペシャルティライン",
+  "zh": "IV. 特色系列"
+ },
+ "Khoảng 2 phút": {
+  "en": "About 2 minutes",
+  "ja": "約2分",
+  "zh": "约2分钟"
+ },
+ "Mốc của Hướng dẫn pha MeDili: 15 g cà phê, 240 ml nước, tỷ lệ 1:16. Chuẩn vàng SCA cho cà phê lọc là 55 g mỗi lít, khoảng 1:18.": {
+  "en": "MeDili Brewing Guide benchmark: 15 g coffee, 240 ml water, ratio 1:16. The SCA Golden Cup for filter coffee is 55 g per litre, about 1:18.",
+  "ja": "MeDili抽出ガイドの目安：コーヒー15 g、湯240 ml、比率1:16。フィルターコーヒーのSCAゴールデンカップ基準は1リットルあたり55 g、約1:18です。",
+  "zh": "MeDili冲煮指南基准：咖啡15 g、水240 ml，粉水比1:16。SCA滤泡咖啡金杯标准为每升55 g，约1:18。"
+ },
+ "Khuấy cốt với 20–30 ml sữa đặc trước khi thêm đá.": {
+  "en": "Stir the concentrate with 20–30 ml of condensed milk before adding ice.",
+  "ja": "氷を入れる前に、原液に練乳20〜30 mlを混ぜる。",
+  "zh": "加冰前，将原液与20–30 ml炼乳搅匀。"
+ },
+ "Mỗi cách pha cần cỡ xay và công thức riêng.": {
+  "en": "Each brewing method needs its own grind size and recipe.",
+  "ja": "淹れ方ごとに挽き目とレシピが異なります。",
+  "zh": "每种冲煮方式都需要各自的研磨度和配方。"
+ },
+ "Mốc của Quầy pha MeDili: tỷ lệ 1:10, khoảng 1 giọt mỗi giây.": {
+  "en": "MeDili Brew Bar benchmark: ratio 1:10, about 1 drop per second.",
+  "ja": "MeDiliブリューバーの目安：比率1:10、1秒に約1滴。",
+  "zh": "MeDili冲煮吧台基准：粉水比1:10，约每秒1滴。"
+ },
+ "Sáu câu hỏi ngắn về cách bạn uống cà phê. Không có đáp án đúng, chỉ có ly cà phê đúng gu. Kết quả gợi ý một dòng cà phê MeDili, kèm giá theo lượng dùng và công thức theo đúng cách bạn pha: phin, espresso, moka, pour-over, máy pha lọc, ép Pháp, AeroPress, cold brew hay cold drip.": {
+  "en": "Six short questions about how you drink coffee. There are no right answers, only the cup that suits your taste. The result suggests a MeDili coffee, with prices by usage and a recipe for the way you brew: phin, espresso, moka pot, pour-over, drip machine, French press, AeroPress, cold brew or cold drip.",
+  "ja": "コーヒーの飲み方についての6つの短い質問。正解はありません。あるのは、あなたの好みに合う一杯だけです。結果では、使用量に応じた価格と、あなたの淹れ方（フィン、エスプレッソ、モカポット、ハンドドリップ、コーヒーメーカー、フレンチプレス、エアロプレス、コールドブリュー、コールドドリップ）に合わせたレシピとともに、MeDiliのコーヒーをご提案します。",
+  "zh": "关于您喝咖啡习惯的六个简短问题。没有标准答案，只有合您口味的那杯咖啡。结果会推荐一款MeDili咖啡，并附按用量计算的价格和适合您冲煮方式的配方：滴滤壶、意式浓缩、摩卡壶、手冲、滴滤咖啡机、法压壶、爱乐压、冷萃或冰滴。"
+ },
+ "Đổ 1 lít nước vào bình chứa, bấm pha.": {
+  "en": "Fill the reservoir with 1 litre of water and press brew.",
+  "ja": "タンクに水を1リットル入れ、抽出ボタンを押す。",
+  "zh": "在水箱中加入1升水，按下冲煮键。"
+ },
+ "<1>Giá lẻ · dưới 5 kg</1><2>{1} đ/kg</2><3>Chưa gồm 8% VAT và phí vận chuyển. Chưa có giá sỉ, MeDili sẽ báo giá khi đặt hàng.</3>": {
+  "en": "<1>Retail price · under 5 kg</1><2>{1} VND/kg</2><3>Excludes 8% VAT and shipping. No wholesale price yet; MeDili will quote when you order.</3>",
+  "ja": "<1>小売価格 · 5 kg未満</1><2>{1} VND/kg</2><3>8%のVATと送料は含まれていません。卸価格はまだありません。ご注文時にMeDiliがお見積もりします。</3>",
+  "zh": "<1>零售价 · 不足5公斤</1><2>{1} VND/公斤</2><3>不含8%增值税和运费。暂无批发价，下单时由MeDili报价。</3>"
+ },
+ "Thêm đường tùy gu, khuấy tan khi cà phê còn nóng.": {
+  "en": "Add sugar to taste and stir to dissolve while the coffee is still hot.",
+  "ja": "お好みで砂糖を加え、コーヒーが熱いうちに混ぜて溶かす。",
+  "zh": "按口味加糖，趁咖啡还热时搅拌溶化。"
+ },
+ "<1>Đang bán · Liên hệ để mua</1><2>Giá theo từng lô, MeDili sẽ báo giá khi đặt hàng.</2>": {
+  "en": "<1>On sale · Contact us to buy</1><2>Priced by lot; MeDili will quote when you order.</2>",
+  "ja": "<1>販売中・ご購入はお問い合わせ</1><2>価格はロットごとに決まります。ご注文時にMeDiliがお見積もりします。</2>",
+  "zh": "<1>在售 · 联系购买</1><2>价格按批次而定，下单时由MeDili报价。</2>"
+ },
+ "French press, ngâm rồi ấn": {
+  "en": "Steep, then press the plunger",
+  "ja": "浸してからプランジャーを押し下げる",
+  "zh": "先浸泡，再压下滤网"
+ },
+ "Ristretto": {
+  "en": "Ristretto",
+  "ja": "リストレット",
+  "zh": "短萃浓缩"
+ },
+ "Pha cả bình cho văn phòng, khách sạn": {
+  "en": "A full carafe for offices and hotels",
+  "ja": "オフィスやホテル向けにポットでまとめて抽出",
+  "zh": "为办公室、酒店整壶冲煮"
+ },
+ "Mốc phổ biến của espresso hiện nay: 18 g bột ra 36 g, tỷ lệ 1:2, trong 25–30 giây, áp suất 9 bar.": {
+  "en": "Today's common espresso benchmark: 18 g of coffee yields 36 g, a 1:2 ratio, in 25–30 seconds at 9 bar.",
+  "ja": "現在一般的なエスプレッソの目安：粉18 gから36 gを抽出、比率1:2、25〜30秒、圧力9 bar。",
+  "zh": "当前常见的意式浓缩基准：18 g咖啡粉萃取出36 g，比例1:2，25–30秒，压力9 bar。"
+ },
+ "Giống Arabica lai, dễ uống, phù hợp với cao nguyên Việt Nam. Dành cho khách muốn Arabica dễ uống.": {
+  "en": "A hybrid Arabica variety, easy to drink, well suited to Vietnam's highlands. For customers who want an easy-drinking Arabica.",
+  "ja": "Arabicaの交配種で飲みやすく、ベトナムの高原に適しています。飲みやすいArabicaを求めるお客様に。",
+  "zh": "Arabica杂交品种，易入口，适合越南高原。适合想要易入口Arabica的顾客。"
+ },
+ "Sáu câu hỏi ngắn để tìm dòng cà phê MeDili hợp với cách bạn uống, kèm giá theo lượng dùng và công thức cho chín cách pha: phin, espresso, moka, pour-over, máy pha lọc, ép Pháp, AeroPress, cold brew, cold drip.": {
+  "en": "Six short questions to find the MeDili coffee that suits the way you drink, with prices by usage and recipes for nine brewing methods: phin, espresso, moka pot, pour-over, drip machine, French press, AeroPress, cold brew and cold drip.",
+  "ja": "6つの短い質問で、あなたの飲み方に合うMeDiliのコーヒーを見つけます。使用量に応じた価格と、9つの淹れ方（フィン、エスプレッソ、モカポット、ハンドドリップ、コーヒーメーカー、フレンチプレス、エアロプレス、コールドブリュー、コールドドリップ）のレシピ付き。",
+  "zh": "六个简短问题，帮您找到适合您饮用习惯的MeDili咖啡，附按用量计算的价格和九种冲煮方式的配方：滴滤壶、意式浓缩、摩卡壶、手冲、滴滤咖啡机、法压壶、爱乐压、冷萃、冰滴。"
+ },
+ "Mốc của Hướng dẫn pha MeDili: cốt 1:8, khi uống pha 1 phần cốt với 1 phần nước. Cốt đậy kín trong ngăn mát, dùng trong 3 ngày.": {
+  "en": "MeDili Brewing Guide benchmark: concentrate at 1:8; to serve, mix 1 part concentrate with 1 part water. Keep the concentrate sealed in the fridge and use within 3 days.",
+  "ja": "MeDili抽出ガイドの目安：原液は1:8で、飲むときは原液1に対し水1で割ります。原液はふたをして冷蔵室で保存し、3日以内に飲みきってください。",
+  "zh": "MeDili冲煮指南基准：原液1:8，饮用时以1份原液兑1份水。原液密封冷藏，3天内饮用完。"
+ },
+ "Robusta Di Linh thân rõ, ngọt rang. Dành cho quán và người pha cần một dòng Robusta cao cấp dễ lên công thức.": {
+  "en": "Robusta Di Linh with clear body and roasted sweetness. For cafés and baristas who need a premium Robusta that is easy to build recipes with.",
+  "ja": "ボディがはっきりし、焙煎由来の甘さのあるRobusta Di Linh。レシピに組み込みやすい高品質なRobustaを求めるカフェとバリスタに。",
+  "zh": "醇厚感明显、带烘焙甜感的Robusta Di Linh。适合需要一款易于设计配方的高端Robusta的咖啡馆和咖啡师。"
+ },
+ "Chiết khoảng {1} g espresso trong {2}.": {
+  "en": "Extract about {1} g of espresso in {2}.",
+  "ja": "{2}で約{1} gのエスプレッソを抽出します。",
+  "zh": "在{2}内萃取约{1}克意式浓缩。"
+ },
+ "Ngâm rồi ấn qua giấy lọc": {
+  "en": "Steep, then press through a paper filter",
+  "ja": "浸してからペーパーフィルターで押し出す",
+  "zh": "先浸泡，再通过滤纸压出"
+ },
+ "Khi uống: 100 ml cốt, 100 ml sữa tươi, khoảng 100 g đá.": {
+  "en": "To serve: 100 ml concentrate, 100 ml fresh milk, about 100 g of ice.",
+  "ja": "飲むとき：原液100 ml、牛乳100 ml、氷約100 g。",
+  "zh": "饮用时：原液100 ml、鲜奶100 ml、冰约100 g。"
+ },
+ "Mốc của Quầy pha MeDili: 20 g cà phê, 300 ml nước, tỷ lệ 1:15.": {
+  "en": "MeDili Brew Bar benchmark: 20 g coffee, 300 ml water, ratio 1:15.",
+  "ja": "MeDiliブリューバーの目安：コーヒー20 g、湯300 ml、比率1:15。",
+  "zh": "MeDili冲煮吧台基准：咖啡20 g、水300 ml，粉水比1:15。"
+ },
+ "Robusta sơ chế Honey, thân dày, hậu ngọt. Dành cho người uống hằng ngày thích Robusta đậm, hậu ngọt.": {
+  "en": "Honey-processed Robusta, full body, sweet aftertaste. For everyday drinkers who like a strong Robusta with a sweet aftertaste.",
+  "ja": "Honey精製のRobusta、しっかりしたボディ、甘い余韻。毎日飲む方で、濃く甘い余韻のRobustaが好きな方に。",
+  "zh": "Honey处理的Robusta，醇厚，回甘。适合每天喝咖啡、喜欢浓郁回甘Robusta的人。"
+ },
+ "Thêm sữa tươi nóng bằng lượng cà phê.": {
+  "en": "Add hot fresh milk equal to the amount of coffee.",
+  "ja": "コーヒーと同量の温めた牛乳を加える。",
+  "zh": "加入与咖啡等量的热鲜奶。"
+ },
+ "Khi đặt hàng, chọn <1>{1}</1> và xay tại nhà theo cỡ xay ở trên.": {
+  "en": "When ordering, choose <1>{1}</1> and grind at home to the grind size above.",
+  "ja": "ご注文の際は<1>{1}</1>を選び、上記の挽き目でご自宅で挽いてください。",
+  "zh": "下单时请选择<1>{1}</1>，并在家按上面的研磨度研磨。"
+ },
+ "Mốc của Quầy pha MeDili: 18 g cà phê, 120 ml nước. Bình cỡ khác vẫn giữ nguyên tắc: bột đầy giỏ, nước dưới van an toàn.": {
+  "en": "MeDili Brew Bar benchmark: 18 g coffee, 120 ml water. For other pot sizes, keep the same rule: basket full of coffee, water below the safety valve.",
+  "ja": "MeDiliブリューバーの目安：コーヒー18 g、水120 ml。サイズが違うポットでも原則は同じで、バスケットは粉でいっぱいに、水は安全弁より下までです。",
+  "zh": "MeDili冲煮吧台基准：咖啡18 g、水120 ml。其他尺寸的摩卡壶也遵循同样原则：粉槽装满，水位低于安全阀。"
+ },
+ "Uống nóng thì dùng khoảng 25 ml sữa đặc, không cần đá.": {
+  "en": "For a hot cup, use about 25 ml of condensed milk and no ice.",
+  "ja": "ホットで飲む場合は練乳を約25 mlにし、氷は入れません。",
+  "zh": "喝热的话，用约25 ml炼乳，不加冰。"
+ },
+ "Khuấy đều, rót vào ly có khoảng 120 g đá.": {
+  "en": "Stir well and pour into a glass with about 120 g of ice.",
+  "ja": "よく混ぜ、氷約120 gを入れたグラスに注ぐ。",
+  "zh": "搅匀后倒入装有约120 g冰的杯中。"
+ },
+ "Khuấy espresso với 25–30 ml sữa đặc. Uống đá thì rót vào ly có khoảng 120 g đá.": {
+  "en": "Stir the espresso with 25–30 ml of condensed milk. For an iced drink, pour it into a glass with about 120 g of ice.",
+  "ja": "エスプレッソに練乳25〜30 mlを混ぜる。アイスにする場合は、氷約120 gを入れたグラスに注ぐ。",
+  "zh": "将意式浓缩与25–30 ml炼乳搅匀。喝冰的话，倒入装有约120 g冰的杯中。"
+ },
+ "Pha xong, lắc nhẹ bình cho đều rồi rót ra ly.": {
+  "en": "When brewing finishes, swirl the carafe gently and pour into cups.",
+  "ja": "抽出が終わったらポットを軽く揺すって均一にし、カップに注ぐ。",
+  "zh": "冲煮完成后，轻摇咖啡壶使其均匀，再倒入杯中。"
+ },
+ "Lọc bỏ bã, giữ lạnh.": {
+  "en": "Filter out the grounds and keep it cold.",
+  "ja": "粉をこして取り除き、冷やしておく。",
+  "zh": "滤去咖啡渣，冷藏保存。"
+ },
+ "Khi uống: 100 ml cốt, {1} ml nước, khoảng 100 g đá.": {
+  "en": "To serve: 100 ml concentrate, {1} ml water, about 100 g of ice.",
+  "ja": "飲むとき：原液100 ml、水{1} ml、氷約100 g。",
+  "zh": "饮用时：原液100 ml、水{1} ml、冰约100 g。"
+ },
+ "Ngâm lạnh qua đêm": {
+  "en": "Steeped cold overnight",
+  "ja": "冷水で一晩浸す",
+  "zh": "冷水浸泡一夜"
+ },
+ "Cho {1} g cà phê, lắc nhẹ cho mặt bột phẳng.": {
+  "en": "Add {1} g of coffee and shake gently to level the grounds.",
+  "ja": "コーヒーを{1} g入れ、軽く揺すって表面を平らにする。",
+  "zh": "加入{1} g咖啡，轻摇使粉面平整。"
+ },
+ "Đặt giấy lọc vào giỏ, tráng bằng nước nóng.": {
+  "en": "Place a paper filter in the basket and rinse it with hot water.",
+  "ja": "バスケットにペーパーフィルターをセットし、お湯ですすぐ。",
+  "zh": "将滤纸放入滤篮，用热水冲洗。"
+ },
+ "Thích nhẹ hơn thì thêm khoảng 60 ml nước nóng.": {
+  "en": "For a lighter cup, add about 60 ml of hot water.",
+  "ja": "軽めが好みなら、お湯を約60 ml足す。",
+  "zh": "喜欢淡一些的话，加入约60 ml热水。"
+ },
+ "Mốc của Quầy pha MeDili: 15 g cà phê, 200 ml nước, khoảng 1:13.": {
+  "en": "MeDili Brew Bar benchmark: 15 g coffee, 200 ml water, about 1:13.",
+  "ja": "MeDiliブリューバーの目安：コーヒー15 g、湯200 ml、約1:13。",
+  "zh": "MeDili冲煮吧台基准：咖啡15 g、水200 ml，约1:13。"
+ },
+ "Pha 1 phần cold drip với 1 phần sữa tươi lạnh.": {
+  "en": "Mix 1 part cold drip with 1 part cold fresh milk.",
+  "ja": "コールドドリップ1に対し、冷たい牛乳1の割合で合わせる。",
+  "zh": "以1份冰滴咖啡兑1份冷鲜奶。"
+ },
+ "Muốn đậm hơn, tắt lửa sớm khi được khoảng 90 ml.": {
+  "en": "For a stronger cup, take it off the heat early, at about 90 ml.",
+  "ja": "より濃くしたい場合は、約90 ml出たところで早めに火を止める。",
+  "zh": "想更浓的话，萃取到约90 ml时提早关火。"
+ },
+ "Chuẩn vàng SCA: 55 g cà phê mỗi lít nước, nước 92–96 °C.": {
+  "en": "SCA Golden Cup: 55 g of coffee per litre of water, water at 92–96 °C.",
+  "ja": "SCAゴールデンカップ基準：水1リットルあたりコーヒー55 g、湯温92〜96 °C。",
+  "zh": "SCA金杯标准：每升水55 g咖啡，水温92–96 °C。"
+ },
+ "Lungo": {
+  "en": "Lungo",
+  "ja": "ルンゴ",
+  "zh": "长萃浓缩"
+ },
+ "Chưa uống ngay thì rót sang bình giữ nhiệt, không để lâu trên đế hâm.": {
+  "en": "If you won't drink it right away, move it to a thermal carafe instead of leaving it on the warming plate.",
+  "ja": "すぐに飲まない場合は保温ポットに移し、保温プレートの上に長く置かないでください。",
+  "zh": "如果不立即饮用，请倒入保温壶，不要长时间放在保温板上。"
+ },
+ "Tỷ lệ này đậm hơn Chuẩn vàng SCA, hợp với khách quen ly đậm.": {
+  "en": "This ratio is stronger than the SCA Golden Cup, for drinkers used to a strong cup.",
+  "ja": "この比率はSCAゴールデンカップ基準より濃く、濃いコーヒーに慣れた方向けです。",
+  "zh": "此比例比SCA金杯标准更浓，适合习惯喝浓咖啡的人。"
+ },
+ "Rót lên đá, dùng lạnh.": {
+  "en": "Pour over ice and serve cold.",
+  "ja": "氷の上に注ぎ、冷たいうちに飲む。",
+  "zh": "倒在冰上，冰凉饮用。"
+ },
+ "<1>Xem trang sản phẩm</1><2>Xem ở Phòng chọn mua</2>": {
+  "en": "<1>See product page</1><2>See in the Buying Room</2>",
+  "ja": "<1>商品ページを見る</1><2>購入ルームで見る</2>",
+  "zh": "<1>查看商品页面</1><2>在选购室查看</2>"
+ },
+ "Mốc của Hướng dẫn pha MeDili: 25 g cà phê, 80 ml nước, tỷ lệ 1:3,2.": {
+  "en": "MeDili Brewing Guide benchmark: 25 g coffee, 80 ml water, ratio 1:3.2.",
+  "ja": "MeDili抽出ガイドの目安：コーヒー25 g、湯80 ml、比率1:3.2。",
+  "zh": "MeDili冲煮指南基准：咖啡25 g、水80 ml，粉水比1:3.2。"
+ },
+ "Mỗi ly thêm 20–30 ml sữa đặc, khuấy tan.": {
+  "en": "Add 20–30 ml of condensed milk per cup and stir to dissolve.",
+  "ja": "1杯につき練乳20〜30 mlを加え、混ぜて溶かす。",
+  "zh": "每杯加入20–30 ml炼乳，搅拌溶化。"
+ },
+ "Rót chậm theo vòng xoắn ốc, chia 2–3 lần cho đủ {1} ml.": {
+  "en": "Pour slowly in a spiral, in 2–3 pours, up to {1} ml.",
+  "ja": "らせんを描くようにゆっくり、2〜3回に分けて合計{1} mlまで注ぎます。",
+  "zh": "以螺旋方式慢慢注水，分2–3次注满{1}毫升。"
+ },
+ "Nhỏ giọt lạnh nhiều giờ": {
+  "en": "Cold water drips for hours",
+  "ja": "冷水を何時間もかけて滴下",
+  "zh": "冷水慢滴数小时"
+ },
+ "Arabica Cầu Đất chua thanh vừa, ngọt sạch. Dành cho khách muốn Arabica Cầu Đất cân bằng, dễ đổi cách pha.": {
+  "en": "Arabica Cầu Đất with moderate bright acidity and clean sweetness. For customers who want a balanced Arabica Cầu Đất that adapts to different brewing methods.",
+  "ja": "ほどよい爽やかな酸味とすっきりした甘さのArabica Cầu Đất。バランスがよく、淹れ方を変えやすいArabica Cầu Đấtを求めるお客様に。",
+  "zh": "明亮酸质适中、甜感干净的Arabica Cầu Đất。适合想要平衡、易于变换冲煮方式的Arabica Cầu Đất的顾客。"
+ },
+ "Khi uống: rót 100 ml cốt lên khoảng 100 g đá, không pha thêm nước.": {
+  "en": "To serve: pour 100 ml of concentrate over about 100 g of ice, with no added water.",
+  "ja": "飲むとき：原液100 mlを氷約100 gの上に注ぎ、水は加えない。",
+  "zh": "饮用时：将100 ml原液倒在约100 g冰上，不再加水。"
+ },
+ "tim-gu.html::Nước": {
+  "en": "Water",
+  "ja": "水",
+  "zh": "水"
+ },
+ "Mốc của Quầy pha MeDili cho bạc xỉu: 20 g cà phê, 60 ml nước, 40 ml sữa đặc, 80 ml sữa tươi, khoảng 120 g đá.": {
+  "en": "MeDili Brew Bar benchmark for bạc xỉu: 20 g coffee, 60 ml water, 40 ml condensed milk, 80 ml fresh milk, about 120 g of ice.",
+  "ja": "MeDiliブリューバーのバクシウの目安：コーヒー20 g、湯60 ml、練乳40 ml、牛乳80 ml、氷約120 g。",
+  "zh": "MeDili冲煮吧台bạc xỉu基准：咖啡20 g、水60 ml、炼乳40 ml、鲜奶80 ml、冰约120 g。"
+ }
+}

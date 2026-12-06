@@ -6,6 +6,7 @@ from kit import *
 import ill, pages_a, pages_b, chiet, coldbrew, traichin, visinh, huong, banhxe, phanbiet, nhanxanh, cuahang, congthuc, anhvuon, huongdan, donghanh, chinhsach, thanhtoan, tintuc, lenmentuthan
 import clipvuon   # phim giới thiệu vườn trên trang chủ (chị Ngân 03/12/2026)
 import coxay   # Cỡ xay và định lượng, mục Rang & pha (chị Ngân 06/12/2026)
+import timgu   # Tìm gu: chín cách pha, công thức chuẩn theo cách pha (chị Ngân 06/12/2026)
 import sanpham, caidat   # dữ liệu sửa ở trang quản trị medili.vn/quan-tri: art/data/san-pham.json, cai-dat.json (27/11/2026)
 
 os.makedirs(OUT, exist_ok=True)
@@ -65,6 +66,8 @@ tgp = json.loads(subprocess.run(['node', '-e', TG_DATA.split('const QUESTIONS')[
 idmap = {'p-rc': 'pc', 'p-rp': 'pp', 'm-rc': 'mc', 'm-rp': 'mp', 'm-rs': 'ms', 'p-ap': 'pa', 'm-ap': 'ma', 'b-91': 'b91', 'b-82': 'b82', 'b-73': 'b73', 'b-55': 'b55'}
 for x in tgp:
     assert [v // 1000 for v in x['prices']] == P[idmap[x['id']]]['p'], x['id']
+TG_DATA = timgu.patch(TG_DATA, cuahang.products(P))   # thêm cách pha, dòng đang bán, công thức theo cách pha
+timgu.check(TG_DATA)   # mọi tổ hợp câu trả lời đều ra hai dòng và đủ công thức
 
 # ---------- thời gian đọc của hai bài đã có ----------
 def page_words(f):
