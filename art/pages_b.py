@@ -63,7 +63,7 @@ ART = {
         cat='Pha chế', h1='Phin và nhịp rơi <em>của thời gian.</em>', title='Phin và nhịp rơi của thời gian',
         dek='Vì sao một dụng cụ nhỏ lại tạo ra một khoảng chờ rất Việt Nam.', svg=ill.phin,
         body='''
-<p>Một chiếc phin, vài muỗng cà phê, một ấm nước vừa sôi. Rồi ai cũng phải chờ. Giọt đầu tiên rơi xuống ly sau chừng một phút, cả lượt pha mất bốn đến năm phút. Không có nút nào bấm cho nhanh hơn. Khoảng chờ ấy là một phần của ly cà phê Việt Nam.</p>
+<p>Một chiếc phin, vài muỗng cà phê, một ấm nước vừa sôi. Rồi ai cũng phải chờ. Giọt đầu tiên rơi xuống ly sau chừng một phút, cả lượt pha mất sáu đến tám phút. Không có nút nào bấm cho nhanh hơn. Khoảng chờ ấy là một phần của ly cà phê Việt Nam.</p>
 <h2>Một dòng chảy có chủ đích</h2>
 <p>Pha phin không chỉ là làm theo một công thức. Nước đi qua lớp cà phê đủ chậm để người pha kịp nhìn, kịp ngửi và kịp chờ. Trong lúc đó, nước kéo ra vị đậm, vị đắng, độ ngọt và mùi thơm của hạt rang.</p>
 <p>Không có một con số chung cho mọi loại cà phê. Độ xay, lượng cà phê, nhiệt độ nước và lực nén ảnh hưởng lẫn nhau:</p>
@@ -76,9 +76,10 @@ ART = {
 <p>Vì vậy, hãy xem công thức là điểm xuất phát. Mỗi lần chỉ đổi một yếu tố, rồi nếm lại.</p>
 <p>Muốn thấy vì sao một nấc xay hay vài độ nước lại đổi vị cả ly, hãy thử <a class="lnk" href="chiet-xuat.html">Cỗ máy Chiết xuất</a>: chọn phin, vặn từng núm và xem acid, đường, chất đắng lần lượt rời hạt.</p>
 <div class="rbox"><h3>Công thức phin khởi đầu của MeDili</h3><ol>
-<li>20–25 g bột xay vừa, nén nhẹ.</li>
-<li>Rót 20 ml nước 92–95 °C, ủ 30 giây.</li>
-<li>Rót thêm khoảng 60–80 ml, chờ 4–5 phút.</li>
+<li>Tráng phin và ly bằng nước sôi cho nóng đều.</li>
+<li>Cho 25 g cà phê xay vừa thô vào phin, lắc nhẹ cho mặt bột phẳng, đặt nắp gài lên, không nén chặt.</li>
+<li>Rót khoảng 20 ml nước 90–96 °C, ủ 2–3 phút cho bột nở.</li>
+<li>Rót thêm khoảng 60 ml, đậy nắp, chờ cà phê nhỏ giọt hết trong 3–5 phút.</li>
 </ol><p class="note" style="margin:8px 0 0">Ly quá đắng thì xay thô hơn một chút. Ly nhạt thì xay mịn hơn hoặc thêm vài gram cà phê.</p></div>
 <h2>Cách nếm chậm hơn</h2>
 <p>Khi cà phê còn ấm, hãy nếm một ngụm nhỏ trước khi thêm đá hay sữa. Để ý ba điều:</p>

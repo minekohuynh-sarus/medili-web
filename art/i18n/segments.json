@@ -28027,13 +28027,13 @@
 ],
 "c": "Giữ liều cố định, chỉnh độ xay trước. Shot chảy dưới 22 giây: xay mịn hơn. Trên "
 },
-"5ed8a7c00": {
-"s": "Giữ lạnh, dùng trong 7 ngày. Xay thô để nước trong, dễ lọc.",
+"13c16fd55": {
+"s": "Giữ lạnh, dùng trong 3 ngày. Xay thô để nước trong, dễ lọc.",
 "k": "j",
 "f": [
 "cong-thuc-pha.html"
 ],
-"c": "Giữ lạnh, dùng trong 7 ngày. Xay thô để nước trong, dễ lọc."
+"c": "Giữ lạnh, dùng trong 3 ngày. Xay thô để nước trong, dễ lọc."
 },
 "1ce52c509": {
 "s": "Tráng giấy lọc bằng nước nóng trước khi cho cà phê vào để bỏ mùi giấy.",
@@ -38000,7 +38000,8 @@
 "s": "Tráng phin và ly bằng nước sôi cho nóng đều.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"journal-phin.html"
 ],
 "c": "Tráng phin và ly bằng nước sôi cho nóng đều."
 },
@@ -38008,7 +38009,8 @@
 "s": "Cho 25 g cà phê xay vừa thô vào phin, lắc nhẹ cho mặt bột phẳng, đặt nắp gài lên, không nén chặt.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"journal-phin.html"
 ],
 "c": "Cho 25 g cà phê xay vừa thô vào phin, lắc nhẹ cho mặt bột phẳng, đặt nắp gài lên"
 },
@@ -38017,6 +38019,7 @@
 "k": "h",
 "f": [
 "huong-dan-pha.html",
+"journal-phin.html",
 "tim-gu.html"
 ],
 "c": "Rót khoảng 20 ml nước 90–96 °C, ủ 2–3 phút cho bột nở."
@@ -38025,7 +38028,8 @@
 "s": "Rót thêm khoảng 60 ml, đậy nắp, chờ cà phê nhỏ giọt hết trong 3–5 phút.",
 "k": "h",
 "f": [
-"huong-dan-pha.html"
+"huong-dan-pha.html",
+"journal-phin.html"
 ],
 "c": "Rót thêm khoảng 60 ml, đậy nắp, chờ cà phê nhỏ giọt hết trong 3–5 phút."
 },
@@ -39929,8 +39933,8 @@
 ],
 "c": "Phin và nhịp rơi <em>của thời gian.</em>"
 },
-"23cedac55": {
-"s": "Một chiếc phin, vài muỗng cà phê, một ấm nước vừa sôi. Rồi ai cũng phải chờ. Giọt đầu tiên rơi xuống ly sau chừng một phút, cả lượt pha mất bốn đến năm phút. Không có nút nào bấm cho nhanh hơn. Khoảng chờ ấy là một phần của ly cà phê Việt Nam.",
+"79b588570": {
+"s": "Một chiếc phin, vài muỗng cà phê, một ấm nước vừa sôi. Rồi ai cũng phải chờ. Giọt đầu tiên rơi xuống ly sau chừng một phút, cả lượt pha mất sáu đến tám phút. Không có nút nào bấm cho nhanh hơn. Khoảng chờ ấy là một phần của ly cà phê Việt Nam.",
 "k": "h",
 "f": [
 "journal-phin.html"
@@ -40016,30 +40020,6 @@
 "journal-phin.html"
 ],
 "c": "Công thức phin khởi đầu của MeDili"
-},
-"3918d4e08": {
-"s": "20–25 g bột xay vừa, nén nhẹ.",
-"k": "h",
-"f": [
-"journal-phin.html"
-],
-"c": "20–25 g bột xay vừa, nén nhẹ."
-},
-"55224ba75": {
-"s": "Rót 20 ml nước 92–95 °C, ủ 30 giây.",
-"k": "h",
-"f": [
-"journal-phin.html"
-],
-"c": "Rót 20 ml nước 92–95 °C, ủ 30 giây."
-},
-"7aae79217": {
-"s": "Rót thêm khoảng 60–80 ml, chờ 4–5 phút.",
-"k": "h",
-"f": [
-"journal-phin.html"
-],
-"c": "Rót thêm khoảng 60–80 ml, chờ 4–5 phút."
 },
 "7c2b19676": {
 "s": "Ly quá đắng thì xay thô hơn một chút. Ly nhạt thì xay mịn hơn hoặc thêm vài gram cà phê.",
