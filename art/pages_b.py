@@ -6,6 +6,59 @@ from pages_a import head, contact_methods, loc_cards
 
 # ---------- bài viết ----------
 ART = {
+    # Bài mới (chị Ngân 06/12/2026): biên tập lại bài Facebook về cà phê single origin thành bài Kiến thức của MeDili, viết lại bằng lời MeDili,
+    # thêm vùng Di Linh, mùa hái, các dòng single origin và blend của MeDili. Nguồn chỉ ghi "Nguồn tổng hợp".
+    'journal-single-origin.html': dict(
+        cat='Nguồn gốc', h1='Cà phê single\u00a0origin <em>là gì?</em>', title='Cà phê single origin là gì',
+        dek='Một vườn, một mùa, một ly. Vì sao cà phê từ một nguồn gốc kể được chuyện của vùng đất.', svg=ill.donnguon,
+        body='''
+<p>Trên bao cà phê đặc sản, bạn hay gặp chữ <b>single origin</b>, tạm dịch là cà phê đơn nguồn gốc. Đó là cà phê đến từ một nơi duy nhất: một quốc gia, một vùng, một nông trại, có khi chỉ một lô trong vườn, và không phối với cà phê nơi khác. Nghe đơn giản, nhưng chính điều ấy làm nên bốn nét riêng của dòng cà phê này: nơi chốn, vị rõ nét, nguồn gốc rõ ràng và mùa vụ.</p>
+<h2>Một nơi chốn, một chữ ký</h2>
+<p>Hương vị cà phê được định hình từ nơi cây lớn lên: độ cao, thổ nhưỡng, khí hậu, giống cây và cách sơ chế. Khi giữ riêng một nguồn gốc, những dấu ấn ấy còn nguyên trong ly.</p>
+<p>Blend thì ngược lại: người rang phối nhiều nguồn để có một ly cân bằng. Có thể hình dung single origin là một giọng hát, còn blend là một dàn hợp xướng.</p>
+<p>Cà Sẻ Di Linh là một ví dụ gần gũi: giống Robusta cổ của cao nguyên Di Linh, nơi cà phê được trồng ở độ cao khoảng 900–1.000 m, khí hậu mát, mùa mưa và mùa khô rõ rệt.</p>
+@@PH_CHUM@@
+<h2>Mỗi vùng cho một ly khác</h2>
+<p>Đặt vài ly single origin cạnh nhau, bạn sẽ thấy nơi chốn hiện ra trong vị. Vài ví dụ quen thuộc trong giới cà phê đặc sản:</p>
+<ul>
+<li><b>Ethiopia:</b> thường thơm hoa, cam chanh, gợi vị quả mọng.</li>
+<li><b>Colombia:</b> thường có caramel, trái cây đỏ, vị cân bằng.</li>
+<li><b>Sumatra (Indonesia):</b> thường có mùi đất, thảo mộc, thân dày.</li>
+</ul>
+<p>Ngay ở Lâm Đồng cũng vậy. Arabica Cầu Đất thường gợi trái cây sáng, cam quýt và caramel. Robusta Di Linh đậm hơn, nghiêng về ca cao đen, caramel rang và hạt rang.</p>
+<p>Chữ “thường” ở đây rất quan trọng. Vị thật của từng lô còn tùy mùa vụ, cách sơ chế và mức rang.</p>
+<h2>Biết rõ từ vườn đến ly</h2>
+<p>Single origin đúng nghĩa thì truy được nguồn gốc. Một bao cà phê tốt trả lời được ba câu hỏi:</p>
+<ul>
+<li><b>Ai trồng:</b> nông trại, người trồng hoặc trạm sơ chế.</li>
+<li><b>Ở đâu:</b> quốc gia, vùng trồng và độ cao.</li>
+<li><b>Làm thế nào:</b> giống cây và cách sơ chế, như Washed, Honey hay Natural.</li>
+</ul>
+<p>Với dòng Cà Sẻ của MeDili, ba câu trả lời là: vùng trồng của MeDili tại Di Linh, giống Cà Sẻ, và cách sơ chế ghi ngay trên tên dòng, như Robusta Honey Di Linh. Natural, Honey và Washed khác nhau ra sao, bạn xem trong bài <a class="lnk" href="journal-tu-qua.html">Từ trái cà phê đến hương vị</a>.</p>
+<h2>Cà phê là trái cây, nên có mùa</h2>
+<p>Hạt cà phê là hạt của một loại quả. Mỗi vùng chín vào thời điểm riêng, thường một đến hai vụ mỗi năm. Ở Di Linh, hoa nở khoảng tháng 3 thì đến tháng 11 mới vào mùa hái. MeDili chia mùa hái làm ba lượt, từ tháng 11 đến đầu tháng 1, để hái trái vừa chín.</p>
+<p>Nhân xanh giữ hương tốt nhất trong khoảng một năm sau thu hoạch. Nếu bao bì có ghi niên vụ hay ngày thu hoạch, hãy để ý: cà phê vụ mới thường cho ly tươi sáng hơn.</p>
+@@ST_MUA@@
+<h2>Single origin hay blend?</h2>
+<p>Không có lựa chọn nào hơn hẳn. Mỗi loại hợp với một cách uống.</p>
+<div class="tw"><table class="sob"><thead><tr><td></td><th scope="col">Single origin</th><th scope="col">Blend</th></tr></thead><tbody>
+<tr><th scope="row">Nguồn gốc</th><td>Một quốc gia, một vùng hoặc một nông trại</td><td>Phối từ hai nguồn trở lên</td></tr>
+<tr><th scope="row">Vị</th><td>Rõ nét, đổi theo từng vụ</td><td>Cân bằng, ổn định quanh năm</td></tr>
+<tr><th scope="row">Hợp nhất với</th><td>Phin, pour-over hoặc espresso, uống đen</td><td>Espresso pha sữa, cà phê sữa</td></tr>
+</tbody></table></div>
+<p>Mức rang cũng góp phần. Rang sáng thì nguồn gốc lên tiếng rõ. Rang càng đậm, vị rang càng lấn át dấu ấn vùng đất.</p>
+@@PH_RANG@@
+<p>MeDili làm cả hai. Các dòng single origin đang bán gồm <a class="lnk" href="sp-fine-robusta-di-linh.html">Fine Robusta Di Linh</a>, <a class="lnk" href="sp-fine-robusta-honey-di-linh.html">Robusta Honey Di Linh</a> và <a class="lnk" href="sp-arabica-cau-dat.html">Arabica Cầu Đất</a>, bạn liên hệ MeDili để mua. Các dòng blend như <a class="lnk" href="sp-blend-medili.html">Blend MeDili</a> và <a class="lnk" href="sp-may-blend-premium-7-3.html">Máy Blend 7:3</a> cho ly cân bằng, hợp pha máy và pha sữa.</p>
+<div class="rbox"><h3>Ba mẹo khi nếm single origin</h3><ol>
+<li>Pha phin, pour-over hoặc espresso, rồi nếm đen trước khi thêm đường hay sữa.</li>
+<li>Đọc bao bì: nguồn gốc, cách sơ chế và niên vụ cho biết ly cà phê sẽ ra sao.</li>
+<li>Nếm cùng một dòng qua hai vụ để thấy cà phê đổi theo mùa.</li>
+</ol></div>
+<blockquote>Một vườn, một mùa, một ly.</blockquote>
+<p class="note">Nguồn tổng hợp.</p>''',
+        rel=[('journal-tu-qua.html', 'Từ trái cà phê đến hương vị', 'Natural, Honey, Washed khác nhau ở lớp nào của trái.'),
+             ('trai-chin.html', 'Cỗ máy Trái chín', 'Từ hoa đến trái chín, Brix, hái chọn hay hái tuốt.'),
+             ('mua-hang.html', 'Phòng chọn mua', 'Chọn single origin hoặc blend hợp cách pha của bạn.')]),
     'journal-phin.html': dict(
         cat='Pha chế', h1='Phin và nhịp rơi <em>của thời gian.</em>', title='Phin và nhịp rơi của thời gian',
         dek='Vì sao một dụng cụ nhỏ lại tạo ra một khoảng chờ rất Việt Nam.', svg=ill.phin,
@@ -98,7 +151,10 @@ def mins(htm):
 def article(fname, a, cards):
     a = dict(a, body=a['body'].replace('@@PH_HAI@@', photo('p-hai-chon.jpg', 'Bàn tay nhặt trái cà phê chín', 'Hái chọn trái chín.'))
              .replace('@@ST_SOCHE@@', strip(STRIP_SOCHE))
-             .replace('@@PH_SAN@@', photo('p-san-phoi-wide.jpg', 'Cà phê phơi trên sân giữa đồi', 'Phơi cà phê giữa đồi.', cls='pfw')))
+             .replace('@@PH_SAN@@', photo('p-san-phoi-wide.jpg', 'Cà phê phơi trên sân giữa đồi', 'Phơi cà phê giữa đồi.', cls='pfw'))
+             .replace('@@PH_CHUM@@', photo('p-robusta-chum.jpg', 'Cành Robusta chín dày trái', 'Robusta chín đỏ trên cành.'))
+             .replace('@@ST_MUA@@', strip(ST_MUA))
+             .replace('@@PH_RANG@@', photo('p-may-rang.jpg', 'Hạt cà phê vừa rang trên khay làm nguội', 'Rang tại xưởng Thôn 11.')))
     m = mins(re.sub(r'<figure.*?</figure>|<div class="pfs">.*?</div>', '', a['body'], flags=re.S))
     rel = ''.join(f'<a href="{h}"><b>{t}</b><span>{d}</span></a>' for h, t, d in a['rel'])
     others = ''.join([c for f, c in cards if f != fname][:3])
@@ -112,11 +168,30 @@ def article(fname, a, cards):
     css = ('.relw{display:grid;gap:8px}.rel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}'
            '.rel a{display:grid;gap:2px;border-top:2px solid var(--accent);padding-top:8px;color:var(--ink);text-decoration:none;min-width:0}'
            '.rel a b{font:700 1rem var(--body)}.rel a span{font-size:.88rem;color:var(--muted)}.rel a:hover b{color:var(--accent)}'
-           '@media (max-width:700px){.rel{grid-template-columns:minmax(0,1fr)}}' + FIGCSS)
+           '@media (max-width:700px){.rel{grid-template-columns:minmax(0,1fr)}}' + SOB_CSS + FIGCSS)
     return doc(fname, a['title'], a['dek'], body, css=css, wrap_cls='wrap art')
 
 
 FIGCSS = ''  # gán từ build: CSS hình trái cà phê của trang chủ
+
+# Ảnh mùa vụ cho bài single origin: trái chín dần, máy cày chở bao vào mùa, phơi giữa đồi (ảnh vườn MeDili, đã có logo chìm).
+ST_MUA = [('p-sq-chum-chin.jpg', 'Chùm cà phê có trái chín đỏ, trái vàng và trái xanh trên cùng một cành', 'Trái chín dần trên cành.'),
+          ('p-sq-duong-lo.jpg', 'Những chiếc máy cày chở bao cà phê nối đuôi trên đường lô', 'Máy cày nối đuôi trên đường lô.'),
+          ('p-sq-san-phoi.jpg', 'Cà phê phơi trên sân giữa đồi', 'Phơi cà phê giữa đồi.')]
+# Bảng so sánh single origin và blend trong bài: chữ được xuống dòng (bảng chung của web để nowrap).
+SOB_CSS = ('.p-art h2{text-wrap:balance}'
+           '.p-art .tw{margin:6px 0 18px}.p-art table.sob{font-size:.95rem;line-height:1.5;table-layout:fixed;font-variant-numeric:normal}'
+           '.p-art table.sob thead td{width:26%}.p-art table.sob thead th{width:37%}'
+           '.p-art table.sob th,.p-art table.sob td{white-space:normal;vertical-align:top;padding:9px 12px 9px 0}'
+           '.p-art table.sob thead th{font:700 .8rem/1.3 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}'
+           '.p-art table.sob tbody th{font-weight:600;color:var(--muted)}')
+# Trang Kiến thức: bài mới nhất (bài đầu tiên trong ART) nằm một hàng riêng, ảnh trái chữ phải, để lưới bài viết không lẻ một ô.
+JNEW_CSS = ('.jcards a.jnew{grid-column:1/-1;flex-direction:row}'
+            '.jcards a.jnew .th{flex:0 0 40%;aspect-ratio:auto;min-height:0;padding:14px 0}.jcards a.jnew .th svg{height:auto;max-height:280px}'
+            '.jcards a.jnew .bd{flex:1;align-content:center;padding:22px 28px}'
+            '.jcards a.jnew h3{font-size:clamp(1.6rem,2.6vw,2.1rem)}.jcards a.jnew .bd>p:not(.meta){font-size:1rem}'
+            '.jcards .jn{background:var(--accent);color:var(--on-accent);border-radius:999px;padding:2px 9px}'
+            '@media (max-width:620px){.jcards a.jnew{flex-direction:column}.jcards a.jnew .th{flex:none;aspect-ratio:3/2;padding:0}.jcards a.jnew .th svg{height:100%;max-height:none}.jcards a.jnew .bd{padding:12px 16px 16px}}')
 
 
 def jcard(href, cat, mins_txt, title, dek, svg):
@@ -156,6 +231,13 @@ def feat_chiet():
             '<span class="lnk">Mở cỗ máy →</span></div></a>')
 
 
+def jcards_html(cards):
+    # Bài đầu tiên (mới nhất) thành thẻ nổi bật một hàng riêng, có nhãn "Bài mới"; dùng ở trang Kiến thức và trang chủ (06/12/2026).
+    cs = [c for f, c in cards]
+    cs[0] = cs[0].replace('<a href=', '<a class="jnew" href=', 1).replace('<p class="meta">', '<p class="meta"><span class="jn">Bài mới</span>', 1)
+    return ''.join(cs)
+
+
 def journal(cards):
     body = head('Kiến thức cà phê · MeDili', 'Những ghi chép <em>bên tách cà phê.</em>',
                 'Kiến thức pha chế, cách nếm, chuyện vùng trồng và những mô hình để bạn tự bấm thử. Mỗi bài viết giúp bạn để ý thêm một điều mỗi lần uống cà phê.')
@@ -165,14 +247,14 @@ def journal(cards):
     body += (f'<section class="p-sec"><p class="eye">Bộ mới · từ giống đến hương</p><h2 class="p-h2" style="margin:0">Từ giống cây <em>đến bánh xe hương.</em></h2>'
              f'<p class="lead" style="margin:0">Năm cỗ máy đi theo đúng hành trình của hương vị: giống cây đặt nền, trái tích lũy tiền chất trên cây, vi sinh chuyển hóa trong bồn, lò rang mở khóa hương, và mũi người nếm gọi tên.</p>'
              f'<div class="g5k">{ks}</div></section>')
-    body += f'<section class="p-sec"><h2 class="p-h2" style="margin:0">Bài viết</h2><div class="jcards">{"".join(c for f, c in cards)}</div></section>'
+    body += f'<section class="p-sec"><h2 class="p-h2" style="margin:0">Bài viết</h2><div class="jcards">{jcards_html(cards)}</div></section>'
     mdl = ''.join(f'<a href="{h}">{icon(i)}<span><b>{t}</b><small>{d}</small></span></a>' for h, i, t, d in MODELS)
     body += (f'<section class="box p-sec"><p class="eye">Mô hình tương tác</p><h2 class="p-h2" style="margin:0">Bấm, chỉnh, <em>xem bên trong.</em></h2>'
              f'<p class="lead" style="margin:0">Mỗi cỗ máy là một bản vẽ để bạn tự chỉnh thông số. Số liệu mang tính minh họa, dùng để hiểu và làm mốc khởi đầu.</p>'
              f'<div class="mdl">{mdl}</div></section>')
     return doc('journal.html', 'Kiến thức cà phê MeDili',
                'Kiến thức cà phê của MeDili: cỗ máy chiết xuất, pha phin, từ trái cà phê đến hương vị, Di Linh trong một tách cà phê, cấu tạo trái, từ vườn đến ly, cà phê và cơ thể.',
-               body, css=FIGCSS, wrap_cls='wrap pg')
+               body, css=FIGCSS + JNEW_CSS, wrap_cls='wrap pg')
 
 
 # ---------- Tìm gu ----------

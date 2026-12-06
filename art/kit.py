@@ -53,14 +53,14 @@ GROUPS = [
     ('Vùng trồng & sản xuất', [('vung-trong.html', 'Vùng trồng Di Linh'), ('anh-vuon.html', 'Ảnh vườn'), ('vuon.html', 'Vườn 12 tháng'), ('trai-ca-phe.html', 'Cấu tạo trái'),
                                ('len-men-men-bia.html', 'Lên men bằng men bia'), ('len-men-trai-cay.html', 'Lên men cùng trái cây'),
                                ('len-men-tu-than.html', 'Lên men tự thân')]),   # clip 3D, chị Ngân yêu cầu 25/11/2026
-    ('Rang & pha', [('xuong-rang.html', 'Xưởng rang & năng lực'), ('rang.html', 'Phòng rang'), ('huong-dan-pha.html', 'Hướng dẫn pha'), ('quay-pha.html', 'Quầy pha'),
+    ('Rang & pha', [('xuong-rang.html', 'Xưởng rang & năng lực'), ('rang.html', 'Phòng rang'), ('huong-dan-pha.html', 'Hướng dẫn pha'), ('co-xay.html', 'Cỡ xay & định lượng'), ('quay-pha.html', 'Quầy pha'),
                     ('cong-thuc-pha.html', 'Cỗ máy Công thức pha'), ('cold-brew.html', 'Cỗ máy Cold Brew'), ('tim-gu.html', 'Tìm gu cà phê')]),
     ('Mua & hợp tác', [('cua-hang.html', 'Cửa hàng cà phê'), ('mua-hang.html', 'Phòng chọn mua'), ('horeca.html', 'Giải pháp HORECA'), ('dong-hanh-cung-quan.html', 'Đồng hành cùng quán'),
                        ('nhan-xanh.html', 'Chọn nhân xanh · khách sỉ'), ('gia-ca-phe.html', 'Giá cà phê hôm nay'), ('chinh-sach.html', 'Chính sách MeDili'), ('giao-hang.html', 'Giao hàng & đổi trả'),
                        ('gio-hang.html', 'Giỏ hàng'), ('thanh-toan.html', 'Thanh toán'), ('tim-kiem.html', 'Tìm kiếm')]),
     ('Kiến thức cà phê', [('journal.html', 'Tất cả bài viết'), ('tin-tuc.html', 'Tin tức hằng ngày'), ('chiet-xuat.html', 'Cỗ máy Chiết xuất'), ('phan-biet-ca-phe.html', 'Cỗ máy Phân biệt cà phê'), ('trai-chin.html', 'Cỗ máy Trái chín'),
                         ('vi-sinh.html', 'Cỗ máy Vi sinh'), ('tien-chat-huong.html', 'Cỗ máy Tiền chất hương'), ('banh-xe-huong.html', 'Bánh xe hương MeDili'),
-                        ('journal-phin.html', 'Phin và nhịp rơi của thời gian'),
+                        ('journal-single-origin.html', 'Cà phê single origin là gì'), ('journal-phin.html', 'Phin và nhịp rơi của thời gian'),
                         ('journal-tu-qua.html', 'Từ trái cà phê đến hương vị'), ('journal-di-linh.html', 'Di Linh trong một tách cà phê'),
                         ('tu-vuon-den-ly.html', 'Từ vườn đến ly'), ('suc-khoe.html', 'Cà phê và cơ thể')]),
 ]
@@ -118,7 +118,7 @@ def header(current):
 
 
 FOOT_EXPLORE = [('cau-chuyen.html', 'Câu chuyện MeDili'), ('doi-ngu.html', 'Đội ngũ MeDili'), ('vung-trong.html', 'Vùng trồng Di Linh'), ('anh-vuon.html', 'Ảnh vườn MeDili'),
-                ('xuong-rang.html', 'Xưởng rang & năng lực'), ('rang.html', 'Phòng rang'), ('huong-dan-pha.html', 'Hướng dẫn pha'), ('quay-pha.html', 'Quầy pha'),
+                ('xuong-rang.html', 'Xưởng rang & năng lực'), ('rang.html', 'Phòng rang'), ('huong-dan-pha.html', 'Hướng dẫn pha'), ('co-xay.html', 'Cỡ xay & định lượng'), ('quay-pha.html', 'Quầy pha'),
                 ('tim-gu.html', 'Tìm gu cà phê'), ('cong-thuc-pha.html', 'Cỗ máy Công thức pha'), ('chiet-xuat.html', 'Cỗ máy Chiết xuất'),
                 ('cold-brew.html', 'Cỗ máy Cold Brew'), ('journal.html', 'Kiến thức cà phê'), ('tin-tuc.html', 'Tin tức MeDili')]
 FOOT_YOU = [('cua-hang.html', 'Cửa hàng MeDili'), ('mua-hang.html', 'Phòng chọn mua'), ('horeca.html', 'Giải pháp HORECA'), ('dong-hanh-cung-quan.html', 'Đồng hành cùng quán'), ('nhan-xanh.html', 'Nhân xanh cho khách sỉ'),

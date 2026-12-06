@@ -26,6 +26,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -39,6 +40,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -140,6 +142,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -153,6 +156,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -254,6 +258,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -267,6 +272,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -368,6 +374,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -381,6 +388,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -482,6 +490,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -495,6 +504,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -596,6 +606,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -609,6 +620,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -710,6 +722,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -723,6 +736,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -824,6 +838,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -837,6 +852,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -938,6 +954,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -951,6 +968,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1052,6 +1070,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1065,6 +1084,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1166,6 +1186,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1179,6 +1200,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1280,6 +1302,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1293,6 +1316,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1394,6 +1418,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1407,6 +1432,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1508,6 +1534,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1521,6 +1548,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1622,6 +1650,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1635,6 +1664,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1736,6 +1766,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1749,6 +1780,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1850,6 +1882,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1863,6 +1896,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -1964,6 +1998,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -1977,6 +2012,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2078,6 +2114,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2091,6 +2128,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2192,6 +2230,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2205,6 +2244,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2306,6 +2346,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2319,6 +2360,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2420,6 +2462,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2433,6 +2476,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2534,6 +2578,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2547,6 +2592,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2648,6 +2694,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2661,6 +2708,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2762,6 +2810,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2775,6 +2824,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2866,8 +2916,8 @@
 ],
 "c": "Hướng dẫn pha"
 },
-"0a68a841a": {
-"s": "Quầy pha",
+"cc11d81cb": {
+"s": "Cỡ xay & định lượng",
 "k": "h",
 "f": [
 "anh-vuon.html",
@@ -2876,6 +2926,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -2889,6 +2940,123 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html",
+"len-men-men-bia.html",
+"len-men-trai-cay.html",
+"len-men-tu-than.html",
+"lien-he.html",
+"mua-hang.html",
+"nhan-xanh.html",
+"phan-biet-ca-phe.html",
+"quan-medili.html",
+"quay-pha.html",
+"rang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html",
+"suc-khoe.html",
+"thanh-toan.html",
+"tien-chat-huong.html",
+"tim-gu.html",
+"tim-kiem.html",
+"tin-tuc-bien-doi-khi-hau-lam-giam-chat-luong-ca-phe-dac-san-0312.html",
+"tin-tuc-ca-phe-dac-san-la-gi-2911.html",
+"tin-tuc-ca-phe-honduras-thang-giai-ernesto-illy-2026-tai-rome-3011.html",
+"tin-tuc-ca-phe-len-men-vi-trai-cay-buoc-vao-ly-latte-0112.html",
+"tin-tuc-caffeine-trong-ca-phe-va-nghien-cuu-sa-sut-tri-nho-2711.html",
+"tin-tuc-cao-diem-thu-hoach-ca-phe-thieu-nguoi-hai-gia-giam-2711.html",
+"tin-tuc-cold-brew-bao-nhieu-caffeine-thi-nghiem-moi-tu-y-3011.html",
+"tin-tuc-colombia-giam-du-bao-xuat-khau-ca-phe-2811.html",
+"tin-tuc-cong-cu-adn-giup-chon-giong-arabica-nhanh-hon-2911.html",
+"tin-tuc-de-xuat-thue-my-ca-phe-viet-nam-duoc-de-xuat-mien-2911.html",
+"tin-tuc-fine-robusta-la-gi-2911.html",
+"tin-tuc-gia-ca-cao-hoi-phuc-el-nino-de-doa-mua-vu-tay-phi-2511.html",
+"tin-tuc-gia-ca-phe-nhan-giam-sau-giua-vu-nguoi-uong-can-biet-gi-2411.html",
+"tin-tuc-gia-tieu-giam-2000-dong-nguoi-mua-tieu-den-can-biet-gi-2611.html",
+"tin-tuc-huong-thom-ca-phe-tu-dau-ra-va-nghien-cuu-moi-0412.html",
+"tin-tuc-indonesia-giam-san-luong-ca-phe-vi-thoi-tiet-2711.html",
+"tin-tuc-juan-valdez-dat-700-cua-hang-thuong-hieu-cua-nong-dan-2611.html",
+"tin-tuc-lam-dong-vao-vu-hai-hon-1-trieu-tan-ca-phe-3011.html",
+"tin-tuc-mua-trai-mua-tay-nguyen-ca-phe-ra-hoa-som-giua-vu-hai-2811.html",
+"tin-tuc-nghien-cuu-dan-mach-ca-phe-va-he-vi-sinh-duong-ruot-2611.html",
+"tin-tuc-nuoc-pha-ca-phe-khoang-chat-va-tieu-chuan-sca-0512.html",
+"tin-tuc-phoi-va-say-ca-phe-vi-sao-dich-den-la-do-am-10-12-0412.html",
+"tin-tuc-rang-robusta-khac-rang-arabica-the-nao-0512.html",
+"tin-tuc-robusta-dac-san-viet-nam-amazing-cup-2026-2911.html",
+"tin-tuc-robusta-thoat-day-3-nam-nong-dan-viet-giu-hang-2911.html",
+"tin-tuc-robusta-xuong-day-3-nam-arabica-hoi-phuc-nho-mua-brazil-2611.html",
+"tin-tuc-san-luong-ca-phe-an-do-giam-gan-7-phan-tram-0212.html",
+"tin-tuc-sieu-el-nino-den-nong-ho-ca-phe-nho-thieu-ho-tro-0412.html",
+"tin-tuc-so-che-honey-natural-washed-robusta-2911.html",
+"tin-tuc-thi-truong-ca-phe-the-gioi-hai-san-cung-hoi-phuc-0412.html",
+"tin-tuc-thi-truong-ca-phe-the-gioi-robusta-arabica-cung-giam-0312.html",
+"tin-tuc-thi-truong-ca-phe-the-gioi-robusta-hoi-arabica-giam-0212.html",
+"tin-tuc-thu-hai-trai-chin-va-phan-loai-trai-ca-phe-0212.html",
+"tin-tuc-uong-2-3-ly-ca-phe-moi-ngay-va-nguy-co-dot-quy-0112.html",
+"tin-tuc-uong-ca-phe-qua-nong-va-nguy-co-ung-thu-thuc-quan-2811.html",
+"tin-tuc-xu-huong-ca-phe-2027-uong-tai-nha-do-uong-dong-chai-0312.html",
+"tin-tuc-xuat-khau-ca-phe-11-thang-tang-luong-giam-gia-tri-0312.html",
+"tin-tuc.html",
+"trai-ca-phe.html",
+"trai-chin.html",
+"tu-vuon-den-ly.html",
+"vi-sinh.html",
+"vung-trong.html",
+"vuon.html",
+"xuong-rang.html"
+],
+"c": "Cỡ xay & định lượng"
+},
+"0a68a841a": {
+"s": "Quầy pha",
+"k": "h",
+"f": [
+"anh-vuon.html",
+"banh-xe-huong.html",
+"bao-mat.html",
+"cau-chuyen.html",
+"chiet-xuat.html",
+"chinh-sach.html",
+"co-xay.html",
+"cold-brew.html",
+"cong-thuc-pha.html",
+"cua-hang.html",
+"doi-ngu.html",
+"dong-hanh-cung-quan.html",
+"gia-ca-phe.html",
+"giao-hang.html",
+"gio-hang.html",
+"horeca.html",
+"huong-dan-pha.html",
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -2990,6 +3158,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3003,6 +3172,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3104,6 +3274,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3117,6 +3288,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3218,6 +3390,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3231,6 +3404,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3332,6 +3506,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3345,6 +3520,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3446,6 +3622,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3459,6 +3636,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3560,6 +3738,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3573,6 +3752,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3674,6 +3854,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3687,6 +3868,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3788,6 +3970,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3801,6 +3984,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -3902,6 +4086,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -3915,6 +4100,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4016,6 +4202,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4029,6 +4216,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4130,6 +4318,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4143,6 +4332,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4244,6 +4434,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4257,6 +4448,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4358,6 +4550,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4371,6 +4564,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4472,6 +4666,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4485,6 +4680,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4586,6 +4782,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4599,6 +4796,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4700,6 +4898,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4713,6 +4912,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4814,6 +5014,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4827,6 +5028,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -4928,6 +5130,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -4941,6 +5144,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5042,6 +5246,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5055,6 +5260,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5156,6 +5362,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5169,6 +5376,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5270,6 +5478,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5283,6 +5492,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5384,6 +5594,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5397,6 +5608,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5498,6 +5710,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5511,6 +5724,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5612,6 +5826,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5625,6 +5840,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5716,8 +5932,8 @@
 ],
 "c": "Bánh xe hương MeDili"
 },
-"b68f856aa": {
-"s": "Phin và nhịp rơi của thời gian",
+"6be96706e": {
+"s": "Cà phê single origin là gì",
 "k": "h",
 "f": [
 "anh-vuon.html",
@@ -5726,6 +5942,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5739,6 +5956,123 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html",
+"len-men-men-bia.html",
+"len-men-trai-cay.html",
+"len-men-tu-than.html",
+"lien-he.html",
+"mua-hang.html",
+"nhan-xanh.html",
+"phan-biet-ca-phe.html",
+"quan-medili.html",
+"quay-pha.html",
+"rang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html",
+"suc-khoe.html",
+"thanh-toan.html",
+"tien-chat-huong.html",
+"tim-gu.html",
+"tim-kiem.html",
+"tin-tuc-bien-doi-khi-hau-lam-giam-chat-luong-ca-phe-dac-san-0312.html",
+"tin-tuc-ca-phe-dac-san-la-gi-2911.html",
+"tin-tuc-ca-phe-honduras-thang-giai-ernesto-illy-2026-tai-rome-3011.html",
+"tin-tuc-ca-phe-len-men-vi-trai-cay-buoc-vao-ly-latte-0112.html",
+"tin-tuc-caffeine-trong-ca-phe-va-nghien-cuu-sa-sut-tri-nho-2711.html",
+"tin-tuc-cao-diem-thu-hoach-ca-phe-thieu-nguoi-hai-gia-giam-2711.html",
+"tin-tuc-cold-brew-bao-nhieu-caffeine-thi-nghiem-moi-tu-y-3011.html",
+"tin-tuc-colombia-giam-du-bao-xuat-khau-ca-phe-2811.html",
+"tin-tuc-cong-cu-adn-giup-chon-giong-arabica-nhanh-hon-2911.html",
+"tin-tuc-de-xuat-thue-my-ca-phe-viet-nam-duoc-de-xuat-mien-2911.html",
+"tin-tuc-fine-robusta-la-gi-2911.html",
+"tin-tuc-gia-ca-cao-hoi-phuc-el-nino-de-doa-mua-vu-tay-phi-2511.html",
+"tin-tuc-gia-ca-phe-nhan-giam-sau-giua-vu-nguoi-uong-can-biet-gi-2411.html",
+"tin-tuc-gia-tieu-giam-2000-dong-nguoi-mua-tieu-den-can-biet-gi-2611.html",
+"tin-tuc-huong-thom-ca-phe-tu-dau-ra-va-nghien-cuu-moi-0412.html",
+"tin-tuc-indonesia-giam-san-luong-ca-phe-vi-thoi-tiet-2711.html",
+"tin-tuc-juan-valdez-dat-700-cua-hang-thuong-hieu-cua-nong-dan-2611.html",
+"tin-tuc-lam-dong-vao-vu-hai-hon-1-trieu-tan-ca-phe-3011.html",
+"tin-tuc-mua-trai-mua-tay-nguyen-ca-phe-ra-hoa-som-giua-vu-hai-2811.html",
+"tin-tuc-nghien-cuu-dan-mach-ca-phe-va-he-vi-sinh-duong-ruot-2611.html",
+"tin-tuc-nuoc-pha-ca-phe-khoang-chat-va-tieu-chuan-sca-0512.html",
+"tin-tuc-phoi-va-say-ca-phe-vi-sao-dich-den-la-do-am-10-12-0412.html",
+"tin-tuc-rang-robusta-khac-rang-arabica-the-nao-0512.html",
+"tin-tuc-robusta-dac-san-viet-nam-amazing-cup-2026-2911.html",
+"tin-tuc-robusta-thoat-day-3-nam-nong-dan-viet-giu-hang-2911.html",
+"tin-tuc-robusta-xuong-day-3-nam-arabica-hoi-phuc-nho-mua-brazil-2611.html",
+"tin-tuc-san-luong-ca-phe-an-do-giam-gan-7-phan-tram-0212.html",
+"tin-tuc-sieu-el-nino-den-nong-ho-ca-phe-nho-thieu-ho-tro-0412.html",
+"tin-tuc-so-che-honey-natural-washed-robusta-2911.html",
+"tin-tuc-thi-truong-ca-phe-the-gioi-hai-san-cung-hoi-phuc-0412.html",
+"tin-tuc-thi-truong-ca-phe-the-gioi-robusta-arabica-cung-giam-0312.html",
+"tin-tuc-thi-truong-ca-phe-the-gioi-robusta-hoi-arabica-giam-0212.html",
+"tin-tuc-thu-hai-trai-chin-va-phan-loai-trai-ca-phe-0212.html",
+"tin-tuc-uong-2-3-ly-ca-phe-moi-ngay-va-nguy-co-dot-quy-0112.html",
+"tin-tuc-uong-ca-phe-qua-nong-va-nguy-co-ung-thu-thuc-quan-2811.html",
+"tin-tuc-xu-huong-ca-phe-2027-uong-tai-nha-do-uong-dong-chai-0312.html",
+"tin-tuc-xuat-khau-ca-phe-11-thang-tang-luong-giam-gia-tri-0312.html",
+"tin-tuc.html",
+"trai-ca-phe.html",
+"trai-chin.html",
+"tu-vuon-den-ly.html",
+"vi-sinh.html",
+"vung-trong.html",
+"vuon.html",
+"xuong-rang.html"
+],
+"c": "Cà phê single origin là gì"
+},
+"b68f856aa": {
+"s": "Phin và nhịp rơi của thời gian",
+"k": "h",
+"f": [
+"anh-vuon.html",
+"banh-xe-huong.html",
+"bao-mat.html",
+"cau-chuyen.html",
+"chiet-xuat.html",
+"chinh-sach.html",
+"co-xay.html",
+"cold-brew.html",
+"cong-thuc-pha.html",
+"cua-hang.html",
+"doi-ngu.html",
+"dong-hanh-cung-quan.html",
+"gia-ca-phe.html",
+"giao-hang.html",
+"gio-hang.html",
+"horeca.html",
+"huong-dan-pha.html",
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5840,6 +6174,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5853,6 +6188,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -5954,6 +6290,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -5967,6 +6304,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -6068,6 +6406,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -6081,6 +6420,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -6182,6 +6522,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -6195,6 +6536,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -6296,6 +6638,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -6309,6 +6652,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -6410,6 +6754,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -6423,6 +6768,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -6524,6 +6870,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -6537,6 +6884,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -6638,6 +6986,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -6651,6 +7000,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -7437,6 +7787,7 @@
 "dong-hanh-cung-quan.html",
 "index.html",
 "journal-di-linh.html",
+"journal-single-origin.html",
 "vung-trong.html",
 "vuon.html"
 ],
@@ -7629,6 +7980,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -7641,6 +7993,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -7738,6 +8091,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -7750,6 +8104,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -7847,6 +8202,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -7858,6 +8214,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-tu-than.html",
@@ -7947,6 +8304,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -7958,6 +8316,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-tu-than.html",
@@ -8047,6 +8406,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8059,6 +8419,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -8157,6 +8518,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8168,6 +8530,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-tu-than.html",
@@ -8258,6 +8621,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8270,6 +8634,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -8368,6 +8733,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8379,6 +8745,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-tu-than.html",
@@ -8468,6 +8835,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8481,6 +8849,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -8582,6 +8951,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8595,6 +8965,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -8696,6 +9067,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8709,6 +9081,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -8810,6 +9183,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8823,6 +9197,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -8924,6 +9299,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -8937,6 +9313,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9028,8 +9405,8 @@
 ],
 "c": ""
 },
-"f5bb28032": {
-"s": "<1>Câu chuyện MeDili</1><2>Đội ngũ MeDili</2><3>Vùng trồng Di Linh</3><4>Ảnh vườn MeDili</4><5>Xưởng rang & năng lực</5><6>Phòng rang</6><7>Hướng dẫn pha</7><8>Quầy pha</8><9>Tìm gu cà phê</9><10>Cỗ máy Công thức pha</10><11>Cỗ máy Chiết xuất</11><12>Cỗ máy Cold Brew</12><13>Kiến thức cà phê</13><14>Tin tức MeDili</14>",
+"e7fb5d7df": {
+"s": "<1>Câu chuyện MeDili</1><2>Đội ngũ MeDili</2><3>Vùng trồng Di Linh</3><4>Ảnh vườn MeDili</4><5>Xưởng rang & năng lực</5><6>Phòng rang</6><7>Hướng dẫn pha</7><8>Cỡ xay & định lượng</8><9>Quầy pha</9><10>Tìm gu cà phê</10><11>Cỗ máy Công thức pha</11><12>Cỗ máy Chiết xuất</12><13>Cỗ máy Cold Brew</13><14>Kiến thức cà phê</14><15>Tin tức MeDili</15>",
 "k": "h",
 "f": [
 "anh-vuon.html",
@@ -9038,6 +9415,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9051,6 +9429,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9152,6 +9531,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9165,6 +9545,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9266,6 +9647,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9279,6 +9661,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9380,6 +9763,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9393,6 +9777,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9494,6 +9879,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9507,6 +9893,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9608,6 +9995,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9621,6 +10009,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9722,6 +10111,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9735,6 +10125,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9836,6 +10227,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9849,6 +10241,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -9950,6 +10343,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -9963,6 +10357,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -10064,6 +10459,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -10076,6 +10472,7 @@
 "huong-dan-pha.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -10177,6 +10574,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -10190,6 +10588,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -10291,6 +10690,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -10304,6 +10704,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -10405,6 +10806,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -10418,6 +10820,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -10519,6 +10922,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -10532,6 +10936,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -10633,6 +11038,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -10646,6 +11052,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -10747,6 +11154,7 @@
 "cau-chuyen.html",
 "chiet-xuat.html",
 "chinh-sach.html",
+"co-xay.html",
 "cold-brew.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
@@ -10760,6 +11168,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "len-men-men-bia.html",
@@ -11915,6 +12324,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html"
 ],
@@ -12625,6 +13035,7 @@
 "k": "j",
 "f": [
 "banh-xe-huong.html",
+"journal-single-origin.html",
 "mua-hang.html",
 "phan-biet-ca-phe.html",
 "sp-arabica-cau-dat.html",
@@ -13399,6 +13810,7 @@
 "k": "h",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "sp-arabica-cau-dat.html",
 "sp-arabica-natural-cau-dat.html",
@@ -13459,6 +13871,7 @@
 "k": "h",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cold-brew.html",
 "quay-pha.html"
 ],
@@ -13468,7 +13881,8 @@
 "s": "Nhiệt độ nước",
 "k": "h",
 "f": [
-"chiet-xuat.html"
+"chiet-xuat.html",
+"co-xay.html"
 ],
 "c": "Nhiệt độ nước "
 },
@@ -13490,6 +13904,7 @@
 "k": "h",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "huong-dan-pha.html",
 "len-men-men-bia.html",
@@ -14201,6 +14616,7 @@
 "k": "h",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "huong-dan-pha.html",
 "len-men-men-bia.html",
@@ -14313,6 +14729,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "quay-pha.html"
 ],
@@ -14323,6 +14740,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "huong-dan-pha.html",
 "quay-pha.html",
@@ -14335,6 +14753,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "quay-pha.html"
 ],
 "c": "Vừa mịn"
@@ -14352,6 +14771,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "mua-hang.html",
 "phan-biet-ca-phe.html",
@@ -14373,6 +14793,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "quay-pha.html"
 ],
 "c": "Vừa thô"
@@ -14382,6 +14803,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
 "dong-hanh-cung-quan.html",
@@ -14425,6 +14847,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "quay-pha.html"
 ],
@@ -14600,6 +15023,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "tien-chat-huong.html"
 ],
 "c": "Ép Pháp"
@@ -14675,6 +15099,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "cua-hang.html",
 "dong-hanh-cung-quan.html",
@@ -15316,6 +15741,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cong-thuc-pha.html",
 "huong-dan-pha.html"
 ],
@@ -15635,7 +16061,8 @@
 "s": "Nước lạnh",
 "k": "j",
 "f": [
-"chiet-xuat.html"
+"chiet-xuat.html",
+"co-xay.html"
 ],
 "c": "Nước lạnh "
 },
@@ -15920,6 +16347,7 @@
 "k": "j",
 "f": [
 "chiet-xuat.html",
+"co-xay.html",
 "cold-brew.html"
 ],
 "c": "Mẹo"
@@ -17048,6 +17476,4165 @@
 "chinh-sach.html"
 ],
 "c": "Chính sách có thể được cập nhật. Bản đang áp dụng là bản trên trang này."
+},
+"f08e2c522": {
+"s": "Bảy cỡ xay từ siêu mịn đến rất thô, đo bằng micromet. Cỡ xay, lượng cà phê, nước, nhiệt độ và thời gian cho 23 cách pha trên thế giới, từ phin, espresso, pour-over đến cà phê Thổ Nhĩ Kỳ và cold brew. Kèm các tiêu chuẩn đo độ mịn: TCVN, SCA.",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"9c37caf94": {
+"s": "Cỡ xay và định lượng cà phê · MeDili",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"e386fe0e2": {
+"s": "Mỗi cách pha, <1>một cỡ xay.</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mỗi cách pha, <em>một cỡ xay.</em>"
+},
+"cadbfe5dd": {
+"s": "Cùng một mẻ hạt, xay mịn như bột mì là cà phê Thổ Nhĩ Kỳ, xay thô như muối hột là ép Pháp. Trang này gom 23 cách pha trên thế giới: cỡ xay tính bằng micromet, lượng cà phê, nước, nhiệt độ, thời gian, cách nhận biết xay đúng hay sai, và các tiêu chuẩn đang dùng để đo độ mịn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cùng một mẻ hạt, xay mịn như bột mì là cà phê Thổ Nhĩ Kỳ, xay thô như muối hột l"
+},
+"76c260f3e": {
+"s": "<1>Chọn cách pha</1><2>Bảng 23 cách pha</2><3>Tiêu chuẩn đo độ mịn</3>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<a class=\"btn main\" href=\"#may\">Chọn cách pha</a><a class=\"btn\" href=\"#bang\">Bản"
+},
+"640e02064": {
+"s": "Cối xay cà phê bằng đồng, bột cà phê rơi xuống",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"0c0388007": {
+"s": "Trang này qua các con số",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"a169af748": {
+"s": "<1>7</1><2>cỡ xay, từ siêu mịn đến rất thô</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>7</b><span>cỡ xay, từ siêu mịn đến rất thô</span>"
+},
+"cca0f27fb": {
+"s": "<1>23</1><2>cách pha trên thế giới</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>23</b><span>cách pha trên thế giới</span>"
+},
+"e843aa5b7": {
+"s": "<1>1 mm</1><2>bằng 1.000 µm (micromet)</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>1 mm</b><span>bằng 1.000 µm (micromet)</span>"
+},
+"0f48dd314": {
+"s": "<1>≈ 70 µm</1><2>độ dày một sợi tóc người</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>≈ 70 µm</b><span>độ dày một sợi tóc người</span>"
+},
+"bb121226d": {
+"s": "01 · Cỗ máy cỡ xay",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "01 · Cỗ máy cỡ xay"
+},
+"8086a0e3c": {
+"s": "Chọn cách pha, <1>soi cỡ bột và tính liều.</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chọn cách pha, <em>soi cỡ bột và tính liều.</em>"
+},
+"186d12c08": {
+"s": "Bấm một cách pha để xem cỡ xay nên dùng, lượng cà phê và nước. Kéo thanh cỡ xay để thấy bột đổi trong kính soi và ly sẽ ra sao khi xay lệch.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bấm một cách pha để xem cỡ xay nên dùng, lượng cà phê và nước. Kéo thanh cỡ xay "
+},
+"6ed3dec0b": {
+"s": "Chọn cách pha",
+"k": "a",
+"f": [
+"co-xay.html",
+"huong-dan-pha.html"
+],
+"c": ""
+},
+"9588327fc": {
+"s": "Đun, nấu",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đun, nấu"
+},
+"f56e34d7a": {
+"s": "Thổ Nhĩ Kỳ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thổ Nhĩ Kỳ"
+},
+"634a1d622": {
+"s": "Jebena",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Jebena"
+},
+"56d1598e6": {
+"s": "Qahwa",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Qahwa"
+},
+"8144969d9": {
+"s": "Cà phê nấu",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê nấu"
+},
+"b99bdbcbf": {
+"s": "Percolator",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Percolator"
+},
+"5df382a83": {
+"s": "Áp suất",
+"k": "h",
+"f": [
+"co-xay.html",
+"cong-thuc-pha.html",
+"huong-dan-pha.html"
+],
+"c": "Áp suất"
+},
+"78f023fb5": {
+"s": "Moka",
+"k": "h",
+"f": [
+"co-xay.html",
+"phan-biet-ca-phe.html"
+],
+"c": "Moka"
+},
+"1420408d3": {
+"s": "AeroPress",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "AeroPress"
+},
+"eaa47ce44": {
+"s": "Nhỏ giọt và rót",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nhỏ giọt và rót"
+},
+"258a8eb1a": {
+"s": "Phin Nam Ấn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phin Nam Ấn"
+},
+"3ea9184f9": {
+"s": "V60",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "V60"
+},
+"55a877d58": {
+"s": "Kalita, Melitta",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Kalita, Melitta"
+},
+"13fc774f9": {
+"s": "Chemex",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chemex"
+},
+"6eb861768": {
+"s": "Túi lọc treo",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Túi lọc treo"
+},
+"06ae53f7f": {
+"s": "Máy pha lọc",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Máy pha lọc"
+},
+"b21da686b": {
+"s": "Lọc vải",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Lọc vải"
+},
+"629c872a1": {
+"s": "Ngâm",
+"k": "h",
+"f": [
+"co-xay.html",
+"cold-brew.html"
+],
+"c": "Ngâm"
+},
+"384f60686": {
+"s": "Kopi tubruk",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Kopi tubruk"
+},
+"1de0c6d95": {
+"s": "Siphon",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Siphon"
+},
+"3b63d6c43": {
+"s": "Thử nếm SCA",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thử nếm SCA"
+},
+"40d4f80c1": {
+"s": "Clever",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Clever"
+},
+"02e3840ad": {
+"s": "Cold drip",
+"k": "h",
+"f": [
+"co-xay.html",
+"quay-pha.html"
+],
+"c": "Cold drip"
+},
+"917d21ad7": {
+"s": "Mô hình cối xay đĩa cắt lớp: hạt rơi từ phễu xuống, bị nghiền giữa đĩa côn và đĩa ngoài, khe giữa hai đĩa quyết định cỡ bột.",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"33a467e34": {
+"s": "Núm chỉnh",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Núm chỉnh"
+},
+"0c0097712": {
+"s": "Khe xay",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Khe xay"
+},
+"c7f7f62f7": {
+"s": "Phễu hạt",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phễu hạt"
+},
+"382ebaaf1": {
+"s": "Đĩa ngoài",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đĩa ngoài"
+},
+"4b7a7c99e": {
+"s": "Đĩa côn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đĩa côn"
+},
+"8bea20430": {
+"s": "Bột xay",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột xay"
+},
+"556e97f7d": {
+"s": "Cối đĩa cắt lớp. Vặn núm là đổi khe giữa hai đĩa.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cối đĩa cắt lớp. Vặn núm là đổi khe giữa hai đĩa."
+},
+"1909352e2": {
+"s": "Kính soi bột cà phê phóng to",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"8b9613e13": {
+"s": "1 mm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "1 mm"
+},
+"19d5a57fc": {
+"s": "Sợi tóc ≈ 70 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Sợi tóc ≈ 70 µm"
+},
+"aab3ab495": {
+"s": "Kính soi, cùng một tỷ lệ cho mọi cỡ xay.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Kính soi, cùng một tỷ lệ cho mọi cỡ xay."
+},
+"d943cbe69": {
+"s": "Cỡ xay đang soi",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cỡ xay đang soi "
+},
+"2f4ed2995": {
+"s": "<1><2>Siêu mịn</2></1><3><4>Mịn</4></3><5><6>Vừa mịn</6></5><7><8>Vừa</8></7><9><10>Vừa thô</10></9><11><12>Thô</12></11><13><14>Rất thô</14></13>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span class=\"gx-b b0\" style=\"flex:200\"><i>Siêu mịn</i></span><span class=\"gx-b b"
+},
+"86674b2a9": {
+"s": "<1>0</1><2>200</2><3>350</3><4>600</4><5>850</5><6>1.050</6><7>1.300</7><8>1.600 µm</8>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span style=\"left:0.000%\" data-v=\"0\">0</span><span style=\"left:12.500%\" data-v=\""
+},
+"2a91c6582": {
+"s": "<1>Cỡ này hợp với</1> <2></2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span class=\"k\">Cỡ này hợp với</span> <span id=\"gx-fl\"></span>"
+},
+"b3c3183d7": {
+"s": "<1>Cỡ xay</1><2></2><3></3><4></4>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span class=\"k\">Cỡ xay</span><b id=\"gx-lv\"></b><span class=\"gx-um\" id=\"gx-um\"></"
+},
+"28469b02b": {
+"s": "Pha",
+"k": "h",
+"f": [
+"co-xay.html",
+"tien-chat-huong.html"
+],
+"c": "Pha"
+},
+"c935ca3e9": {
+"s": "Bớt một phần",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"d7728b785": {
+"s": "Số phần",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"76da311da": {
+"s": "Thêm một phần",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"6a2ae461a": {
+"s": "<1>Cà phê</1><2></2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Cà phê</span><b id=\"gx-d\"></b>"
+},
+"92af233b1": {
+"s": "<1>Nước</1><2></2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span id=\"gx-wl\">Nước</span><b id=\"gx-w\"></b>"
+},
+"e0a1008da": {
+"s": "<1>Tỷ lệ</1><2></2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Tỷ lệ</span><b id=\"gx-r\"></b>"
+},
+"98759dacd": {
+"s": "<1>Nhiệt độ</1><2></2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Nhiệt độ</span><b id=\"gx-tp\"></b>"
+},
+"0b85c6243": {
+"s": "<1>Thời gian</1><2></2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Thời gian</span><b id=\"gx-tm\"></b>"
+},
+"35a41cabf": {
+"s": "Xay đúng khi",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay đúng khi"
+},
+"5024a5029": {
+"s": "Xay mịn quá",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay mịn quá"
+},
+"46fa90905": {
+"s": "Xay thô quá",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay thô quá"
+},
+"07773bd2d": {
+"s": "Cà phê Thổ Nhĩ Kỳ (cezve, ibrik)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê Thổ Nhĩ Kỳ (cezve, ibrik)"
+},
+"ce52c3e69": {
+"s": "Thổ Nhĩ Kỳ, Hy Lạp, vùng Balkan, Trung Đông",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thổ Nhĩ Kỳ, Hy Lạp, vùng Balkan, Trung Đông"
+},
+"32bdbcc43": {
+"s": "Siêu mịn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Siêu mịn"
+},
+"2da0950fa": {
+"s": "mịn như bột mì",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "mịn như bột mì"
+},
+"81258845f": {
+"s": "tách nhỏ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "tách nhỏ"
+},
+"96d9a16b0": {
+"s": "Nước lạnh, đun lửa nhỏ, không để sôi",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước lạnh, đun lửa nhỏ, không để sôi"
+},
+"aef748e2b": {
+"s": "3–4 phút, đến khi bọt dâng",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "3–4 phút, đến khi bọt dâng"
+},
+"d9ca7c928": {
+"s": "Bột, nước lạnh và đường nếu thích được đun chung trong bình nhỏ cán dài. Không lọc: bột lắng ở đáy tách. Văn hóa cà phê Thổ Nhĩ Kỳ được UNESCO ghi danh năm 2013.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột, nước lạnh và đường nếu thích được đun chung trong bình nhỏ cán dài. Không l"
+},
+"22b72a53a": {
+"s": "Bọt mịn dâng đều trên mặt. Để tách nghỉ khoảng 1 phút, bột lắng gọn xuống đáy.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bọt mịn dâng đều trên mặt. Để tách nghỉ khoảng 1 phút, bột lắng gọn xuống đáy."
+},
+"4a8a4fc92": {
+"s": "Cách pha này cần bột mịn nhất mà cối xay được. Chỉ cần bột đều, không lẫn hạt to.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cách pha này cần bột mịn nhất mà cối xay được. Chỉ cần bột đều, không lẫn hạt to"
+},
+"f04fb8bbf": {
+"s": "Ít bọt, ly nhạt, bột không lắng hết nên uống thấy sạn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ít bọt, ly nhạt, bột không lắng hết nên uống thấy sạn."
+},
+"7a51198f6": {
+"s": "Rót chậm để giữ lớp bọt, không khuấy sau khi rót.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Rót chậm để giữ lớp bọt, không khuấy sau khi rót."
+},
+"15ef43f32": {
+"s": "Ethiopia, Eritrea",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ethiopia, Eritrea"
+},
+"450e3b7db": {
+"s": "Mịn đến vừa mịn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mịn đến vừa mịn"
+},
+"63bfaf056": {
+"s": "như muối ăn hoặc mịn hơn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như muối ăn hoặc mịn hơn"
+},
+"b7c23c20d": {
+"s": "Đun sôi trong bình gốm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đun sôi trong bình gốm"
+},
+"68dd7c071": {
+"s": "Sôi 2–3 lần, lắng vài phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Sôi 2–3 lần, lắng vài phút"
+},
+"caac858c1": {
+"s": "Hạt rang ngay tại chỗ, giã trong cối rồi đun với nước trong bình gốm cổ dài. Cà phê được rót ba lượt: abol, tona, baraka, lượt sau nhạt hơn lượt trước.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hạt rang ngay tại chỗ, giã trong cối rồi đun với nước trong bình gốm cổ dài. Cà "
+},
+"4297ceb16": {
+"s": "Ly đậm, bột lắng gọn dưới đáy bình, rót ra ít cặn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly đậm, bột lắng gọn dưới đáy bình, rót ra ít cặn."
+},
+"037b60110": {
+"s": "Cặn lơ lửng lâu, rót ra ly đục.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cặn lơ lửng lâu, rót ra ly đục."
+},
+"0103a897e": {
+"s": "Ly nhạt, phải đun lâu mới đủ đậm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly nhạt, phải đun lâu mới đủ đậm."
+},
+"1138c1a58": {
+"s": "Liều ở đây là mốc tham khảo. Mỗi nhà một gu, thường pha rất đậm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Liều ở đây là mốc tham khảo. Mỗi nhà một gu, thường pha rất đậm."
+},
+"1e201bdda": {
+"s": "Qahwa Ả Rập (bình dallah)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Qahwa Ả Rập (bình dallah)"
+},
+"ae460b38c": {
+"s": "Bán đảo Ả Rập",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bán đảo Ả Rập"
+},
+"41750a2c9": {
+"s": "Vừa đến vừa thô",
+"k": "h",
+"f": [
+"co-xay.html",
+"cong-thuc-pha.html"
+],
+"c": "Vừa đến vừa thô"
+},
+"432d2a48e": {
+"s": "như cát đến muối biển",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như cát đến muối biển"
+},
+"b07b65c43": {
+"s": "bình 1 lít",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "bình 1 lít"
+},
+"4372e834a": {
+"s": "Nước sôi, đun liu riu",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước sôi, đun liu riu"
+},
+"51fb911ac": {
+"s": "10–20 phút, bạch đậu khấu cho vào 2–3 phút cuối",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "10–20 phút, bạch đậu khấu cho vào 2–3 phút cuối"
+},
+"0df02c777": {
+"s": "Hạt rang rất sáng, đun lâu trong nồi rồi rót sang bình dallah, uống từng chén nhỏ kèm chà là. Cà phê Ả Rập được UNESCO ghi danh năm 2015.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hạt rang rất sáng, đun lâu trong nồi rồi rót sang bình dallah, uống từng chén nh"
+},
+"202100861": {
+"s": "Nước vàng nâu, thơm bạch đậu khấu, không gắt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước vàng nâu, thơm bạch đậu khấu, không gắt."
+},
+"06bbff4e0": {
+"s": "Ly đục, đắng chát vì đun lâu.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly đục, đắng chát vì đun lâu."
+},
+"570679850": {
+"s": "Ly loãng, mùi cà phê mờ, chỉ còn mùi gia vị.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly loãng, mùi cà phê mờ, chỉ còn mùi gia vị."
+},
+"0f9cf6f76": {
+"s": "Cho gia vị sau cùng để giữ mùi. Để lắng vài phút rồi mới rót.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cho gia vị sau cùng để giữ mùi. Để lắng vài phút rồi mới rót."
+},
+"6b45c62b3": {
+"s": "Cà phê nấu Bắc Âu, cowboy coffee",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê nấu Bắc Âu, cowboy coffee"
+},
+"3b535b00a": {
+"s": "Thụy Điển, Na Uy, Phần Lan; miền Tây nước Mỹ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thụy Điển, Na Uy, Phần Lan; miền Tây nước Mỹ"
+},
+"47d9f444f": {
+"s": "như muối hột",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như muối hột"
+},
+"098c309a8": {
+"s": "Đun nước gần sôi, nhấc khỏi bếp",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đun nước gần sôi, nhấc khỏi bếp"
+},
+"e70ce8759": {
+"s": "Ngâm 4 phút, chờ 2–5 phút cho bột lắng",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ngâm 4 phút, chờ 2–5 phút cho bột lắng"
+},
+"26e29f3c1": {
+"s": "Bột thô cho thẳng vào nồi nước nóng, không lọc. Chờ bột chìm hẳn rồi rót nhẹ tay.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột thô cho thẳng vào nồi nước nóng, không lọc. Chờ bột chìm hẳn rồi rót nhẹ tay"
+},
+"b9355c534": {
+"s": "Bột chìm gọn, phần nước phía trên trong.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột chìm gọn, phần nước phía trên trong."
+},
+"56ca690b2": {
+"s": "Bột lâu lắng, ly đục và đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột lâu lắng, ly đục và đắng."
+},
+"d1a3b5920": {
+"s": "Ly mỏng, nhạt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly mỏng, nhạt."
+},
+"0c93e6b0f": {
+"s": "Rưới một ít nước lạnh lên mặt giúp bột chìm nhanh hơn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Rưới một ít nước lạnh lên mặt giúp bột chìm nhanh hơn."
+},
+"d0831f31f": {
+"s": "Bình percolator (đun tuần hoàn)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bình percolator (đun tuần hoàn)"
+},
+"e934bd87a": {
+"s": "Pháp, phổ biến ở Mỹ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Pháp, phổ biến ở Mỹ"
+},
+"4f472273a": {
+"s": "Nước sôi tuần hoàn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước sôi tuần hoàn"
+},
+"0ef8e4f5b": {
+"s": "7–10 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "7–10 phút"
+},
+"a0fef97a6": {
+"s": "Nước sôi trào lên ống giữa, tưới lên giỏ bột rồi chảy về đáy, lặp liên tục. Cỡ xay “Regular” trong chuẩn năm 1948 của Mỹ là dành cho bình này.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước sôi trào lên ống giữa, tưới lên giỏ bột rồi chảy về đáy, lặp liên tục. Cỡ x"
+},
+"49fc9d5c9": {
+"s": "Ly đậm vừa, không đắng khét.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly đậm vừa, không đắng khét."
+},
+"e83049ac0": {
+"s": "Bột lọt qua giỏ, ly đục và đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột lọt qua giỏ, ly đục và đắng."
+},
+"591950717": {
+"s": "Ly loãng dù đun lâu.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly loãng dù đun lâu."
+},
+"7ddb6dc7c": {
+"s": "Đun lửa vừa và tắt đúng giờ. Đun quá lâu là ly đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đun lửa vừa và tắt đúng giờ. Đun quá lâu là ly đắng."
+},
+"a181b866a": {
+"s": "Ý",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ý"
+},
+"f51eb5f5c": {
+"s": "mịn hơn muối ăn một chút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "mịn hơn muối ăn một chút"
+},
+"49a012adb": {
+"s": "shot đôi",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "shot đôi"
+},
+"eb1542296": {
+"s": "90–94 °C",
+"k": "h",
+"f": [
+"co-xay.html",
+"huong-dan-pha.html"
+],
+"c": "90–94 °C"
+},
+"7ce5694b7": {
+"s": "25–30 giây, áp suất 9 bar",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "25–30 giây, áp suất 9 bar"
+},
+"b02d0358b": {
+"s": "Máy ép nước nóng qua lớp bột nén chặt. Ristretto dừng sớm ở tỷ lệ 1:1–1:1,5, lungo kéo dài tới 1:3.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Máy ép nước nóng qua lớp bột nén chặt. Ristretto dừng sớm ở tỷ lệ 1:1–1:1,5, lun"
+},
+"f83c29de7": {
+"s": "18 g bột ra khoảng 36 g trong 25–30 giây, dòng chảy mảnh như đuôi chuột.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "18 g bột ra khoảng 36 g trong 25–30 giây, dòng chảy mảnh như đuôi chuột."
+},
+"ea8cb583b": {
+"s": "Chảy quá 35 giây hoặc chỉ nhỏ giọt, ly đắng gắt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chảy quá 35 giây hoặc chỉ nhỏ giọt, ly đắng gắt."
+},
+"15f17b136": {
+"s": "Chảy dưới 22 giây, ly chua, mỏng, crema nhạt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chảy dưới 22 giây, ly chua, mỏng, crema nhạt."
+},
+"864844439": {
+"s": "Cân ly ra bằng gram. Giữ nguyên liều bột, chỉ chỉnh độ xay.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cân ly ra bằng gram. Giữ nguyên liều bột, chỉ chỉnh độ xay."
+},
+"d49adb6f8": {
+"s": "Bình moka",
+"k": "h",
+"f": [
+"co-xay.html",
+"quay-pha.html"
+],
+"c": "Bình moka"
+},
+"117c0119a": {
+"s": "như muối ăn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như muối ăn"
+},
+"2d15ba908": {
+"s": "bình nhỏ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "bình nhỏ"
+},
+"1219141c7": {
+"s": "Nước nóng sẵn, lửa nhỏ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước nóng sẵn, lửa nhỏ"
+},
+"a338c81d6": {
+"s": "4–5 phút",
+"k": "h",
+"f": [
+"co-xay.html",
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html",
+"quay-pha.html"
+],
+"c": "4–5 phút"
+},
+"c375b7837": {
+"s": "Hơi nước ở ngăn dưới đẩy nước nóng qua giỏ bột lên ngăn trên. Đổ bột đầy giỏ, gạt phẳng, không nén.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hơi nước ở ngăn dưới đẩy nước nóng qua giỏ bột lên ngăn trên. Đổ bột đầy giỏ, gạ"
+},
+"d3022798d": {
+"s": "Cà phê chảy đều thành dòng mảnh. Tắt bếp khi bắt đầu xì bọt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê chảy đều thành dòng mảnh. Tắt bếp khi bắt đầu xì bọt."
+},
+"c57fcef64": {
+"s": "Nước khó đi qua, van xả xì hơi, ly đắng khét.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước khó đi qua, van xả xì hơi, ly đắng khét."
+},
+"34563b117": {
+"s": "Cà phê trào nhanh, ly nhạt và chua.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê trào nhanh, ly nhạt và chua."
+},
+"36b4742e1": {
+"s": "Dùng nước nóng sẵn để bột không bị nấu lâu trên bếp.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Dùng nước nóng sẵn để bột không bị nấu lâu trên bếp."
+},
+"bcc6991c2": {
+"s": "Mỹ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mỹ"
+},
+"d22fd8930": {
+"s": "Vừa mịn đến vừa",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Vừa mịn đến vừa"
+},
+"a5bb45edf": {
+"s": "như muối ăn đến cát",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như muối ăn đến cát"
+},
+"ec5944901": {
+"s": "ly",
+"k": "h",
+"f": [
+"co-xay.html",
+"quay-pha.html",
+"suc-khoe.html",
+"tu-vuon-den-ly.html"
+],
+"c": "ly"
+},
+"64ab28327": {
+"s": "90–96 °C",
+"k": "h",
+"f": [
+"co-xay.html",
+"huong-dan-pha.html"
+],
+"c": "90–96 °C"
+},
+"947915d2e": {
+"s": "Khoảng 2 phút: ngâm 1 phút, ấn 30 giây",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Khoảng 2 phút: ngâm 1 phút, ấn 30 giây"
+},
+"86c548022": {
+"s": "Ngâm như ép Pháp, rồi dùng tay ấn nước qua giấy lọc. Xay mịn thì ngâm ngắn, xay vừa thì ngâm lâu hơn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ngâm như ép Pháp, rồi dùng tay ấn nước qua giấy lọc. Xay mịn thì ngâm ngắn, xay "
+},
+"31f122f9b": {
+"s": "Ấn nhẹ tay, nước xuống hết trong 20–30 giây.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ấn nhẹ tay, nước xuống hết trong 20–30 giây."
+},
+"10fa54c26": {
+"s": "Ấn rất nặng tay, ly đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ấn rất nặng tay, ly đắng."
+},
+"3c3387d21": {
+"s": "Nước tụt nhanh trước khi ấn, ly loãng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước tụt nhanh trước khi ấn, ly loãng."
+},
+"69fa3409f": {
+"s": "Việt Nam",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Việt Nam"
+},
+"6a3c2b241": {
+"s": "5–8 phút, tính cả 2–3 phút ủ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "5–8 phút, tính cả 2–3 phút ủ"
+},
+"e9f4bb51b": {
+"s": "Nước ngấm qua lớp bột dưới nắp gài rồi nhỏ giọt xuống ly. Phin nắp gài đặt nhẹ dùng bột vừa. Phin nắp vặn ép chặt cần bột vừa thô để nước không nghẹt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước ngấm qua lớp bột dưới nắp gài rồi nhỏ giọt xuống ly. Phin nắp gài đặt nhẹ d"
+},
+"520f8f3aa": {
+"s": "Giọt đều, không chảy thành dòng, nhỏ hết trong 3–5 phút sau lần rót thứ hai.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Giọt đều, không chảy thành dòng, nhỏ hết trong 3–5 phút sau lần rót thứ hai."
+},
+"821aaaaa3": {
+"s": "Phin nghẹt, bột lọt lỗ làm ly đục, đắng gắt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phin nghẹt, bột lọt lỗ làm ly đục, đắng gắt."
+},
+"37b703a17": {
+"s": "Nước chảy thành dòng, ly nhạt và chua.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước chảy thành dòng, ly nhạt và chua."
+},
+"e9140eed0": {
+"s": "Rót khoảng 20 ml nước đầu, ủ 2–3 phút cho bột nở rồi mới rót tiếp.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Rót khoảng 20 ml nước đầu, ủ 2–3 phút cho bột nở rồi mới rót tiếp."
+},
+"af9c4c5d0": {
+"s": "Phin Nam Ấn (filter kaapi)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phin Nam Ấn (filter kaapi)"
+},
+"392eda860": {
+"s": "Miền Nam Ấn Độ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Miền Nam Ấn Độ"
+},
+"93c8c0d3f": {
+"s": "mịn hơn muối ăn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "mịn hơn muối ăn"
+},
+"c43bbeff8": {
+"s": "phần cốt",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "phần cốt"
+},
+"6c8af3f33": {
+"s": "93–96 °C",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "93–96 °C"
+},
+"054a0ce96": {
+"s": "Nhỏ giọt 10–15 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nhỏ giọt 10–15 phút"
+},
+"060bba406": {
+"s": "Hai ngăn inox chồng lên nhau như chiếc phin lớn. Bột thường trộn khoảng 20% rễ chicory rang. Cốt đậm pha với sữa nóng và đường.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hai ngăn inox chồng lên nhau như chiếc phin lớn. Bột thường trộn khoảng 20% rễ c"
+},
+"f5db44289": {
+"s": "Cốt đặc, nhỏ giọt chậm và đều.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cốt đặc, nhỏ giọt chậm và đều."
+},
+"dad77a733": {
+"s": "Nghẹt, nước đọng trên bột quá lâu.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nghẹt, nước đọng trên bột quá lâu."
+},
+"bd6bb4037": {
+"s": "Nước rút nhanh, cốt loãng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước rút nhanh, cốt loãng."
+},
+"4b9a79f07": {
+"s": "Pour-over V60",
+"k": "h",
+"f": [
+"co-xay.html",
+"cong-thuc-pha.html"
+],
+"c": "Pour-over V60"
+},
+"0bc86c0f1": {
+"s": "Nhật Bản",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nhật Bản"
+},
+"f80bfc96b": {
+"s": "2 phút 30 giây đến 4 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "2 phút 30 giây đến 4 phút"
+},
+"02c31a144": {
+"s": "Phễu nón, giấy lọc, rót tay thành vòng. Giấy giữ dầu và cặn nên ly sạch, rõ hương.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phễu nón, giấy lọc, rót tay thành vòng. Giấy giữ dầu và cặn nên ly sạch, rõ hươn"
+},
+"448631232": {
+"s": "Nước rút hết trong 2:30–4:00, mặt bã phẳng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước rút hết trong 2:30–4:00, mặt bã phẳng."
+},
+"17ab1b932": {
+"s": "Nước rút quá chậm, ly đắng, khô miệng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước rút quá chậm, ly đắng, khô miệng."
+},
+"2b628e07b": {
+"s": "Nước rút quá nhanh, ly chua, nhạt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước rút quá nhanh, ly chua, nhạt."
+},
+"fbd9dff08": {
+"s": "Kiểu rót 4:6 dùng bột thô hơn, tới khoảng 950 µm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Kiểu rót 4:6 dùng bột thô hơn, tới khoảng 950 µm."
+},
+"64f5b996a": {
+"s": "Kalita Wave, Melitta",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Kalita Wave, Melitta"
+},
+"1e2137ffc": {
+"s": "Nhật Bản, Đức",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nhật Bản, Đức"
+},
+"88bd52f21": {
+"s": "như cát, đường cát",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như cát, đường cát"
+},
+"085b2172f": {
+"s": "ly lớn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "ly lớn"
+},
+"7e5f641de": {
+"s": "92–96 °C",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "92–96 °C"
+},
+"bfdc7e3e2": {
+"s": "3–4 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "3–4 phút"
+},
+"dc304fad6": {
+"s": "Phễu đáy phẳng hoặc đáy hẹp có ít lỗ, nước chảy chậm và đều hơn phễu nón. Giấy lọc cà phê ra đời ở Đức năm 1908.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phễu đáy phẳng hoặc đáy hẹp có ít lỗ, nước chảy chậm và đều hơn phễu nón. Giấy l"
+},
+"eb2538f33": {
+"s": "Mặt bã phẳng, nước rút hết trong 3–4 phút.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mặt bã phẳng, nước rút hết trong 3–4 phút."
+},
+"47a6a4c71": {
+"s": "Nước đọng lâu, ly đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước đọng lâu, ly đắng."
+},
+"8575f913f": {
+"s": "Nước rút nhanh, ly mỏng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước rút nhanh, ly mỏng."
+},
+"5aa7e2c19": {
+"s": "như muối biển",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như muối biển"
+},
+"3318401b7": {
+"s": "bình",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "bình"
+},
+"fc285080d": {
+"s": "Bình thủy tinh dáng đồng hồ cát. Giấy lọc dày hơn giấy thường nên cần bột thô hơn để nước qua kịp.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bình thủy tinh dáng đồng hồ cát. Giấy lọc dày hơn giấy thường nên cần bột thô hơ"
+},
+"db5aa4787": {
+"s": "Nước rút hết trong 4–5 phút.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước rút hết trong 4–5 phút."
+},
+"28ab931ce": {
+"s": "Giấy nghẹt, nước đọng trên bã, ly đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Giấy nghẹt, nước đọng trên bã, ly đắng."
+},
+"ff18b5a26": {
+"s": "Ly loãng, hương mỏng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly loãng, hương mỏng."
+},
+"d0beea71c": {
+"s": "Pha mẻ lớn thì xay thô hơn một chút.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Pha mẻ lớn thì xay thô hơn một chút."
+},
+"6b42e6389": {
+"s": "Túi lọc treo (drip bag)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Túi lọc treo (drip bag)"
+},
+"800e2e698": {
+"s": "2–3 phút, rót 3–4 lần",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "2–3 phút, rót 3–4 lần"
+},
+"8de561014": {
+"s": "Túi giấy lọc đựng sẵn bột, móc lên miệng ly rồi rót nước nóng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Túi giấy lọc đựng sẵn bột, móc lên miệng ly rồi rót nước nóng."
+},
+"2e6912c81": {
+"s": "Mỗi lần rót, nước rút xuống trong khoảng 30 giây.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mỗi lần rót, nước rút xuống trong khoảng 30 giây."
+},
+"d1c40ad5a": {
+"s": "Nước dâng tràn miệng túi.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước dâng tràn miệng túi."
+},
+"2c7cbd4bc": {
+"s": "Nước chảy tuột, ly nhạt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước chảy tuột, ly nhạt."
+},
+"bf84fdb34": {
+"s": "Rót chậm từng ít một để nước không tràn qua mép túi.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Rót chậm từng ít một để nước không tràn qua mép túi."
+},
+"648283df6": {
+"s": "Máy pha lọc (drip, batch brew)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Máy pha lọc (drip, batch brew)"
+},
+"251098ed5": {
+"s": "Đức, Mỹ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đức, Mỹ"
+},
+"11bba23d7": {
+"s": "4–8 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "4–8 phút"
+},
+"6c152d511": {
+"s": "Máy đun nước rồi tưới đều lên giỏ bột có giấy lọc. Tỷ lệ chuẩn của SCA là 55 g mỗi lít.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Máy đun nước rồi tưới đều lên giỏ bột có giấy lọc. Tỷ lệ chuẩn của SCA là 55 g m"
+},
+"5c435658a": {
+"s": "Nước không tràn giỏ, rút hết trong 4–8 phút.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước không tràn giỏ, rút hết trong 4–8 phút."
+},
+"2096ae7fe": {
+"s": "Giỏ đọng nước, có khi tràn, ly đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Giỏ đọng nước, có khi tràn, ly đắng."
+},
+"0759c3cad": {
+"s": "Ly loãng, chua.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly loãng, chua."
+},
+"ed2f10d0f": {
+"s": "Lọc vải, vợt",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Lọc vải, vợt"
+},
+"d18d4518d": {
+"s": "Mỹ Latinh, Malaysia, Sài Gòn xưa",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mỹ Latinh, Malaysia, Sài Gòn xưa"
+},
+"1e5a7a64a": {
+"s": "3–5 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "3–5 phút"
+},
+"f9080d6c9": {
+"s": "Túi vải giữ bột; người pha rót nước qua túi hoặc nhúng túi vào ấm. Vải giữ lại ít dầu hơn giấy nên ly dày vị.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Túi vải giữ bột; người pha rót nước qua túi hoặc nhúng túi vào ấm. Vải giữ lại í"
+},
+"3016953a5": {
+"s": "Nước chảy qua vải thành dòng nhỏ, đều.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước chảy qua vải thành dòng nhỏ, đều."
+},
+"77785f07c": {
+"s": "Bột lọt qua vải, ly có cặn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột lọt qua vải, ly có cặn."
+},
+"7aad2822f": {
+"s": "Nước tuột nhanh, ly nhạt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước tuột nhanh, ly nhạt."
+},
+"a1db17a47": {
+"s": "Tráng túi bằng nước sôi sau mỗi lần pha, không dùng xà phòng, phơi khô.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Tráng túi bằng nước sôi sau mỗi lần pha, không dùng xà phòng, phơi khô."
+},
+"35536a41b": {
+"s": "Indonesia",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Indonesia"
+},
+"f20d48a90": {
+"s": "Siêu mịn đến mịn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Siêu mịn đến mịn"
+},
+"a810b4364": {
+"s": "mịn như bột",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "mịn như bột"
+},
+"e01065579": {
+"s": "Khuấy, chờ 3–4 phút cho bột lắng",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Khuấy, chờ 3–4 phút cho bột lắng"
+},
+"2e0b2554e": {
+"s": "Bột rất mịn cho thẳng vào ly, rót nước sôi, thường thêm đường. Không lọc, uống phần nước phía trên.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột rất mịn cho thẳng vào ly, rót nước sôi, thường thêm đường. Không lọc, uống p"
+},
+"36925b7a0": {
+"s": "Bột chìm gọn xuống đáy ly.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột chìm gọn xuống đáy ly."
+},
+"f5db82267": {
+"s": "Bột mịn như bụi lơ lửng lâu, ly đục.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột mịn như bụi lơ lửng lâu, ly đục."
+},
+"40fcc3ca1": {
+"s": "Bột nổi, ly nhạt, uống bị lợn cợn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột nổi, ly nhạt, uống bị lợn cợn."
+},
+"e5bd7bd9e": {
+"s": "Siphon (bình hút chân không)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Siphon (bình hút chân không)"
+},
+"132305591": {
+"s": "Châu Âu, thế kỷ 19",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Châu Âu, thế kỷ 19"
+},
+"380295963": {
+"s": "Ngâm 60–90 giây, tổng 2–3 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ngâm 60–90 giây, tổng 2–3 phút"
+},
+"d604b75d9": {
+"s": "Hơi nóng đẩy nước lên bầu trên để ngâm bột. Tắt lửa, bầu dưới nguội đi và hút cà phê qua lưới lọc xuống.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hơi nóng đẩy nước lên bầu trên để ngâm bột. Tắt lửa, bầu dưới nguội đi và hút cà"
+},
+"79e3ad46a": {
+"s": "Cà phê rút xuống hết trong 30–60 giây, mặt bã hình vòm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê rút xuống hết trong 30–60 giây, mặt bã hình vòm."
+},
+"82e29e233": {
+"s": "Rút chậm, lưới bị nghẹt, ly đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Rút chậm, lưới bị nghẹt, ly đắng."
+},
+"942a96f1f": {
+"s": "Ly nhạt dù ngâm đủ thời gian.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly nhạt dù ngâm đủ thời gian."
+},
+"59fc35de4": {
+"s": "Thử nếm chuẩn SCA (cupping)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thử nếm chuẩn SCA (cupping)"
+},
+"99d4053d0": {
+"s": "Chuẩn của Hiệp hội Cà phê Đặc sản (SCA)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chuẩn của Hiệp hội Cà phê Đặc sản (SCA)"
+},
+"5df250a21": {
+"s": "chén",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "chén"
+},
+"cc12805cc": {
+"s": "93 °C (92,2–94,4 °C)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "93 °C (92,2–94,4 °C)"
+},
+"7957d14c6": {
+"s": "Ngâm 3–5 phút rồi phá lớp bột",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ngâm 3–5 phút rồi phá lớp bột"
+},
+"66f545a41": {
+"s": "Cách người chấm điểm nếm cà phê: bột ngâm thẳng trong chén, hớt bọt rồi húp bằng thìa. Bột xay hơi thô hơn pha lọc: 70–75% lọt qua rây lỗ 850 µm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cách người chấm điểm nếm cà phê: bột ngâm thẳng trong chén, hớt bọt rồi húp bằng"
+},
+"6c0995d25": {
+"s": "Lớp bột nổi thành vòm. Phá vòm, bột chìm gọn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Lớp bột nổi thành vòm. Phá vòm, bột chìm gọn."
+},
+"c4347e333": {
+"s": "Chén đục, vị đắng che mất hương.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chén đục, vị đắng che mất hương."
+},
+"005614dbc": {
+"s": "Chén nhạt, khó chấm điểm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chén nhạt, khó chấm điểm."
+},
+"eb1f76561": {
+"s": "Ép Pháp (French press)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ép Pháp (French press)"
+},
+"033b2f37c": {
+"s": "Pháp, Ý",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Pháp, Ý"
+},
+"efca0df08": {
+"s": "Ngâm bột trong nước nóng rồi ấn lưới kim loại xuống. Lưới để dầu đi qua nên ly đầy đặn, hơi có cặn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ngâm bột trong nước nóng rồi ấn lưới kim loại xuống. Lưới để dầu đi qua nên ly đ"
+},
+"4bbf38d0e": {
+"s": "Ấn pít-tông nhẹ, đều, không phải dùng sức.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ấn pít-tông nhẹ, đều, không phải dùng sức."
+},
+"d0fb599c8": {
+"s": "Ấn rất nặng, bột lọt lưới, ly đục và đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ấn rất nặng, bột lọt lưới, ly đục và đắng."
+},
+"06f380214": {
+"s": "Ấn xong rót hết ra ly để cà phê không chiết tiếp.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ấn xong rót hết ra ly để cà phê không chiết tiếp."
+},
+"8ea1783d4": {
+"s": "Clever Dripper",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Clever Dripper"
+},
+"0b015e5c9": {
+"s": "Đài Loan",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đài Loan"
+},
+"811651b80": {
+"s": "Ngâm 2–3 phút, xả khoảng 1 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ngâm 2–3 phút, xả khoảng 1 phút"
+},
+"d5795e0a0": {
+"s": "Phễu có van ở đáy: ngâm như ép Pháp, đặt lên ly thì van mở, cà phê chảy qua giấy lọc.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phễu có van ở đáy: ngâm như ép Pháp, đặt lên ly thì van mở, cà phê chảy qua giấy"
+},
+"9e2fac347": {
+"s": "Cà phê xả hết trong khoảng 1 phút.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê xả hết trong khoảng 1 phút."
+},
+"64c0676eb": {
+"s": "Xả rất lâu, ly đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xả rất lâu, ly đắng."
+},
+"68cd4f5bb": {
+"s": "Xả quá nhanh, ly nhạt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xả quá nhanh, ly nhạt."
+},
+"7daaf61ee": {
+"s": "Cold drip (nhỏ giọt lạnh)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cold drip (nhỏ giọt lạnh)"
+},
+"720e39956": {
+"s": "mẻ",
+"k": "h",
+"f": [
+"co-xay.html",
+"rang.html"
+],
+"c": "mẻ"
+},
+"b9ec95773": {
+"s": "Nước đá lạnh",
+"k": "h",
+"f": [
+"co-xay.html",
+"quay-pha.html"
+],
+"c": "Nước đá lạnh"
+},
+"aa48966f2": {
+"s": "4–6 giờ, khoảng 1 giọt mỗi giây",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "4–6 giờ, khoảng 1 giọt mỗi giây"
+},
+"a7353e735": {
+"s": "Tháp nhỏ giọt: nước đá nhỏ từng giọt lên lớp bột rồi chảy rất chậm xuống bình.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Tháp nhỏ giọt: nước đá nhỏ từng giọt lên lớp bột rồi chảy rất chậm xuống bình."
+},
+"a55c59968": {
+"s": "Giọt dưới chảy đều theo nhịp giọt trên.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Giọt dưới chảy đều theo nhịp giọt trên."
+},
+"556db628f": {
+"s": "Nước đọng thành vũng trên mặt bột.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước đọng thành vũng trên mặt bột."
+},
+"e53f375db": {
+"s": "Nước chảy quá nhanh, cốt loãng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước chảy quá nhanh, cốt loãng."
+},
+"89b990f0e": {
+"s": "Làm ướt đều mặt bột trước khi mở van.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Làm ướt đều mặt bột trước khi mở van."
+},
+"277a27840": {
+"s": "Cold brew (ngâm lạnh)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cold brew (ngâm lạnh)"
+},
+"f302f1a59": {
+"s": "Nhật Bản, Mỹ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nhật Bản, Mỹ"
+},
+"297371e18": {
+"s": "Thô đến rất thô",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thô đến rất thô"
+},
+"01a94d63c": {
+"s": "như muối hột, tiêu đập dập",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như muối hột, tiêu đập dập"
+},
+"9c600b06c": {
+"s": "Nước lọc nguội, ngâm trong ngăn mát",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nước lọc nguội, ngâm trong ngăn mát"
+},
+"8e7280d2b": {
+"s": "18–24 giờ trong ngăn mát, hoặc 12–16 giờ ở nhiệt độ phòng",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "18–24 giờ trong ngăn mát, hoặc 12–16 giờ ở nhiệt độ phòng"
+},
+"c9b323f0a": {
+"s": "Bột ngâm trong nước lạnh rồi lọc bỏ bã, được cốt đậm. Khi uống, pha 1 phần cốt với 1 phần nước, sữa hoặc đá.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột ngâm trong nước lạnh rồi lọc bỏ bã, được cốt đậm. Khi uống, pha 1 phần cốt v"
+},
+"3a87f4b4e": {
+"s": "Lọc dễ, cốt trong, không có bụi bột.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Lọc dễ, cốt trong, không có bụi bột."
+},
+"9327d39c5": {
+"s": "Khó lọc, cốt đục và gắt dần.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Khó lọc, cốt đục và gắt dần."
+},
+"74f794197": {
+"s": "Cốt nhạt, phải ngâm lâu hơn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cốt nhạt, phải ngâm lâu hơn."
+},
+"711fa83ef": {
+"s": "Cốt đậy kín trong ngăn mát, dùng trong 3 ngày.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cốt đậy kín trong ngăn mát, dùng trong 3 ngày."
+},
+"461e0884e": {
+"s": "02 · Thang cỡ xay",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "02 · Thang cỡ xay"
+},
+"cb7d31c95": {
+"s": "Bảy cỡ xay, <1>nhìn tận mắt.</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bảy cỡ xay, <em>nhìn tận mắt.</em>"
+},
+"5411ddf53": {
+"s": "Mỗi hình phóng to cùng một tỷ lệ, vạch dưới là 1 mm. Tên gọi chỉ là cách nói. Con số micromet mới là thứ để so giữa hai cối, hai quán.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mỗi hình phóng to cùng một tỷ lệ, vạch dưới là 1 mm. Tên gọi chỉ là cách nói. Co"
+},
+"56632b534": {
+"s": "Bột siêu mịn phóng to, vạch 1 mm",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"c76055f2f": {
+"s": "<1>1</1>Siêu mịn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>1</span>Siêu mịn"
+},
+"8cad87fce": {
+"s": "dưới 200 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "dưới 200 µm"
+},
+"2f94a90f4": {
+"s": "như bột mì",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như bột mì"
+},
+"abd653d42": {
+"s": "Mịn như bụi, bóp lại thành nắm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mịn như bụi, bóp lại thành nắm."
+},
+"ddcffa7dd": {
+"s": "Bột mịn phóng to, vạch 1 mm",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"565939a6b": {
+"s": "<1>2</1>Mịn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>2</span>Mịn"
+},
+"423ce8c8e": {
+"s": "200–350 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "200–350 µm"
+},
+"169e68e84": {
+"s": "Sờ thấy nhám nhẹ, bột hơi vón.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Sờ thấy nhám nhẹ, bột hơi vón."
+},
+"dd68ab758": {
+"s": "Bột vừa mịn phóng to, vạch 1 mm",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"709736bce": {
+"s": "<1>3</1>Vừa mịn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>3</span>Vừa mịn"
+},
+"f50bfa24a": {
+"s": "350–600 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "350–600 µm"
+},
+"4d9cc2021": {
+"s": "Thấy từng hạt nhỏ, bột tơi.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thấy từng hạt nhỏ, bột tơi."
+},
+"7ed95c233": {
+"s": "Bột vừa phóng to, vạch 1 mm",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"90e52f89e": {
+"s": "<1>4</1>Vừa",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>4</span>Vừa"
+},
+"58f93784b": {
+"s": "600–850 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "600–850 µm"
+},
+"75d3d0b8c": {
+"s": "Hạt rõ, rời, chảy như cát.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hạt rõ, rời, chảy như cát."
+},
+"93df69af6": {
+"s": "Bột vừa thô phóng to, vạch 1 mm",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"8ab247bd5": {
+"s": "<1>5</1>Vừa thô",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>5</span>Vừa thô"
+},
+"958892d5d": {
+"s": "850–1.050 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "850–1.050 µm"
+},
+"0ec63d064": {
+"s": "Hạt to, sờ thấy cạnh.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hạt to, sờ thấy cạnh."
+},
+"931400e66": {
+"s": "Bột thô phóng to, vạch 1 mm",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"494cb5e53": {
+"s": "<1>6</1>Thô",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>6</span>Thô"
+},
+"9a761136b": {
+"s": "1.050–1.300 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "1.050–1.300 µm"
+},
+"d48ecf841": {
+"s": "Mảnh to, rời, nhìn rõ từng mảnh.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mảnh to, rời, nhìn rõ từng mảnh."
+},
+"3fa9ec390": {
+"s": "Bột rất thô phóng to, vạch 1 mm",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"6e127a724": {
+"s": "<1>7</1>Rất thô",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>7</span>Rất thô"
+},
+"233416fa9": {
+"s": "trên 1.300 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "trên 1.300 µm"
+},
+"d3ca83a70": {
+"s": "như tiêu đập dập",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "như tiêu đập dập"
+},
+"292c485a3": {
+"s": "Mảnh vỡ to, thấy rõ cạnh sắc.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mảnh vỡ to, thấy rõ cạnh sắc."
+},
+"c28e1813e": {
+"s": "Ngưỡng giữa các cỡ là mốc tổng hợp từ nhiều bảng của nghề pha. Mỗi tài liệu chia hơi khác nhau, nên một cách pha có thể nằm vắt qua hai cỡ.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ngưỡng giữa các cỡ là mốc tổng hợp từ nhiều bảng của nghề pha. Mỗi tài liệu chia"
+},
+"1715cf70f": {
+"s": "03 · Cách pha trên thế giới",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "03 · Cách pha trên thế giới"
+},
+"179b9a8ba": {
+"s": "23 cách pha, <1>một bảng.</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "23 cách pha, <em>một bảng.</em>"
+},
+"0101eae70": {
+"s": "Liều là mốc khởi đầu cho một phần pha. Bấm một hàng để soi cỡ bột và tính liều cho nhiều phần.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Liều là mốc khởi đầu cho một phần pha. Bấm một hàng để soi cỡ bột và tính liều c"
+},
+"7682e2cd0": {
+"s": "Cách pha · Nơi bắt đầu",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cách pha · Nơi bắt đầu"
+},
+"c11cdca14": {
+"s": "Micromet",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Micromet"
+},
+"4077a17d0": {
+"s": "Cà phê : nước · Tỷ lệ",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cà phê : nước · Tỷ lệ"
+},
+"292770448": {
+"s": "Soi",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Soi"
+},
+"e42dc757c": {
+"s": "<1>Cà phê Thổ Nhĩ Kỳ (cezve, ibrik)</1><2>Thổ Nhĩ Kỳ, Hy Lạp, vùng Balkan, Trung Đông</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Cà phê Thổ Nhĩ Kỳ (cezve, ibrik)</b><small>Thổ Nhĩ Kỳ, Hy Lạp, vùng Balkan, T"
+},
+"704c647c2": {
+"s": "<1>Siêu mịn</1><2>mịn như bột mì</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Siêu mịn</b><small>mịn như bột mì</small>"
+},
+"3d2d40797": {
+"s": "50–200 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "50–200 µm"
+},
+"0d60d4891": {
+"s": "7 g : 70 ml<1>1:10</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "7 g : 70 ml<small>1:10</small>"
+},
+"eb98016fb": {
+"s": "<1>Jebena</1><2>Ethiopia, Eritrea</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Jebena</b><small>Ethiopia, Eritrea</small>"
+},
+"d96653186": {
+"s": "<1>Mịn đến vừa mịn</1><2>như muối ăn hoặc mịn hơn</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Mịn đến vừa mịn</b><small>như muối ăn hoặc mịn hơn</small>"
+},
+"c2e2197c3": {
+"s": "200–600 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "200–600 µm"
+},
+"15b8d47f2": {
+"s": "10 g : 120 ml<1>1:12</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "10 g : 120 ml<small>1:12</small>"
+},
+"bae3ac362": {
+"s": "<1>Qahwa Ả Rập (bình dallah)</1><2>Bán đảo Ả Rập</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Qahwa Ả Rập (bình dallah)</b><small>Bán đảo Ả Rập</small>"
+},
+"9c789eabf": {
+"s": "<1>Vừa đến vừa thô</1><2>như cát đến muối biển</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Vừa đến vừa thô</b><small>như cát đến muối biển</small>"
+},
+"4eb3ae7fc": {
+"s": "600–1.050 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "600–1.050 µm"
+},
+"1a6698a24": {
+"s": "30 g : 1 lít<1>1:33,3</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "30 g : 1 lít<small>1:33,3</small>"
+},
+"3761f0a0b": {
+"s": "<1>Cà phê nấu Bắc Âu, cowboy coffee</1><2>Thụy Điển, Na Uy, Phần Lan; miền Tây nước Mỹ</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Cà phê nấu Bắc Âu, cowboy coffee</b><small>Thụy Điển, Na Uy, Phần Lan; miền T"
+},
+"d64250344": {
+"s": "<1>Thô</1><2>như muối hột</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Thô</b><small>như muối hột</small>"
+},
+"41f994c8c": {
+"s": "1.000–1.400 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "1.000–1.400 µm"
+},
+"35b847d2e": {
+"s": "65 g : 1 lít<1>1:15,4</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "65 g : 1 lít<small>1:15,4</small>"
+},
+"8d005bee2": {
+"s": "<1>Bình percolator (đun tuần hoàn)</1><2>Pháp, phổ biến ở Mỹ</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Bình percolator (đun tuần hoàn)</b><small>Pháp, phổ biến ở Mỹ</small>"
+},
+"a58b7bdaa": {
+"s": "1.000–1.300 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "1.000–1.300 µm"
+},
+"f098c7147": {
+"s": "55 g : 1 lít<1>1:18,2</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "55 g : 1 lít<small>1:18,2</small>"
+},
+"df7683af8": {
+"s": "<1>Espresso</1><2>Ý</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Espresso</b><small>Ý</small>"
+},
+"4f9f41b28": {
+"s": "<1>Mịn</1><2>mịn hơn muối ăn một chút</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Mịn</b><small>mịn hơn muối ăn một chút</small>"
+},
+"b250ef6d0": {
+"s": "18 g → 36 g<1>1:2</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "18 g → 36 g<small>1:2</small>"
+},
+"5f9de374d": {
+"s": "<1>Bình moka</1><2>Ý</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Bình moka</b><small>Ý</small>"
+},
+"f227b7811": {
+"s": "<1>Vừa mịn</1><2>như muối ăn</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Vừa mịn</b><small>như muối ăn</small>"
+},
+"1ce9a40b9": {
+"s": "18 g : 120 ml<1>1:6,7</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "18 g : 120 ml<small>1:6,7</small>"
+},
+"56edb467d": {
+"s": "<1>AeroPress</1><2>Mỹ</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>AeroPress</b><small>Mỹ</small>"
+},
+"00b00dfd3": {
+"s": "<1>Vừa mịn đến vừa</1><2>như muối ăn đến cát</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Vừa mịn đến vừa</b><small>như muối ăn đến cát</small>"
+},
+"d7914a3bf": {
+"s": "350–800 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "350–800 µm"
+},
+"5f11193eb": {
+"s": "15 g : 200 ml<1>1:13,3</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "15 g : 200 ml<small>1:13,3</small>"
+},
+"2c5611656": {
+"s": "<1>Phin</1><2>Việt Nam</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Phin</b><small>Việt Nam</small>"
+},
+"18ba61d02": {
+"s": "600–1.000 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "600–1.000 µm"
+},
+"8c45559b1": {
+"s": "25 g : 80 ml<1>1:3,2</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "25 g : 80 ml<small>1:3,2</small>"
+},
+"d1b98ef70": {
+"s": "<1>Phin Nam Ấn (filter kaapi)</1><2>Miền Nam Ấn Độ</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Phin Nam Ấn (filter kaapi)</b><small>Miền Nam Ấn Độ</small>"
+},
+"0f469e4d7": {
+"s": "<1>Mịn đến vừa mịn</1><2>mịn hơn muối ăn</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Mịn đến vừa mịn</b><small>mịn hơn muối ăn</small>"
+},
+"30cd79d1c": {
+"s": "250–500 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "250–500 µm"
+},
+"40845cd09": {
+"s": "18 g : 100 ml<1>1:5,6</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "18 g : 100 ml<small>1:5,6</small>"
+},
+"3e313f6ec": {
+"s": "<1>Pour-over V60</1><2>Nhật Bản</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Pour-over V60</b><small>Nhật Bản</small>"
+},
+"bd4dfc94c": {
+"s": "500–850 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "500–850 µm"
+},
+"7b7f18e7c": {
+"s": "15 g : 240 ml<1>1:16</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "15 g : 240 ml<small>1:16</small>"
+},
+"0429c1fe6": {
+"s": "<1>Kalita Wave, Melitta</1><2>Nhật Bản, Đức</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Kalita Wave, Melitta</b><small>Nhật Bản, Đức</small>"
+},
+"319556dea": {
+"s": "<1>Vừa</1><2>như cát, đường cát</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Vừa</b><small>như cát, đường cát</small>"
+},
+"f074bddca": {
+"s": "20 g : 320 ml<1>1:16</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "20 g : 320 ml<small>1:16</small>"
+},
+"a2491ebec": {
+"s": "<1>Chemex</1><2>Mỹ</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Chemex</b><small>Mỹ</small>"
+},
+"657336221": {
+"s": "<1>Vừa thô</1><2>như muối biển</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Vừa thô</b><small>như muối biển</small>"
+},
+"c85ab75bf": {
+"s": "30 g : 500 ml<1>1:16,7</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "30 g : 500 ml<small>1:16,7</small>"
+},
+"a82adf1fb": {
+"s": "<1>Túi lọc treo (drip bag)</1><2>Nhật Bản</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Túi lọc treo (drip bag)</b><small>Nhật Bản</small>"
+},
+"067e24ce4": {
+"s": "500–800 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "500–800 µm"
+},
+"d25533857": {
+"s": "12 g : 180 ml<1>1:15</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "12 g : 180 ml<small>1:15</small>"
+},
+"7534a70a4": {
+"s": "<1>Máy pha lọc (drip, batch brew)</1><2>Đức, Mỹ</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Máy pha lọc (drip, batch brew)</b><small>Đức, Mỹ</small>"
+},
+"1d25d11cb": {
+"s": "<1>Lọc vải, vợt</1><2>Mỹ Latinh, Malaysia, Sài Gòn xưa</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Lọc vải, vợt</b><small>Mỹ Latinh, Malaysia, Sài Gòn xưa</small>"
+},
+"516f3940b": {
+"s": "20 g : 250 ml<1>1:12,5</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "20 g : 250 ml<small>1:12,5</small>"
+},
+"4eee60734": {
+"s": "<1>Kopi tubruk</1><2>Indonesia</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Kopi tubruk</b><small>Indonesia</small>"
+},
+"78d0ecbed": {
+"s": "<1>Siêu mịn đến mịn</1><2>mịn như bột</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Siêu mịn đến mịn</b><small>mịn như bột</small>"
+},
+"1425fdf8e": {
+"s": "100–300 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "100–300 µm"
+},
+"4e7b72e15": {
+"s": "15 g : 150 ml<1>1:10</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "15 g : 150 ml<small>1:10</small>"
+},
+"be2914ace": {
+"s": "<1>Siphon (bình hút chân không)</1><2>Châu Âu, thế kỷ 19</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Siphon (bình hút chân không)</b><small>Châu Âu, thế kỷ 19</small>"
+},
+"fe7fab299": {
+"s": "400–800 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "400–800 µm"
+},
+"a76c51089": {
+"s": "20 g : 300 ml<1>1:15</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "20 g : 300 ml<small>1:15</small>"
+},
+"e48abfb5e": {
+"s": "<1>Thử nếm chuẩn SCA (cupping)</1><2>Chuẩn của Hiệp hội Cà phê Đặc sản (SCA)</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Thử nếm chuẩn SCA (cupping)</b><small>Chuẩn của Hiệp hội Cà phê Đặc sản (SCA)"
+},
+"4d264d6b4": {
+"s": "8,25 g : 150 ml<1>1:18,2</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "8,25 g : 150 ml<small>1:18,2</small>"
+},
+"94b82e00b": {
+"s": "<1>Ép Pháp (French press)</1><2>Pháp, Ý</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Ép Pháp (French press)</b><small>Pháp, Ý</small>"
+},
+"0395d1e30": {
+"s": "<1>Clever Dripper</1><2>Đài Loan</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Clever Dripper</b><small>Đài Loan</small>"
+},
+"c563783a0": {
+"s": "600–950 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "600–950 µm"
+},
+"67b5873e3": {
+"s": "18 g : 280 ml<1>1:15,6</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "18 g : 280 ml<small>1:15,6</small>"
+},
+"b6b390b08": {
+"s": "<1>Cold drip (nhỏ giọt lạnh)</1><2>Nhật Bản</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Cold drip (nhỏ giọt lạnh)</b><small>Nhật Bản</small>"
+},
+"79b30c2ce": {
+"s": "450–800 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "450–800 µm"
+},
+"86527c76f": {
+"s": "50 g : 500 ml<1>1:10</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "50 g : 500 ml<small>1:10</small>"
+},
+"4284cdfa0": {
+"s": "<1>Cold brew (ngâm lạnh)</1><2>Nhật Bản, Mỹ</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Cold brew (ngâm lạnh)</b><small>Nhật Bản, Mỹ</small>"
+},
+"8122bcf4c": {
+"s": "<1>Thô đến rất thô</1><2>như muối hột, tiêu đập dập</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Thô đến rất thô</b><small>như muối hột, tiêu đập dập</small>"
+},
+"1277f362b": {
+"s": "1.050–1.500 µm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "1.050–1.500 µm"
+},
+"489732410": {
+"s": "100 g : 800 ml<1>1:8</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "100 g : 800 ml<small>1:8</small>"
+},
+"515553f61": {
+"s": "04 · Tiêu chuẩn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "04 · Tiêu chuẩn"
+},
+"01c932508": {
+"s": "Độ mịn được <1>đo thế nào?</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Độ mịn được <em>đo thế nào?</em>"
+},
+"d92b17b3b": {
+"s": "Chưa có một tiêu chuẩn quốc tế chung quy định cỡ xay cho từng cách pha. Mỗi tiêu chuẩn dưới đây đo một việc: bột bán ra, buổi thử nếm, tách espresso, hay phân bố cỡ hạt trong phòng thí nghiệm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chưa có một tiêu chuẩn quốc tế chung quy định cỡ xay cho từng cách pha. Mỗi tiêu"
+},
+"cf5061e54": {
+"s": "TCVN 5251:2015 · Cà phê bột",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "TCVN 5251:2015 · Cà phê bột"
+},
+"e8ed80da9": {
+"s": "Chồng rây đo độ mịn theo TCVN 10821:2015: nắp, rây lỗ 0,56 mm, rây lỗ 0,25 mm, đáy hứng.",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"1adc2c635": {
+"s": "Lắc tròn 2 phút",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Lắc tròn 2 phút"
+},
+"4bd796cd3": {
+"s": "Nắp",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nắp"
+},
+"a384e38c6": {
+"s": "Rây lỗ 0,56 mm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Rây lỗ 0,56 mm"
+},
+"ba921abf2": {
+"s": "lọt qua: ≥ 30%",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "lọt qua: ≥ 30%"
+},
+"f991867c1": {
+"s": "Rây lỗ 0,25 mm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Rây lỗ 0,25 mm"
+},
+"30e0a0657": {
+"s": "nằm lại: ≤ 15%",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "nằm lại: ≤ 15%"
+},
+"625220822": {
+"s": "Đáy hứng",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đáy hứng"
+},
+"cbce47a23": {
+"s": "Độ mịn đo theo TCVN 10821:2015: rây lỗ 0,56 mm đặt trên, rây lỗ 0,25 mm đặt dưới. Cân 100 g bột, lắc tròn 2 phút, vỗ nhẹ thành rây rồi cân từng phần.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Độ mịn đo theo TCVN 10821:2015: rây lỗ 0,56 mm đặt trên, rây lỗ 0,25 mm đặt dưới"
+},
+"32c7b77ce": {
+"s": "<1>Phần lọt qua rây 0,56 mm</1><2>không nhỏ hơn 30%</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Phần lọt qua rây 0,56 mm</span><b>không nhỏ hơn 30%</b>"
+},
+"5dd3b0916": {
+"s": "<1>Phần còn lại trên rây 0,25 mm</1><2>không lớn hơn 15%</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Phần còn lại trên rây 0,25 mm</span><b>không lớn hơn 15%</b>"
+},
+"e9a4af0e7": {
+"s": "<1>Độ ẩm</1><2>không lớn hơn 5%</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Độ ẩm</span><b>không lớn hơn 5%</b>"
+},
+"734d58955": {
+"s": "<1>Hàm lượng caffeine</1><2>không nhỏ hơn 1%</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Hàm lượng caffeine</span><b>không nhỏ hơn 1%</b>"
+},
+"606b21e5f": {
+"s": "<1>Chất tan trong nước</1><2>không nhỏ hơn 25%</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Chất tan trong nước</span><b>không nhỏ hơn 25%</b>"
+},
+"bfb40d4cd": {
+"s": "Đây là mức chung cho cà phê bột bán ra, không chia theo cách pha.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đây là mức chung cho cà phê bột bán ra, không chia theo cách pha."
+},
+"90aa46027": {
+"s": "Hiệp hội Cà phê Đặc sản",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hiệp hội Cà phê Đặc sản"
+},
+"c1f49d089": {
+"s": "SCA · Thử nếm và Chuẩn vàng",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "SCA · Thử nếm và Chuẩn vàng"
+},
+"838dbe028": {
+"s": "Bột cho buổi thử nếm xay hơi thô hơn bột pha lọc giấy: 70–75% lọt qua rây cỡ 20, lỗ 850 µm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột cho buổi thử nếm xay hơi thô hơn bột pha lọc giấy: 70–75% lọt qua rây cỡ 20,"
+},
+"4dd3f21e6": {
+"s": "70 đến 75 phần trăm bột lọt qua rây 850 micromet",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"f0825df7d": {
+"s": "<1>70–75% lọt qua</1><2>nằm lại</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span class=\"a\" style=\"flex:72.5\">70–75% lọt qua</span><span class=\"b\" style=\"fl"
+},
+"6c402f8a7": {
+"s": "<1>Mỗi chén thử nếm</1><2>8,25 g bột, 150 ml nước</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Mỗi chén thử nếm</span><b>8,25 g bột, 150 ml nước</b>"
+},
+"a03224df4": {
+"s": "<1>Nước thử nếm</1><2>93 °C (92,2–94,4 °C)</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Nước thử nếm</span><b>93 °C (92,2–94,4 °C)</b>"
+},
+"fb840c85f": {
+"s": "<1>Chuẩn vàng cho ly pha lọc</1><2>55 g bột mỗi lít</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Chuẩn vàng cho ly pha lọc</span><b>55 g bột mỗi lít</b>"
+},
+"21bffc946": {
+"s": "<1>Độ đậm TDS</1><2>1,15–1,35%</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Độ đậm TDS</span><b>1,15–1,35%</b>"
+},
+"01f7394a4": {
+"s": "<1>Tỷ lệ chiết xuất</1><2>18–22%</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Tỷ lệ chiết xuất</span><b>18–22%</b>"
+},
+"8f4aa167b": {
+"s": "Mỹ, 1948",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mỹ, 1948"
+},
+"d0270b4b7": {
+"s": "Ba cỡ Regular, Drip, Fine",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ba cỡ Regular, Drip, Fine"
+},
+"11b0cbadb": {
+"s": "Bộ Thương mại Mỹ chuẩn hóa ba cỡ xay bằng hai rây: lỗ 1,18 mm và lỗ khoảng 0,6 mm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bộ Thương mại Mỹ chuẩn hóa ba cỡ xay bằng hai rây: lỗ 1,18 mm và lỗ khoảng 0,6 m"
+},
+"fadcb7369": {
+"s": "<1>Regular</1> cho bình percolator",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Regular</b> cho bình percolator"
+},
+"2edefaa48": {
+"s": "<1>Drip</1> cho bình nhỏ giọt",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Drip</b> cho bình nhỏ giọt"
+},
+"a98602584": {
+"s": "<1>Fine</1> cho bình hút chân không",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<b>Fine</b> cho bình hút chân không"
+},
+"0730aea1f": {
+"s": "<1></1>Nằm trên rây 1,18 mm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<i class=\"c1\"></i>Nằm trên rây 1,18 mm"
+},
+"32297497c": {
+"s": "<1></1>Nằm trên rây 0,6 mm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<i class=\"c2\"></i>Nằm trên rây 0,6 mm"
+},
+"173b98605": {
+"s": "<1></1>Lọt rây 0,6 mm",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<i class=\"c3\"></i>Lọt rây 0,6 mm"
+},
+"d375e6487": {
+"s": "Cỡ Drip có 7% nằm trên rây 1,18 mm. Cỡ “Fine” năm ấy to trung bình khoảng 720 µm, nay chỉ là cỡ vừa. Chữ mịn hay thô trên bao bì mỗi thời, mỗi nơi một khác.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cỡ Drip có 7% nằm trên rây 1,18 mm. Cỡ “Fine” năm ấy to trung bình khoảng 720 µm"
+},
+"5481191f0": {
+"s": "Viện Espresso Quốc gia Ý (INEI)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Viện Espresso Quốc gia Ý (INEI)"
+},
+"12a79a80e": {
+"s": "Espresso Ý được chứng nhận",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Espresso Ý được chứng nhận"
+},
+"5a2ad411b": {
+"s": "Quy định cho một tách espresso đơn:",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Quy định cho một tách espresso đơn:"
+},
+"14add1f1f": {
+"s": "<1>Bột cà phê</1><2>7 ± 0,5 g</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Bột cà phê</span><b>7 ± 0,5 g</b>"
+},
+"b7fca552a": {
+"s": "<1>Nước ở đầu pha</1><2>88 ± 2 °C</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Nước ở đầu pha</span><b>88 ± 2 °C</b>"
+},
+"ea6bb7614": {
+"s": "<1>Áp suất</1><2>9 ± 1 bar</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Áp suất</span><b>9 ± 1 bar</b>"
+},
+"945dc9985": {
+"s": "<1>Thời gian chiết</1><2>25 ± 5 giây</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Thời gian chiết</span><b>25 ± 5 giây</b>"
+},
+"9bf71ce8b": {
+"s": "<1>Ra tách, tính cả crema</1><2>25 ± 2,5 ml</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Ra tách, tính cả crema</span><b>25 ± 2,5 ml</b>"
+},
+"028659fd3": {
+"s": "<1>Nhiệt độ trong tách</1><2>67 ± 3 °C</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Nhiệt độ trong tách</span><b>67 ± 3 °C</b>"
+},
+"222fb2429": {
+"s": "Quán ngày nay thường pha shot đôi: 18 g bột ra khoảng 36 g.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Quán ngày nay thường pha shot đôi: 18 g bột ra khoảng 36 g."
+},
+"091bcfe3c": {
+"s": "Phòng thí nghiệm",
+"k": "h",
+"f": [
+"co-xay.html",
+"phan-biet-ca-phe.html"
+],
+"c": "Phòng thí nghiệm"
+},
+"3b93acfcb": {
+"s": "Cỡ xay là một phân bố",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cỡ xay là một phân bố"
+},
+"5623b35fb": {
+"s": "Đường phân bố cỡ hạt của một mẻ bột xay vừa, có đỉnh nhỏ bụi mịn và đỉnh chính, đánh dấu D10, D50, D90.",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"f0dd3c3a0": {
+"s": "D10",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "D10"
+},
+"55ddbefe0": {
+"s": "D50",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "D50"
+},
+"b7335137e": {
+"s": "D90",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "D90"
+},
+"f3a96213f": {
+"s": "Bụi mịn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bụi mịn"
+},
+"725532e01": {
+"s": "Hạt chính",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hạt chính"
+},
+"21f69ed89": {
+"s": "Cỡ hạt, µm (thang log)",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cỡ hạt, µm (thang log)"
+},
+"e99b2dac9": {
+"s": "Một mẻ bột luôn có hạt to, hạt nhỏ. Máy nhiễu xạ laser đo hàng nghìn hạt và vẽ thành đường phân bố. D50 là cỡ mà một nửa khối lượng bột nhỏ hơn nó. Đỉnh nhỏ bên trái là bụi mịn, dưới khoảng 100 µm.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Một mẻ bột luôn có hạt to, hạt nhỏ. Máy nhiễu xạ laser đo hàng nghìn hạt và vẽ t"
+},
+"350cd85c3": {
+"s": "Tại quán, tại nhà",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Tại quán, tại nhà"
+},
+"1aef88bcd": {
+"s": "Số nấc trên cối không phải chuẩn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Số nấc trên cối không phải chuẩn"
+},
+"0e14044b9": {
+"s": "Nấc 15 của cối này khác nấc 15 của cối khác, và đĩa xay mòn dần theo thời gian. Muốn khớp cỡ xay giữa hai cối, dùng bộ rây hai lớp hoặc so bột với vật quen trong bếp. Sau cùng, chốt bằng thời gian chảy và vị trong ly.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nấc 15 của cối này khác nấc 15 của cối khác, và đĩa xay mòn dần theo thời gian. "
+},
+"eaff838a9": {
+"s": "<1>Rây hai lớp tại nhà</1><2>giữ phần nằm giữa hai lưới</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Rây hai lớp tại nhà</span><b>giữ phần nằm giữa hai lưới</b>"
+},
+"a2ba37a23": {
+"s": "<1>So bằng mắt</1><2>bột mì, muối ăn, cát, muối hột</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>So bằng mắt</span><b>bột mì, muối ăn, cát, muối hột</b>"
+},
+"798aaa0f3": {
+"s": "<1>Chốt bằng</1><2>thời gian chảy và vị</2>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<span>Chốt bằng</span><b>thời gian chảy và vị</b>"
+},
+"418baac01": {
+"s": "05 · Cối xay",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "05 · Cối xay"
+},
+"fc8a7b1fa": {
+"s": "Cối đĩa hay <1>lưỡi dao?</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cối đĩa hay <em>lưỡi dao?</em>"
+},
+"5697e7bef": {
+"s": "So sánh phân bố cỡ hạt: cối đĩa cho đường hẹp và cao, cối lưỡi dao cho đường thấp, trải rộng từ bụi mịn đến mảnh to.",
+"k": "a",
+"f": [
+"co-xay.html"
+],
+"c": ""
+},
+"c5d1dd63f": {
+"s": "Cối đĩa",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cối đĩa"
+},
+"4d7a01d55": {
+"s": "Lưỡi dao",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Lưỡi dao"
+},
+"a2e4680a1": {
+"s": "Hạt bị nghiền giữa hai đĩa và chỉ lọt ra khi nhỏ hơn khe. Bột đều, chỉnh được từng nấc. Có hai kiểu: đĩa côn như mô hình phía trên, và hai đĩa phẳng úp vào nhau.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Hạt bị nghiền giữa hai đĩa và chỉ lọt ra khi nhỏ hơn khe. Bột đều, chỉnh được từ"
+},
+"f346c0902": {
+"s": "Lưỡi quay chặt hạt ngẫu nhiên, vừa có bụi mịn vừa có mảnh to trong cùng một mẻ. Xay càng lâu bột càng mịn và nóng lên. Ly dễ vừa chua vừa đắng.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Lưỡi quay chặt hạt ngẫu nhiên, vừa có bụi mịn vừa có mảnh to trong cùng một mẻ. "
+},
+"72b646676": {
+"s": "Xay ngay trước khi pha",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay ngay trước khi pha"
+},
+"d16400659": {
+"s": "Bột có diện tích tiếp xúc với không khí lớn hơn hạt nguyên rất nhiều nên mất hương nhanh hơn. Chỉ xay đủ dùng cho lần pha.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột có diện tích tiếp xúc với không khí lớn hơn hạt nguyên rất nhiều nên mất hươ"
+},
+"650e68930": {
+"s": "Cân bằng gram",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cân bằng gram"
+},
+"f245faede": {
+"s": "Cùng một muỗng, bột mịn nặng hơn bột thô, cà phê rang đậm nhẹ hơn rang sáng. Cân giúp mỗi lần pha giống nhau.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cùng một muỗng, bột mịn nặng hơn bột thô, cà phê rang đậm nhẹ hơn rang sáng. Cân"
+},
+"9bd932ee2": {
+"s": "06 · Chỉnh theo vị",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "06 · Chỉnh theo vị"
+},
+"58b3656b0": {
+"s": "Nếm rồi <1>chỉnh một nấc.</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Nếm rồi <em>chỉnh một nấc.</em>"
+},
+"9292a2b0a": {
+"s": "Ly của bạn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly của bạn"
+},
+"2cc24ef87": {
+"s": "Thường do",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Thường do"
+},
+"860554dc3": {
+"s": "Chỉnh",
+"k": "h",
+"f": [
+"co-xay.html",
+"rang.html"
+],
+"c": "Chỉnh"
+},
+"4926ea311": {
+"s": "Chua gắt, nhạt, hậu ngắn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chua gắt, nhạt, hậu ngắn"
+},
+"8300dbd9b": {
+"s": "Chiết thiếu: bột quá thô, nước đi qua quá nhanh.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chiết thiếu: bột quá thô, nước đi qua quá nhanh."
+},
+"c4b8d063f": {
+"s": "Xay mịn hơn một nấc.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay mịn hơn một nấc."
+},
+"9f3cd9ee4": {
+"s": "Đắng, khô miệng, gắt",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Đắng, khô miệng, gắt"
+},
+"fd3d4ca10": {
+"s": "Chiết quá: bột quá mịn, nước đọng lâu.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chiết quá: bột quá mịn, nước đọng lâu."
+},
+"f4845d70d": {
+"s": "Xay thô hơn một nấc.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay thô hơn một nấc."
+},
+"40ab53c39": {
+"s": "Vừa chua vừa đắng",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Vừa chua vừa đắng"
+},
+"38f26d03a": {
+"s": "Bột không đều: có cả bụi mịn lẫn mảnh to.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột không đều: có cả bụi mịn lẫn mảnh to."
+},
+"ab9a78e91": {
+"s": "Kiểm tra đĩa xay, hoặc đổi sang cối đĩa.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Kiểm tra đĩa xay, hoặc đổi sang cối đĩa."
+},
+"d2a933711": {
+"s": "Ly đục, nhiều cặn",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Ly đục, nhiều cặn"
+},
+"30e7b6bb2": {
+"s": "Bụi mịn lọt qua lưới, giấy hoặc lỗ phin.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bụi mịn lọt qua lưới, giấy hoặc lỗ phin."
+},
+"0a83b3ab4": {
+"s": "Xay thô hơn, rây bớt bụi mịn.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay thô hơn, rây bớt bụi mịn."
+},
+"72918a01e": {
+"s": "Espresso chảy lệch một bên",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Espresso chảy lệch một bên"
+},
+"226ca1410": {
+"s": "Bột dàn không đều, nén lệch.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột dàn không đều, nén lệch."
+},
+"b913aac98": {
+"s": "Dàn bột, nén phẳng trước khi chỉnh cỡ xay.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Dàn bột, nén phẳng trước khi chỉnh cỡ xay."
+},
+"efca083c2": {
+"s": "Phin nghẹt, không nhỏ giọt",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Phin nghẹt, không nhỏ giọt"
+},
+"f24f72197": {
+"s": "Bột quá mịn hoặc nắp gài ép quá chặt.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Bột quá mịn hoặc nắp gài ép quá chặt."
+},
+"e46bef48a": {
+"s": "Xay thô hơn, đặt nắp gài nhẹ tay.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Xay thô hơn, đặt nắp gài nhẹ tay."
+},
+"1d3026a93": {
+"s": "Mỗi lần chỉ chỉnh một nấc, giữ nguyên liều bột, lượng nước và nhiệt độ. Xem thêm chất nào vào ly khi đổi cỡ xay ở <1>Cỗ máy Chiết xuất</1>.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Mỗi lần chỉ chỉnh một nấc, giữ nguyên liều bột, lượng nước và nhiệt độ. Xem thêm"
+},
+"a48b5648c": {
+"s": "07 · Khi mua cà phê MeDili",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "07 · Khi mua cà phê MeDili"
+},
+"c1cc6adfa": {
+"s": "Chọn cách xay <1>khi đặt hàng.</1>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Chọn cách xay <em>khi đặt hàng.</em>"
+},
+"f73746b52": {
+"s": "Nguyên hạt",
+"k": "h",
+"f": [
+"co-xay.html",
+"cua-hang.html",
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Nguyên hạt"
+},
+"39e4ca4cc": {
+"s": "Giữ hương lâu nhất. Hợp với nhà có cối, và với các cách pha cần cỡ riêng: ép Pháp, cold brew, cà phê Thổ Nhĩ Kỳ.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Giữ hương lâu nhất. Hợp với nhà có cối, và với các cách pha cần cỡ riêng: ép Phá"
+},
+"6ff813837": {
+"s": "Xay cho phin",
+"k": "h",
+"f": [
+"co-xay.html",
+"cua-hang.html",
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Xay cho phin"
+},
+"d30058fed": {
+"s": "Cho phin nhôm, phin inox, pha đen hay pha sữa.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cho phin nhôm, phin inox, pha đen hay pha sữa."
+},
+"8ec446f94": {
+"s": "Xay cho máy espresso",
+"k": "h",
+"f": [
+"co-xay.html",
+"cua-hang.html",
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Xay cho máy espresso"
+},
+"91ff0f9f9": {
+"s": "Cho máy espresso có tay cầm. Mỗi máy một khác, nên nếm và chỉnh theo thời gian chảy.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cho máy espresso có tay cầm. Mỗi máy một khác, nên nếm và chỉnh theo thời gian c"
+},
+"16db479f3": {
+"s": "Xay pha thủ công",
+"k": "h",
+"f": [
+"co-xay.html",
+"cua-hang.html",
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Xay pha thủ công"
+},
+"f35e86eac": {
+"s": "Cho pour-over, máy pha lọc, túi lọc và AeroPress.",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "Cho pour-over, máy pha lọc, túi lọc và AeroPress."
+},
+"735428852": {
+"s": "<1>Chọn cà phê ở Cửa hàng</1><2>Hướng dẫn pha</2><3>Cỗ máy Công thức pha</3>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<a class=\"btn main\" href=\"cua-hang.html\">Chọn cà phê ở Cửa hàng</a><a class=\"btn"
+},
+"bc1b89ac2": {
+"s": "<1>Quầy pha: công thức từng món</1><2>Cỗ máy Chiết xuất</2><3>Cỗ máy Cold Brew</3><4>Phòng rang</4><5>Tất cả kiến thức cà phê</5>",
+"k": "h",
+"f": [
+"co-xay.html"
+],
+"c": "<a class=\"lnk\" href=\"quay-pha.html\">Quầy pha: công thức từng món</a><a class=\"ln"
+},
+"495570934": {
+"s": "Nguồn tổng hợp.",
+"k": "h",
+"f": [
+"co-xay.html",
+"gia-ca-phe.html",
+"journal-single-origin.html",
+"suc-khoe.html",
+"trai-ca-phe.html",
+"tu-vuon-den-ly.html"
+],
+"c": "Nguồn tổng hợp."
+},
+"af8c57ad4": {
+"s": "Rất thô",
+"k": "j",
+"f": [
+"co-xay.html"
+],
+"c": "Rất thô"
+},
+"8e3105d9f": {
+"s": "Kính soi: bột {1} khoảng {2} µm, phóng to",
+"k": "j",
+"f": [
+"co-xay.html"
+],
+"c": "Kính soi: bột \u00001\u0000 khoảng \u00002\u0000 µm, phóng to"
+},
+"2fe64e9e9": {
+"s": "Mịn hơn khoảng nên dùng cho {1}. Xem dòng “Xay mịn quá”.",
+"k": "j",
+"f": [
+"co-xay.html"
+],
+"c": "Mịn hơn khoảng nên dùng cho \u00001\u0000. Xem dòng “Xay mịn quá”."
+},
+"6b8e33f5d": {
+"s": "Thô hơn khoảng nên dùng cho {1}. Xem dòng “Xay thô quá”.",
+"k": "j",
+"f": [
+"co-xay.html"
+],
+"c": "Thô hơn khoảng nên dùng cho \u00001\u0000. Xem dòng “Xay thô quá”."
+},
+"357cd1478": {
+"s": "Đúng khoảng nên dùng cho {1}.",
+"k": "j",
+"f": [
+"co-xay.html"
+],
+"c": "Đúng khoảng nên dùng cho \u00001\u0000."
+},
+"cf0ec9b44": {
+"s": "Chưa có cách pha phổ biến nào dùng cỡ này.",
+"k": "j",
+"f": [
+"co-xay.html"
+],
+"c": "Chưa có cách pha phổ biến nào dùng cỡ này."
 },
 "b1ccf40bf": {
 "s": "Quy trình làm Cold Brew MeDili từ trái chín ở vườn Di Linh đến chai cold brew và hộp túi ủ lạnh bán trên sàn thương mại điện tử: công thức theo mẻ, sản lượng, hạn dùng, bao bì, an toàn thực phẩm và hồ sơ cần có.",
@@ -19212,14 +23799,6 @@
 "cold-brew.html"
 ],
 "c": "Ngăn mát 4 °C"
-},
-"629c872a1": {
-"s": "Ngâm",
-"k": "j",
-"f": [
-"cold-brew.html"
-],
-"c": "Ngâm "
 },
 "d390aaa01": {
 "s": "<1><2></2>{1}</1><3><4></4>Nhiệt độ phòng 24 °C, để so sánh</3>",
@@ -21416,6 +25995,26 @@
 ],
 "c": "Mây"
 },
+"1cfc197ca": {
+"s": "Fine Robusta Di Linh",
+"k": "h",
+"f": [
+"cong-thuc-pha.html",
+"cua-hang.html",
+"sp-fine-robusta-di-linh.html"
+],
+"c": "Fine Robusta Di Linh"
+},
+"eac5fc337": {
+"s": "Robusta Honey Di Linh",
+"k": "h",
+"f": [
+"cong-thuc-pha.html",
+"cua-hang.html",
+"sp-fine-robusta-honey-di-linh.html"
+],
+"c": "Robusta Honey Di Linh"
+},
 "14e6371b8": {
 "s": "Bốn bước chọn",
 "k": "a",
@@ -21633,14 +26232,6 @@
 ],
 "c": "Ly ra sao"
 },
-"4b9a79f07": {
-"s": "Pour-over V60",
-"k": "h",
-"f": [
-"cong-thuc-pha.html"
-],
-"c": "Pour-over V60"
-},
 "eb9c9f30e": {
 "s": "1:15 đến 1:17",
 "k": "h",
@@ -21656,14 +26247,6 @@
 "cong-thuc-pha.html"
 ],
 "c": "90 đến 96 °C"
-},
-"41750a2c9": {
-"s": "Vừa đến vừa thô",
-"k": "h",
-"f": [
-"cong-thuc-pha.html"
-],
-"c": "Vừa đến vừa thô"
 },
 "d0fc10b10": {
 "s": "3 đến 3 phút 30",
@@ -22939,15 +27522,6 @@
 ],
 "c": "tính từ lúc bấm"
 },
-"5df382a83": {
-"s": "Áp suất",
-"k": "j",
-"f": [
-"cong-thuc-pha.html",
-"huong-dan-pha.html"
-],
-"c": "Áp suất"
-},
 "f147ddb08": {
 "s": "Ủ 40 giây trên đá",
 "k": "j",
@@ -23431,13 +28005,13 @@
 ],
 "c": "Cà phê rang mộc <em>từ Di Linh.</em>"
 },
-"012771f8d": {
-"s": "20 dòng đang bán (gồm bộ Ngũ Hành túi 250 g) và 6 dòng sắp mở bán, dành cho pha phin, pha máy và pha thủ công. Chọn gói, thêm vào giỏ rồi gửi đơn. MeDili xác nhận giá cuối và phí giao trước khi chốt đơn.",
+"a4f194c87": {
+"s": "23 dòng đang bán (gồm bộ Ngũ Hành túi 250 g) và 3 dòng sắp mở bán, dành cho pha phin, pha máy và pha thủ công. Chọn gói, thêm vào giỏ rồi gửi đơn. MeDili xác nhận giá cuối và phí giao trước khi chốt đơn.",
 "k": "h",
 "f": [
 "cua-hang.html"
 ],
-"c": "20 dòng đang bán (gồm bộ Ngũ Hành túi 250 g) và 6 dòng sắp mở bán, dành cho pha "
+"c": "23 dòng đang bán (gồm bộ Ngũ Hành túi 250 g) và 3 dòng sắp mở bán, dành cho pha "
 },
 "53f80fe66": {
 "s": "<1>Xem kệ cà phê</1><2>Chưa biết chọn? Tìm gu</2><3>Mua cho quán: Phòng chọn mua</3>",
@@ -23543,13 +28117,13 @@
 ],
 "c": "Đặc sản <i>3</i>"
 },
-"d01cb796f": {
-"s": "Sắp mở bán <1>6</1>",
+"c877ca629": {
+"s": "Sắp mở bán <1>3</1>",
 "k": "h",
 "f": [
 "cua-hang.html"
 ],
-"c": "Sắp mở bán <i>6</i>"
+"c": "Sắp mở bán <i>3</i>"
 },
 "ea26876da": {
 "s": "Natural",
@@ -25328,8 +29902,8 @@
 ],
 "c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Fine Robusta"
 },
-"da5c781ec": {
-"s": "Sắp mở bán",
+"61eb7e582": {
+"s": "Đang bán · Liên hệ để mua",
 "k": "h",
 "f": [
 "cua-hang.html",
@@ -25339,19 +29913,9 @@
 "sp-fine-robusta-di-linh.html",
 "sp-fine-robusta-honey-di-linh.html",
 "sp-may-arabica-premium.html",
-"sp-phin-arabica-premium.html",
-"sp-signature-coffee.html"
+"sp-phin-arabica-premium.html"
 ],
-"c": "Sắp mở bán"
-},
-"1cfc197ca": {
-"s": "Fine Robusta Di Linh",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-fine-robusta-di-linh.html"
-],
-"c": "Fine Robusta Di Linh"
+"c": "Đang bán · Liên hệ để mua"
 },
 "6805e7400": {
 "s": "Định hướng: ca cao đen, caramel rang, hạt rang, hậu sạch",
@@ -25427,15 +29991,6 @@
 "sp-fine-robusta-honey-di-linh.html"
 ],
 "c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Robusta Hone"
-},
-"eac5fc337": {
-"s": "Robusta Honey Di Linh",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-fine-robusta-honey-di-linh.html"
-],
-"c": "Robusta Honey Di Linh"
 },
 "e3098bd36": {
 "s": "Định hướng: ca cao, đường nâu, hạt rang, trái cây khô nhẹ",
@@ -25528,6 +30083,20 @@
 "sp-signature-coffee.html"
 ],
 "c": "<span class=\"sb-t\">Signature</span><span class=\"sb-l\"><b>MeDili</b><i>MeDili Sig"
+},
+"da5c781ec": {
+"s": "Sắp mở bán",
+"k": "h",
+"f": [
+"cua-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-may-arabica-premium.html",
+"sp-phin-arabica-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Sắp mở bán"
 },
 "0599b8f02": {
 "s": "Signature · Di Linh",
@@ -28265,41 +32834,6 @@
 ],
 "c": "Robusta Di Linh thân rõ, ngọt rang"
 },
-"f12196fcb": {
-"s": "Dòng đang hoàn thiện. Mức rang, hương vị và giá được MeDili xác nhận theo từng lô. Thêm vào giỏ để hỏi giá, hoặc nhắn Zalo để nhận mẫu thử khi mở bán.",
-"k": "j",
-"f": [
-"cua-hang.html",
-"gio-hang.html",
-"sp-arabica-cau-dat.html",
-"sp-arabica-natural-cau-dat.html",
-"sp-arabica-washed-cau-dat.html",
-"sp-blend-medili.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-arabica-premium.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html",
-"sp-phin-arabica-premium.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
-],
-"c": "Dòng đang hoàn thiện. Mức rang, hương vị và giá được MeDili xác nhận theo từng l"
-},
 "5c4f23986": {
 "s": "Người uống hằng ngày thích Robusta đậm, hậu ngọt",
 "k": "j",
@@ -28510,6 +33044,41 @@
 ],
 "c": "Blend đặc trưng của MeDili, đậm vừa, thân dày"
 },
+"f12196fcb": {
+"s": "Dòng đang hoàn thiện. Mức rang, hương vị và giá được MeDili xác nhận theo từng lô. Thêm vào giỏ để hỏi giá, hoặc nhắn Zalo để nhận mẫu thử khi mở bán.",
+"k": "j",
+"f": [
+"cua-hang.html",
+"gio-hang.html",
+"sp-arabica-cau-dat.html",
+"sp-arabica-natural-cau-dat.html",
+"sp-arabica-washed-cau-dat.html",
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-fine-robusta-di-linh.html",
+"sp-fine-robusta-honey-di-linh.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-may.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html",
+"sp-signature-coffee.html"
+],
+"c": "Dòng đang hoàn thiện. Mức rang, hương vị và giá được MeDili xác nhận theo từng l"
+},
 "a44d4cb33": {
 "s": "Khách muốn khám phá Arabica sơ chế Natural",
 "k": "j",
@@ -28684,146 +33253,6 @@
 "sp-signature-coffee.html"
 ],
 "c": "Pha thủ công"
-},
-"f73746b52": {
-"s": "Nguyên hạt",
-"k": "j",
-"f": [
-"cua-hang.html",
-"gio-hang.html",
-"sp-arabica-cau-dat.html",
-"sp-arabica-natural-cau-dat.html",
-"sp-arabica-washed-cau-dat.html",
-"sp-blend-medili.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-arabica-premium.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html",
-"sp-phin-arabica-premium.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
-],
-"c": "Nguyên hạt"
-},
-"6ff813837": {
-"s": "Xay cho phin",
-"k": "j",
-"f": [
-"cua-hang.html",
-"gio-hang.html",
-"sp-arabica-cau-dat.html",
-"sp-arabica-natural-cau-dat.html",
-"sp-arabica-washed-cau-dat.html",
-"sp-blend-medili.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-arabica-premium.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html",
-"sp-phin-arabica-premium.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
-],
-"c": "Xay cho phin"
-},
-"8ec446f94": {
-"s": "Xay cho máy espresso",
-"k": "j",
-"f": [
-"cua-hang.html",
-"gio-hang.html",
-"sp-arabica-cau-dat.html",
-"sp-arabica-natural-cau-dat.html",
-"sp-arabica-washed-cau-dat.html",
-"sp-blend-medili.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-arabica-premium.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html",
-"sp-phin-arabica-premium.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
-],
-"c": "Xay cho máy espresso"
-},
-"16db479f3": {
-"s": "Xay pha thủ công",
-"k": "j",
-"f": [
-"cua-hang.html",
-"gio-hang.html",
-"sp-arabica-cau-dat.html",
-"sp-arabica-natural-cau-dat.html",
-"sp-arabica-washed-cau-dat.html",
-"sp-blend-medili.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-arabica-premium.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html",
-"sp-phin-arabica-premium.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html",
-"sp-signature-coffee.html"
-],
-"c": "Xay pha thủ công"
 },
 "5ba34cd62": {
 "s": "Ngọt hậu",
@@ -30267,6 +34696,7 @@
 "k": "a",
 "f": [
 "dong-hanh-cung-quan.html",
+"journal-single-origin.html",
 "xuong-rang.html"
 ],
 "c": ""
@@ -30275,7 +34705,8 @@
 "s": "Rang tại xưởng Thôn 11.",
 "k": "h",
 "f": [
-"dong-hanh-cung-quan.html"
+"dong-hanh-cung-quan.html",
+"journal-single-origin.html"
 ],
 "c": "Rang tại xưởng Thôn 11."
 },
@@ -31297,17 +35728,6 @@
 "gia-ca-phe.html"
 ],
 "c": "Tính một ly"
-},
-"495570934": {
-"s": "Nguồn tổng hợp.",
-"k": "h",
-"f": [
-"gia-ca-phe.html",
-"suc-khoe.html",
-"trai-ca-phe.html",
-"tu-vuon-den-ly.html"
-],
-"c": "Nguồn tổng hợp."
 },
 "04d736dc1": {
 "s": "Cà phê nguồn gốc Di Linh từ MeDili Coffee Farm. Liên hệ qua Zalo để tìm hiểu vườn và cà phê.",
@@ -33085,14 +37505,6 @@
 ],
 "c": "Phin, pour-over, espresso hay cold brew: mỗi cách cần cỡ xay, lượng cà phê, nước"
 },
-"6ed3dec0b": {
-"s": "Chọn cách pha",
-"k": "a",
-"f": [
-"huong-dan-pha.html"
-],
-"c": ""
-},
 "9d9dd972c": {
 "s": "<1><2>01</2>Phin</1><3><4>02</4>Pour-over</3><5><6>03</6>Espresso</5><7><8>04</8>Cold brew</7>",
 "k": "h",
@@ -33244,14 +37656,6 @@
 "huong-dan-pha.html"
 ],
 "c": "80 ml"
-},
-"64ab28327": {
-"s": "90–96 °C",
-"k": "h",
-"f": [
-"huong-dan-pha.html"
-],
-"c": "90–96 °C"
 },
 "5297bef86": {
 "s": "6–8 phút",
@@ -33503,14 +37907,6 @@
 "huong-dan-pha.html"
 ],
 "c": "36 g"
-},
-"eb1542296": {
-"s": "90–94 °C",
-"k": "h",
-"f": [
-"huong-dan-pha.html"
-],
-"c": "90–94 °C"
 },
 "82b3ea343": {
 "s": "25–30 giây",
@@ -33791,7 +38187,7 @@
 "f": [
 "index.html"
 ],
-"c": "<span class=\"k\">Giá cà phê <span id=\"tk-d\" translate=\"no\">03/12</span></span><sp"
+"c": "<span class=\"k\">Giá cà phê <span id=\"tk-d\" translate=\"no\">05/12</span></span><sp"
 },
 "7c311bd66": {
 "s": "Ảnh đầu trang",
@@ -33986,8 +38382,8 @@
 ],
 "c": "Sáu câu hỏi ngắn. Không có đáp án đúng, chỉ có ly cà phê đúng gu."
 },
-"582588b63": {
-"s": "<1>Bắt đầu khám phá</1><2>Xem cả 20 dòng</2>",
+"29d9651a2": {
+"s": "<1>Bắt đầu khám phá</1><2>Xem cả 23 dòng</2>",
 "k": "h",
 "f": [
 "index.html"
@@ -34261,6 +38657,7 @@
 "f": [
 "index.html",
 "journal-di-linh.html",
+"journal-single-origin.html",
 "vung-trong.html",
 "vuon.html"
 ],
@@ -34278,7 +38675,8 @@
 "s": "Chùm cà phê có trái chín đỏ, trái vàng và trái xanh trên cùng một cành",
 "k": "a",
 "f": [
-"index.html"
+"index.html",
+"journal-single-origin.html"
 ],
 "c": ""
 },
@@ -34286,7 +38684,8 @@
 "s": "Trái chín dần trên cành.",
 "k": "h",
 "f": [
-"index.html"
+"index.html",
+"journal-single-origin.html"
 ],
 "c": "Trái chín dần trên cành."
 },
@@ -34310,7 +38709,8 @@
 "s": "Những chiếc máy cày chở bao cà phê nối đuôi trên đường lô",
 "k": "a",
 "f": [
-"index.html"
+"index.html",
+"journal-single-origin.html"
 ],
 "c": ""
 },
@@ -34318,7 +38718,8 @@
 "s": "Máy cày nối đuôi trên đường lô.",
 "k": "h",
 "f": [
-"index.html"
+"index.html",
+"journal-single-origin.html"
 ],
 "c": "Máy cày nối đuôi trên đường lô."
 },
@@ -34683,9 +39084,70 @@
 ],
 "c": "Mở cỗ máy →"
 },
-"425454142": {
-"s": "Phin cà phê nhỏ giọt xuống ly",
+"f06cec38e": {
+"s": "Một vườn, một mùa, một ly",
 "k": "a",
+"f": [
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html"
+],
+"c": ""
+},
+"d13c55cd1": {
+"s": "Một vườn",
+"k": "h",
+"f": [
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html"
+],
+"c": "Một vườn"
+},
+"62a348070": {
+"s": "Một mùa",
+"k": "h",
+"f": [
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html"
+],
+"c": "Một mùa"
+},
+"cf95a660c": {
+"s": "Một ly",
+"k": "h",
+"f": [
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html"
+],
+"c": "Một ly"
+},
+"4946b09b7": {
+"s": "<1>Bài mới</1><2>Nguồn gốc</2><3>4 phút đọc</3>",
+"k": "h",
+"f": [
+"index.html",
+"journal.html"
+],
+"c": "<span class=\"jn\">Bài mới</span><b>Nguồn gốc</b><span>4 phút đọc</span>"
+},
+"f54a35bab": {
+"s": "Cà phê single origin là gì?",
+"k": "h",
 "f": [
 "index.html",
 "journal-di-linh.html",
@@ -34693,20 +39155,33 @@
 "journal-tu-qua.html",
 "journal.html"
 ],
-"c": ""
+"c": "Cà phê single origin là gì?"
 },
-"a338c81d6": {
-"s": "4–5 phút",
+"06a1dc7ef": {
+"s": "Một vườn, một mùa, một ly. Vì sao cà phê từ một nguồn gốc kể được chuyện của vùng đất.",
 "k": "h",
 "f": [
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
-"journal.html",
-"quay-pha.html"
+"journal.html"
 ],
-"c": "4–5 phút"
+"c": "Một vườn, một mùa, một ly. Vì sao cà phê từ một nguồn gốc kể được chuyện của vùn"
+},
+"425454142": {
+"s": "Phin cà phê nhỏ giọt xuống ly",
+"k": "a",
+"f": [
+"index.html",
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-single-origin.html",
+"journal-tu-qua.html",
+"journal.html"
+],
+"c": ""
 },
 "6ab047dff": {
 "s": "<1>Pha chế</1><2>3 phút đọc</2>",
@@ -34714,6 +39189,7 @@
 "f": [
 "index.html",
 "journal-di-linh.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html"
 ],
@@ -34726,6 +39202,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html"
 ],
@@ -34738,6 +39215,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html"
 ],
@@ -34750,6 +39228,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "phan-biet-ca-phe.html",
@@ -34764,6 +39243,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "nhan-xanh.html"
@@ -34777,6 +39257,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal.html"
 ],
 "c": "<b>Kiến thức cà phê</b><span>2 phút đọc</span>"
@@ -34788,6 +39269,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html"
 ],
@@ -34800,6 +39282,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "vung-trong.html"
@@ -34812,6 +39295,7 @@
 "f": [
 "index.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html"
 ],
@@ -34824,6 +39308,7 @@
 "index.html",
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html",
 "journal.html",
 "vung-trong.html"
@@ -34835,9 +39320,6 @@
 "k": "h",
 "f": [
 "index.html",
-"journal-di-linh.html",
-"journal-phin.html",
-"journal-tu-qua.html",
 "journal.html"
 ],
 "c": "<b>Giải phẫu trái</b><span>7 phút đọc</span>"
@@ -34847,9 +39329,6 @@
 "k": "h",
 "f": [
 "index.html",
-"journal-di-linh.html",
-"journal-phin.html",
-"journal-tu-qua.html",
 "journal.html"
 ],
 "c": "Bên trong trái Cà Sẻ"
@@ -34859,9 +39338,6 @@
 "k": "h",
 "f": [
 "index.html",
-"journal-di-linh.html",
-"journal-phin.html",
-"journal-tu-qua.html",
 "journal.html"
 ],
 "c": "Năm lớp bọc quanh hạt nhân, mỗi lớp được tách ra ở bước nào, và vì sao Natural, "
@@ -34960,13 +39436,13 @@
 ],
 "c": "<b>50 ha</b><span>liên kết tại Di Linh, tính riêng</span>"
 },
-"6c7376582": {
-"s": "<1>20</1><2>dòng cà phê trên kệ</2>",
+"d1decc31f": {
+"s": "<1>23</1><2>dòng cà phê trên kệ</2>",
 "k": "h",
 "f": [
 "index.html"
 ],
-"c": "<b>20</b><span>dòng cà phê trên kệ</span>"
+"c": "<b>23</b><span>dòng cà phê trên kệ</span>"
 },
 "f172e9632": {
 "s": "<1>© 2026 MeDili Café</1><2>MeDili Coffee Farm · Di Linh</2>",
@@ -35078,6 +39554,7 @@
 "f": [
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html"
 ],
 "c": ""
@@ -35096,9 +39573,20 @@
 "f": [
 "journal-di-linh.html",
 "journal-phin.html",
+"journal-single-origin.html",
 "journal-tu-qua.html"
 ],
 "c": "Đọc thêm <em>kiến thức cà phê.</em>"
+},
+"d396f7145": {
+"s": "<1>Nguồn gốc</1><2>4 phút đọc</2>",
+"k": "h",
+"f": [
+"journal-di-linh.html",
+"journal-phin.html",
+"journal-tu-qua.html"
+],
+"c": "<b>Nguồn gốc</b><span>4 phút đọc</span>"
 },
 "7cf2e21ee": {
 "s": "<1>Kiến thức cà phê</1><2>Pha chế</2><3>3 phút đọc</3>",
@@ -35310,6 +39798,368 @@
 "journal-phin.html"
 ],
 "c": "<a href=\"chiet-xuat.html\"><b>Cỗ máy Chiết xuất</b><span>Chất nào vào ly khi đổi "
+},
+"118214469": {
+"s": "<1>Kiến thức cà phê</1><2>Nguồn gốc</2><3>4 phút đọc</3>",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<b>Kiến thức cà phê</b><span>Nguồn gốc</span><span>4 phút đọc</span>"
+},
+"f4b1c8500": {
+"s": "Cà phê single origin <1>là gì?</1>",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Cà phê single origin <em>là gì?</em>"
+},
+"bc1085050": {
+"s": "Trên bao cà phê đặc sản, bạn hay gặp chữ <1>single origin</1>, tạm dịch là cà phê đơn nguồn gốc. Đó là cà phê đến từ một nơi duy nhất: một quốc gia, một vùng, một nông trại, có khi chỉ một lô trong vườn, và không phối với cà phê nơi khác. Nghe đơn giản, nhưng chính điều ấy làm nên bốn nét riêng của dòng cà phê này: nơi chốn, vị rõ nét, nguồn gốc rõ ràng và mùa vụ.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Trên bao cà phê đặc sản, bạn hay gặp chữ <b>single origin</b>, tạm dịch là cà ph"
+},
+"5ceb4ed2e": {
+"s": "Một nơi chốn, một chữ ký",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Một nơi chốn, một chữ ký"
+},
+"474ab89a3": {
+"s": "Hương vị cà phê được định hình từ nơi cây lớn lên: độ cao, thổ nhưỡng, khí hậu, giống cây và cách sơ chế. Khi giữ riêng một nguồn gốc, những dấu ấn ấy còn nguyên trong ly.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Hương vị cà phê được định hình từ nơi cây lớn lên: độ cao, thổ nhưỡng, khí hậu, "
+},
+"754055674": {
+"s": "Blend thì ngược lại: người rang phối nhiều nguồn để có một ly cân bằng. Có thể hình dung single origin là một giọng hát, còn blend là một dàn hợp xướng.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Blend thì ngược lại: người rang phối nhiều nguồn để có một ly cân bằng. Có thể h"
+},
+"a094c9a32": {
+"s": "Cà Sẻ Di Linh là một ví dụ gần gũi: giống Robusta cổ của cao nguyên Di Linh, nơi cà phê được trồng ở độ cao khoảng 900–1.000 m, khí hậu mát, mùa mưa và mùa khô rõ rệt.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Cà Sẻ Di Linh là một ví dụ gần gũi: giống Robusta cổ của cao nguyên Di Linh, nơi"
+},
+"feb8e9a4e": {
+"s": "Cành Robusta chín dày trái",
+"k": "a",
+"f": [
+"journal-single-origin.html",
+"vung-trong.html"
+],
+"c": ""
+},
+"f4f3dc0a5": {
+"s": "Robusta chín đỏ trên cành.",
+"k": "h",
+"f": [
+"journal-single-origin.html",
+"vuon.html"
+],
+"c": "Robusta chín đỏ trên cành."
+},
+"45c5db7d9": {
+"s": "Mỗi vùng cho một ly khác",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Mỗi vùng cho một ly khác"
+},
+"4bddb3d17": {
+"s": "Đặt vài ly single origin cạnh nhau, bạn sẽ thấy nơi chốn hiện ra trong vị. Vài ví dụ quen thuộc trong giới cà phê đặc sản:",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Đặt vài ly single origin cạnh nhau, bạn sẽ thấy nơi chốn hiện ra trong vị. Vài v"
+},
+"17f66f6ca": {
+"s": "<1>Ethiopia:</1> thường thơm hoa, cam chanh, gợi vị quả mọng.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<b>Ethiopia:</b> thường thơm hoa, cam chanh, gợi vị quả mọng."
+},
+"9b6cd1d46": {
+"s": "<1>Colombia:</1> thường có caramel, trái cây đỏ, vị cân bằng.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<b>Colombia:</b> thường có caramel, trái cây đỏ, vị cân bằng."
+},
+"e0e0581cd": {
+"s": "<1>Sumatra (Indonesia):</1> thường có mùi đất, thảo mộc, thân dày.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<b>Sumatra (Indonesia):</b> thường có mùi đất, thảo mộc, thân dày."
+},
+"f2e385939": {
+"s": "Ngay ở Lâm Đồng cũng vậy. Arabica Cầu Đất thường gợi trái cây sáng, cam quýt và caramel. Robusta Di Linh đậm hơn, nghiêng về ca cao đen, caramel rang và hạt rang.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Ngay ở Lâm Đồng cũng vậy. Arabica Cầu Đất thường gợi trái cây sáng, cam quýt và "
+},
+"fd4bb8820": {
+"s": "Chữ “thường” ở đây rất quan trọng. Vị thật của từng lô còn tùy mùa vụ, cách sơ chế và mức rang.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Chữ “thường” ở đây rất quan trọng. Vị thật của từng lô còn tùy mùa vụ, cách sơ c"
+},
+"73acd706a": {
+"s": "Biết rõ từ vườn đến ly",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Biết rõ từ vườn đến ly"
+},
+"ec35fbf31": {
+"s": "Single origin đúng nghĩa thì truy được nguồn gốc. Một bao cà phê tốt trả lời được ba câu hỏi:",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Single origin đúng nghĩa thì truy được nguồn gốc. Một bao cà phê tốt trả lời đượ"
+},
+"982604026": {
+"s": "<1>Ai trồng:</1> nông trại, người trồng hoặc trạm sơ chế.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<b>Ai trồng:</b> nông trại, người trồng hoặc trạm sơ chế."
+},
+"b9d1f2e9d": {
+"s": "<1>Ở đâu:</1> quốc gia, vùng trồng và độ cao.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<b>Ở đâu:</b> quốc gia, vùng trồng và độ cao."
+},
+"2fe078a9a": {
+"s": "<1>Làm thế nào:</1> giống cây và cách sơ chế, như Washed, Honey hay Natural.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<b>Làm thế nào:</b> giống cây và cách sơ chế, như Washed, Honey hay Natural."
+},
+"e55fe1095": {
+"s": "Với dòng Cà Sẻ của MeDili, ba câu trả lời là: vùng trồng của MeDili tại Di Linh, giống Cà Sẻ, và cách sơ chế ghi ngay trên tên dòng, như Robusta Honey Di Linh. Natural, Honey và Washed khác nhau ra sao, bạn xem trong bài <1>Từ trái cà phê đến hương vị</1>.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Với dòng Cà Sẻ của MeDili, ba câu trả lời là: vùng trồng của MeDili tại Di Linh,"
+},
+"2edf7f7ca": {
+"s": "Cà phê là trái cây, nên có mùa",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Cà phê là trái cây, nên có mùa"
+},
+"e54e00bf1": {
+"s": "Hạt cà phê là hạt của một loại quả. Mỗi vùng chín vào thời điểm riêng, thường một đến hai vụ mỗi năm. Ở Di Linh, hoa nở khoảng tháng 3 thì đến tháng 11 mới vào mùa hái. MeDili chia mùa hái làm ba lượt, từ tháng 11 đến đầu tháng 1, để hái trái vừa chín.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Hạt cà phê là hạt của một loại quả. Mỗi vùng chín vào thời điểm riêng, thường mộ"
+},
+"571f8be45": {
+"s": "Nhân xanh giữ hương tốt nhất trong khoảng một năm sau thu hoạch. Nếu bao bì có ghi niên vụ hay ngày thu hoạch, hãy để ý: cà phê vụ mới thường cho ly tươi sáng hơn.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Nhân xanh giữ hương tốt nhất trong khoảng một năm sau thu hoạch. Nếu bao bì có g"
+},
+"1b41b3223": {
+"s": "Single origin hay blend?",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Single origin hay blend?"
+},
+"565ceec84": {
+"s": "Không có lựa chọn nào hơn hẳn. Mỗi loại hợp với một cách uống.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Không có lựa chọn nào hơn hẳn. Mỗi loại hợp với một cách uống."
+},
+"b9400455f": {
+"s": "Single origin",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Single origin"
+},
+"7a358cfad": {
+"s": "Blend",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Blend"
+},
+"049f0da96": {
+"s": "Một quốc gia, một vùng hoặc một nông trại",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Một quốc gia, một vùng hoặc một nông trại"
+},
+"5606ebb68": {
+"s": "Phối từ hai nguồn trở lên",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Phối từ hai nguồn trở lên"
+},
+"984c1a8d6": {
+"s": "Vị",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Vị"
+},
+"7425eb47b": {
+"s": "Rõ nét, đổi theo từng vụ",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Rõ nét, đổi theo từng vụ"
+},
+"4bb9efe80": {
+"s": "Cân bằng, ổn định quanh năm",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Cân bằng, ổn định quanh năm"
+},
+"f0a1cb5c1": {
+"s": "Hợp nhất với",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Hợp nhất với"
+},
+"2edfcd3ec": {
+"s": "Phin, pour-over hoặc espresso, uống đen",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Phin, pour-over hoặc espresso, uống đen"
+},
+"786fb74d4": {
+"s": "Espresso pha sữa, cà phê sữa",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Espresso pha sữa, cà phê sữa"
+},
+"047a32948": {
+"s": "Mức rang cũng góp phần. Rang sáng thì nguồn gốc lên tiếng rõ. Rang càng đậm, vị rang càng lấn át dấu ấn vùng đất.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Mức rang cũng góp phần. Rang sáng thì nguồn gốc lên tiếng rõ. Rang càng đậm, vị "
+},
+"a994b4fe1": {
+"s": "MeDili làm cả hai. Các dòng single origin đang bán gồm <1>Fine Robusta Di Linh</1>, <2>Robusta Honey Di Linh</2> và <3>Arabica Cầu Đất</3>, bạn liên hệ MeDili để mua. Các dòng blend như <4>Blend MeDili</4> và <5>Máy Blend 7:3</5> cho ly cân bằng, hợp pha máy và pha sữa.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "MeDili làm cả hai. Các dòng single origin đang bán gồm <a class=\"lnk\" href=\"sp-f"
+},
+"b3c011309": {
+"s": "Ba mẹo khi nếm single origin",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Ba mẹo khi nếm single origin"
+},
+"5365a265b": {
+"s": "Pha phin, pour-over hoặc espresso, rồi nếm đen trước khi thêm đường hay sữa.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Pha phin, pour-over hoặc espresso, rồi nếm đen trước khi thêm đường hay sữa."
+},
+"260425ba1": {
+"s": "Đọc bao bì: nguồn gốc, cách sơ chế và niên vụ cho biết ly cà phê sẽ ra sao.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Đọc bao bì: nguồn gốc, cách sơ chế và niên vụ cho biết ly cà phê sẽ ra sao."
+},
+"6dc4a9672": {
+"s": "Nếm cùng một dòng qua hai vụ để thấy cà phê đổi theo mùa.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Nếm cùng một dòng qua hai vụ để thấy cà phê đổi theo mùa."
+},
+"12c0ff3ec": {
+"s": "Một vườn, một mùa, một ly.",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "Một vườn, một mùa, một ly."
+},
+"fa48ccb19": {
+"s": "<1><2>Từ trái cà phê đến hương vị</2><3>Natural, Honey, Washed khác nhau ở lớp nào của trái.</3></1><4><5>Cỗ máy Trái chín</5><6>Từ hoa đến trái chín, Brix, hái chọn hay hái tuốt.</6></4><7><8>Phòng chọn mua</8><9>Chọn single origin hoặc blend hợp cách pha của bạn.</9></7>",
+"k": "h",
+"f": [
+"journal-single-origin.html"
+],
+"c": "<a href=\"journal-tu-qua.html\"><b>Từ trái cà phê đến hương vị</b><span>Natural, H"
 },
 "0fef834cd": {
 "s": "<1>Kiến thức cà phê</1><2>Kiến thức cà phê</2><3>2 phút đọc</3>",
@@ -46533,14 +51383,6 @@
 ],
 "c": "Đếm hạt tròn trong 100 hạt; lô culi đã tách từ 90% trở lên."
 },
-"78f023fb5": {
-"s": "Moka",
-"k": "h",
-"f": [
-"phan-biet-ca-phe.html"
-],
-"c": "Moka"
-},
 "1a6209094": {
 "s": "Giống Arabica thường được mô tả là dạng lùn của Bourbon; nhân rất nhỏ, tròn. Có nguồn cho rằng Cầu Đất chỉ còn khoảng 500 cây thuần.",
 "k": "h",
@@ -48080,14 +52922,6 @@
 "phan-biet-ca-phe.html"
 ],
 "c": "Chỉ so với cao sản trồng cùng vùng, cùng vụ; khác vùng thì cỡ nhân đổi rất nhiều"
-},
-"091bcfe3c": {
-"s": "Phòng thí nghiệm",
-"k": "j",
-"f": [
-"phan-biet-ca-phe.html"
-],
-"c": "Phòng thí nghiệm"
 },
 "dac7aef7d": {
 "s": "Caffeine {1}%",
@@ -50101,14 +54935,6 @@
 ],
 "c": "Thêm nước nếu thích nhẹ hơn."
 },
-"d49adb6f8": {
-"s": "Bình moka",
-"k": "j",
-"f": [
-"quay-pha.html"
-],
-"c": "Bình moka"
-},
 "d785bc6b6": {
 "s": "Nước nóng sẵn",
 "k": "j",
@@ -50276,22 +55102,6 @@
 "quay-pha.html"
 ],
 "c": "Pha 100 ml cốt với 100 ml nước, thêm \u00001\u0000 g đá."
-},
-"02e3840ad": {
-"s": "Cold drip",
-"k": "j",
-"f": [
-"quay-pha.html"
-],
-"c": "Cold drip"
-},
-"b9ec95773": {
-"s": "Nước đá lạnh",
-"k": "j",
-"f": [
-"quay-pha.html"
-],
-"c": "Nước đá lạnh"
 },
 "6f6169311": {
 "s": "4–6 giờ",
@@ -51165,16 +55975,6 @@
 "quay-pha.html"
 ],
 "c": "Ít ngọt"
-},
-"ec5944901": {
-"s": "ly",
-"k": "j",
-"f": [
-"quay-pha.html",
-"suc-khoe.html",
-"tu-vuon-den-ly.html"
-],
-"c": " ly"
 },
 "d9e3881ac": {
 "s": "Cần cho {1} ly",
@@ -53434,14 +58234,6 @@
 ],
 "c": "Hạt rỗng, sâu, non"
 },
-"860554dc3": {
-"s": "Chỉnh",
-"k": "j",
-"f": [
-"rang.html"
-],
-"c": "Chỉnh"
-},
 "66104740a": {
 "s": "Gió, độ nghiêng, tốc độ rung",
 "k": "j",
@@ -54219,14 +59011,6 @@
 "rang.html"
 ],
 "c": "Số mẻ rang"
-},
-"720e39956": {
-"s": "mẻ",
-"k": "j",
-"f": [
-"rang.html"
-],
-"c": " mẻ"
 },
 "817865f92": {
 "s": "Mỗi mẻ nạp",
@@ -59447,14 +64231,6 @@
 "tien-chat-huong.html"
 ],
 "c": "Bảo quản cà phê rang trong túi có van một chiều."
-},
-"28469b02b": {
-"s": "Pha",
-"k": "j",
-"f": [
-"tien-chat-huong.html"
-],
-"c": "Pha"
 },
 "e76013f1c": {
 "s": "Chất tan trong nước như caffeine, acid, đường caramel ra phần lớn; dầu thì tùy màng lọc.",
@@ -73391,14 +78167,6 @@
 ],
 "c": "Hai thanh dùng chung một thước đo."
 },
-"feb8e9a4e": {
-"s": "Cành Robusta chín dày trái",
-"k": "a",
-"f": [
-"vung-trong.html"
-],
-"c": ""
-},
 "13543fd29": {
 "s": "Dòng Robusta MeDili chú trọng nhất",
 "k": "h",
@@ -73582,14 +78350,6 @@
 "vuon.html"
 ],
 "c": ""
-},
-"f4f3dc0a5": {
-"s": "Robusta chín đỏ trên cành.",
-"k": "h",
-"f": [
-"vuon.html"
-],
-"c": "Robusta chín đỏ trên cành."
 },
 "4188fc5c3": {
 "s": "Chùm Robusta chín trên tay người hái",

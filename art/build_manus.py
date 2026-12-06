@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
 import ill, pages_a, pages_b, chiet, coldbrew, traichin, visinh, huong, banhxe, phanbiet, nhanxanh, cuahang, congthuc, anhvuon, huongdan, donghanh, chinhsach, thanhtoan, tintuc, lenmentuthan
 import clipvuon   # phim giới thiệu vườn trên trang chủ (chị Ngân 03/12/2026)
+import coxay   # Cỡ xay và định lượng, mục Rang & pha (chị Ngân 06/12/2026)
 import sanpham, caidat   # dữ liệu sửa ở trang quản trị medili.vn/quan-tri: art/data/san-pham.json, cai-dat.json (27/11/2026)
 
 os.makedirs(OUT, exist_ok=True)
@@ -123,6 +124,7 @@ NEW[chinhsach.FILE] = chinhsach.page()   # Chính sách MeDili: khách sỉ, đ�
 NEW.update(tintuc.pages())   # Tin tức hằng ngày, bài đã duyệt trong art/data/tin-tuc.json (24/11/2026)
 NEW[thanhtoan.FILE] = thanhtoan.page()   # Thanh toán: mã VietQR chuyển khoản, link thanh toán, COD (24/11/2026)
 NEW[lenmentuthan.FILE] = lenmentuthan.page()   # Lên men tự thân trái cà phê: clip 3D trong mục Vùng trồng & sản xuất (25/11/2026)
+NEW[coxay.FILE] = coxay.page()   # Cỡ xay và định lượng: 7 cỡ xay, 23 cách pha, tiêu chuẩn đo độ mịn (06/12/2026)
 N_SHELF = sum(x['st'] != 'sap' for x in CATALOG)   # dòng đang bán (kể cả Ngũ Hành)
 
 # ---------- trang cũ: menu, chân trang, màu ----------
@@ -295,7 +297,7 @@ HOME_BODY = f'''{header('index.html')}
  <p class="eye">Chương 07 · Kiến thức cà phê</p>
  <h2 class="p-h2">Những ghi chép <em>bên tách cà phê.</em></h2>
  {pages_b.feat_chiet()}
- <div class="jcards">{''.join(c for f, c in CARDS)}</div>
+ <div class="jcards">{pages_b.jcards_html(CARDS)}</div>
  <div class="lnks"><a class="lnk" href="journal.html">Mở mục Kiến thức cà phê</a></div>
 </section>
 
@@ -357,7 +359,7 @@ LANG_GO = ('<script id="md-lang-go">(()=>{const q=new URLSearchParams(location.s
            'try{i=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}'
            'if(s==="vi"||i)return;const t=s==="ja"||s==="zh"?s:"en";window.MD_GO=1;'
            'location.replace(t+"/"+(/(^|[.])medili[.]vn$/.test(location.hostname)?"":"index.html")+location.search+location.hash)})();</script>')
-HOME_HEAD = LANG_GO + head_old + '<style>' + HOME_CSS_OLD + '</style>\n<style>' + CORE_CSS + NEW_CSS + anhvuon.PHOTO_CSS + anhvuon.SLIDE_CSS + HOME_CSS + CLIP_CSS + clipvuon.CSS + '</style>' + STD_STYLE
+HOME_HEAD = LANG_GO + head_old + '<style>' + HOME_CSS_OLD + '</style>\n<style>' + CORE_CSS + NEW_CSS + anhvuon.PHOTO_CSS + anhvuon.SLIDE_CSS + HOME_CSS + CLIP_CSS + clipvuon.CSS + pages_b.JNEW_CSS + '</style>' + STD_STYLE
 HOME_TAIL = nb(HOME_BODY) + '<script>' + COMMON_JS + HOME_JS + anhvuon.SLIDE_JS + clipvuon.JS + '</script>\n'
 HOME = HOME_HEAD + HOME_TAIL
 assert '<div class="mnav">' not in HOME
