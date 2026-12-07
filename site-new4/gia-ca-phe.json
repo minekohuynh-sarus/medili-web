@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05T13:44:00+07:00",
+ "updated": "2026-12-07T13:49:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -762,6 +762,22 @@
     {
      "name": "Doanh nghiệp Hội nhập",
      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-5122026-gia-ca-phe-tay-nguyen-bat-tang-the-gioi-dong-loat-giam-155940.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "13:49",
+   "vn": {
+    "lamdong": 72600,
+    "daklak": 73600,
+    "gialai": 73600,
+    "daknong": 74000
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-7-12-tang-manh-phien-dau-tuan-thi-truong-giang-co-giu-gia-eu-thao-luan-co-che-do-bo-trung-phat-nga-478169.html"
     }
    ]
   }
