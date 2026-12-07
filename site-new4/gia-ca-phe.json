@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T13:49:00+07:00",
+ "updated": "2026-12-07T19:46:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -767,7 +767,7 @@
   },
   {
    "date": "2026-12-07",
-   "time": "13:49",
+   "time": "19:46",
    "vn": {
     "lamdong": 72600,
     "daklak": 73600,
@@ -776,10 +776,24 @@
    },
    "src": [
     {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
      "name": "Báo Thế giới và Việt Nam",
      "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-7-12-tang-manh-phien-dau-tuan-thi-truong-giang-co-giu-gia-eu-thao-luan-co-che-do-bo-trung-phat-nga-478169.html"
     }
-   ]
+   ],
+   "world": {
+    "robusta": 2804,
+    "robustaChg": -68,
+    "robustaPct": -2.37,
+    "robustaTerm": "03/2027",
+    "arabica": 266.15,
+    "arabicaChg": -1.8,
+    "arabicaPct": -0.67,
+    "arabicaTerm": "03/2027"
+   }
   }
  ],
  "fresh": [
