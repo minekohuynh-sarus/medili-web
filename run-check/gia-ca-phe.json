@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T19:46:00+07:00",
+ "updated": "2026-12-08T13:44:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -794,6 +794,32 @@
     "arabicaPct": -0.67,
     "arabicaTerm": "03/2027"
    }
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 70600,
+    "daklak": 71600,
+    "gialai": 71600,
+    "daknong": 72000
+   },
+   "world": {
+    "robusta": 2777,
+    "robustaChg": -95,
+    "robustaPct": -3.31,
+    "robustaTerm": "03/2027",
+    "arabica": 269.4,
+    "arabicaChg": 1.45,
+    "arabicaPct": 0.54,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Quốc tế",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-8-12-quay-xe-lao-doc-voi-tam-ly-bi-quan-gia-tieu-dong-loat-tang-manh-ly-do-trung-quoc-tang-manh-nhap-nong-san-viet-478665.html"
+    }
+   ]
   }
  ],
  "fresh": [
