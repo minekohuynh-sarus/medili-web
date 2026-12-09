@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stone de La Montagne's</title>
-<meta name="claude:search" content="Trang web một trang giới thiệu homestay Stone de La Montagne's giữa vườn cà phê ở Bảo Thuận, Lâm Đồng, view núi và sông. Người xem xem ảnh, đọc về phòng, lều, tour trải nghiệm cà phê, rồi gọi, nhắn Zalo hoặc quét mã QR Zalo để đặt phòng; có liên kết sang web cà phê MeDili. Giao diện ảnh lớn tràn viền, tông xanh lá cà phê, đất nung và ánh vàng đèn dây.">
+<title>Stone de La Montagne's · Coffee-farm homestay</title>
+<meta name="claude:search" content="Bilingual one-page website, English by default with a Vietnamese switch, for Stone de La Montagne's, a coffee-farm homestay in Bảo Thuận, Lâm Đồng with mountain and river views. Visitors browse photos, rooms, tents, the coffee farm tour and a cook-your-own meal, then call, message on Zalo or scan a Zalo QR code to book; links to the MeDili coffee site. Full-bleed photos in coffee-leaf green, terracotta and warm string-light gold.">
+<meta name="description" content="Stone de La Montagne's: a coffee-farm homestay in Bảo Thuận, Lâm Đồng, Vietnam, overlooking mountains and river. 2 spacious rooms, 4 outdoor tents, free coffee farm tour, specialty coffee and tea.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&family=Dancing+Script:wght@600&display=swap&subset=vietnamese" rel="stylesheet">
@@ -50,7 +51,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 @keyframes drift{to{transform:scale(1.07)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,25,20,.45) 0,rgba(15,25,20,0) 30%,rgba(15,25,20,.15) 50%,rgba(15,25,20,.82) 100%)}
 .hero .in{position:relative;z-index:1;padding:120px max(5vw,18px) clamp(40px,7vw,84px);max-width:1180px;margin:0 auto;width:100%}
-.hero h1{font-size:clamp(40px,7vw,84px);max-width:13ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(38px,6.4vw,78px);max-width:18ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero .sub{font-size:clamp(17px,2vw,20px);max-width:44ch;margin:18px 0 28px;opacity:.95}
 .where{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:15px;margin-bottom:18px}
 .star{color:var(--gold);letter-spacing:2px}
@@ -159,6 +160,11 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.medili .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}}
 
+/* language */
+.navr{display:flex;align-items:center;gap:10px}
+.lang{min-width:44px;height:42px;padding:0 12px;border-radius:999px;border:1.5px solid currentColor;background:rgba(0,0,0,.15);color:#fff;font:600 14px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.lang:hover{background:rgba(255,255,255,.12)}.lang:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
 /* mobile bar */
 .bar{position:fixed;inset:auto 0 0;z-index:30;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(18,28,22,.95);backdrop-filter:blur(8px)}
 .bar .btn{flex:1;justify-content:center;min-height:50px}
@@ -184,6 +190,7 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
 }
 @media(prefers-reduced-motion:reduce){.hero>img{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
 </style>
+
 </head>
 <body>
 
@@ -197,19 +204,22 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
 
 <nav id="nav">
  <a class="brand" href="#top"><b>STONE</b><span class="sig">de La Montagne's</span></a>
- <div class="links"><a href="#mot-ngay">Một ngày ở Stone</a><a href="#cho-o">Chỗ ở</a><a href="#tour-ca-phe">Tour cà phê</a><a href="#hinh-anh">Hình ảnh</a><a href="#dat-phong">Đặt phòng</a></div>
- <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo</a>
+ <div class="links"><a href="#mot-ngay" data-vi="Một ngày ở Stone">A day at Stone</a><a href="#cho-o" data-vi="Chỗ ở">Stay</a><a href="#tour-ca-phe" data-vi="Tour cà phê">Coffee tour</a><a href="#hinh-anh" data-vi="Hình ảnh">Gallery</a><a href="#dat-phong" data-vi="Đặt phòng">Book</a></div>
+ <div class="navr">
+  <button type="button" class="lang" id="lang" aria-label="Tiếng Việt">VI</button>
+  <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg><span data-vi="Nhắn Zalo">Zalo</span></a>
+ </div>
 </nav>
 
 <header class="hero" id="top">
- <img src="img/view-nui.jpg" alt="Bàn trà ngoài trời dưới dây đèn, nhìn ra núi và sông">
+ <img src="img/view-nui.jpg" alt="Outdoor tea table under string lights, overlooking mountains and river" data-vi-alt="Bàn trà ngoài trời dưới dây đèn, nhìn ra núi và sông">
  <div class="in">
-  <div class="where"><span class="star">★★★★★</span><span>5,0 trên Google Maps · 21 đánh giá</span><span>Bảo Thuận, Lâm Đồng</span></div>
-  <h1>Ngôi nhà nhỏ giữa vườn cà phê, nhìn ra núi và sông</h1>
-  <p class="sub">Về Stone, sáng có mây, chiều có gió, tối có sao, và lúc nào cũng có cà phê.</p>
+  <div class="where"><span class="star">★★★★★</span><span data-vi="5,0 trên Google Maps · 21 đánh giá">5.0 on Google Maps · 21 reviews</span><span data-vi="Bảo Thuận, Lâm Đồng">Bảo Thuận, Lâm Đồng, Vietnam</span></div>
+  <h1 data-vi="Homestay giữa vườn cà phê, nhìn trọn núi và sông">A coffee-farm homestay overlooking mountains and river</h1>
+  <p class="sub" data-vi="Về Stone, sáng có mây, chiều có gió, tối có sao, và lúc nào cũng có cà phê.">At Stone, mornings bring clouds, afternoons bring a breeze, nights bring stars, and there is always coffee.</p>
   <div class="cta">
-   <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo đặt phòng</a>
-   <a class="btn b-ghost" href="tel:0966770788"><svg><use href="#i-phone"/></svg>Gọi 0966 770 788</a>
+   <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg><span data-vi="Nhắn Zalo đặt phòng">Book on Zalo</span></a>
+   <a class="btn b-ghost" href="tel:+84966770788"><svg><use href="#i-phone"/></svg><span data-vi="Gọi 0966 770 788">Call +84 966 770 788</span></a>
   </div>
  </div>
 </header>
@@ -217,70 +227,70 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
 <section class="band intro">
  <div class="wrap">
   <div>
-   <blockquote>“Nơi đây bán bình yên, không bán sự xa hoa.”<small>Lời một vị khách đã ở Stone</small></blockquote>
-   <p>Stone de La Montagne's nằm giữa vườn cà phê ở thôn Gia Bắc 2, xã Bảo Thuận. Không có sảnh lớn, không có hồ bơi. Chỉ có một khoảng sân nhìn thẳng ra núi và sông, một bàn trà bằng gốc cây, dây đèn vàng giăng ngang trời, và không khí trong đến mức hít một hơi là thấy nhẹ người.</p>
-   <p>Ở đây người lớn ngồi uống cà phê ngắm mây trôi, trẻ con chạy chơi giữa vườn, nhóm bạn tự tay nấu một bữa cơm quê. Chủ nhà ở ngay đó, nhiệt tình như người nhà, cần gì cứ gọi.</p>
-   <ul class="facts"><li>2 phòng lớn</li><li>4 lều ngoài trời</li><li>Tour vườn cà phê miễn phí</li><li>Hợp gia đình có trẻ nhỏ</li><li>Chào đón mọi du khách</li></ul>
+   <blockquote><span data-vi="“Nơi đây bán bình yên, không bán sự xa hoa.”">“A place that sells peace, not luxury.”</span><small data-vi="Trích đánh giá của khách trên Google Maps">From a guest review on Google Maps</small></blockquote>
+   <p data-vi="Stone de La Montagne's là homestay nằm giữa vườn cà phê ở thôn Gia Bắc 2, xã Bảo Thuận, trên cao nguyên Lâm Đồng. Từ sân nhà, tầm nhìn mở thẳng ra dãy núi và dòng sông bên dưới. Buổi sáng mây trôi ngang tầm mắt, buổi tối dây đèn vàng thắp sáng cả khu vườn.">Stone de La Montagne's is a homestay set inside a working coffee farm in Gia Bắc 2 village, Bảo Thuận, on the Lâm Đồng highlands. From the terrace, the view opens straight onto the mountains and the river below. In the morning, clouds drift past at eye level; at night, warm string lights glow across the garden.</p>
+   <p data-vi="Stone không chạy theo sự xa hoa. Chúng tôi giữ những điều giản dị và chỉn chu: không khí trong lành, cà phê đặc sản, bữa cơm quê tự tay nấu và sự đón tiếp chu đáo như người nhà. Không gian đủ rộng cho gia đình có trẻ nhỏ, đủ yên cho nhóm bạn muốn nghỉ ngơi thật sự.">We don't chase luxury. Instead, we take care of the simple things and do them well: clean mountain air, specialty coffee, a country meal you cook yourself, and a host who looks after you like family. There is room for families with young children, and enough quiet for friends who want a real rest.</p>
+   <ul class="facts"><li data-vi="2 phòng lớn">2 spacious rooms</li><li data-vi="4 lều ngoài trời">4 outdoor tents</li><li data-vi="Tour vườn cà phê miễn phí">Free coffee farm tour</li><li data-vi="Hợp gia đình có trẻ nhỏ">Family and kid friendly</li><li data-vi="Chào đón mọi du khách">Everyone welcome</li></ul>
   </div>
-  <figure class="logo" style="margin:0"><img src="img/logo.jpg" alt="Tranh màu nước ngôi nhà gỗ Stone de La Montagne's giữa vườn hoa" loading="lazy"></figure>
+  <figure class="logo" style="margin:0"><img src="img/logo.jpg" alt="Watercolor of the Stone de La Montagne's wooden house among flowers" data-vi-alt="Tranh màu nước ngôi nhà gỗ Stone de La Montagne's giữa vườn hoa" loading="lazy"></figure>
  </div>
 </section>
 
 <section class="band day" id="mot-ngay">
  <div class="wrap">
-  <h2>Một ngày ở Stone</h2>
-  <p class="lead">Không cần lịch trình. Mỗi buổi trong ngày tự có một món quà riêng.</p>
+  <h2 data-vi="Một ngày ở Stone">A day at Stone</h2>
+  <p class="lead" data-vi="Không cần lịch trình. Mỗi buổi trong ngày tự có một món quà riêng.">No itinerary needed. Every part of the day brings a gift of its own.</p>
   <div class="moments">
-   <article class="m"><img src="img/ban-tra-may.jpg" alt="Bàn trà buổi sáng, mây vờn trên núi" loading="lazy"><div><span class="t">Buổi sáng</span><h3>Có mây</h3><p>Mây sà xuống thung lũng, mặt sông mờ sương ngay trước bàn trà.</p></div></article>
-   <article class="m"><video src="img/hoang-hon.mp4" poster="img/hoang-hon.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hoàng hôn và mưa nhẹ bên bàn trà"></video><div><span class="t">Buổi chiều</span><h3>Có gió</h3><p>Gió lộng qua vườn, nắng chiều đổ vàng trên núi xa.</p></div></article>
-   <article class="m"><img src="img/dem-song.jpg" alt="Trời đêm xanh thẫm nhìn xuống dòng sông" loading="lazy"><div><span class="t">Buổi tối</span><h3>Có sao</h3><p>Đèn dưới thung lũng lấp lánh, trời trên đầu thì đầy sao.</p></div></article>
-   <article class="m"><img src="img/caphe-ban.jpg" alt="Phin cà phê, ấm moka và bộ ấm trà trên bàn gỗ" loading="lazy"><div><span class="t">Lúc nào cũng</span><h3>Có cà phê</h3><p>Hạt từ chính vườn nhà, pha phin hay moka tuỳ bạn.</p></div></article>
+   <article class="m"><img src="img/ban-tra-may.jpg" alt="Morning tea table with clouds over the mountains" data-vi-alt="Bàn trà buổi sáng, mây vờn trên núi" loading="lazy"><div><span class="t" data-vi="Buổi sáng">Morning</span><h3 data-vi="Có mây">Clouds</h3><p data-vi="Mây sà xuống thung lũng, mặt sông mờ sương ngay trước bàn trà.">Clouds settle into the valley and mist covers the river, right in front of the tea table.</p></div></article>
+   <article class="m"><video src="img/hoang-hon.mp4" poster="img/hoang-hon.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Sunset and light rain by the tea table"></video><div><span class="t" data-vi="Buổi chiều">Afternoon</span><h3 data-vi="Có gió">Breeze</h3><p data-vi="Gió lộng qua vườn, nắng chiều đổ vàng trên núi xa.">A cool wind sweeps through the farm as the late sun turns the far hills gold.</p></div></article>
+   <article class="m"><img src="img/dem-song.jpg" alt="Deep blue night sky above the river" data-vi-alt="Trời đêm xanh thẫm nhìn xuống dòng sông" loading="lazy"><div><span class="t" data-vi="Buổi tối">Evening</span><h3 data-vi="Có sao">Stars</h3><p data-vi="Đèn dưới thung lũng lấp lánh, trời trên đầu thì đầy sao.">Lights twinkle across the valley while the sky above fills with stars.</p></div></article>
+   <article class="m"><img src="img/caphe-ban.jpg" alt="Phin filter, moka pot and clay teapots on a wooden table" data-vi-alt="Phin cà phê, ấm moka và bộ ấm trà trên bàn gỗ" loading="lazy"><div><span class="t" data-vi="Lúc nào cũng">Always</span><h3 data-vi="Có cà phê">Coffee</h3><p data-vi="Cà phê đặc sản, pha phin hay moka tùy bạn, lúc nào cũng sẵn.">Specialty coffee, brewed by phin or moka pot, whenever you like.</p></div></article>
   </div>
-  <p class="close">Về Stone, sáng có mây, chiều có gió, tối có sao, và lúc nào cũng có cà phê.</p>
+  <p class="close" data-vi="Về Stone, sáng có mây, chiều có gió, tối có sao, và lúc nào cũng có cà phê.">At Stone, mornings bring clouds, afternoons bring a breeze, nights bring stars, and there is always coffee.</p>
  </div>
 </section>
 
 <section class="band stay" id="cho-o">
  <div class="wrap">
-  <h2>Chỗ ở</h2>
+  <h2 data-vi="Chỗ ở">Where you'll stay</h2>
   <div class="grid">
    <div class="room">
     <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 38 40 14l30 24v30H10Z" fill="#b8562f" opacity=".15"/><path d="M10 38 40 14l30 24M16 34v34h48V34" fill="none" stroke="#b8562f" stroke-width="3" stroke-linejoin="round"/><rect x="33" y="46" width="14" height="22" fill="none" stroke="#b8562f" stroke-width="3"/><rect x="22" y="42" width="8" height="8" fill="#f2c46d"/><rect x="50" y="42" width="8" height="8" fill="#f2c46d"/></svg>
-    <div><span class="n">2</span><h3>Phòng lớn</h3>
-     <ul><li>Mỗi phòng ở thoải mái 4 đến 6 khách</li><li>2 toilet</li><li>Hợp gia đình nhiều thế hệ hoặc nhóm bạn đi chung</li></ul></div>
+    <div><span class="n">2</span><h3 data-vi="Phòng lớn">Spacious rooms</h3>
+     <ul><li data-vi="Mỗi phòng ở thoải mái 4 đến 6 khách">Each sleeps 4 to 6 guests comfortably</li><li data-vi="2 toilet">2 bathrooms</li><li data-vi="Hợp gia đình nhiều thế hệ hoặc nhóm bạn đi chung">Ideal for multi-generation families and groups of friends</li></ul></div>
    </div>
    <div class="room">
     <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 14 8 66h64Z" fill="#1f3a2c" opacity=".15"/><path d="M40 14 8 66h64L40 14Zm0 0v52M30 66l10-22 10 22" fill="none" stroke="#2c5240" stroke-width="3" stroke-linejoin="round"/><circle cx="62" cy="20" r="3" fill="#f2c46d"/><circle cx="70" cy="30" r="2" fill="#f2c46d"/><circle cx="14" cy="24" r="2.5" fill="#f2c46d"/></svg>
-    <div><span class="n">4</span><h3>Lều lớn ngoài trời</h3>
-     <ul><li>Ngủ giữa vườn, sát thiên nhiên</li><li>Mở cửa lều là thấy trời đêm và dây đèn vàng</li><li>Dành cho ai mê cắm trại</li></ul></div>
+    <div><span class="n">4</span><h3 data-vi="Lều lớn ngoài trời">Large outdoor tents</h3>
+     <ul><li data-vi="Ngủ giữa vườn, sát thiên nhiên">Sleep in the middle of the garden, close to nature</li><li data-vi="Mở cửa lều là thấy trời đêm và dây đèn vàng">Open the tent to a night sky and warm string lights</li><li data-vi="Dành cho ai mê cắm trại">Made for camping lovers</li></ul></div>
    </div>
   </div>
-  <p class="note">Giá phòng và giá lều thay đổi theo ngày. Nhắn Zalo hoặc gọi 0966 770 788 để được báo giá và giữ chỗ.</p>
+  <p class="note" data-vi="Giá phòng và giá lều thay đổi theo ngày. Nhắn Zalo hoặc gọi 0966 770 788 để được báo giá và giữ chỗ.">Rates vary by date. Message us on Zalo or call +84 966 770 788 for a quote and to hold your dates.</p>
  </div>
 </section>
 
 <section class="band free" id="tour-ca-phe">
  <div class="wrap split">
   <div class="pics">
-   <img src="img/vuon-caphe.jpg" alt="Vườn cà phê xanh dưới trời chiều" loading="lazy">
-   <img src="img/rot-tra.jpg" alt="Rót trà bên bàn gỗ ngoài trời" loading="lazy">
-   <img src="img/caphe-ban.jpg" alt="Phin, ấm moka và bộ ấm đất nung" loading="lazy">
+   <img src="img/vuon-caphe.jpg" alt="Green coffee farm under an evening sky" data-vi-alt="Vườn cà phê xanh dưới trời chiều" loading="lazy">
+   <img src="img/rot-tra.jpg" alt="Pouring tea at an outdoor wooden table" data-vi-alt="Rót trà bên bàn gỗ ngoài trời" loading="lazy">
+   <img src="img/caphe-ban.jpg" alt="Phin filter, moka pot and clay teapots" data-vi-alt="Phin, ấm moka và bộ ấm đất nung" loading="lazy">
   </div>
   <div>
-   <h2>Tour trải nghiệm cà phê</h2>
-   <p style="margin-top:16px">Ở giữa vườn cà phê thì phải đi xem cà phê. Chủ nhà dẫn bạn dạo một vòng vườn, kể chuyện cây, chuyện mùa, rồi về bàn trà pha một ly cho bạn tự nếm. Khách lưu trú tại Stone được tham gia miễn phí.</p>
+   <h2 data-vi="Tour trải nghiệm cà phê">Coffee farm experience</h2>
+   <p style="margin-top:16px" data-vi="Ở giữa vườn cà phê thì phải đi xem cà phê. Chủ nhà dẫn bạn dạo một vòng vườn, kể chuyện cây, chuyện mùa, rồi về bàn trà để bạn tự pha và nếm một ly. Khách lưu trú tại Stone được tham gia miễn phí.">Staying on a coffee farm means seeing coffee up close. Your host walks you through the farm, shares the story of the plants and the seasons, then brings you back to the tea table to brew and taste a cup yourself. Free for every Stone guest.</p>
    <ul class="perks">
-    <li><i><svg><use href="#i-leaf"/></svg></i><div><b>Tour vườn cà phê <span class="tag">Miễn phí</span></b><span>Dành cho khách lưu trú. Khách ghé chơi không ở lại, nhắn Zalo để hỏi lịch.</span></div></li>
-    <li><i><svg><use href="#i-cup"/></svg></i><div><b>Cà phê đặc sản và trà <span class="tag">Miễn phí</span></b><span>Uống thoải mái suốt kỳ nghỉ, sáng một ly, chiều một ấm, tối thêm chén trà.</span></div></li>
+    <li><i><svg><use href="#i-leaf"/></svg></i><div><b><span data-vi="Tour vườn cà phê">Coffee farm tour</span> <span class="tag" data-vi="Miễn phí">Free</span></b><span data-vi="Dành cho khách lưu trú. Khách ghé chơi không ở lại, nhắn Zalo để hỏi lịch.">For staying guests. Just visiting? Message us on Zalo to check the schedule.</span></div></li>
+    <li><i><svg><use href="#i-cup"/></svg></i><div><b><span data-vi="Cà phê đặc sản và trà">Specialty coffee and tea</span> <span class="tag" data-vi="Miễn phí">Free</span></b><span data-vi="Uống thoải mái suốt kỳ nghỉ, sáng một ly, chiều một ấm, tối thêm chén trà.">Enjoy as much as you like during your stay: a cup in the morning, a pot in the afternoon, tea at night.</span></div></li>
    </ul>
   </div>
  </div>
  <div class="wrap">
   <ol class="steps">
-   <li><b>Dạo vườn</b><span>Đi giữa những hàng cà phê, nhìn tận mắt cây, lá, hoa và trái.</span></li>
-   <li><b>Nghe chuyện mùa vụ</b><span>Chủ nhà kể chuyện trồng, chăm, hái và phơi cà phê ở vùng cao nguyên.</span></li>
-   <li><b>Tự tay pha</b><span>Thử pha phin hoặc moka ngay tại bàn trà nhìn ra núi.</span></li>
-   <li><b>Thưởng thức</b><span>Nếm cà phê đặc sản, nhâm nhi trà, ngắm mây trôi qua thung lũng.</span></li>
+   <li><b data-vi="Dạo vườn">Walk the farm</b><span data-vi="Đi giữa những hàng cà phê, nhìn tận mắt cây, lá, hoa và trái.">Stroll between the rows and see the trees, leaves, blossoms and cherries up close.</span></li>
+   <li><b data-vi="Nghe chuyện mùa vụ">Hear the seasons</b><span data-vi="Chủ nhà kể chuyện trồng, chăm, hái và phơi cà phê ở vùng cao nguyên.">Learn how coffee is planted, tended, picked and sun-dried on the highlands.</span></li>
+   <li><b data-vi="Tự tay pha">Brew it yourself</b><span data-vi="Thử pha phin hoặc moka ngay tại bàn trà nhìn ra núi.">Try a Vietnamese phin or a moka pot right at the tea table facing the mountains.</span></li>
+   <li><b data-vi="Thưởng thức">Savor</b><span data-vi="Nếm cà phê đặc sản, nhâm nhi trà, ngắm mây trôi qua thung lũng.">Taste specialty coffee, sip tea and watch clouds roll through the valley.</span></li>
   </ol>
  </div>
 </section>
@@ -288,23 +298,23 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
 <section class="band kit">
  <div class="wrap split">
   <div>
-   <h2>Bữa cơm quê, tự tay mình nấu</h2>
-   <p style="margin-top:18px">Stone có combo gà và rau hái từ vườn để khách tự nấu. Cả nhà cùng nhặt rau, nhóm bếp, bày mâm giữa trời. Bữa cơm đơn giản thôi, mà ngon lạ vì có gió núi và có người thương ngồi cạnh.</p>
-   <p>Muốn đặt combo, bạn nhắn trước khi đến để Stone chuẩn bị.</p>
-   <a class="btn b-clay" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-pot"/></svg>Hỏi combo gà và rau</a>
+   <h2 data-vi="Bữa cơm quê, tự tay mình nấu">A country meal, cooked with your own hands</h2>
+   <p style="margin-top:18px" data-vi="Stone có combo gà và rau hái từ vườn để khách tự nấu. Cả nhà cùng nhặt rau, nhóm bếp, bày mâm giữa trời. Bữa cơm đơn giản thôi, mà ngon lạ vì có gió núi và có người thương ngồi cạnh.">Stone offers a chicken and garden-vegetable combo for guests to cook themselves. Pick the greens, light the stove and set the table under the open sky. Simple food, made special by mountain air and the people beside you.</p>
+   <p data-vi="Muốn đặt combo, bạn nhắn trước khi đến để Stone chuẩn bị.">To order the combo, message us before you arrive so we can have it ready.</p>
+   <a class="btn b-clay" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-pot"/></svg><span data-vi="Hỏi combo gà và rau">Ask about the combo</span></a>
   </div>
   <div class="pics">
-   <img src="img/bap-chieu.jpg" alt="Bếp nướng ngoài trời nhìn ra thung lũng" loading="lazy">
-   <img src="img/bap-vang.jpg" alt="Trái bắp vàng dưới dây đèn đêm" loading="lazy">
-   <img src="img/bap-dem.jpg" alt="Bắp nóng bốc khói trong đêm lạnh" loading="lazy">
+   <img src="img/bap-chieu.jpg" alt="Outdoor grill overlooking the valley" data-vi-alt="Bếp nướng ngoài trời nhìn ra thung lũng" loading="lazy">
+   <img src="img/bap-vang.jpg" alt="Golden corn under string lights at night" data-vi-alt="Trái bắp vàng dưới dây đèn đêm" loading="lazy">
+   <img src="img/bap-dem.jpg" alt="Steaming corn on a cool night" data-vi-alt="Bắp nóng bốc khói trong đêm lạnh" loading="lazy">
   </div>
  </div>
 </section>
 
 <section class="band gal" id="hinh-anh">
  <div class="head">
-  <h2>Góc nhỏ ở Stone</h2>
-  <div class="arrows"><button type="button" id="prev" aria-label="Ảnh trước">←</button><button type="button" id="next" aria-label="Ảnh sau">→</button></div>
+  <h2 data-vi="Góc nhỏ ở Stone">Corners of Stone</h2>
+  <div class="arrows"><button type="button" id="prev" aria-label="Previous photo">←</button><button type="button" id="next" aria-label="Next photo">→</button></div>
  </div>
  <div class="track" id="track"></div>
 </section>
@@ -313,21 +323,21 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
  <div class="wrap">
   <div class="score">5,0</div>
   <span class="star">★★★★★</span>
-  <p style="margin:0 auto;color:var(--soft)">21 đánh giá trên Google Maps</p>
-  <h2 style="margin-top:34px;font-size:clamp(26px,3.4vw,36px)">Điều khách hay nhắc tới</h2>
-  <ul class="chips"><li>View núi và sông rất đẹp</li><li>Trẻ nhỏ thích mê</li><li>Cô chủ nhiệt tình</li><li>Không khí trong lành</li><li>Combo gà và rau tự nấu</li><li>Bình yên, không xa hoa</li></ul>
-  <p style="margin:28px auto 0"><a class="btn b-ghost" href="https://maps.app.goo.gl/oE7rAtvcNsmj35M6A" target="_blank" rel="noopener">Đọc đánh giá trên Google Maps</a></p>
+  <p style="margin:0 auto;color:var(--soft)" data-vi="21 đánh giá trên Google Maps">21 reviews on Google Maps</p>
+  <h2 style="margin-top:34px;font-size:clamp(26px,3.4vw,36px)" data-vi="Điều khách hay nhắc tới">What guests mention most</h2>
+  <ul class="chips"><li data-vi="View núi và sông rất đẹp">Stunning mountain and river views</li><li data-vi="Trẻ nhỏ thích mê">Kids love it</li><li data-vi="Cô chủ nhiệt tình">A warm, helpful host</li><li data-vi="Không khí trong lành">Fresh, clean air</li><li data-vi="Combo gà và rau tự nấu">Cook-your-own chicken and veg combo</li><li data-vi="Bình yên, không xa hoa">Peaceful, not luxurious</li></ul>
+  <p style="margin:28px auto 0"><a class="btn b-ghost" href="https://maps.app.goo.gl/oE7rAtvcNsmj35M6A" target="_blank" rel="noopener"><span data-vi="Đọc đánh giá trên Google Maps">Read reviews on Google Maps</span></a></p>
  </div>
 </section>
 
 <section class="band medili" id="medili">
  <div class="wrap">
   <div>
-   <h2>Mang cà phê cao nguyên về nhà</h2>
-   <p style="margin-top:14px">Uống ở Stone thấy thích, về nhà muốn có ly y vậy? MeDili là nhà rang cà phê trên cao nguyên Di Linh, rang cho gia đình, quán cà phê, nhà hàng và khách sạn. Xem các dòng cà phê, cách pha và đặt hàng tại web MeDili.</p>
+   <h2 data-vi="Mang cà phê cao nguyên về nhà">Take the highlands' coffee home</h2>
+   <p style="margin-top:14px" data-vi="Uống ở Stone thấy thích, về nhà muốn có ly y vậy? MeDili là nhà rang cà phê trên cao nguyên Di Linh, rang cho gia đình, quán cà phê, nhà hàng và khách sạn. Xem các dòng cà phê, cách pha và đặt hàng tại web MeDili.">Loved the coffee at Stone and want the same cup at home? MeDili is a coffee roaster on the Di Linh highlands, roasting for homes, cafés, restaurants and hotels. Browse their coffees and brewing guides, and order online.</p>
    <a class="url" href="https://medili.vn" target="_blank" rel="noopener">medili.vn</a>
   </div>
-  <a class="btn b-gold" style="justify-self:start" href="https://medili.vn" target="_blank" rel="noopener"><svg><use href="#i-cup"/></svg>Ghé web MeDili</a>
+  <a class="btn b-gold" style="justify-self:start" href="https://medili.vn" target="_blank" rel="noopener"><svg><use href="#i-cup"/></svg><span data-vi="Ghé web MeDili">Visit MeDili</span></a>
  </div>
 </section>
 
@@ -335,37 +345,38 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
  <img src="img/dem-song.jpg" alt="" loading="lazy">
  <div class="wrap">
   <div>
-   <h2>Đặt phòng, chỉ cần một tin nhắn</h2>
-   <p style="margin-top:14px;color:#dfe4ea">Cho Stone biết ngày đến, số người, chọn phòng hay lều. Chủ nhà sẽ báo giá và giữ chỗ cho bạn.</p>
-   <div class="phone">0966 770 788</div>
-   <span style="color:#c8cfd6;font-size:15px">Hotline và Zalo</span>
+   <h2 data-vi="Đặt phòng, chỉ cần một tin nhắn">Book with a single message</h2>
+   <p style="margin-top:14px;color:#dfe4ea" data-vi="Cho Stone biết ngày đến, số người, chọn phòng hay lều. Chủ nhà sẽ báo giá và giữ chỗ cho bạn.">Tell us your dates, the number of guests, and whether you'd like a room or a tent. We'll send you a quote and hold your spot.</p>
+   <div class="phone" data-vi="0966 770 788">+84 966 770 788</div>
+   <span style="color:#c8cfd6;font-size:15px" data-vi="Hotline và Zalo">Hotline and Zalo</span>
    <div class="cta">
-    <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo</a>
-    <a class="btn b-ghost" href="tel:0966770788"><svg><use href="#i-phone"/></svg>Gọi ngay</a>
+    <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg><span data-vi="Nhắn Zalo">Message on Zalo</span></a>
+    <a class="btn b-ghost" href="tel:+84966770788"><svg><use href="#i-phone"/></svg><span data-vi="Gọi ngay">Call now</span></a>
    </div>
   </div>
   <div class="info"><dl>
-   <div><dt>Địa chỉ</dt><dd>478/68/67/49/14/9 Thôn Gia Bắc 2, Bảo Thuận, Lâm Đồng</dd></div>
-   <div><dt>Chỉ đường</dt><dd><a href="https://maps.app.goo.gl/oE7rAtvcNsmj35M6A" target="_blank" rel="noopener">Mở Google Maps</a></dd></div>
+   <div><dt data-vi="Địa chỉ">Address</dt><dd>478/68/67/49/14/9 Thôn Gia Bắc 2, Bảo Thuận, Lâm Đồng</dd></div>
+   <div><dt data-vi="Chỉ đường">Directions</dt><dd><a href="https://maps.app.goo.gl/oE7rAtvcNsmj35M6A" target="_blank" rel="noopener" data-vi="Mở Google Maps">Open in Google Maps</a></dd></div>
    <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/profile.php?id=61583102035222" target="_blank" rel="noopener">Stone de La Montagne's</a></dd></div>
   </dl>
-  <div class="qr"><img src="img/qr-zalo.png" alt="Mã QR Zalo của Stone de La Montagne's"><div><b>Quét mã để nhắn Zalo</b><span>Mở Zalo, chọn quét mã QR, hướng camera vào đây.</span></div></div>
+  <div class="qr"><img src="img/qr-zalo.png" alt="Stone de La Montagne's Zalo QR code" data-vi-alt="Mã QR Zalo của Stone de La Montagne's"><div><b data-vi="Quét mã để nhắn Zalo">Scan to chat on Zalo</b><span data-vi="Mở Zalo, chọn quét mã QR, hướng camera vào đây.">Open Zalo, tap the QR scanner and point your camera here.</span></div></div>
   </div>
  </div>
 </section>
 
-<footer><span class="sig">Stone de La Montagne's</span>Về núi, sống chậm, thương nhà.</footer>
+<footer><span class="sig">Stone de La Montagne's</span><span data-vi="Về núi, sống chậm, thương nhà.">Back to the mountains. Slow down. Feel at home.</span></footer>
 
 <div class="bar">
- <a class="btn b-ghost" style="color:#fff" href="tel:0966770788"><svg><use href="#i-phone"/></svg>Gọi</a>
- <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo</a>
+ <a class="btn b-ghost" style="color:#fff" href="tel:+84966770788"><svg><use href="#i-phone"/></svg><span data-vi="Gọi">Call</span></a>
+ <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg><span data-vi="Nhắn Zalo">Zalo</span></a>
 </div>
 
 <script>
 {
- const pics=[["lan-dem","Lan rừng nở trắng bên cột gỗ"],["view-nui","Bàn trà nhìn ra núi"],["vuon-caphe","Vườn cà phê mùa thu hoạch"],["rot-tra","Rót trà buổi sớm"],["bap-vang","Bắp nướng dưới đèn dây"],["dem-song","Đêm xuống trên dòng sông"],["caphe-ban","Phin, moka và ấm đất"],["bap-chieu","Chiều bên bếp than"]];
+ const pics=[["lan-dem","Wild orchids blooming on a wooden post","Lan rừng nở trắng bên cột gỗ"],["view-nui","The tea table facing the mountains","Bàn trà nhìn ra núi"],["vuon-caphe","The coffee farm at harvest time","Vườn cà phê mùa thu hoạch"],["rot-tra","Pouring tea in the early morning","Rót trà buổi sớm"],["bap-vang","Grilled corn under the string lights","Bắp nướng dưới đèn dây"],["dem-song","Night falls over the river","Đêm xuống trên dòng sông"],["caphe-ban","Phin, moka pot and clay teapots","Phin, moka và ấm đất"],["bap-chieu","Afternoon by the charcoal grill","Chiều bên bếp than"]];
  const track=document.getElementById('track');
- track.innerHTML=pics.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+ const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ track.innerHTML=pics.map(([f,en,vi])=>`<figure><img src="img/${f}.jpg" alt="${esc(en)}" data-vi-alt="${esc(vi)}" loading="lazy"><figcaption data-vi="${esc(vi)}">${esc(en)}</figcaption></figure>`).join('');
  const step=d=>{const w=track.querySelector('figure').offsetWidth+14;track.scrollBy({left:d*w,behavior:'smooth'})};
  document.getElementById('prev').onclick=()=>step(-1);
  document.getElementById('next').onclick=()=>step(1);
@@ -374,6 +385,20 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
  const onScroll=()=>nav.classList.toggle('on',scrollY>40);
  addEventListener('scroll',onScroll,{passive:true});onScroll();
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.querySelector('video');v.removeAttribute('autoplay');v.pause()}
+
+ const titles={en:"Stone de La Montagne's · Coffee-farm homestay",vi:"Stone de La Montagne's · Homestay vườn cà phê"};
+ const btn=document.getElementById('lang');
+ const setLang=l=>{
+  document.querySelectorAll('[data-vi]').forEach(el=>{if(el.dataset.en===undefined)el.dataset.en=el.textContent;el.textContent=l==='vi'?el.dataset.vi:el.dataset.en});
+  document.querySelectorAll('[data-vi-alt]').forEach(el=>{if(el.dataset.enAlt===undefined)el.dataset.enAlt=el.alt;el.alt=l==='vi'?el.dataset.viAlt:el.dataset.enAlt});
+  document.documentElement.lang=l;document.title=titles[l];
+  btn.textContent=l==='vi'?'EN':'VI';btn.setAttribute('aria-label',l==='vi'?'English':'Tiếng Việt');
+  try{localStorage.setItem('stone-lang',l)}catch(e){}
+ };
+ let saved=null;try{saved=localStorage.getItem('stone-lang')}catch(e){}
+ const start=location.hash==='#vi'?'vi':location.hash==='#en'?'en':(saved||'en');
+ setLang(start);
+ btn.onclick=()=>setLang(document.documentElement.lang==='vi'?'en':'vi');
 }
 </script>
 </body>
