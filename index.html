@@ -6,6 +6,11 @@
 <title>Stone de La Montagne's · Coffee-farm homestay</title>
 <meta name="claude:search" content="Bilingual one-page website, English by default with a Vietnamese switch, for Stone de La Montagne's, a coffee-farm homestay in Bảo Thuận, Lâm Đồng with mountain and river views. Visitors browse photos, rooms, tents, the coffee farm tour and a cook-your-own meal, then call, message on Zalo or scan a Zalo QR code to book; links to the MeDili coffee site. Full-bleed photos in coffee-leaf green, terracotta and warm string-light gold.">
 <meta name="description" content="Stone de La Montagne's: a coffee-farm homestay in Bảo Thuận, Lâm Đồng, Vietnam, overlooking mountains and river. 2 spacious rooms, 4 outdoor tents, free coffee farm tour, specialty coffee and tea.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<meta name="theme-color" content="#1F3A2C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&family=Dancing+Script:wght@600&display=swap&subset=vietnamese" rel="stylesheet">
@@ -17,7 +22,7 @@
    LAYOUT: hero ảnh full màn hình, các dải màu tràn viền, thanh Gọi/Zalo dính đáy trên điện thoại. */
 :root{color-scheme:light dark;
 --bg:light-dark(#f3f1ea,#121a15);--ink:light-dark(#1c2620,#ece8df);--soft:light-dark(#55605a,#b3b8b0);
---leaf:#1f3a2c;--leaf2:#2c5240;--clay:#b8562f;--gold:#f2c46d;--card:light-dark(#fffdf8,#1b261f);--line:light-dark(#dcd8cc,#2b382f)}
+--leaf:#1F3A2C;--leaf2:#4C7560;--clay:#B8562F;--gold:#E9B65C;--card:light-dark(#fffdf8,#1b261f);--line:light-dark(#dcd8cc,#2b382f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
@@ -40,8 +45,8 @@ p{margin:0 0 1em;max-width:62ch}
 /* nav */
 nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px);color:#fff;transition:background .3s,box-shadow .3s}
 nav.on{background:rgba(22,36,28,.92);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
-.brand{display:flex;flex-direction:column;line-height:1;text-decoration:none}
-.brand b{font:700 22px "Playfair Display",serif;letter-spacing:.06em}.brand span{font-size:17px;margin-top:-2px}
+.brand{display:block;line-height:0;text-decoration:none}.brand img{height:58px;width:auto}
+@media(max-width:600px){.brand img{height:42px}}
 .links{display:flex;gap:22px;font-size:15px}.links a{text-decoration:none;opacity:.9}.links a:hover{opacity:1;text-decoration:underline}
 nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 
@@ -61,7 +66,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .intro .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,88px);align-items:center}
 .intro blockquote{margin:0 0 26px;font:italic 500 clamp(26px,3.4vw,38px)/1.25 "Playfair Display",serif;color:var(--clay)}
 .intro blockquote small{display:block;font:15px "Be Vietnam Pro",sans-serif;color:var(--soft);margin-top:12px;font-style:normal}
-.logo{border-radius:20px;box-shadow:0 30px 60px -30px rgba(31,58,44,.55);transform:rotate(1.5deg);background:#fff;padding:10px}
+.logo{border-radius:24px;box-shadow:0 30px 60px -30px rgba(31,58,44,.45);background:#fff;padding:clamp(28px,5vw,56px)}
 .logo img{border-radius:12px}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
 .facts li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 15px;font-size:15px}
@@ -139,7 +144,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .info dl{margin:0;display:grid;gap:14px}.info dt{font-size:13px;color:#c8cfd6}.info dd{margin:0}
 .info a{color:var(--gold)}
 footer{background:#0b120e;color:#aab3a9;text-align:center;padding:34px 18px 110px;font-size:14px}
-footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
+footer .flogo{width:180px;height:auto;margin:0 auto 14px}
 
 
 /* tour */
@@ -148,7 +153,7 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--clay);color:#fff;font:700 18px "Playfair Display",serif;margin-bottom:12px}
 .steps b{display:block;font-size:17px;margin-bottom:4px}.steps span{color:var(--soft);font-size:15px}
 /* medili */
-.medili{background:#3b2418;color:#f3e9dc}
+.medili{background:#5B2A1C;color:#f3e9dc}
 .medili .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:center}
 .medili h2{color:#fff}.medili p{color:#e3d4c2}
 .medili .url{font:700 clamp(30px,4vw,44px)/1 "Playfair Display",serif;color:var(--gold);text-decoration:none;display:inline-block;margin-top:6px}
@@ -203,7 +208,7 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
 </svg>
 
 <nav id="nav">
- <a class="brand" href="#top"><b>STONE</b><span class="sig">de La Montagne's</span></a>
+ <a class="brand" href="#top" aria-label="Stone de La Montagne's"><img src="logo/stone-logo_ngang_trang.svg" alt="Stone de La Montagne's" width="185" height="50"></a>
  <div class="links"><a href="#mot-ngay" data-vi="Một ngày ở Stone">A day at Stone</a><a href="#cho-o" data-vi="Chỗ ở">Stay</a><a href="#tour-ca-phe" data-vi="Tour cà phê">Coffee tour</a><a href="#hinh-anh" data-vi="Hình ảnh">Gallery</a><a href="#dat-phong" data-vi="Đặt phòng">Book</a></div>
  <div class="navr">
   <button type="button" class="lang" id="lang" aria-label="Tiếng Việt">VI</button>
@@ -232,7 +237,7 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
    <p data-vi="Stone không chạy theo sự xa hoa. Chúng tôi giữ những điều giản dị và chỉn chu: không khí trong lành, cà phê đặc sản, bữa cơm quê tự tay nấu và sự đón tiếp chu đáo như người nhà. Không gian đủ rộng cho gia đình có trẻ nhỏ, đủ yên cho nhóm bạn muốn nghỉ ngơi thật sự.">We don't chase luxury. Instead, we take care of the simple things and do them well: clean mountain air, specialty coffee, a country meal you cook yourself, and a host who looks after you like family. There is room for families with young children, and enough quiet for friends who want a real rest.</p>
    <ul class="facts"><li data-vi="2 phòng lớn">2 spacious rooms</li><li data-vi="4 lều ngoài trời">4 outdoor tents</li><li data-vi="Tour vườn cà phê miễn phí">Free coffee farm tour</li><li data-vi="Hợp gia đình có trẻ nhỏ">Family and kid friendly</li><li data-vi="Chào đón mọi du khách">Everyone welcome</li></ul>
   </div>
-  <figure class="logo" style="margin:0"><img src="img/logo.jpg" alt="Watercolor of the Stone de La Montagne's wooden house among flowers" data-vi-alt="Tranh màu nước ngôi nhà gỗ Stone de La Montagne's giữa vườn hoa" loading="lazy"></figure>
+  <figure class="logo" style="margin:0"><img src="logo/stone-logo_dung_mau.svg" alt="Stone de La Montagne's logo: stacked stones and a coffee bean under a mountain" data-vi-alt="Logo Stone de La Montagne's: những viên đá xếp chồng và hạt cà phê dưới dáng núi" loading="lazy"></figure>
  </div>
 </section>
 
@@ -364,7 +369,7 @@ footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
  </div>
 </section>
 
-<footer><span class="sig">Stone de La Montagne's</span><span data-vi="Về núi, sống chậm, thương nhà.">Back to the mountains. Slow down. Feel at home.</span></footer>
+<footer><img src="logo/stone-logo_dung_trang.svg" alt="Stone de La Montagne's" class="flogo" loading="lazy"><span data-vi="Về núi, sống chậm, thương nhà.">Back to the mountains. Slow down. Feel at home.</span></footer>
 
 <div class="bar">
  <a class="btn b-ghost" style="color:#fff" href="tel:+84966770788"><svg><use href="#i-phone"/></svg><span data-vi="Gọi">Call</span></a>
