@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stone de La Montagne's</title>
+<meta name="claude:search" content="Trang web một trang giới thiệu homestay Stone de La Montagne's giữa vườn cà phê ở Bảo Thuận, Lâm Đồng, view núi và sông. Người xem xem ảnh, đọc về phòng, lều và trải nghiệm miễn phí, rồi gọi hoặc nhắn Zalo để đặt phòng. Giao diện ảnh lớn tràn viền, tông xanh lá cà phê, đất nung và ánh vàng đèn dây.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&family=Dancing+Script:wght@600&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+/* VOICE: ấm, chậm, mộc; như lời chủ nhà mời khách về chơi, không quảng cáo ồn ào.
+   IDEA: một ngày ở Stone, kể theo bốn khoảnh khắc: sáng có mây, chiều có gió, tối có sao, cà phê.
+   PICTURE: ảnh thật của chị tràn viền, video hoàng hôn chạy nhẹ, logo màu nước làm con dấu.
+   COLOUR and TYPE: xanh lá cà phê đậm + sương sáng, điểm đất nung (ấm trà) và vàng đèn dây; Playfair Display + Be Vietnam Pro, Dancing Script như chữ ký logo.
+   LAYOUT: hero ảnh full màn hình, các dải màu tràn viền, thanh Gọi/Zalo dính đáy trên điện thoại. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f1ea,#121a15);--ink:light-dark(#1c2620,#ece8df);--soft:light-dark(#55605a,#b3b8b0);
+--leaf:#1f3a2c;--leaf2:#2c5240;--clay:#b8562f;--gold:#f2c46d;--card:light-dark(#fffdf8,#1b261f);--line:light-dark(#dcd8cc,#2b382f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.6vw,48px)}
+h3{font-size:22px}
+p{margin:0 0 1em;max-width:62ch}
+.sig{font-family:"Dancing Script",cursive;font-weight:600}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn svg{width:20px;height:20px;flex:none}
+.b-gold{background:var(--gold);color:#1f2a22}.b-clay{background:var(--clay);color:#fff}
+.b-ghost{border:1.5px solid currentColor}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px);color:#fff;transition:background .3s,box-shadow .3s}
+nav.on{background:rgba(22,36,28,.92);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.brand{display:flex;flex-direction:column;line-height:1;text-decoration:none}
+.brand b{font:700 22px "Playfair Display",serif;letter-spacing:.06em}.brand span{font-size:17px;margin-top:-2px}
+.links{display:flex;gap:22px;font-size:15px}.links a{text-decoration:none;opacity:.9}.links a:hover{opacity:1;text-decoration:underline}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.07)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,25,20,.45) 0,rgba(15,25,20,0) 30%,rgba(15,25,20,.15) 50%,rgba(15,25,20,.82) 100%)}
+.hero .in{position:relative;z-index:1;padding:120px max(5vw,18px) clamp(40px,7vw,84px);max-width:1180px;margin:0 auto;width:100%}
+.hero h1{font-size:clamp(40px,7vw,84px);max-width:13ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero .sub{font-size:clamp(17px,2vw,20px);max-width:44ch;margin:18px 0 28px;opacity:.95}
+.where{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:15px;margin-bottom:18px}
+.star{color:var(--gold);letter-spacing:2px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* intro */
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,88px);align-items:center}
+.intro blockquote{margin:0 0 26px;font:italic 500 clamp(26px,3.4vw,38px)/1.25 "Playfair Display",serif;color:var(--clay)}
+.intro blockquote small{display:block;font:15px "Be Vietnam Pro",sans-serif;color:var(--soft);margin-top:12px;font-style:normal}
+.logo{border-radius:20px;box-shadow:0 30px 60px -30px rgba(31,58,44,.55);transform:rotate(1.5deg);background:#fff;padding:10px}
+.logo img{border-radius:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.facts li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 15px;font-size:15px}
+
+/* a day */
+.day{background:var(--leaf);color:#eef0e8}
+.day h2{color:#fff}.day .lead{color:#c9d3c8;margin-top:14px}
+.moments{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px}
+.m{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4.3;background:#0f1a14}
+.m img,.m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.m::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,18,14,.88))}
+.m div{position:absolute;inset:auto 0 0;padding:20px;z-index:1}
+.m .t{font-size:14px;color:var(--gold);font-weight:600}
+.m h3{color:#fff;font-size:26px;margin:4px 0 6px}
+.m p{font-size:15px;margin:0;color:#dfe4dc;line-height:1.5}
+.close{margin-top:40px;font:italic 500 clamp(22px,2.6vw,30px)/1.35 "Playfair Display",serif;color:#fff;max-width:36ch}
+
+/* stay */
+.stay .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+.room{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start}
+.room svg{width:78px;height:78px}
+.room .n{font:700 52px/1 "Playfair Display",serif;color:var(--clay)}
+.room h3{margin:6px 0 10px}
+.room ul{margin:0;padding-left:18px;color:var(--soft)}.room li{margin:4px 0}
+.note{margin-top:22px;color:var(--soft);font-size:15px}
+
+/* free */
+.free{background:light-dark(#e7e1d3,#18221c)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pics{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:14px}
+.pics img{border-radius:18px;width:100%;height:100%;object-fit:cover}
+.pics img:first-child{grid-row:span 2;aspect-ratio:3/4}
+.perks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:18px}
+.perks li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start}
+.perks i{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--leaf);color:var(--gold)}
+.perks i svg{width:24px;height:24px}
+.perks b{display:block;font-size:18px;margin-bottom:2px}
+.perks span{color:var(--soft)}.perks .tag{color:#fff}
+.tag{display:inline-block;background:var(--clay);color:#fff;font-size:13px;font-weight:600;border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+
+/* kitchen */
+.kit .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.kit .pics img:first-child{aspect-ratio:3/4}
+
+/* gallery */
+.gal{background:#0f1813;color:#fff;padding-inline:0}
+.gal .head{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:0 max(5vw,18px);max-width:1180px;margin:0 auto 30px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:none;color:#fff;font-size:20px;cursor:pointer}
+.arrows button:hover{background:rgba(255,255,255,.1)}.arrows button:focus-visible{outline:3px solid var(--gold)}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,18px) 10px;scrollbar-width:none;scroll-padding-inline:max(5vw,18px)}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:none;width:min(78vw,360px);margin:0;scroll-snap-align:start}
+.track img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.track figcaption{font-size:14px;color:#b9c2b8;margin-top:10px}
+
+/* reviews */
+.rev .wrap{text-align:center}
+.score{font:700 clamp(64px,10vw,104px)/1 "Playfair Display",serif;color:var(--leaf2)}
+:root[data-theme=dark] .score{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .score{color:var(--gold)}}
+.rev .star{font-size:26px;color:#e0a531;display:block;margin:6px 0 4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:26px auto 0;max-width:760px;padding:0;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 18px}
+
+/* book */
+.book{position:relative;color:#fff;overflow:hidden}
+.book>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.book::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,30,.9),rgba(10,18,30,.55))}
+.book .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.book h2{color:#fff}
+.book .phone{font:700 clamp(34px,5vw,54px)/1.1 "Playfair Display",serif;color:var(--gold);margin:18px 0 6px;white-space:nowrap}
+.book .cta{margin-top:24px}
+.info{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:26px;backdrop-filter:blur(6px)}
+.info dl{margin:0;display:grid;gap:14px}.info dt{font-size:13px;color:#c8cfd6}.info dd{margin:0}
+.info a{color:var(--gold)}
+footer{background:#0b120e;color:#aab3a9;text-align:center;padding:34px 18px 110px;font-size:14px}
+footer .sig{font-size:26px;color:#fff;display:block;margin-bottom:4px}
+
+/* mobile bar */
+.bar{position:fixed;inset:auto 0 0;z-index:30;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(18,28,22,.95);backdrop-filter:blur(8px)}
+.bar .btn{flex:1;justify-content:center;min-height:50px}
+
+@media(max-width:900px){
+ .links{display:none}
+ .moments{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .intro .wrap,.split,.kit .split,.book .wrap{grid-template-columns:minmax(0,1fr)}
+ .kit .pics{order:2}
+ .logo{max-width:420px}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ nav .btn{display:none}
+ .bar{display:flex}
+ .hero .cta{display:none}
+ .stay .grid{grid-template-columns:minmax(0,1fr)}
+ .room{grid-template-columns:minmax(0,1fr)}.room svg{width:60px;height:60px}
+ .hero>img{object-position:50% 28%}
+ .moments{grid-template-columns:minmax(0,1fr);gap:14px}.m{aspect-ratio:4/3.4}
+ .gal .arrows{display:none}
+ .book .phone{font-size:36px}
+}
+@media(prefers-reduced-motion:reduce){.hero>img{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 5 3.6 6.5L5 21.5l3.8-2.1c1 .3 2.1.4 3.2.4 5.5 0 10-3.8 10-8.5S17.5 3 12 3Z"/></symbol>
+ <symbol id="i-cup" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Zm12 1h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5c0 1.2 1 1.3 1 2.5M12 3.5c0 1.2 1 1.3 1 2.5M3 21.5h14"/></symbol>
+ <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15Zm0 0 9-9"/></symbol>
+ <symbol id="i-pot" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 11h16l-1.5 7a3 3 0 0 1-3 2.5h-7a3 3 0 0 1-3-2.5L4 11Zm-1 0h18M10 7.5h4M12 7.5V5"/></symbol>
+</svg>
+
+<nav id="nav">
+ <a class="brand" href="#top"><b>STONE</b><span class="sig">de La Montagne's</span></a>
+ <div class="links"><a href="#mot-ngay">Một ngày ở Stone</a><a href="#cho-o">Chỗ ở</a><a href="#mien-phi">Miễn phí</a><a href="#hinh-anh">Hình ảnh</a><a href="#dat-phong">Đặt phòng</a></div>
+ <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo</a>
+</nav>
+
+<header class="hero" id="top">
+ <img src="img/view-nui.jpg" alt="Bàn trà ngoài trời dưới dây đèn, nhìn ra núi và sông">
+ <div class="in">
+  <div class="where"><span class="star">★★★★★</span><span>5,0 trên Google Maps · 21 đánh giá</span><span>Bảo Thuận, Lâm Đồng</span></div>
+  <h1>Ngôi nhà nhỏ giữa vườn cà phê, nhìn ra núi và sông</h1>
+  <p class="sub">Về Stone, sáng có mây, chiều có gió, tối có sao, và lúc nào cũng có cà phê.</p>
+  <div class="cta">
+   <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo đặt phòng</a>
+   <a class="btn b-ghost" href="tel:0966770788"><svg><use href="#i-phone"/></svg>Gọi 0966 770 788</a>
+  </div>
+ </div>
+</header>
+
+<section class="band intro">
+ <div class="wrap">
+  <div>
+   <blockquote>“Nơi đây bán bình yên, không bán sự xa hoa.”<small>Lời một vị khách đã ở Stone</small></blockquote>
+   <p>Stone de La Montagne's nằm giữa vườn cà phê ở thôn Gia Bắc 2, xã Bảo Thuận. Không có sảnh lớn, không có hồ bơi. Chỉ có một khoảng sân nhìn thẳng ra núi và sông, một bàn trà bằng gốc cây, dây đèn vàng giăng ngang trời, và không khí trong đến mức hít một hơi là thấy nhẹ người.</p>
+   <p>Ở đây người lớn ngồi uống cà phê ngắm mây trôi, trẻ con chạy chơi giữa vườn, nhóm bạn tự tay nấu một bữa cơm quê. Chủ nhà ở ngay đó, nhiệt tình như người nhà, cần gì cứ gọi.</p>
+   <ul class="facts"><li>2 phòng lớn</li><li>4 lều ngoài trời</li><li>Tour vườn cà phê miễn phí</li><li>Hợp gia đình có trẻ nhỏ</li><li>Chào đón mọi du khách</li></ul>
+  </div>
+  <figure class="logo" style="margin:0"><img src="img/logo.jpg" alt="Tranh màu nước ngôi nhà gỗ Stone de La Montagne's giữa vườn hoa" loading="lazy"></figure>
+ </div>
+</section>
+
+<section class="band day" id="mot-ngay">
+ <div class="wrap">
+  <h2>Một ngày ở Stone</h2>
+  <p class="lead">Không cần lịch trình. Mỗi buổi trong ngày tự có một món quà riêng.</p>
+  <div class="moments">
+   <article class="m"><img src="img/ban-tra-may.jpg" alt="Bàn trà buổi sáng, mây vờn trên núi" loading="lazy"><div><span class="t">Buổi sáng</span><h3>Có mây</h3><p>Mây sà xuống thung lũng, mặt sông mờ sương ngay trước bàn trà.</p></div></article>
+   <article class="m"><video src="img/hoang-hon.mp4" poster="img/hoang-hon.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hoàng hôn và mưa nhẹ bên bàn trà"></video><div><span class="t">Buổi chiều</span><h3>Có gió</h3><p>Gió lộng qua vườn, nắng chiều đổ vàng trên núi xa.</p></div></article>
+   <article class="m"><img src="img/dem-song.jpg" alt="Trời đêm xanh thẫm nhìn xuống dòng sông" loading="lazy"><div><span class="t">Buổi tối</span><h3>Có sao</h3><p>Đèn dưới thung lũng lấp lánh, trời trên đầu thì đầy sao.</p></div></article>
+   <article class="m"><img src="img/caphe-ban.jpg" alt="Phin cà phê, ấm moka và bộ ấm trà trên bàn gỗ" loading="lazy"><div><span class="t">Lúc nào cũng</span><h3>Có cà phê</h3><p>Hạt từ chính vườn nhà, pha phin hay moka tuỳ bạn.</p></div></article>
+  </div>
+  <p class="close">Về Stone, sáng có mây, chiều có gió, tối có sao, và lúc nào cũng có cà phê.</p>
+ </div>
+</section>
+
+<section class="band stay" id="cho-o">
+ <div class="wrap">
+  <h2>Chỗ ở</h2>
+  <div class="grid">
+   <div class="room">
+    <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 38 40 14l30 24v30H10Z" fill="#b8562f" opacity=".15"/><path d="M10 38 40 14l30 24M16 34v34h48V34" fill="none" stroke="#b8562f" stroke-width="3" stroke-linejoin="round"/><rect x="33" y="46" width="14" height="22" fill="none" stroke="#b8562f" stroke-width="3"/><rect x="22" y="42" width="8" height="8" fill="#f2c46d"/><rect x="50" y="42" width="8" height="8" fill="#f2c46d"/></svg>
+    <div><span class="n">2</span><h3>Phòng lớn</h3>
+     <ul><li>Mỗi phòng ở thoải mái 4 đến 6 khách</li><li>2 toilet</li><li>Hợp gia đình nhiều thế hệ hoặc nhóm bạn đi chung</li></ul></div>
+   </div>
+   <div class="room">
+    <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 14 8 66h64Z" fill="#1f3a2c" opacity=".15"/><path d="M40 14 8 66h64L40 14Zm0 0v52M30 66l10-22 10 22" fill="none" stroke="#2c5240" stroke-width="3" stroke-linejoin="round"/><circle cx="62" cy="20" r="3" fill="#f2c46d"/><circle cx="70" cy="30" r="2" fill="#f2c46d"/><circle cx="14" cy="24" r="2.5" fill="#f2c46d"/></svg>
+    <div><span class="n">4</span><h3>Lều lớn ngoài trời</h3>
+     <ul><li>Ngủ giữa vườn, sát thiên nhiên</li><li>Mở cửa lều là thấy trời đêm và dây đèn vàng</li><li>Dành cho ai mê cắm trại</li></ul></div>
+   </div>
+  </div>
+  <p class="note">Giá phòng và giá lều thay đổi theo ngày. Nhắn Zalo hoặc gọi 0966 770 788 để được báo giá và giữ chỗ.</p>
+ </div>
+</section>
+
+<section class="band free" id="mien-phi">
+ <div class="wrap split">
+  <div class="pics">
+   <img src="img/vuon-caphe.jpg" alt="Vườn cà phê xanh dưới trời chiều" loading="lazy">
+   <img src="img/rot-tra.jpg" alt="Rót trà bên bàn gỗ ngoài trời" loading="lazy">
+   <img src="img/ban-tra-may.jpg" alt="Bộ ấm đất nung và ấm moka" loading="lazy">
+  </div>
+  <div>
+   <h2>Ở Stone, những thứ này là miễn phí</h2>
+   <ul class="perks">
+    <li><i><svg><use href="#i-leaf"/></svg></i><div><b>Tour vườn cà phê <span class="tag">Miễn phí</span></b><span>Dạo vườn cùng chủ nhà, xem cây cà phê từ gốc tới hạt, nghe chuyện mùa vụ của người trồng.</span></div></li>
+    <li><i><svg><use href="#i-cup"/></svg></i><div><b>Cà phê đặc sản và trà <span class="tag">Miễn phí</span></b><span>Uống thoải mái suốt kỳ nghỉ, sáng một ly, chiều một ấm, tối thêm chén trà.</span></div></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band kit">
+ <div class="wrap split">
+  <div>
+   <h2>Bữa cơm quê, tự tay mình nấu</h2>
+   <p style="margin-top:18px">Stone có combo gà và rau hái từ vườn để khách tự nấu. Cả nhà cùng nhặt rau, nhóm bếp, bày mâm giữa trời. Bữa cơm đơn giản thôi, mà ngon lạ vì có gió núi và có người thương ngồi cạnh.</p>
+   <p>Muốn đặt combo, bạn nhắn trước khi đến để Stone chuẩn bị.</p>
+   <a class="btn b-clay" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-pot"/></svg>Hỏi combo gà và rau</a>
+  </div>
+  <div class="pics">
+   <img src="img/bap-chieu.jpg" alt="Bếp nướng ngoài trời nhìn ra thung lũng" loading="lazy">
+   <img src="img/bap-vang.jpg" alt="Trái bắp vàng dưới dây đèn đêm" loading="lazy">
+   <img src="img/bap-dem.jpg" alt="Bắp nóng bốc khói trong đêm lạnh" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<section class="band gal" id="hinh-anh">
+ <div class="head">
+  <h2>Góc nhỏ ở Stone</h2>
+  <div class="arrows"><button type="button" id="prev" aria-label="Ảnh trước">←</button><button type="button" id="next" aria-label="Ảnh sau">→</button></div>
+ </div>
+ <div class="track" id="track"></div>
+</section>
+
+<section class="band rev">
+ <div class="wrap">
+  <div class="score">5,0</div>
+  <span class="star">★★★★★</span>
+  <p style="margin:0 auto;color:var(--soft)">21 đánh giá trên Google Maps</p>
+  <h2 style="margin-top:34px;font-size:clamp(26px,3.4vw,36px)">Điều khách hay nhắc tới</h2>
+  <ul class="chips"><li>View núi và sông rất đẹp</li><li>Trẻ nhỏ thích mê</li><li>Cô chủ nhiệt tình</li><li>Không khí trong lành</li><li>Combo gà và rau tự nấu</li><li>Bình yên, không xa hoa</li></ul>
+  <p style="margin:28px auto 0"><a class="btn b-ghost" href="https://maps.app.goo.gl/oE7rAtvcNsmj35M6A" target="_blank" rel="noopener">Đọc đánh giá trên Google Maps</a></p>
+ </div>
+</section>
+
+<section class="band book" id="dat-phong">
+ <img src="img/dem-song.jpg" alt="" loading="lazy">
+ <div class="wrap">
+  <div>
+   <h2>Đặt phòng, chỉ cần một tin nhắn</h2>
+   <p style="margin-top:14px;color:#dfe4ea">Cho Stone biết ngày đến, số người, chọn phòng hay lều. Chủ nhà sẽ báo giá và giữ chỗ cho bạn.</p>
+   <div class="phone">0966 770 788</div>
+   <span style="color:#c8cfd6;font-size:15px">Hotline và Zalo</span>
+   <div class="cta">
+    <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo</a>
+    <a class="btn b-ghost" href="tel:0966770788"><svg><use href="#i-phone"/></svg>Gọi ngay</a>
+   </div>
+  </div>
+  <div class="info"><dl>
+   <div><dt>Địa chỉ</dt><dd>478/68/67/49/14/9 Thôn Gia Bắc 2, Bảo Thuận, Lâm Đồng</dd></div>
+   <div><dt>Chỉ đường</dt><dd><a href="https://maps.app.goo.gl/oE7rAtvcNsmj35M6A" target="_blank" rel="noopener">Mở Google Maps</a></dd></div>
+   <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/profile.php?id=61583102035222" target="_blank" rel="noopener">Stone de La Montagne's</a></dd></div>
+  </dl></div>
+ </div>
+</section>
+
+<footer><span class="sig">Stone de La Montagne's</span>Về núi, sống chậm, thương nhà.</footer>
+
+<div class="bar">
+ <a class="btn b-ghost" style="color:#fff" href="tel:0966770788"><svg><use href="#i-phone"/></svg>Gọi</a>
+ <a class="btn b-gold" href="https://zalo.me/0966770788" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhắn Zalo</a>
+</div>
+
+<script>
+{
+ const pics=[["lan-dem","Lan rừng nở trắng bên cột gỗ"],["view-nui","Bàn trà nhìn ra núi"],["vuon-caphe","Vườn cà phê mùa thu hoạch"],["rot-tra","Rót trà buổi sớm"],["bap-vang","Bắp nướng dưới đèn dây"],["dem-song","Đêm xuống trên dòng sông"],["caphe-ban","Phin, moka và ấm đất"],["bap-chieu","Chiều bên bếp than"]];
+ const track=document.getElementById('track');
+ track.innerHTML=pics.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+ const step=d=>{const w=track.querySelector('figure').offsetWidth+14;track.scrollBy({left:d*w,behavior:'smooth'})};
+ document.getElementById('prev').onclick=()=>step(-1);
+ document.getElementById('next').onclick=()=>step(1);
+ track.tabIndex=0;track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+ const nav=document.getElementById('nav');
+ const onScroll=()=>nav.classList.toggle('on',scrollY>40);
+ addEventListener('scroll',onScroll,{passive:true});onScroll();
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.querySelector('video');v.removeAttribute('autoplay');v.pause()}
+}
+</script>
+</body>
+</html>
