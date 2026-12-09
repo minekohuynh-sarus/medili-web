@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Stone media</title></head><body>
+<script>
+// Hands Stone's own post images to Meta Business Suite when scheduling posts.
+window.addEventListener('message', async (e) => {
+  if (!/^https:\/\/([a-z0-9-]+\.)*facebook\.com$/.test(e.origin)) return;
+  const d = e.data || {};
+  if (!Array.isArray(d.stoneGet)) return;
+  const files = [];
+  for (const u of d.stoneGet) {
+    if (!/^\/fb\/[\w\-\/.]+$/.test(u)) continue;
+    const r = await fetch(u); const b = await r.arrayBuffer();
+    files.push({ name: u.split('/').pop(), type: r.headers.get('content-type'), buf: b });
+  }
+  e.source.postMessage({ stoneFiles: files, id: d.id }, e.origin, files.map(f => f.buf));
+});
+parent.postMessage({ stoneBridgeReady: true }, '*');
+</script></body></html>
