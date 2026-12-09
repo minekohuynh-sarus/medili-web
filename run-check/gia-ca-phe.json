@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T13:44:00+07:00",
+ "updated": "2026-12-09T13:44:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -818,6 +818,36 @@
     {
      "name": "Báo Quốc tế",
      "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-8-12-quay-xe-lao-doc-voi-tam-ly-bi-quan-gia-tieu-dong-loat-tang-manh-ly-do-trung-quoc-tang-manh-nhap-nong-san-viet-478665.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 69800,
+    "daklak": 70800,
+    "gialai": 70800,
+    "daknong": 71000
+   },
+   "world": {
+    "robusta": 2728,
+    "robustaChg": -49,
+    "robustaPct": -1.76,
+    "robustaTerm": "03/2027",
+    "arabica": 269.95,
+    "arabicaChg": 0.55,
+    "arabicaPct": 0.2,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
     }
    ]
   }
