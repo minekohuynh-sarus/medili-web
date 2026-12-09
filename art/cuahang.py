@@ -851,10 +851,12 @@ def _plain(s):
     return unicodedata.normalize('NFC', re.sub(r'\s+', ' ', s)).strip()
 
 
-def search_index(out_dir):
+def search_index(out_dir, orig=None):
+    """orig: {tên tệp trong thư mục: tệp tiếng Việt} cho bản en/ja/zh có link theo từng thứ tiếng (09/12/2026)."""
     items = []
     for f in sorted(os.listdir(out_dir)):
-        if not f.endswith('.html') or f in NOINDEX:
+        vf = orig.get(f, f) if orig else f
+        if not f.endswith('.html') or vf in NOINDEX:
             continue
         s = open(os.path.join(out_dir, f), encoding='utf8').read()
         if NOINDEX_META in s:   # trang bài tin đã ẩn hoặc đã gỡ (tintuc.py)
@@ -870,25 +872,46 @@ def search_index(out_dir):
         b = re.sub(r'<section class="contact".*?</section>', ' ', b, flags=re.S)
         hs = ' · '.join(dict.fromkeys(_plain(h) for h in re.findall(r'<h[1-3][^>]*>(.*?)</h[1-3]>', b, flags=re.S) if _plain(h)))
         x = _plain(b)
-        k = 'Sản phẩm' if f.startswith('sp-') else 'Công cụ' if f in TOOLS else 'Bài viết' if f in ARTS else 'Trang'
-        items.append(dict(u='./' if f == 'index.html' else f, t=t, k=k, d=d, h=hs[:600], x=x[:3000]))
+        k = 'Sản phẩm' if vf.startswith('sp-') else 'Công cụ' if vf in TOOLS else 'Bài viết' if vf in ARTS else 'Trang'
+        items.append(dict(u='./' if vf == 'index.html' else f, t=t, k=k, d=d, h=hs[:600], x=x[:3000]))
     return json.dumps(items, ensure_ascii=False, separators=(',', ':'))
 
 
-def _in_map(d, f):
-    return (f.endswith('.html') and f not in ('gio-hang.html', 'thanh-toan.html')
+def _in_map(d, f, vf=None):
+    return (f.endswith('.html') and (vf or f) not in ('gio-hang.html', 'thanh-toan.html')
             and NOINDEX_META not in open(os.path.join(d, f), encoding='utf8').read())
 
 
-def sitemap(out_dir):
+def _back(M, lang):
+    """{tên tệp ở thứ tiếng lang: tệp tiếng Việt} từ bảng link M của i18n."""
+    return {v: k for k, v in (M or {}).get(lang, {}).items()}
+
+
+def sitemap(out_dir, M=None):
+    from urllib.parse import quote
     urls = [SITE if f == 'index.html' else SITE + f for f in sorted(os.listdir(out_dir)) if _in_map(out_dir, f)]
-    for lang in ('en', 'ja', 'zh'):   # bản tiếng Anh, Nhật, Trung (24/11/2026)
+    for lang in ('en', 'ja', 'zh'):   # bản tiếng Anh, Nhật, Trung (24/11/2026); link theo từng thứ tiếng, mã hóa %XX (09/12/2026)
         d = os.path.join(out_dir, lang)
+        b = _back(M, lang)
         if os.path.isdir(d):
-            urls += [SITE + lang + '/' + ('' if f == 'index.html' else f) for f in sorted(os.listdir(d)) if _in_map(d, f)]
+            urls += [SITE + lang + '/' + ('' if f == 'index.html' else quote(f, safe='-._~')) for f in sorted(os.listdir(d)) if _in_map(d, f, b.get(f, f))]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
 
 
 ROBOTS = ('User-agent: *\nAllow: /\nDisallow: /quan-tri/\n' + ''.join(f'Disallow: /{l}{f}\n' for f in ('gio-hang.html', 'thanh-toan.html') for l in ('', 'en/', 'ja/', 'zh/'))
           + f'\nSitemap: {SITE}sitemap.xml\n')
+
+
+def robots(M=None):
+    """robots.txt: giỏ hàng, thanh toán của mọi thứ tiếng theo link từng thứ tiếng (09/12/2026), link mã hóa %XX."""
+    from urllib.parse import quote
+    out = 'User-agent: *\nAllow: /\nDisallow: /quan-tri/\n'
+    for f in ('gio-hang.html', 'thanh-toan.html'):
+        out += f'Disallow: /{f}\n'
+        for l in ('en', 'ja', 'zh'):
+            n = (M or {}).get(l, {}).get(f, f)
+            out += f'Disallow: /{l}/{quote(n, safe="-._~")}\n'
+            if n != f:
+                out += f'Disallow: /{l}/{f}\n'
+    return out + f'\nSitemap: {SITE}sitemap.xml\n'

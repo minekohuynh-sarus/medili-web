@@ -4,6 +4,7 @@
 // tải file mới hoặc đã đổi trong thư mục site-new4/ và ghi vào public_html.
 // Chỉ thêm và cập nhật; không xoá file nào khác trong public_html.
 // Mỗi file tải về đều được kiểm tra mã băm (sha) của git trước khi ghi, file lỗi sẽ được thử lại ở lần sau.
+// Tên file được có chữ Nhật, Trung (link trang theo từng thứ tiếng, 09/12/2026): nhận mọi chữ cái, chữ số, dấu . _ / -
 
 $OWNER  = 'minekohuynh-sarus';
 $REPO   = 'medili-web';
@@ -57,10 +58,10 @@ $ok = 0; $bad = 0;
 foreach ($tree['tree'] as $it) {
     if ($it['type'] !== 'blob' || strpos($it['path'], $SRC) !== 0) continue;
     $p = substr($it['path'], strlen($SRC));
-    if ($p === '' || !preg_match('~^[A-Za-z0-9._/-]+$~', $p) || strpos($p, '..') !== false) continue;
+    if ($p === '' || !preg_match('~^[\p{L}\p{M}\p{N}._/-]+$~u', $p) || strpos($p, '..') !== false) continue;
     if (isset($state[$p]) && $state[$p] === $it['sha'] && is_file("$ROOT/$p")) continue;
 
-    list($c, $data) = get("https://raw.githubusercontent.com/$OWNER/$REPO/$BRANCH/" . $it['path']);
+    list($c, $data) = get("https://raw.githubusercontent.com/$OWNER/$REPO/$BRANCH/" . implode('/', array_map('rawurlencode', explode('/', $it['path']))));
     // mã sha của git = sha1("blob <độ dài>\0<nội dung>")
     if ($c != 200 || sha1('blob ' . strlen($data) . "\0" . $data) !== $it['sha']) { $bad++; logm("Chưa tải được $p (mã $c), thử lại lần sau"); continue; }
 

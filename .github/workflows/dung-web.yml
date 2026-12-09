@@ -49,7 +49,7 @@ jobs:
               exit 1
             fi
             grep '^!!\|thông tin liên hệ mới' /tmp/dung.log || true
-            git add -A site-new4 artifact-main
+            git add -A site-new4 artifact-main art/i18n/slugs.json   # bài mới tự có link theo từng thứ tiếng (09/12/2026)
             if git diff --cached --quiet; then
               echo "Web đã đúng với dữ liệu mới nhất, không có gì cần đẩy."
               exit 0

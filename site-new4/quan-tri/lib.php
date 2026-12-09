@@ -463,7 +463,7 @@ function sync_step($budget = 20) {
         foreach ($tree['tree'] as $it) {
             if ($it['type'] !== 'blob' || strpos($it['path'], GH_SRC) !== 0) continue;
             $p = substr($it['path'], strlen(GH_SRC));
-            if ($p === '' || !preg_match('~^[A-Za-z0-9._/-]+$~', $p) || strpos($p, '..') !== false) continue;
+            if ($p === '' || !preg_match('~^[\p{L}\p{M}\p{N}._/-]+$~u', $p) || strpos($p, '..') !== false) continue;   // có cả tên chữ Nhật, Trung (09/12/2026)
             if (isset($state[$p]) && $state[$p] === $it['sha'] && is_file("$root/$p")) continue;
             $todo[] = array($p, $it['sha']);
         }

@@ -2,12 +2,18 @@ User-agent: *
 Allow: /
 Disallow: /quan-tri/
 Disallow: /gio-hang.html
+Disallow: /en/cart.html
 Disallow: /en/gio-hang.html
+Disallow: /ja/%E3%82%AB%E3%83%BC%E3%83%88.html
 Disallow: /ja/gio-hang.html
+Disallow: /zh/%E8%B4%AD%E7%89%A9%E8%BD%A6.html
 Disallow: /zh/gio-hang.html
 Disallow: /thanh-toan.html
+Disallow: /en/payment.html
 Disallow: /en/thanh-toan.html
+Disallow: /ja/%E3%81%8A%E6%94%AF%E6%89%95%E3%81%84.html
 Disallow: /ja/thanh-toan.html
+Disallow: /zh/%E4%BB%98%E6%AC%BE.html
 Disallow: /zh/thanh-toan.html
 
 Sitemap: https://www.medili.vn/sitemap.xml

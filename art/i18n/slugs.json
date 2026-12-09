@@ -1,0 +1,577 @@
+{
+ "anh-vuon.html": {
+  "en": "farm-photos",
+  "ja": "農園の写真",
+  "zh": "庄园照片"
+ },
+ "banh-xe-huong.html": {
+  "en": "flavor-wheel",
+  "ja": "フレーバーホイール",
+  "zh": "风味轮"
+ },
+ "bao-mat.html": {
+  "en": "privacy-policy",
+  "ja": "プライバシーポリシー",
+  "zh": "隐私政策"
+ },
+ "cau-chuyen.html": {
+  "en": "our-story",
+  "ja": "MeDiliの物語",
+  "zh": "MeDili的故事"
+ },
+ "chiet-xuat.html": {
+  "en": "extraction-machine",
+  "ja": "抽出マシン",
+  "zh": "萃取机"
+ },
+ "chinh-sach.html": {
+  "en": "policies",
+  "ja": "ポリシー",
+  "zh": "政策"
+ },
+ "co-xay.html": {
+  "en": "grind-size-and-dose",
+  "ja": "挽き目と分量",
+  "zh": "研磨度与用量"
+ },
+ "cold-brew.html": {
+  "en": "cold-brew-machine",
+  "ja": "コールドブリューマシン",
+  "zh": "冷萃机"
+ },
+ "cong-thuc-pha.html": {
+  "en": "brew-recipe-machine",
+  "ja": "抽出レシピマシン",
+  "zh": "冲煮配方机"
+ },
+ "cua-hang.html": {
+  "en": "store",
+  "ja": "ストア",
+  "zh": "商店"
+ },
+ "doi-ngu.html": {
+  "en": "team",
+  "ja": "チーム",
+  "zh": "团队"
+ },
+ "dong-hanh-cung-quan.html": {
+  "en": "cafe-partners",
+  "ja": "カフェとともに",
+  "zh": "与咖啡馆同行"
+ },
+ "gia-ca-phe.html": {
+  "en": "coffee-prices",
+  "ja": "コーヒー価格",
+  "zh": "咖啡价格"
+ },
+ "giao-hang.html": {
+  "en": "delivery-and-returns",
+  "ja": "配送と返品",
+  "zh": "配送与退换货"
+ },
+ "gio-hang.html": {
+  "en": "cart",
+  "ja": "カート",
+  "zh": "购物车"
+ },
+ "horeca.html": {
+  "en": "horeca",
+  "ja": "HORECA向けソリューション",
+  "zh": "HORECA解决方案"
+ },
+ "huong-dan-pha.html": {
+  "en": "brewing-guide",
+  "ja": "抽出ガイド",
+  "zh": "冲煮指南"
+ },
+ "journal-di-linh.html": {
+  "en": "di-linh-in-a-cup",
+  "ja": "一杯のコーヒーに宿るDi-Linh",
+  "zh": "一杯咖啡里的Di-Linh"
+ },
+ "journal-phin.html": {
+  "en": "phin-and-time",
+  "ja": "フィンと時間",
+  "zh": "滴滤壶与时间"
+ },
+ "journal-single-origin.html": {
+  "en": "what-is-single-origin-coffee",
+  "ja": "シングルオリジンコーヒーとは",
+  "zh": "什么是单一产地咖啡"
+ },
+ "journal-tu-qua.html": {
+  "en": "from-cherry-to-flavor",
+  "ja": "コーヒーチェリーから風味へ",
+  "zh": "从咖啡果到风味"
+ },
+ "journal.html": {
+  "en": "coffee-knowledge",
+  "ja": "コーヒーの知識",
+  "zh": "咖啡知识"
+ },
+ "len-men-men-bia.html": {
+  "en": "brewers-yeast-fermentation",
+  "ja": "ビール酵母発酵マシン",
+  "zh": "啤酒酵母发酵机"
+ },
+ "len-men-trai-cay.html": {
+  "en": "fruit-co-fermentation",
+  "ja": "フルーツ共発酵マシン",
+  "zh": "水果共同发酵机"
+ },
+ "len-men-tu-than.html": {
+  "en": "native-cherry-fermentation",
+  "ja": "コーヒーチェリーの自然発酵",
+  "zh": "咖啡果自然发酵"
+ },
+ "lien-he.html": {
+  "en": "contact",
+  "ja": "お問い合わせ",
+  "zh": "联系我们"
+ },
+ "mua-hang.html": {
+  "en": "buying-room",
+  "ja": "購入ルーム",
+  "zh": "选购室"
+ },
+ "nhan-xanh.html": {
+  "en": "green-coffee",
+  "ja": "生豆を選ぶ",
+  "zh": "选择生豆"
+ },
+ "phan-biet-ca-phe.html": {
+  "en": "coffee-identification-machine",
+  "ja": "コーヒー判別マシン",
+  "zh": "咖啡辨别机"
+ },
+ "quan-medili.html": {
+  "en": "medili-cafe",
+  "ja": "MeDiliカフェ",
+  "zh": "MeDili咖啡馆"
+ },
+ "quay-pha.html": {
+  "en": "brew-bar",
+  "ja": "ブリューバー",
+  "zh": "冲煮吧台"
+ },
+ "rang.html": {
+  "en": "roasting-machine",
+  "ja": "焙煎マシン",
+  "zh": "烘焙机"
+ },
+ "sp-arabica-cau-dat.html": {
+  "en": "arabica-cau-dat",
+  "ja": "アラビカ-Cau-Dat",
+  "zh": "阿拉比卡-Cau-Dat"
+ },
+ "sp-arabica-natural-cau-dat.html": {
+  "en": "arabica-natural-cau-dat",
+  "ja": "アラビカ-ナチュラル-Cau-Dat",
+  "zh": "阿拉比卡日晒-Cau-Dat"
+ },
+ "sp-arabica-washed-cau-dat.html": {
+  "en": "arabica-washed-cau-dat",
+  "ja": "アラビカ-ウォッシュト-Cau-Dat",
+  "zh": "阿拉比卡水洗-Cau-Dat"
+ },
+ "sp-blend-medili.html": {
+  "en": "medili-blend",
+  "ja": "MeDiliブレンド",
+  "zh": "MeDili拼配"
+ },
+ "sp-catimor.html": {
+  "en": "catimor",
+  "ja": "カティモール",
+  "zh": "卡蒂姆"
+ },
+ "sp-culi.html": {
+  "en": "culi-peaberry",
+  "ja": "ピーベリー",
+  "zh": "圆豆"
+ },
+ "sp-fine-robusta-di-linh.html": {
+  "en": "fine-robusta-di-linh",
+  "ja": "ファインロブスタ-Di-Linh",
+  "zh": "精品罗布斯塔-Di-Linh"
+ },
+ "sp-fine-robusta-honey-di-linh.html": {
+  "en": "robusta-honey-di-linh",
+  "ja": "ロブスタ-ハニー-Di-Linh",
+  "zh": "罗布斯塔蜜处理-Di-Linh"
+ },
+ "sp-may-arabica-premium.html": {
+  "en": "espresso-arabica-premium",
+  "ja": "エスプレッソ用アラビカ-プレミアム",
+  "zh": "意式阿拉比卡-高级"
+ },
+ "sp-may-blend-premium-5-5.html": {
+  "en": "espresso-blend-5-5",
+  "ja": "エスプレッソ用ブレンド-5-5",
+  "zh": "意式拼配-5-5"
+ },
+ "sp-may-blend-premium-7-3.html": {
+  "en": "espresso-blend-7-3",
+  "ja": "エスプレッソ用ブレンド-7-3",
+  "zh": "意式拼配-7-3"
+ },
+ "sp-may-blend-premium-8-2.html": {
+  "en": "espresso-blend-8-2",
+  "ja": "エスプレッソ用ブレンド-8-2",
+  "zh": "意式拼配-8-2"
+ },
+ "sp-may-blend-premium-9-1.html": {
+  "en": "espresso-blend-9-1",
+  "ja": "エスプレッソ用ブレンド-9-1",
+  "zh": "意式拼配-9-1"
+ },
+ "sp-may-robusta-classic.html": {
+  "en": "espresso-robusta-classic",
+  "ja": "エスプレッソ用ロブスタ-クラシック",
+  "zh": "意式罗布斯塔-经典"
+ },
+ "sp-may-robusta-premium.html": {
+  "en": "espresso-robusta-premium",
+  "ja": "エスプレッソ用ロブスタ-プレミアム",
+  "zh": "意式罗布斯塔-高级"
+ },
+ "sp-may-robusta-specialty.html": {
+  "en": "espresso-robusta-specialty",
+  "ja": "エスプレッソ用ロブスタ-スペシャルティ",
+  "zh": "意式罗布斯塔-精品"
+ },
+ "sp-ngu-hanh-may.html": {
+  "en": "five-elements-cloud",
+  "ja": "五行-雲",
+  "zh": "五行-云"
+ },
+ "sp-ngu-hanh-nang.html": {
+  "en": "five-elements-sunshine",
+  "ja": "五行-日差し",
+  "zh": "五行-阳光"
+ },
+ "sp-ngu-hanh-nui.html": {
+  "en": "five-elements-mountain",
+  "ja": "五行-山",
+  "zh": "五行-山"
+ },
+ "sp-ngu-hanh-rung.html": {
+  "en": "five-elements-forest",
+  "ja": "五行-森",
+  "zh": "五行-森林"
+ },
+ "sp-ngu-hanh-suoi.html": {
+  "en": "five-elements-stream",
+  "ja": "五行-渓流",
+  "zh": "五行-溪流"
+ },
+ "sp-ngu-hanh-suong.html": {
+  "en": "five-elements-mist",
+  "ja": "五行-霧",
+  "zh": "五行-雾"
+ },
+ "sp-phin-arabica-premium.html": {
+  "en": "phin-arabica-premium",
+  "ja": "フィン用アラビカ-プレミアム",
+  "zh": "滴滤壶阿拉比卡-高级"
+ },
+ "sp-phin-robusta-classic.html": {
+  "en": "phin-robusta-classic",
+  "ja": "フィン用ロブスタ-クラシック",
+  "zh": "滴滤壶罗布斯塔-经典"
+ },
+ "sp-phin-robusta-premium.html": {
+  "en": "phin-robusta-premium",
+  "ja": "フィン用ロブスタ-プレミアム",
+  "zh": "滴滤壶罗布斯塔-高级"
+ },
+ "sp-signature-coffee.html": {
+  "en": "medili-signature",
+  "ja": "MeDiliシグネチャー",
+  "zh": "MeDili招牌"
+ },
+ "suc-khoe.html": {
+  "en": "coffee-and-the-body",
+  "ja": "コーヒーと体",
+  "zh": "咖啡与身体"
+ },
+ "thanh-toan.html": {
+  "en": "payment",
+  "ja": "お支払い",
+  "zh": "付款"
+ },
+ "tien-chat-huong.html": {
+  "en": "aroma-precursor-machine",
+  "ja": "香りの前駆体マシン",
+  "zh": "香气前体机"
+ },
+ "tim-gu.html": {
+  "en": "find-your-coffee-taste",
+  "ja": "コーヒーの好み診断",
+  "zh": "寻找咖啡口味"
+ },
+ "tim-kiem.html": {
+  "en": "search",
+  "ja": "検索",
+  "zh": "搜索"
+ },
+ "tin-tuc-bien-doi-khi-hau-lam-giam-chat-luong-ca-phe-dac-san-0312.html": {
+  "en": "climate-change-could-make-coffee-taste-worse-and-fetch-less-0312",
+  "ja": "気候変動でコーヒーはおいしくなくなり-安くなるかもしれない-0312",
+  "zh": "气候变化可能让咖啡变得不那么好喝-也更便宜-0312"
+ },
+ "tin-tuc-bon-lan-song-ca-phe-va-ly-ca-phe-viet-nam-0512.html": {
+  "en": "the-four-waves-of-coffee-0512",
+  "ja": "コーヒーの4つの波-0512",
+  "zh": "咖啡的四次浪潮-0512"
+ },
+ "tin-tuc-ca-phe-dac-san-la-gi-2911.html": {
+  "en": "what-is-specialty-coffee-2911",
+  "ja": "スペシャルティコーヒーとは-2911",
+  "zh": "什么是精品咖啡-2911"
+ },
+ "tin-tuc-ca-phe-honduras-thang-giai-ernesto-illy-2026-tai-rome-3011.html": {
+  "en": "honduran-coffee-wins-the-2026-ernesto-illy-award-in-rome-3011",
+  "ja": "ホンジュラスのコーヒーがローマで2026年エルネスト-イリー賞を受賞-3011",
+  "zh": "洪都拉斯咖啡在罗马荣获2026年Ernesto-Illy奖-3011"
+ },
+ "tin-tuc-ca-phe-len-men-vi-trai-cay-buoc-vao-ly-latte-0112.html": {
+  "en": "fruity-fermented-coffee-makes-its-way-into-the-latte-0112",
+  "ja": "フルーティーな発酵コーヒーがラテの一杯へ-0112",
+  "zh": "果香发酵咖啡走进拿铁杯-0112"
+ },
+ "tin-tuc-caffeine-trong-ca-phe-va-nghien-cuu-sa-sut-tri-nho-2711.html": {
+  "en": "caffeine-in-coffee-and-a-43-year-study-on-memory-2711",
+  "ja": "コーヒーのカフェインと-記憶力に関する43年間の研究-2711",
+  "zh": "咖啡中的咖啡因与一项历时43年的记忆力研究-2711"
+ },
+ "tin-tuc-cao-diem-thu-hoach-ca-phe-thieu-nguoi-hai-gia-giam-2711.html": {
+  "en": "peak-coffee-harvest-2711",
+  "ja": "コーヒー収穫の最盛期-2711",
+  "zh": "咖啡采收高峰-2711"
+ },
+ "tin-tuc-cold-brew-bao-nhieu-caffeine-thi-nghiem-moi-tu-y-3011.html": {
+  "en": "how-much-caffeine-is-in-cold-brew-3011",
+  "ja": "コールドブリューのカフェインはどれくらい-3011",
+  "zh": "冷萃含有多少咖啡因-3011"
+ },
+ "tin-tuc-colombia-giam-du-bao-xuat-khau-ca-phe-2811.html": {
+  "en": "us-cuts-colombias-coffee-export-forecast-by-760000-bags-2811",
+  "ja": "米国-コロンビアのコーヒー輸出予測を76万袋下方修正-2811",
+  "zh": "美国下调哥伦比亚咖啡出口预测76万袋-2811"
+ },
+ "tin-tuc-cong-cu-adn-giup-chon-giong-arabica-nhanh-hon-2911.html": {
+  "en": "new-dna-tool-makes-arabica-breeding-faster-and-cheaper-2911",
+  "ja": "新しいDNAツールでArabicaの品種選抜がより速く-より安価に-2911",
+  "zh": "新DNA工具让Arabica选育更快-更省钱-2911"
+ },
+ "tin-tuc-de-xuat-thue-my-ca-phe-viet-nam-duoc-de-xuat-mien-2911.html": {
+  "en": "us-proposes-tariffs-vietnamese-coffee-on-exemption-list-2911",
+  "ja": "米国が追加関税を提案-ベトナムのコーヒーは免除対象に-2911",
+  "zh": "美国提议加征关税-越南咖啡列入豁免清单-2911"
+ },
+ "tin-tuc-fine-robusta-la-gi-2911.html": {
+  "en": "what-is-fine-robusta-2911",
+  "ja": "Fine-Robustaとは-2911",
+  "zh": "什么是Fine-Robusta-2911"
+ },
+ "tin-tuc-gia-ca-cao-hoi-phuc-el-nino-de-doa-mua-vu-tay-phi-2511.html": {
+  "en": "cocoa-prices-rebound-as-el-nino-threatens-west-africa-2511",
+  "ja": "カカオ価格が回復-エルニーニョが西アフリカの収穫を脅かす-2511",
+  "zh": "可可价格回升-厄尔尼诺威胁西非收成-2511"
+ },
+ "tin-tuc-gia-ca-phe-nhan-giam-sau-giua-vu-nguoi-uong-can-biet-gi-2411.html": {
+  "en": "green-coffee-prices-fall-to-around-71000-vnd-kg-2411",
+  "ja": "生豆価格が約71000-VND-kgに下落-2411",
+  "zh": "咖啡生豆价格回落至约71000-VND-kg-2411"
+ },
+ "tin-tuc-gia-tieu-giam-2000-dong-nguoi-mua-tieu-den-can-biet-gi-2611.html": {
+  "en": "pepper-down-2000-vnd-kg-2611",
+  "ja": "胡椒価格が1kgあたり2000-VND下落-2611",
+  "zh": "胡椒价格每公斤下跌2000-VND-2611"
+ },
+ "tin-tuc-giai-vo-dich-aeropress-the-gioi-2026-mexico-city-0612.html": {
+  "en": "2026-world-aeropress-championship-takes-place-in-mexico-city-0612",
+  "ja": "2026年世界エアロプレス選手権-メキシコシティで開催-0612",
+  "zh": "2026年世界爱乐压锦标赛在墨西哥城举行-0612"
+ },
+ "tin-tuc-huong-thom-ca-phe-tu-dau-ra-va-nghien-cuu-moi-0412.html": {
+  "en": "coffee-aroma-0412",
+  "ja": "コーヒーの香り-0412",
+  "zh": "咖啡香气-0412"
+ },
+ "tin-tuc-indonesia-giam-san-luong-ca-phe-vi-thoi-tiet-2711.html": {
+  "en": "indonesia-loses-over-8-percent-of-coffee-output-to-weather-2711",
+  "ja": "インドネシア-天候でコーヒー生産量の8パーセント以上を失う-2711",
+  "zh": "印度尼西亚因天气损失逾百分之8的咖啡产量-2711"
+ },
+ "tin-tuc-juan-valdez-dat-700-cua-hang-thuong-hieu-cua-nong-dan-2611.html": {
+  "en": "juan-valdez-reaches-700-stores-2611",
+  "ja": "Juan-Valdezが700店舗に到達-2611",
+  "zh": "Juan-Valdez门店达到700家-2611"
+ },
+ "tin-tuc-lam-dong-vao-vu-hai-hon-1-trieu-tan-ca-phe-3011.html": {
+  "en": "lam-dong-harvests-over-1-million-tonnes-of-coffee-3011",
+  "ja": "ラムドン省で100万トン超のコーヒー収穫-価格は72000-VNDに回復-3011",
+  "zh": "林同省咖啡采收量超100万吨-价格回升至72000-VND-3011"
+ },
+ "tin-tuc-loi-nhan-ca-phe-xanh-va-tieu-chuan-phan-loai-0812.html": {
+  "en": "coffee-bean-defects-0812",
+  "ja": "コーヒー豆の欠点-0812",
+  "zh": "咖啡豆瑕疵-0812"
+ },
+ "tin-tuc-mua-trai-mua-tay-nguyen-ca-phe-ra-hoa-som-giua-vu-hai-2811.html": {
+  "en": "unseasonal-rain-mid-harvest-central-highlands-coffee-flowers-2811",
+  "ja": "収穫期の季節外れの雨-中部高原のコーヒーが早期開花-2811",
+  "zh": "采收季遭遇反季节降雨-中部高原咖啡提早开花-2811"
+ },
+ "tin-tuc-nghi-hat-sau-rang-thoat-khi-co2-0712.html": {
+  "en": "resting-beans-after-roasting-0712",
+  "ja": "焙煎後の豆の休ませ方-0712",
+  "zh": "烘焙后养豆-0712"
+ },
+ "tin-tuc-nghien-cuu-dan-mach-ca-phe-va-he-vi-sinh-duong-ruot-2611.html": {
+  "en": "does-drinking-coffee-regularly-change-your-gut-2611",
+  "ja": "コーヒーを習慣的に飲むと腸は変わるのでしょうか-2611",
+  "zh": "经常喝咖啡会改变肠道吗-2611"
+ },
+ "tin-tuc-nuoc-pha-ca-phe-khoang-chat-va-tieu-chuan-sca-0512.html": {
+  "en": "brewing-water-0512",
+  "ja": "コーヒーを淹れる水-0512",
+  "zh": "冲煮用水-0512"
+ },
+ "tin-tuc-phoi-va-say-ca-phe-vi-sao-dich-den-la-do-am-10-12-0412.html": {
+  "en": "drying-coffee-why-the-target-is-10-12-percent-moisture-0412",
+  "ja": "コーヒーの乾燥-0412",
+  "zh": "咖啡的晾晒与烘干-0412"
+ },
+ "tin-tuc-rang-robusta-khac-rang-arabica-the-nao-0512.html": {
+  "en": "how-is-roasting-robusta-different-from-roasting-arabica-0512",
+  "ja": "Robustaの焙煎はArabicaの焙煎とどう違うのか-0512",
+  "zh": "烘焙Robusta与烘焙Arabica有何不同-0512"
+ },
+ "tin-tuc-robusta-dac-san-viet-nam-amazing-cup-2026-2911.html": {
+  "en": "vietnamese-robusta-on-the-specialty-cupping-table-2911",
+  "ja": "スペシャルティの審査台に立つベトナムのRobusta-2911",
+  "zh": "登上精品评审桌的越南Robusta-2911"
+ },
+ "tin-tuc-robusta-thoat-day-3-nam-nong-dan-viet-giu-hang-2911.html": {
+  "en": "robusta-climbs-off-a-3-year-low-2911",
+  "ja": "ベトナムの農家が売り控え-Robustaが3年ぶりの安値から反発-2911",
+  "zh": "越南农民惜售-Robusta走出三年低点-2911"
+ },
+ "tin-tuc-robusta-xuong-day-3-nam-arabica-hoi-phuc-nho-mua-brazil-2611.html": {
+  "en": "robusta-hits-a-3-year-low-arabica-rebounds-on-brazil-rain-2611",
+  "ja": "Robustaは3年ぶり安値-Arabicaはブラジルの雨で反発-2611",
+  "zh": "Robusta跌至三年低点-Arabica因巴西降雨反弹-2611"
+ },
+ "tin-tuc-san-luong-ca-phe-an-do-giam-gan-7-phan-tram-0212.html": {
+  "en": "india-loses-nearly-7-percent-of-its-coffee-output-0212",
+  "ja": "インドのコーヒー生産量が7パーセント近く減少-0212",
+  "zh": "印度咖啡产量减少近百分之7-0212"
+ },
+ "tin-tuc-sieu-el-nino-den-nong-ho-ca-phe-nho-thieu-ho-tro-0412.html": {
+  "en": "record-el-nino-small-coffee-farmers-lack-support-0412",
+  "ja": "記録的なエルニーニョが到来-小規模コーヒー農家への支援は不足-0412",
+  "zh": "创纪录的厄尔尼诺来袭-咖啡小农户缺乏支持-0412"
+ },
+ "tin-tuc-sieu-el-nino-tay-nguyen-lo-thieu-nuoc-tuoi-ca-phe-mua-kho-0612.html": {
+  "en": "super-el-nino-0612",
+  "ja": "スーパーエルニーニョ-0612",
+  "zh": "超强厄尔尼诺-0612"
+ },
+ "tin-tuc-so-che-honey-natural-washed-robusta-2911.html": {
+  "en": "washed-natural-honey-2911",
+  "ja": "Washed-Natural-Honey-2911",
+  "zh": "Washed-Natural-Honey-2911"
+ },
+ "tin-tuc-thi-truong-ca-phe-the-gioi-hai-san-cung-hoi-phuc-0412.html": {
+  "en": "world-coffee-market-dec-4-0412",
+  "ja": "世界のコーヒー市場-12月4日-0412",
+  "zh": "全球咖啡市场-12月4日-0412"
+ },
+ "tin-tuc-thi-truong-ca-phe-the-gioi-robusta-arabica-cung-giam-0312.html": {
+  "en": "world-coffee-market-dec-3-0312",
+  "ja": "世界のコーヒー市場-12月3日-0312",
+  "zh": "全球咖啡市场-12月3日-0312"
+ },
+ "tin-tuc-thi-truong-ca-phe-the-gioi-robusta-hoi-arabica-giam-0212.html": {
+  "en": "world-coffee-market-dec-2-0212",
+  "ja": "世界のコーヒー市場-12月2日-0212",
+  "zh": "全球咖啡市场-12月2日-0212"
+ },
+ "tin-tuc-thu-hai-trai-chin-va-phan-loai-trai-ca-phe-0212.html": {
+  "en": "picking-ripe-cherries-and-sorting-them-0212",
+  "ja": "完熟チェリーの収穫と選別-0212",
+  "zh": "采摘成熟咖啡果与分拣-0212"
+ },
+ "tin-tuc-thu-nem-cupping-va-banh-xe-huong-vi-ca-phe-0612.html": {
+  "en": "cupping-and-the-flavor-wheel-0612",
+  "ja": "カッピングとフレーバーホイール-0612",
+  "zh": "杯测与风味轮-0612"
+ },
+ "tin-tuc-uong-2-3-ly-ca-phe-moi-ngay-va-nguy-co-dot-quy-0112.html": {
+  "en": "drinking-2-3-cups-of-coffee-a-day-and-stroke-risk-0112",
+  "ja": "1日2-3杯のコーヒーと脳卒中のリスク-0112",
+  "zh": "每天喝2-3杯咖啡与中风风险-0112"
+ },
+ "tin-tuc-uong-ca-phe-qua-nong-va-nguy-co-ung-thu-thuc-quan-2811.html": {
+  "en": "drinking-coffee-too-hot-2811",
+  "ja": "熱すぎるコーヒー-2811",
+  "zh": "喝太烫的咖啡-2811"
+ },
+ "tin-tuc-usda-du-bao-ca-phe-viet-nam-ky-luc-33-trieu-bao-0812.html": {
+  "en": "usda-forecasts-record-33-2-million-bags-for-vietnam-0812",
+  "ja": "USDA-ベトナムのコーヒー生産が過去最高の3320万袋-0812",
+  "zh": "USDA预测越南咖啡产量创纪录达3320万袋-0812"
+ },
+ "tin-tuc-xu-huong-ca-phe-2027-uong-tai-nha-do-uong-dong-chai-0312.html": {
+  "en": "coffee-trends-for-2027-0312",
+  "ja": "2027年のコーヒートレンド-0312",
+  "zh": "2027年咖啡趋势-0312"
+ },
+ "tin-tuc-xuat-khau-ca-phe-11-thang-tang-luong-giam-gia-tri-0312.html": {
+  "en": "coffee-exports-in-11-months-0312",
+  "ja": "11か月間のコーヒー輸出-0312",
+  "zh": "11个月咖啡出口-0312"
+ },
+ "tin-tuc.html": {
+  "en": "news",
+  "ja": "ニュース",
+  "zh": "资讯"
+ },
+ "trai-ca-phe.html": {
+  "en": "coffee-cherry-anatomy",
+  "ja": "コーヒーチェリーの解剖",
+  "zh": "咖啡果解剖"
+ },
+ "trai-chin.html": {
+  "en": "ripe-cherry-machine",
+  "ja": "完熟チェリーマシン",
+  "zh": "成熟咖啡果机"
+ },
+ "tu-vuon-den-ly.html": {
+  "en": "farm-to-cup",
+  "ja": "農園から一杯へ",
+  "zh": "从庄园到杯中"
+ },
+ "vi-sinh.html": {
+  "en": "microbe-machine",
+  "ja": "微生物マシン",
+  "zh": "微生物机"
+ },
+ "vung-trong.html": {
+  "en": "di-linh-growing-area",
+  "ja": "Di-Linhの栽培地",
+  "zh": "Di-Linh种植区"
+ },
+ "vuon.html": {
+  "en": "farm-12-months",
+  "ja": "農園の12か月",
+  "zh": "庄园的十二个月"
+ },
+ "xuong-rang.html": {
+  "en": "roastery",
+  "ja": "焙煎所",
+  "zh": "烘焙厂"
+ }
+}

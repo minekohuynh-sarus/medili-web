@@ -799,18 +799,165 @@ def nxt(limit=5000):
     print(f'# còn {len(todo)} đoạn', file=sys.stderr)
 
 
+# ---------------------------------------------------------------- link theo từng thứ tiếng
+# Chị Ngân 09/12/2026: link trang tiếng Anh, Nhật, Trung viết bằng chữ của thứ tiếng đó (vd. /ja/農園の写真.html),
+# tiếng Việt giữ nguyên. Bảng link ở art/i18n/slugs.json: {tệp tiếng Việt: {"en": …, "ja": …, "zh": …}} (không có .html).
+#   - Trang chính đặt tay. Trang mới (bài tin) tự đặt theo tiêu đề đã dịch lúc dựng, ghi vào slugs.json rồi giữ cố định.
+#     Tiêu đề chưa dịch thì tạm dùng tên tệp tiếng Việt; khi có bản dịch mới đặt link.
+#   - Link cũ (tên tệp tiếng Việt trong /en /ja /zh, và mọi link trong "old") thành trang chuyển tiếp sang link mới,
+#     nên link đã gửi đi vẫn mở được. Muốn đổi một link đã đặt: sửa slugs.json và thêm link cũ vào "old": {"ja": [...]}.
+#   - Mọi liên kết tới trang khác (href, chuỗi trong mã JS như 'sp-….html', 'co-xay.html?cach=…') đổi theo bảng.
+#   - Tên tệp chỉ gồm chữ cái, chữ số và dấu -, khớp bộ lọc của hosting/sync.php.
+import unicodedata
+from urllib.parse import quote as _quote
+SLUG_FILE = os.path.join(DD, 'slugs.json')
+LAST_M = None   # bảng link của lần dựng gần nhất (cuahang.sitemap, cuahang.robots)
+_LATIN_EXT = re.compile('[À-ɏḀ-ỿ]')
+_VI_MARKS = re.compile('[ăâđêôơưạảãáàặẳẵắằậẩẫấầẹẻẽéèệểễếềịỉĩíìọỏõóòộổỗốồợởỡớờụủũúùựửữứừỵỷỹýỳ]', re.I)
+
+
+def url_q(name):
+    return _quote(name, safe='-._~')
+
+
+def load_slugs():
+    return json.load(open(SLUG_FILE, encoding='utf8')) if os.path.exists(SLUG_FILE) else {}
+
+
+def save_slugs(d):
+    with open(SLUG_FILE, 'w', encoding='utf8') as f:
+        json.dump(dict(sorted(d.items())), f, ensure_ascii=False, indent=1)
+        f.write('\n')
+
+
+def page_title(s):
+    m = re.search(r'<title>(.*?)</title>', s, re.S)
+    t = H.unescape(re.sub(r'<[^>]+>', '', m.group(1))) if m else ''
+    t = re.sub(r'\s+', ' ', t).strip()
+    return re.sub(r'\s*·\s*[^·]*MeDili[^·]*$', '', t).strip()   # bỏ đuôi " · MeDili Café"
+
+
+def _plain_latin(c):
+    if c in 'đĐ':
+        return 'd' if c == 'đ' else 'D'
+    if _LATIN_EXT.match(c):
+        return ''.join(x for x in unicodedata.normalize('NFD', c) if not unicodedata.combining(x))
+    return c
+
+
+def derive_slug(page, lang, title, vi_title):
+    """Link cho trang chưa có trong bảng, lấy từ tiêu đề đã dịch. None khi tiêu đề chưa dịch.
+    Lấy vế đầu của tiêu đề (trước dấu hai chấm) nếu đủ nghĩa, cắt theo cụm, không cắt giữa số; bài tin giữ đuôi ngày."""
+    if not title or title == vi_title or (lang != 'en' and len(_VI_MARKS.findall(title)) > 2):
+        return None
+    t = unicodedata.normalize('NFKC', title)
+    t = re.sub(r"['’]", '', t)                                   # Colombia's → colombias
+    t = re.sub(r'(?<=\d)[,.](?=\d{3}(?!\d))', '', t)              # 71,000 → 71000
+    t = re.sub(r'(\d+(?:[.,]\d+)?)\s*%', {'en': r'\1-percent', 'ja': r'\1パーセント', 'zh': r'百分之\1'}[lang], t)
+    lim = {'en': 60, 'ja': 36, 'zh': 32}[lang]
+    head = re.split(r'\s*[:|?!]\s*|\s+[–—]\s+', t)[0]   # 2–3 (khoảng số) không phải chỗ tách
+    if lang == 'en':
+        if len(head.split()) >= 3 or (len(head.split()) >= 2 and len(t) > lim):
+            t = head
+    elif len(re.sub(r'\W', '', head)) >= 4:
+        t = head
+    t = ''.join(_plain_latin(c) for c in t)
+    t = ''.join(c if (c.isalnum() or unicodedata.category(c).startswith('M')) else '-' for c in t)
+    if lang == 'en':
+        t = ''.join(c for c in t.lower() if c.isascii())
+    t = re.sub(r'-{2,}', '-', t).strip('-')
+    if len(t) > lim:
+        units, out = t.split('-'), ''
+        for u in units:                      # giữ trọn từng cụm (từ tiếng Anh, vế câu tiếng Nhật, Trung)
+            nxt = (out + '-' + u) if out else u
+            if len(nxt) > lim:
+                break
+            out = nxt
+        if len(out) < lim // 2:              # cụm đầu quá dài: cắt cứng, không cắt giữa số
+            out = t[:lim]
+            while out and out[-1].isdigit() and len(t) > len(out) and t[len(out)].isdigit():
+                out = out[:-1]
+        t = out.strip('-')
+    if not t:
+        return None
+    m = re.search(r'-(\d{4})\.html$', page)   # bài tin: giữ đuôi ngày như tên tiếng Việt (…-0812)
+    if m and not t.endswith('-' + m.group(1)):
+        t += '-' + m.group(1)
+    return t
+
+
+def slug_maps(page_list, titles):
+    """titles: {'vi'|lang: {trang: tiêu đề}}. Trả về M = {lang: {trang tiếng Việt: tên tệp}} và ghi bảng khi có link mới."""
+    reg = load_slugs()
+    changed = False
+    used = {l: {} for l in LANGS}
+    for p, e in reg.items():
+        for l in LANGS:
+            if e.get(l):
+                used[l][e[l]] = p
+    M = {l: {} for l in LANGS}
+    for p in page_list:
+        if p == 'index.html':
+            continue
+        e = reg.get(p, {})
+        for l in LANGS:
+            sl = e.get(l)
+            if not sl:
+                sl = derive_slug(p, l, titles[l].get(p), titles['vi'].get(p))
+                if sl:
+                    base, k = sl, 2
+                    while (sl in used[l] and used[l][sl] != p) or sl + '.html' in page_list:
+                        sl = f'{base}-{k}'
+                        k += 1
+                    reg.setdefault(p, {})[l] = sl
+                    used[l][sl] = p
+                    changed = True
+            M[l][p] = sl + '.html' if sl else p
+    for l in LANGS:   # tên mới không được trùng tên tệp tiếng Việt của trang khác (chỗ đặt trang chuyển tiếp)
+        bad = [(p, n) for p, n in M[l].items() if n != p and n in M[l] and M[l][n] != n]
+        assert not bad, ('link trùng tên tệp tiếng Việt', l, bad[:3])
+        names = [n for n in M[l].values()]
+        assert len(names) == len(set(names)), ('link trùng nhau', l)
+    if changed:
+        save_slugs(reg)
+    return M, reg
+
+
+def relink(s, ml):
+    """Đổi liên kết tới trang khác (cùng thư mục thứ tiếng): href, src, chuỗi trong mã JS, dữ liệu JSON."""
+    ch = {k: v for k, v in ml.items() if k != v}
+    if not ch:
+        return s
+    rx = re.compile(r'(?<![\w./%-])(' + '|'.join(re.escape(k) for k in sorted(ch, key=len, reverse=True)) + r')(?![\w.-])')
+    return rx.sub(lambda m: ch[m.group(1)], s)
+
+
+def redirect_page(lang, name):
+    u = url_q(name)
+    return ('<!doctype html><html lang="' + HTML_LANG[lang] + '"><head><meta charset="utf-8">' + NOINDEX_META
+            + f'<title>MeDili</title><link rel="canonical" href="{SITE}{lang}/{u}">'
+            + f'<script>location.replace("{u}"+location.search+location.hash)</script>'
+            + f'<meta http-equiv="refresh" content="0;url={u}"></head>'
+            + f'<body><p><a href="{u}">MeDili</a></p></body></html>\n')
+
+
+NOINDEX_META = '<meta name="robots" content="noindex">'   # giống kit.NOINDEX_META: trang chuyển tiếp không vào tìm kiếm, sơ đồ trang
+
+
 # ---------------------------------------------------------------- ráp trang
-def lang_menu(page, lang):
-    """Nút chọn ngôn ngữ trong thanh menu. page: tên tệp ('index.html' là trang chủ)."""
+def lang_menu(page, lang, M=None):
+    """Nút chọn ngôn ngữ trong thanh menu. page: tên tệp tiếng Việt ('index.html' là trang chủ).
+    M: {lang: {tệp tiếng Việt: tên tệp ở thứ tiếng đó}} (link theo từng thứ tiếng, 09/12/2026)."""
     tgt = '' if page == 'index.html' else page
+    nm = lambda l: (M[l].get(page, page) if M and l in M else page) if tgt else ''
     up = '../' if lang != 'vi' else ''
     links = []
     for l in ['vi'] + LANGS:
-        href = (up + tgt if l == 'vi' else up + l + '/' + tgt) or './'
+        href = (up + tgt if l == 'vi' else up + l + '/' + nm(l)) or './'
         if l == 'vi' and lang != 'vi' and not tgt:
             href = up + '?hl=vi'   # về trang chủ tiếng Việt: dấu này báo khách đã chọn tiếng Việt (web có thể không gửi referrer)
         if l == lang:
-            href = tgt or './'
+            href = (nm(l) if l != 'vi' else tgt) or './'
         cur = ' aria-current="true"' if l == lang else ''
         links.append(f'<a href="{href}" hreflang="{HTML_LANG[l]}" lang="{HTML_LANG[l]}"{cur}>{LNAME[l]}</a>')
     lab = {'vi': 'Ngôn ngữ · Language', 'en': 'Language', 'ja': '言語 · Language', 'zh': '语言 · Language'}[lang]
@@ -819,24 +966,28 @@ def lang_menu(page, lang):
             f'<span>{LSHORT[lang]}</span></summary><div class="mh-lp">{"".join(links)}</div></details>')
 
 
-def alternates(page):
+def alternates(page, M=None):
     tgt = '' if page == 'index.html' else page
+    nm = lambda l: url_q(M[l].get(page, page) if M and l in M else page) if tgt else ''
     out = [f'<link rel="alternate" hreflang="vi" href="{SITE}{tgt}">']
-    out += [f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{SITE}{l}/{tgt}">' for l in LANGS]
-    out.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}en/{tgt}">')   # mặc định tiếng Anh (25/11/2026)
+    out += [f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{SITE}{l}/{nm(l)}">' for l in LANGS]
+    out.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}en/{nm("en")}">')   # mặc định tiếng Anh (25/11/2026)
     return ''.join(out)
 
 
 LANG_BLOCK = re.compile(r'<details class="mh-l">.*?</details>', re.S)
+ALT_RX = re.compile(r'<link rel="alternate" hreflang="[^"]+" href="[^"]*">')
 
 
-def finish_vi(page, s):
-    """Trang tiếng Việt: thêm hreflang (nút chọn ngôn ngữ đã có sẵn trong kit.header). Ghi lại mỗi lần dựng."""
-    s = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]*">', '', s)
-    return s.replace('</head>', alternates(page) + '</head>', 1)
+def finish_vi(page, s, M=None):
+    """Trang tiếng Việt: thêm hreflang; nút chọn ngôn ngữ (có sẵn trong kit.header) trỏ đúng link từng thứ tiếng. Ghi lại mỗi lần dựng."""
+    s = ALT_RX.sub('', s)
+    if M:
+        s = LANG_BLOCK.sub(lambda m: lang_menu(page, 'vi', M), s, count=1)
+    return s.replace('</head>', alternates(page, M) + '</head>', 1)
 
 
-def localize(page, s, lang, tr):
+def localize(page, s, lang, tr, M=None):
     tr.file = page
     s = re.sub(r'<script id="md-lang-go">.*?</script>', '', s, count=1, flags=re.S)   # chỉ trang chủ tiếng Việt chuyển hướng
     s = tr.html(s)
@@ -890,9 +1041,11 @@ def localize(page, s, lang, tr):
         s = re.sub(r"\$\{([A-Za-z_$][\w$.]*)\} cups\b", r"${\1} cup${\1==1?'':'s'}", s)
     # ngôn ngữ trang, nút chọn ngôn ngữ, hreflang
     s = re.sub(r'<html lang="vi"', f'<html lang="{HTML_LANG[lang]}"', s, count=1)
-    s = LANG_BLOCK.sub(lambda m: lang_menu(page, lang), s, count=1)
-    if 'hreflang="x-default"' not in s:
-        s = s.replace('</head>', alternates(page) + '</head>', 1)
+    if M:   # liên kết tới trang khác theo link của thứ tiếng này
+        s = relink(s, M[lang])
+    s = LANG_BLOCK.sub(lambda m: lang_menu(page, lang, M), s, count=1)
+    s = ALT_RX.sub('', s)
+    s = s.replace('</head>', alternates(page, M) + '</head>', 1)
     # phông chữ cho tiếng Nhật, tiếng Trung
     if lang in CJK_FONT:
         fam = CJK_FONT[lang].replace(' ', '+')
@@ -912,20 +1065,50 @@ def build(mode='apply', langs=None):
     import cuahang, caidat
     langs = langs or LANGS
     report = {}
-    for f in pages():
+    PG = pages()
+    M = None
+    if mode == 'apply':   # lượt 1: tiêu đề đã dịch, để đặt link cho trang mới
+        titles = {'vi': {f: page_title(open(os.path.join(OUT, f), encoding='utf8').read()) for f in PG}}
+        for lang in langs:
+            tr = Tr(mode, lang, load(lang))
+            titles[lang] = {}
+            for f in PG:
+                src = open(os.path.join(OUT, f), encoding='utf8').read()
+                m = re.search(r'<title>.*?</title>', src, re.S)
+                tr.file = f
+                titles[lang][f] = page_title(tr.html(caidat.canon(m.group(0)))) if m else ''
+        M, reg = slug_maps(PG, titles)
+        global LAST_M
+        LAST_M = M
+    for f in PG:
         p = os.path.join(OUT, f)
         s = open(p, encoding='utf8').read()
-        s2 = finish_vi(f, s)
+        s2 = finish_vi(f, s, M)
         if s2 != s:
             open(p, 'w', encoding='utf8').write(s2)
     for lang in langs:
         tr = Tr(mode, lang, load(lang) if mode == 'apply' else {})
         d = os.path.join(OUT, lang if mode == 'apply' else 'xx')
         os.makedirs(d, exist_ok=True)
-        for f in pages():
+        orig = {}
+        for f in PG:
             s = caidat.canon(open(os.path.join(OUT, f), encoding='utf8').read())
-            open(os.path.join(d, f), 'w', encoding='utf8').write(localize(f, s, lang, tr))
-        idx = json.loads(cuahang.search_index(d))
+            name = M[lang].get(f, f) if M else f
+            orig[name] = f
+            open(os.path.join(d, name), 'w', encoding='utf8').write(localize(f, s, lang, tr, M))
+        if M:   # link cũ: trang chuyển tiếp sang link mới
+            keep = set(orig)
+            for f in PG:
+                name = M[lang].get(f, f)
+                olds = ([f] if name != f else []) + [o + '.html' for o in reg.get(f, {}).get('old', {}).get(lang, [])]
+                for o in olds:
+                    if o != name and o not in orig:
+                        open(os.path.join(d, o), 'w', encoding='utf8').write(redirect_page(lang, name))
+                        keep.add(o)
+            for x in os.listdir(d):   # trang thừa từ lần dựng trước (link đã bỏ) không để lại trong kho
+                if x.endswith('.html') and x not in keep:
+                    os.remove(os.path.join(d, x))
+        idx = json.loads(cuahang.search_index(d, orig))
         if mode == 'apply':   # nhãn loại kết quả tìm kiếm theo ngôn ngữ; 'Sản phẩm' phải khớp chuỗi so sánh trong tim-kiem.html
             kind = dict(SEARCH_KIND[lang], **{'Sản phẩm': tr.dic.get('Sản phẩm', 'Sản phẩm')})
             for it in idx:

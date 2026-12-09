@@ -418,8 +418,8 @@ for _l, _miss in i18n.build().items():
 shutil.rmtree(os.path.join(OUT, 'xx'), ignore_errors=True)
 # chỉ mục cho trang Tìm kiếm, sơ đồ trang và robots cho medili.vn
 open(os.path.join(OUT, 'tim-kiem.json'), 'w', encoding='utf8').write(cuahang.search_index(OUT))
-open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf8').write(cuahang.sitemap(OUT))
-open(os.path.join(OUT, 'robots.txt'), 'w', encoding='utf8').write(cuahang.ROBOTS)
+open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf8').write(cuahang.sitemap(OUT, i18n.LAST_M))
+open(os.path.join(OUT, 'robots.txt'), 'w', encoding='utf8').write(cuahang.robots(i18n.LAST_M))
 open(os.path.join(HERE, '_new_pages.txt'), 'w').write('\n'.join(sorted(NEW)))
 # số điện thoại, Zalo, Facebook, email, giờ trả lời Zalo đổi ở trang quản trị: thay trên mọi trang đã dựng, cả bản dịch
 _n = caidat.apply_out([OUT, os.path.join(AM, 'index.html')])
