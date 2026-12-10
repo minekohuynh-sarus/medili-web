@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T13:44:00+07:00",
+ "updated": "2026-12-10T13:43:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -848,6 +848,36 @@
     {
      "name": "Báo Lâm Đồng",
      "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:43",
+   "vn": {
+    "lamdong": 71500,
+    "daklak": 72000,
+    "gialai": 72000,
+    "daknong": 72300
+   },
+   "world": {
+    "robusta": 2785,
+    "robustaChg": 57,
+    "robustaPct": 2.09,
+    "robustaTerm": "03/2027",
+    "arabica": 275.0,
+    "arabicaChg": 5.05,
+    "arabicaPct": 1.87,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-10-12-dong-loat-khoi-sac-ky-vong-lon-vao-cac-quy-dau-tu-eu-muon-dung-bien-phap-thuong-mai-moi-nham-giam-phu-thuoc-trung-quoc-479621.html"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-10122026-gia-ca-phe-tay-nguyen-dao-chieu-giam-the-gioi-tang-manh-156298.html"
     }
    ]
   }
