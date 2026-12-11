@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T13:43:00+07:00",
+ "updated": "2026-12-11T13:44:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -878,6 +878,36 @@
     {
      "name": "Doanh nghiệp Hội nhập",
      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-10122026-gia-ca-phe-tay-nguyen-dao-chieu-giam-the-gioi-tang-manh-156298.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 70500,
+    "daklak": 70800,
+    "gialai": 70800,
+    "daknong": 71000
+   },
+   "world": {
+    "robusta": 2743,
+    "robustaChg": -42,
+    "robustaPct": -1.51,
+    "robustaTerm": "03/2027",
+    "arabica": 275.55,
+    "arabicaChg": 0.55,
+    "arabicaPct": 0.2,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Thể thao 247",
+     "url": "https://thethao247.vn/395-gia-ca-phe-hom-nay-11-12-dak-nong-giam-manh-nhat-tay-nguyen-c123-d450590.html"
+    },
+    {
+     "name": "Dân tộc & Phát triển (VietNamNet)",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
     }
    ]
   }
