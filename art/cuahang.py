@@ -124,7 +124,9 @@ NGU_NOTE = 'Bộ sưu tập Ngũ Hành: sáu dòng cà phê, sáu cảnh trời 
 
 # Hộp & quà (chị Ngân 11/12/2026): bán theo hộp hoặc theo túi, không chọn gói, không chọn độ xay, không có giá sỉ.
 # MeCold Brew, MePhin Coffee: chữ lấy đúng theo bao bì (file in 10/12/2026); chị chốt 11/12/2026 web ghi theo bao bì: hộp 20 × 25 g.
-# Túi thơm, Trà Cascara: chỉ ghi điều chị đã nói (hạt cà phê rang, treo xe, tủ áo; hộp 5 gói × 50 g). Chưa có ảnh nên dùng hình vẽ.
+# Túi thơm, Trà Cascara: chỉ ghi điều chị đã nói (hạt cà phê rang, treo xe, tủ áo; hộp 5 gói × 50 g).
+# Ảnh: nhãn PA B Thổ cẩm trên canvas "Nhãn MeDili · Toàn bộ dòng sản phẩm" (thẻ treo, mặt sau, tem tròn; thẻ kẹp mặt trước, mặt sau),
+# ghép trên nền ảnh vườn làm mờ (hạt rang; quả phơi khô), đóng logo chìm như ảnh bao bì khác (11/12/2026).
 # p = giá mỗi hộp hoặc túi (nghìn đồng), sửa ở trang quản trị, nhóm "Hộp & quà" (loai hop). kg = khối lượng tính vào tổng đơn (túi thơm: chưa rõ).
 HOP_LINE = 'Hộp & quà'
 HOP = {
@@ -141,12 +143,12 @@ HOP = {
                  use='Một gói pha một phin, nhỏ giọt 4–5 phút', brews=['phin'], cat='Cà phê phin', tips=[],
                  links=[('quay-pha.html', 'Công thức phin ở Quầy pha'), ('journal-phin.html', 'Bài viết: cà phê phin')],
                  kw='drip phin cà phê phin gói'),
-    'h-tt': dict(n='Túi thơm cà phê MeDili', bn='Hương cà phê', p=30, per='túi', lab='1 túi', net=None, kg=0, box=False, col='#8D4E22', ph='',
+    'h-tt': dict(n='Túi thơm cà phê MeDili', bn='Hương cà phê', p=30, per='túi', lab='1 túi', net=None, kg=0, box=False, col='#8D4E22', ph='hop-tui-thom-ca-phe',
                  kline='Hạt cà phê rang · Treo xe, tủ áo', badge='Túi thơm', sub='Hạt rang', cf=False, head='Hương cà phê rang cho xe và tủ áo',
                  taste='Túi thơm đựng hạt cà phê rang, treo trong xe hoặc đặt trong tủ áo', mix='',
                  use='Treo trong xe, đặt trong tủ áo', brews=[], cat='Túi thơm', tips=[], links=[],
                  kw='túi thơm hương cà phê treo xe tủ áo hạt rang'),
-    'h-cas': dict(n='Trà Cascara', p=250, per='hộp', lab='Hộp 5 gói × 50 g', net=250, kg=.25, box=True, col='#A33B2A', ph='',
+    'h-cas': dict(n='Trà Cascara', p=250, per='hộp', lab='Hộp 5 gói × 50 g', net=250, kg=.25, box=True, col='#A33B2A', ph='hop-tra-cascara',
                   kline='Trà vỏ trái cà phê · Cascara', badge='Cascara', sub='Vỏ cà phê', cf=False, head='Trà từ vỏ trái cà phê',
                   taste='Vỏ trái cà phê phơi khô, pha như trà', mix='', use='Pha như trà', brews=[], cat='Trà',
                   tips=['Cascara là phần vỏ trái cà phê được phơi khô sau khi tách lấy hạt.',

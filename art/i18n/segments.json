@@ -31592,18 +31592,6 @@
 ],
 "c": "230.000 đ<small>/hộp</small>"
 },
-"6cf27023d": {
-"s": "<1>Túi thơm</1><2><3>MeDili</3><4>Hương cà phê</4><5>Hạt rang</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-mecold-brew.html",
-"sp-mephin-coffee.html",
-"sp-tra-cascara.html",
-"sp-tui-thom-ca-phe.html"
-],
-"c": "<span class=\"sb-t\">Túi thơm</span><span class=\"sb-l\"><b>MeDili</b><i>Hương cà ph"
-},
 "1c7c20fe4": {
 "s": "Hạt cà phê rang · Treo xe, tủ áo",
 "k": "h",
@@ -31731,18 +31719,6 @@
 "sp-tra-cascara.html"
 ],
 "c": "30.000 đ<small>/túi</small>"
-},
-"edaf5f2d1": {
-"s": "<1>Cascara</1><2><3>MeDili</3><4>Trà Cascara</4><5>Vỏ cà phê</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-mecold-brew.html",
-"sp-mephin-coffee.html",
-"sp-tra-cascara.html",
-"sp-tui-thom-ca-phe.html"
-],
-"c": "<span class=\"sb-t\">Cascara</span><span class=\"sb-l\"><b>MeDili</b><i>Trà Cascara<"
 },
 "f607d788e": {
 "s": "Trà vỏ trái cà phê · Cascara",
