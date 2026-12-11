@@ -910,7 +910,7 @@ html{scroll-padding-top:calc(var(--mhh) + 14px + env(safe-area-inset-top,0px))}
 <header class="p-head"><p class="eye">MeDili Store</p><h1>Pure-roast coffee <em>from Di Linh.</em></h1><p class="lead">23 coffees on sale (including the Five Elements set in 250 g bags) for phin, espresso machine and manual brewing, 4 boxes and gifts, plus 3 coming soon. Choose a bag, add it to your cart and send your order. MeDili confirms the final price and delivery fee before finalizing the order.</p><div class="cta"><a class="btn main" href="#ke">See the coffee shelf</a><a class="btn" href="find-your-coffee-taste.html">Not sure? Find your taste</a><a class="btn" href="buying-room.html">Buying for a café: Buying Room</a></div></header>
 <section class="sh-tool" id="ke" aria-label="Filter and search coffee">
  <label class="sh-s"><span class="sh-sr">Search coffee</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="sh-q" type="search" placeholder="Search: Robusta, honey, phin, blend…" autocomplete="off" enterkeyhint="search"></label>
- <div class="sh-tabs" role="group" aria-label="Coffee groups"><button type="button" data-f="all" aria-pressed="true">All <i>30</i></button><button type="button" data-f="ngu" aria-pressed="false">Five Elements <i>6</i></button><button type="button" data-f="phin" aria-pressed="false">Phin <i>19</i></button><button type="button" data-f="may" aria-pressed="false">Espresso machine <i>20</i></button><button type="button" data-f="robusta" aria-pressed="false">Robusta <i>7</i></button><button type="button" data-f="arabica" aria-pressed="false">Arabica <i>5</i></button><button type="button" data-f="blend" aria-pressed="false">Blend <i>6</i></button><button type="button" data-f="dac" aria-pressed="false">Specialty <i>3</i></button><button type="button" data-f="hop" aria-pressed="false">Boxes & gifts <i>4</i></button><button type="button" data-f="sap" aria-pressed="false">Coming soon <i>3</i></button></div>
+ <div class="sh-tabs" role="group" aria-label="Coffee groups"><button type="button" data-f="all" aria-pressed="true">All <i>30</i></button><button type="button" data-f="ngu" aria-pressed="false">Five Elements <i>6</i></button><button type="button" data-f="phin" aria-pressed="false">Phin <i>19</i></button><button type="button" data-f="may" aria-pressed="false">Espresso machine <i>20</i></button><button type="button" data-f="cold" aria-pressed="false">Cold brew <i>12</i></button><button type="button" data-f="robusta" aria-pressed="false">Robusta <i>7</i></button><button type="button" data-f="arabica" aria-pressed="false">Arabica <i>5</i></button><button type="button" data-f="blend" aria-pressed="false">Blend <i>6</i></button><button type="button" data-f="dac" aria-pressed="false">Specialty <i>3</i></button><button type="button" data-f="hop" aria-pressed="false">Boxes & gifts <i>4</i></button><button type="button" data-f="sap" aria-pressed="false">Coming soon <i>3</i></button></div>
  <div class="sh-row">
   <label>Processing <select id="sh-pk"><option value="">All</option><option value="natural">Natural</option><option value="honey">Honey</option><option value="washed">Washed</option><option value="lot">By lot</option></select></label>
   <label>Sort <select id="sh-sort"><option value="">MeDili picks</option><option value="pa">Price: low to high</option><option value="pd">Price: high to low</option><option value="n">Name: A to Z</option></select></label>
@@ -1002,8 +1002,9 @@ function wireBuy(root){
  tabs=[...document.querySelectorAll('.sh-tabs button')],n=document.getElementById('sh-n'),empty=document.getElementById('sh-empty');
  const N=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[đĐ]/g,'d').toLowerCase();
  const TXT=Object.fromEntries(D.map(x=>[x.id,N([x.n,x.tier,x.line,x.taste,x.use,x.fit,x.head,x.oshort,x.kline,x.kw||'',x.u?x.u.lab:'',x.pk.join(' '),x.brews.map(b=>BREW[b]).join(' ')].join(' '))]));
- const F={all:()=>1,ngu:x=>x.line==='Five Elements',phin:x=>x.brews.includes('phin'),may:x=>x.brews.includes('espresso'),robusta:x=>x.line==='Robusta',arabica:x=>x.line==='Arabica',
+ const F={all:()=>1,ngu:x=>x.line==='Five Elements',phin:x=>x.brews.includes('phin'),may:x=>x.brews.includes('espresso'),cold:x=>x.brews.includes('coldbrew'),robusta:x=>x.line==='Robusta',arabica:x=>x.line==='Arabica',
   blend:x=>x.line==='Blend',dac:x=>x.tier==='Specialty'||x.line==='Specialty',hop:x=>!!x.u,sap:x=>x.st==='sap'};
+ const M={phin:1,may:1,cold:1};
  let tab='all';
  const P0=new URLSearchParams(location.search);if(F[P0.get('loai')])tab=P0.get('loai');if(P0.get('q'))q.value=P0.get('q');if(P0.get('so-che'))pk.value=P0.get('so-che');
  function apply(){const terms=N(q.value.trim()).split(/\s+/).filter(Boolean);let shown=0;
@@ -1011,6 +1012,7 @@ function wireBuy(root){
   const pr=(c,z)=>{const v=pv(byId[c.dataset.id]);return v==null?z:v};
   if(so.value==='pa')order.sort((a,b)=>pr(a,1e9)-pr(b,1e9));else if(so.value==='pd')order.sort((a,b)=>pr(b,-1)-pr(a,-1));
   else if(so.value==='n')order.sort((a,b)=>byId[a.dataset.id].n.localeCompare(byId[b.dataset.id].n,'vi'));
+  else if(M[tab])order.sort((a,b)=>!!byId[b.dataset.id].u-!!byId[a.dataset.id].u);   // tab theo cách pha: hộp pha sẵn (MePhin, MeCold Brew) đứng đầu
   order.forEach(c=>{const x=byId[c.dataset.id],ok=F[tab](x)&&(!pk.value||x.pk.includes(pk.value))&&terms.every(t=>TXT[x.id].includes(t));c.hidden=!ok;if(ok)shown++;grid.append(c)});
   n.textContent=shown+' products';empty.hidden=!!shown;tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===tab));
   clr.hidden=tab==='all'&&!q.value.trim()&&!pk.value;
@@ -1029,6 +1031,8 @@ function wireBuy(root){
   dw.querySelector('.sh-x').addEventListener('click',()=>dlg.close());wireBuy(dw);
   if(dlg.showModal)dlg.showModal();else location.href=x.file}
  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
- apply()})();
+ apply();
+ // mở thẳng một nhóm (?loai=cold…): trên điện thoại kéo dải tab cho thấy nút đang chọn
+ const on=tabs.find(b=>b.dataset.f===tab),bar=on&&on.parentNode;if(tab!=='all'&&bar&&bar.scrollWidth>bar.clientWidth)bar.scrollLeft+=on.getBoundingClientRect().left-bar.getBoundingClientRect().left-12})();
 </script>
 </body></html>

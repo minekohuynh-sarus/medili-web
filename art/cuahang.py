@@ -619,8 +619,9 @@ SHOP_PAGE_JS = r'''
  tabs=[...document.querySelectorAll('.sh-tabs button')],n=document.getElementById('sh-n'),empty=document.getElementById('sh-empty');
  const N=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[đĐ]/g,'d').toLowerCase();
  const TXT=Object.fromEntries(D.map(x=>[x.id,N([x.n,x.tier,x.line,x.taste,x.use,x.fit,x.head,x.oshort,x.kline,x.kw||'',x.u?x.u.lab:'',x.pk.join(' '),x.brews.map(b=>BREW[b]).join(' ')].join(' '))]));
- const F={all:()=>1,ngu:x=>x.line==='Ngũ Hành',phin:x=>x.brews.includes('phin'),may:x=>x.brews.includes('espresso'),robusta:x=>x.line==='Robusta',arabica:x=>x.line==='Arabica',
+ const F={all:()=>1,ngu:x=>x.line==='Ngũ Hành',phin:x=>x.brews.includes('phin'),may:x=>x.brews.includes('espresso'),cold:x=>x.brews.includes('coldbrew'),robusta:x=>x.line==='Robusta',arabica:x=>x.line==='Arabica',
   blend:x=>x.line==='Blend',dac:x=>x.tier==='Specialty'||x.line==='Đặc sản',hop:x=>!!x.u,sap:x=>x.st==='sap'};
+ const M={phin:1,may:1,cold:1};
  let tab='all';
  const P0=new URLSearchParams(location.search);if(F[P0.get('loai')])tab=P0.get('loai');if(P0.get('q'))q.value=P0.get('q');if(P0.get('so-che'))pk.value=P0.get('so-che');
  function apply(){const terms=N(q.value.trim()).split(/\s+/).filter(Boolean);let shown=0;
@@ -628,6 +629,7 @@ SHOP_PAGE_JS = r'''
   const pr=(c,z)=>{const v=pv(byId[c.dataset.id]);return v==null?z:v};
   if(so.value==='pa')order.sort((a,b)=>pr(a,1e9)-pr(b,1e9));else if(so.value==='pd')order.sort((a,b)=>pr(b,-1)-pr(a,-1));
   else if(so.value==='n')order.sort((a,b)=>byId[a.dataset.id].n.localeCompare(byId[b.dataset.id].n,'vi'));
+  else if(M[tab])order.sort((a,b)=>!!byId[b.dataset.id].u-!!byId[a.dataset.id].u);   // tab theo cách pha: hộp pha sẵn (MePhin, MeCold Brew) đứng đầu
   order.forEach(c=>{const x=byId[c.dataset.id],ok=F[tab](x)&&(!pk.value||x.pk.includes(pk.value))&&terms.every(t=>TXT[x.id].includes(t));c.hidden=!ok;if(ok)shown++;grid.append(c)});
   n.textContent=shown+' sản phẩm';empty.hidden=!!shown;tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===tab));
   clr.hidden=tab==='all'&&!q.value.trim()&&!pk.value;
@@ -651,7 +653,9 @@ SHOP_PAGE_JS = r'''
   dw.querySelector('.sh-x').addEventListener('click',()=>dlg.close());wireBuy(dw);
   if(dlg.showModal)dlg.showModal();else location.href=x.file}
  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
- apply()})();
+ apply();
+ // mở thẳng một nhóm (?loai=cold…): trên điện thoại kéo dải tab cho thấy nút đang chọn
+ const on=tabs.find(b=>b.dataset.f===tab),bar=on&&on.parentNode;if(tab!=='all'&&bar&&bar.scrollWidth>bar.clientWidth)bar.scrollLeft+=on.getBoundingClientRect().left-bar.getBoundingClientRect().left-12})();
 '''
 
 PD_JS = r'''
@@ -789,7 +793,8 @@ def shop_page(L):
     ngu = [x for x in L if x['line'] == 'Ngũ Hành']
     hop = [x for x in L if x.get('u')]   # Hộp & quà (11/12/2026)
     tabs = [('all', 'Tất cả', len(L)), ('ngu', 'Ngũ Hành', len(ngu)), ('phin', 'Pha phin', sum('phin' in x['brews'] for x in L)),
-            ('may', 'Pha máy', sum('espresso' in x['brews'] for x in L)), ('robusta', 'Robusta', sum(x['line'] == 'Robusta' for x in L)),
+            ('may', 'Pha máy', sum('espresso' in x['brews'] for x in L)), ('cold', BREW['coldbrew'], sum('coldbrew' in x['brews'] for x in L)),
+            ('robusta', 'Robusta', sum(x['line'] == 'Robusta' for x in L)),
             ('arabica', 'Arabica', sum(x['line'] == 'Arabica' for x in L)), ('blend', 'Blend', sum(x['line'] == 'Blend' for x in L)),
             ('dac', 'Đặc sản', sum(x['tier'] == 'Specialty' or x['line'] == 'Đặc sản' for x in L)), ('hop', HOP_LINE, len(hop)), ('sap', 'Sắp mở bán', len(sap))]
     body = head('Cửa hàng MeDili', 'Cà phê rang mộc <em>từ Di Linh.</em>',
