@@ -1,16 +1,34 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Stone media</title></head><body>
 <script>
 // Hands Stone's own post images to Meta Business Suite when scheduling posts.
+let logoP = null;
+const loadLogo = () => logoP || (logoP = fetch('/fb/logo-trang.png').then(r => r.blob()).then(createImageBitmap));
+async function compose(url, name) {
+  const b = await (await fetch(url)).blob();
+  const img = await createImageBitmap(b); const logo = await loadLogo();
+  const W = img.width, H = img.height, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d'); g.drawImage(img, 0, 0);
+  const lw = Math.round(Math.min(W, H) * 0.34), lh = Math.round(logo.height * lw / logo.width), m = Math.round(Math.min(W, H) * 0.04);
+  const x = W - lw - m, y = H - lh - m;
+  g.save(); g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = Math.max(6, lw / 25); g.shadowOffsetX = 2; g.shadowOffsetY = 3; g.globalAlpha = 0.92;
+  g.drawImage(logo, x, y, lw, lh); g.restore();
+  const out = await new Promise(r => c.toBlob(r, 'image/jpeg', 0.9));
+  return { name, type: 'image/jpeg', buf: await out.arrayBuffer() };
+}
 window.addEventListener('message', async (e) => {
   if (!/^https:\/\/([a-z0-9-]+\.)*facebook\.com$/.test(e.origin)) return;
   const d = e.data || {};
-  if (!Array.isArray(d.stoneGet)) return;
   const files = [];
-  for (const u of d.stoneGet) {
+  if (Array.isArray(d.stoneGet)) for (const u of d.stoneGet) {
     if (!/^\/fb\/[\w\-\/.]+$/.test(u)) continue;
     const r = await fetch(u); const b = await r.arrayBuffer();
     files.push({ name: u.split('/').pop(), type: r.headers.get('content-type'), buf: b });
   }
+  if (Array.isArray(d.stoneCompose)) for (const it of d.stoneCompose) {
+    if (!/^https:\/\/lh3\.googleusercontent\.com\/[\w\-\/]+(=s\d+)?$/.test(it.u)) continue;
+    files.push(await compose(it.u, it.name));
+  }
+  if (!Array.isArray(d.stoneGet) && !Array.isArray(d.stoneCompose)) return;
   e.source.postMessage({ stoneFiles: files, id: d.id }, e.origin, files.map(f => f.buf));
 });
 parent.postMessage({ stoneBridgeReady: true }, '*');
