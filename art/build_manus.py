@@ -6,6 +6,7 @@ from kit import *
 import ill, pages_a, pages_b, chiet, coldbrew, traichin, visinh, huong, banhxe, phanbiet, nhanxanh, cuahang, congthuc, anhvuon, huongdan, donghanh, chinhsach, thanhtoan, tintuc, lenmentuthan
 import clipvuon   # phim giới thiệu vườn trên trang chủ (chị Ngân 03/12/2026)
 import coxay   # Cỡ xay và định lượng, mục Rang & pha (chị Ngân 06/12/2026)
+import lich2027   # Lịch MeDili 2027 khổ A1 và công cụ xem ngày tốt xấu (chị Ngân 11/12/2026)
 import timgu   # Tìm gu: chín cách pha, công thức chuẩn theo cách pha (chị Ngân 06/12/2026)
 import sanpham, caidat   # dữ liệu sửa ở trang quản trị medili.vn/quan-tri: art/data/san-pham.json, cai-dat.json (27/11/2026)
 
@@ -128,6 +129,7 @@ NEW.update(tintuc.pages())   # Tin tức hằng ngày, bài đã duyệt trong a
 NEW[thanhtoan.FILE] = thanhtoan.page()   # Thanh toán: mã VietQR chuyển khoản, link thanh toán, COD (24/11/2026)
 NEW[lenmentuthan.FILE] = lenmentuthan.page()   # Lên men tự thân trái cà phê: clip 3D trong mục Vùng trồng & sản xuất (25/11/2026)
 NEW[coxay.FILE] = coxay.page()   # Cỡ xay và định lượng: 7 cỡ xay, 23 cách pha, tiêu chuẩn đo độ mịn (06/12/2026)
+NEW[lich2027.FILE] = lich2027.page()   # Lịch MeDili 2027: tải bản in A1, xem ngày tốt xấu, bánh xe năm Đinh Mùi (11/12/2026)
 N_SHELF = sum(x['st'] != 'sap' for x in CATALOG)   # dòng đang bán (kể cả Ngũ Hành)
 
 # ---------- trang cũ: menu, chân trang, màu ----------
@@ -236,6 +238,7 @@ HOME_BODY = f'''{header('index.html')}
  <div class="g4">{coll}</div>
  <div class="box gu"><div>{icon('gu')}</div><div><p class="eye">Tìm gu cà phê của bạn</p><p>Sáu câu hỏi ngắn. Không có đáp án đúng, chỉ có ly cà phê đúng gu.</p></div><div class="cta" style="margin:0"><a class="btn main" href="tim-gu.html">Bắt đầu khám phá</a><a class="btn" href="cua-hang.html">Xem cả {N_SHELF} dòng</a></div></div>
  <p class="note">Giá đề xuất, chưa gồm 8% VAT và phí vận chuyển. MeDili xác nhận giá khi bạn đặt hàng.</p>
+ <div class="box gu"><div>{icon('hen')}</div><div><p class="eye">Lịch MeDili 2027 · Xuân Đinh Mùi</p><p>Lịch tờ khổ A1 có âm lịch, ngày tốt xấu, giờ hoàng đạo và bánh xe năm 2027. Tải bản in miễn phí.</p></div><div class="cta" style="margin:0"><a class="btn main" href="lich-2027.html">Xem lịch 2027</a><a class="btn" href="assets/lich-medili-2027-A1.pdf" download>Tải bản in A1</a></div></div>
 </section>
 </div>
 {BAND_MUA}
