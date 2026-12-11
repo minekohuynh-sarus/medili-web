@@ -143,7 +143,7 @@ function page_dashboard() {
         $na = 0; foreach ($anh['anh'] as $a) if (empty($a['an'])) $na++;
         $tiles = array(
             array('thong-bao', 'loa', 'Thông báo & liên hệ', $tb['bat'] ? 'Đang hiện: “' . h(mb_substr($tb['chu'], 0, 60)) . (mb_strlen($tb['chu']) > 60 ? '…' : '') . '”' : 'Đang tắt thanh thông báo', $tb['bat'] ? 'on' : ''),
-            array('san-pham', 'tui', 'Sản phẩm & giá', count($sp) . ' dòng cà phê' . ($het ? " · <b>$het dòng tạm hết hàng</b>" : ''), ''),
+            array('san-pham', 'tui', 'Sản phẩm & giá', count($sp) . ' sản phẩm' . ($het ? " · <b>$het dòng tạm hết hàng</b>" : ''), ''),
             array('tin-tuc', 'bao', 'Tin tức', "$hien bài đang hiện" . ($nhap ? " · $nhap bài nháp" : ''), ''),
             array('anh', 'anh', 'Ảnh vườn', "$na ảnh đang hiện · " . count($anh['vung_trong']) . ' ảnh ở trang Vùng trồng', ''),
             array('video', 'phim', 'Video', !empty($clip['an']) ? 'Clip đang ẩn' : 'Clip “Một mùa ở vườn Di Linh” đang hiện', ''),
@@ -211,7 +211,8 @@ function page_products() {
     $groups = array('core' => array('Robusta, Arabica, Blend', 'Giá theo kg: giá lẻ dưới 5 kg, sỉ 5–20 kg/tháng, sỉ trên 20 kg/tháng. Dòng này cần đủ 3 mức giá.'),
                     'le' => array('Blend MeDili và cà phê đặc sản', 'Để trống giá lẻ thì web ghi “Liên hệ”. Giá sỉ nhập đủ hai mức hoặc để trống cả hai.'),
                     'ngu' => array('Bộ sưu tập Ngũ Hành', 'Giá theo túi 250 g.'),
-                    'sap' => array('Dòng mới', 'Chọn “Đang bán” khi mở bán: nhập giá lẻ theo kg, hoặc để trống giá thì web ghi “Đang bán · Liên hệ để mua”.'));
+                    'sap' => array('Dòng mới', 'Chọn “Đang bán” khi mở bán: nhập giá lẻ theo kg, hoặc để trống giá thì web ghi “Đang bán · Liên hệ để mua”.'),
+                    'hop' => array('Hộp & quà', 'Giá theo hộp hoặc theo túi, không có giá sỉ. Trên web: nhóm “Hộp & quà” ở Cửa hàng.'));   // 11/12/2026
     foreach ($groups as $g => $info) {
         $rows = '';
         foreach ($sp as $id => $x) {
@@ -232,13 +233,14 @@ function product_row($id, $x) {
         return '<label class="qt-f qt-money"><span>' . $label . '</span><span class="qt-in-u"><input name="' . $name . '" inputmode="numeric" autocomplete="off" value="' . h($val) . '"' . ($req ? ' required' : '') . '><i>đ</i></span></label>';
     };
     if ($loai === 'ngu') $prices = $in('p0', 'Giá túi 250 g', $money(0, 250), true);
+    elseif ($loai === 'hop') $prices = $in('p0', $x['dv'] === 'tui' ? 'Giá mỗi túi' : 'Giá mỗi hộp', $money(0, 1000), true);
     elseif ($loai === 'sap') $prices = $in('p0', 'Giá lẻ mỗi kg', $money(0, 1000));
     else $prices = $in('p0', 'Giá lẻ / kg', $money(0, 1000), $loai === 'core') . $in('p1', 'Sỉ 5–20 kg', $money(1, 1000), $loai === 'core') . $in('p2', 'Sỉ trên 20 kg', $money(2, 1000), $loai === 'core');
     $sts = $loai === 'sap' ? array('sap' => 'Sắp mở bán', 'ban' => 'Đang bán', 'het' => 'Tạm hết hàng') : array('ban' => 'Đang bán', 'het' => 'Tạm hết hàng');
     $st = $x['st'] === 'lh' ? 'ban' : $x['st'];
     $so = ''; foreach ($sts as $k => $t) $so .= '<option value="' . $k . '"' . ($k === $st ? ' selected' : '') . '>' . $t . '</option>';
     $text = '';
-    foreach (array('head' => 'Câu giới thiệu', 'taste' => 'Hương vị', 'use' => 'Cách dùng', 'fit' => 'Phù hợp với') as $f => $lab) {
+    foreach (array('head' => 'Câu giới thiệu', 'taste' => $loai === 'hop' ? 'Hương vị hoặc mô tả ngắn' : 'Hương vị', 'use' => 'Cách dùng', 'fit' => 'Phù hợp với') as $f => $lab) {
         if ($loai === 'sap' && $f === 'use') continue;
         $text .= '<label class="qt-f"><span>' . $lab . '</span><input name="' . $f . '" maxlength="200" value="' . h($x[$f]) . '"></label>';
     }
@@ -253,6 +255,7 @@ function sp_slug($id) {
         'ms' => 'may-robusta-specialty', 'pa' => 'phin-arabica-premium', 'ma' => 'may-arabica-premium', 'b91' => 'may-blend-premium-9-1', 'b82' => 'may-blend-premium-8-2',
         'b73' => 'may-blend-premium-7-3', 'b55' => 'may-blend-premium-5-5', 'bm' => 'blend-medili', 'cat' => 'catimor', 'cul' => 'culi',
         'ng-suong' => 'ngu-hanh-suong', 'ng-rung' => 'ngu-hanh-rung', 'ng-suoi' => 'ngu-hanh-suoi', 'ng-nang' => 'ngu-hanh-nang', 'ng-nui' => 'ngu-hanh-nui', 'ng-may' => 'ngu-hanh-may',
+        'h-cb' => 'mecold-brew', 'h-ph' => 'mephin-coffee', 'h-tt' => 'tui-thom-ca-phe', 'h-cas' => 'tra-cascara',
         'frd' => 'fine-robusta-di-linh', 'rh' => 'fine-robusta-honey-di-linh', 'acd' => 'arabica-cau-dat', 'sig' => 'signature-coffee', 'an' => 'arabica-natural-cau-dat', 'aw' => 'arabica-washed-cau-dat');
     return isset($m[$id]) ? $m[$id] : $id;
 }

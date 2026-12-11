@@ -1,0 +1,452 @@
+{
+ "1 túi": {
+  "en": "1 sachet",
+  "ja": "1袋",
+  "zh": "1个"
+ },
+ "23 dòng cà phê đang bán (gồm bộ Ngũ Hành túi 250 g) cho pha phin, pha máy và pha thủ công, 4 sản phẩm hộp và quà, cùng 3 dòng sắp mở bán. Chọn gói, thêm vào giỏ rồi gửi đơn. MeDili xác nhận giá cuối và phí giao trước khi chốt đơn.": {
+  "en": "23 coffees on sale (including the Five Elements set in 250 g bags) for phin, espresso machine and manual brewing, 4 boxes and gifts, plus 3 coming soon. Choose a bag, add it to your cart and send your order. MeDili confirms the final price and delivery fee before finalizing the order.",
+  "ja": "販売中のコーヒー23種類（250 g袋の五行シリーズを含む、フィン、マシン、手淹れ用）、箱入り・ギフト4点、近日発売の3種類があります。袋を選んでカートに入れ、注文を送ってください。注文確定前に、MeDiliが最終価格と送料を確認します。",
+  "zh": "在售咖啡23款（含250克袋装五行系列，适用于滴滤、意式机和手工冲煮），盒装与礼品4件，即将上市3款。选好咖啡加入购物车后发送订单。确认订单前，MeDili会核实最终价格和运费。"
+ },
+ "230.000 đ/hộp": {
+  "en": "230,000 VND/box",
+  "ja": "230,000 VND/箱",
+  "zh": "230,000 VND/盒"
+ },
+ "230.000 đ<1>/hộp</1>": {
+  "en": "230,000 VND<1>/box</1>",
+  "ja": "230,000 VND<1>/箱</1>",
+  "zh": "230,000 VND<1>/盒</1>"
+ },
+ "250.000 đ/hộp": {
+  "en": "250,000 VND/box",
+  "ja": "250,000 VND/箱",
+  "zh": "250,000 VND/盒"
+ },
+ "250.000 đ<1>/hộp</1>": {
+  "en": "250,000 VND<1>/box</1>",
+  "ja": "250,000 VND<1>/箱</1>",
+  "zh": "250,000 VND<1>/盒</1>"
+ },
+ "270.000 đ/hộp": {
+  "en": "270,000 VND/box",
+  "ja": "270,000 VND/箱",
+  "zh": "270,000 VND/盒"
+ },
+ "270.000 đ<1>/hộp</1>": {
+  "en": "270,000 VND<1>/box</1>",
+  "ja": "270,000 VND<1>/箱</1>",
+  "zh": "270,000 VND<1>/盒</1>"
+ },
+ "30 sản phẩm": {
+  "en": "30 products",
+  "ja": "30点の商品",
+  "zh": "30件商品"
+ },
+ "30.000 đ/túi": {
+  "en": "30,000 VND/sachet",
+  "ja": "30,000 VND/袋",
+  "zh": "30,000 VND/个"
+ },
+ "30.000 đ<1>/túi</1>": {
+  "en": "30,000 VND<1>/sachet</1>",
+  "ja": "30,000 VND<1>/袋</1>",
+  "zh": "30,000 VND<1>/个</1>"
+ },
+ "<1>230.000 đ/hộp</1><2>Giá mỗi hộp, chưa gồm 8% VAT và phí giao.</2>": {
+  "en": "<1>230,000 VND/box</1><2>Price per box, excluding 8% VAT and delivery.</2>",
+  "ja": "<1>230,000 VND/箱</1><2>1箱あたりの価格です。8%のVATと送料は含まれていません。</2>",
+  "zh": "<1>230,000 VND/盒</1><2>每盒价格，不含8%增值税和运费。</2>"
+ },
+ "<1>250.000 đ/hộp</1><2>Giá mỗi hộp, chưa gồm 8% VAT và phí giao.</2>": {
+  "en": "<1>250,000 VND/box</1><2>Price per box, excluding 8% VAT and delivery.</2>",
+  "ja": "<1>250,000 VND/箱</1><2>1箱あたりの価格です。8%のVATと送料は含まれていません。</2>",
+  "zh": "<1>250,000 VND/盒</1><2>每盒价格，不含8%增值税和运费。</2>"
+ },
+ "<1>270.000 đ/hộp</1><2>Giá mỗi hộp, chưa gồm 8% VAT và phí giao.</2>": {
+  "en": "<1>270,000 VND/box</1><2>Price per box, excluding 8% VAT and delivery.</2>",
+  "ja": "<1>270,000 VND/箱</1><2>1箱あたりの価格です。8%のVATと送料は含まれていません。</2>",
+  "zh": "<1>270,000 VND/盒</1><2>每盒价格，不含8%增值税和运费。</2>"
+ },
+ "<1>30.000 đ/túi</1><2>Giá mỗi túi, chưa gồm 8% VAT và phí giao.</2>": {
+  "en": "<1>30,000 VND/sachet</1><2>Price per sachet, excluding 8% VAT and delivery.</2>",
+  "ja": "<1>30,000 VND/袋</1><2>1袋あたりの価格です。8%のVATと送料は含まれていません。</2>",
+  "zh": "<1>30,000 VND/个</1><2>单个价格，不含8%增值税和运费。</2>"
+ },
+ "<1><2>MeCold Brew</2></1><3>Cà phê ủ lạnh. Blend Robusta Honey và Arabica Cầu Đất. Socola đen, caramel, ngọt dịu, ít chua. Một túi lọc cho 250 ml, ủ lạnh 12–16 giờ.</3><4>270.000 đ/hộp</4>": {
+  "en": "<1><2>MeCold Brew</2></1><3>Cold brew coffee. A blend of Robusta Honey and Arabica Cầu Đất. Dark chocolate, caramel, gentle sweetness, low acidity. One filter bag for 250 ml, steeped cold for 12–16 hours.</3><4>270,000 VND/box</4>",
+  "ja": "<1><2>MeCold Brew</2></1><3>水出しコーヒー。Robusta HoneyとArabica Cầu Đấtのブレンド。ダークチョコレート、キャラメル、やさしい甘み、控えめな酸味。フィルターバッグ1袋で250 ml、冷蔵で12〜16時間。</3><4>270,000 VND/箱</4>",
+  "zh": "<1><2>MeCold Brew</2></1><3>冷萃咖啡。Robusta Honey与Arabica Cầu Đất拼配。黑巧克力、焦糖、柔和甜感、低酸。一个滤袋配250 ml水，冷藏浸泡12–16小时。</3><4>270,000 VND/盒</4>"
+ },
+ "<1><2>MePhin Coffee</2></1><3>Cà phê phin. Robusta Di Linh và Arabica Cầu Đất. Đậm, đắng dịu, hậu socola, thơm caramel. Một gói pha một phin, nhỏ giọt 4–5 phút.</3><4>230.000 đ/hộp</4>": {
+  "en": "<1><2>MePhin Coffee</2></1><3>Phin coffee. Robusta Di Linh and Arabica Cầu Đất. Bold, gently bitter, chocolate finish, caramel aroma. One sachet makes one phin, dripping for 4–5 minutes.</3><4>230,000 VND/box</4>",
+  "ja": "<1><2>MePhin Coffee</2></1><3>フィンで淹れるコーヒー。Robusta Di LinhとArabica Cầu Đất。濃厚、やわらかな苦味、チョコレートの余韻、キャラメルの香り。1包でフィン1杯分、4〜5分かけて落とします。</3><4>230,000 VND/箱</4>",
+  "zh": "<1><2>MePhin Coffee</2></1><3>滴滤壶咖啡。Robusta Di Linh与Arabica Cầu Đất。浓郁、苦味柔和、巧克力尾韵、焦糖香。一包冲一壶，滴滤4–5分钟。</3><4>230,000 VND/盒</4>"
+ },
+ "<1>Cascara</1><2><3>MeDili</3><4>Trà Cascara</4><5>Vỏ cà phê</5></2>": {
+  "en": "<1>Cascara</1><2><3>MeDili</3><4>Cascara tea</4><5>Coffee husk</5></2>",
+  "ja": "<1>Cascara</1><2><3>MeDili</3><4>カスカラティー</4><5>コーヒーの皮</5></2>",
+  "zh": "<1>Cascara</1><2><3>MeDili</3><4>咖啡果皮茶</4><5>咖啡果皮</5></2>"
+ },
+ "<1>Cold brew ở Quầy pha</1><2>Cỗ máy Cold Brew</2>": {
+  "en": "<1>Cold brew at the Brew Bar</1><2>Cold Brew Machine</2>",
+  "ja": "<1>ブリューバーのコールドブリュー</1><2>コールドブリューマシン</2>",
+  "zh": "<1>冲煮吧台的冷萃</1><2>冷萃机</2>"
+ },
+ "<1>Công thức phin ở Quầy pha</1><2>Bài viết: cà phê phin</2>": {
+  "en": "<1>Phin recipe at the Brew Bar</1><2>Article: phin coffee</2>",
+  "ja": "<1>ブリューバーのフィンのレシピ</1><2>記事：フィンで淹れるコーヒー</2>",
+  "zh": "<1>冲煮吧台的滴滤壶配方</1><2>文章：滴滤壶咖啡</2>"
+ },
+ "<1>Mua MeCold Brew</1><2>Mua MePhin Coffee</2>": {
+  "en": "<1>Buy MeCold Brew</1><2>Buy MePhin Coffee</2>",
+  "ja": "<1>MeCold Brewを購入</1><2>MePhin Coffeeを購入</2>",
+  "zh": "<1>购买MeCold Brew</1><2>购买MePhin Coffee</2>"
+ },
+ "<1>Quy cách</1><2>{1}</2>": {
+  "en": "<1>Pack size</1><2>{1}</2>",
+  "ja": "<1>容量</1><2>{1}</2>",
+  "zh": "<1>规格</1><2>{1}</2>"
+ },
+ "<1>Trang chủ</1>/<2>Cửa hàng</2>/<3>Hộp & quà</3>/<4>MeCold Brew</4>": {
+  "en": "<1>Home</1>/<2>Shop</2>/<3>Boxes & gifts</3>/<4>MeCold Brew</4>",
+  "ja": "<1>ホーム</1>/<2>ストア</2>/<3>箱入り・ギフト</3>/<4>MeCold Brew</4>",
+  "zh": "<1>首页</1>/<2>商店</2>/<3>盒装与礼品</3>/<4>MeCold Brew</4>"
+ },
+ "<1>Trang chủ</1>/<2>Cửa hàng</2>/<3>Hộp & quà</3>/<4>MePhin Coffee</4>": {
+  "en": "<1>Home</1>/<2>Shop</2>/<3>Boxes & gifts</3>/<4>MePhin Coffee</4>",
+  "ja": "<1>ホーム</1>/<2>ストア</2>/<3>箱入り・ギフト</3>/<4>MePhin Coffee</4>",
+  "zh": "<1>首页</1>/<2>商店</2>/<3>盒装与礼品</3>/<4>MePhin Coffee</4>"
+ },
+ "<1>Trang chủ</1>/<2>Cửa hàng</2>/<3>Hộp & quà</3>/<4>Trà Cascara</4>": {
+  "en": "<1>Home</1>/<2>Shop</2>/<3>Boxes & gifts</3>/<4>Cascara tea</4>",
+  "ja": "<1>ホーム</1>/<2>ストア</2>/<3>箱入り・ギフト</3>/<4>カスカラティー</4>",
+  "zh": "<1>首页</1>/<2>商店</2>/<3>盒装与礼品</3>/<4>Cascara 咖啡果皮茶</4>"
+ },
+ "<1>Trang chủ</1>/<2>Cửa hàng</2>/<3>Hộp & quà</3>/<4>Túi thơm cà phê MeDili</4>": {
+  "en": "<1>Home</1>/<2>Shop</2>/<3>Boxes & gifts</3>/<4>MeDili coffee scent sachet</4>",
+  "ja": "<1>ホーム</1>/<2>ストア</2>/<3>箱入り・ギフト</3>/<4>MeDiliコーヒーの香りサシェ</4>",
+  "zh": "<1>首页</1>/<2>商店</2>/<3>盒装与礼品</3>/<4>MeDili咖啡香包</4>"
+ },
+ "<1>Túi thơm</1><2><3>MeDili</3><4>Hương cà phê</4><5>Hạt rang</5></2>": {
+  "en": "<1>Scent sachet</1><2><3>MeDili</3><4>Coffee scent</4><5>Roasted beans</5></2>",
+  "ja": "<1>香りサシェ</1><2><3>MeDili</3><4>コーヒーの香り</4><5>焙煎豆</5></2>",
+  "zh": "<1>香包</1><2><3>MeDili</3><4>咖啡香</4><5>烘焙豆</5></2>"
+ },
+ "Bao bì MeDili: MeCold Brew, MePhin Coffee": {
+  "en": "MeDili packaging: MeCold Brew, MePhin Coffee",
+  "ja": "MeDiliのパッケージ：MeCold Brew、MePhin Coffee",
+  "zh": "MeDili包装：MeCold Brew、MePhin Coffee"
+ },
+ "Blend Robusta Honey và Arabica Cầu Đất": {
+  "en": "A blend of Robusta Honey and Arabica Cầu Đất",
+  "ja": "Robusta HoneyとArabica Cầu Đấtのブレンド",
+  "zh": "Robusta Honey与Arabica Cầu Đất拼配"
+ },
+ "Cascara là phần vỏ trái cà phê được phơi khô sau khi tách lấy hạt.": {
+  "en": "Cascara is the skin of the coffee cherry, dried after the beans are taken out.",
+  "ja": "カスカラは、豆を取り出した後のコーヒーチェリーの皮を乾燥させたものです。",
+  "zh": "Cascara是取出咖啡豆后晒干的咖啡果皮。"
+ },
+ "Chào MeDili, mình muốn hỏi về {1}, {2}, số lượng {3}.": {
+  "en": "Hello MeDili, I'd like to ask about {1}, {2}, quantity {3}.",
+  "ja": "MeDiliさん、こんにちは。{1}（{2}、数量{3}）について問い合わせたいです。",
+  "zh": "您好MeDili，我想咨询{1}，{2}，数量{3}。"
+ },
+ "Cà phê phin · Phin Coffee": {
+  "en": "Vietnamese phin coffee",
+  "ja": "フィンで淹れるコーヒー",
+  "zh": "越南滴滤壶咖啡"
+ },
+ "Cà phê ủ lạnh": {
+  "en": "Cold brew coffee",
+  "ja": "コールドブリューコーヒー",
+  "zh": "冷萃咖啡"
+ },
+ "Cà phê ủ lạnh · Cold Brew": {
+  "en": "Cold brew coffee",
+  "ja": "コールドブリューコーヒー",
+  "zh": "冷萃咖啡"
+ },
+ "Cách dùng": {
+  "en": "How to use",
+  "ja": "使い方",
+  "zh": "用法"
+ },
+ "Cửa hàng cà phê rang mộc MeDili: Robusta Di Linh, Arabica Cầu Đất, blend pha máy, Culi, Catimor, hộp MeCold Brew, MePhin Coffee, trà Cascara. Giá theo kg, giá sỉ từ 5 kg, gửi đơn qua Zalo, Google Form hoặc email.": {
+  "en": "MeDili's pure-roast coffee shop: Robusta Di Linh, Arabica Cầu Đất, espresso blends, Culi, Catimor, MeCold Brew and MePhin Coffee boxes, Cascara tea. Prices per kg, wholesale from 5 kg, order via Zalo, Google Form or email.",
+  "ja": "MeDiliの無添加焙煎コーヒーのストア：Robusta Di Linh、Arabica Cầu Đất、マシン用ブレンド、Culi、Catimor、MeCold BrewとMePhin Coffeeの箱、カスカラティー。価格は1 kg単位、5 kgから卸価格、ご注文はZalo、Google Form、メールで。",
+  "zh": "MeDili纯烘焙咖啡商店：Robusta Di Linh、Arabica Cầu Đất、意式拼配、Culi、Catimor、MeCold Brew与MePhin Coffee盒装、Cascara咖啡果皮茶。按公斤计价，5公斤起享批发价，可通过Zalo、Google Form或邮件下单。"
+ },
+ "Giá bán lẻ tính theo kg cà phê rang, chưa gồm 8% VAT và phí giao. Có các gói 250 g, 500 g, 1 kg và 5 kg. Từ 5 kg mỗi tháng có giá sỉ cấp 1, trên 20 kg có giá sỉ cấp 2. Bộ Ngũ Hành bán theo túi 250 g. Hộp & quà tính giá theo hộp hoặc theo túi.": {
+  "en": "Retail prices are per kg of roasted coffee, excluding 8% VAT and delivery. Bags come in 250 g, 500 g, 1 kg and 5 kg. From 5 kg a month you get the tier 1 wholesale price; over 20 kg, the tier 2 price. The Five Elements set is sold in 250 g bags. Boxes and gifts are priced per box or per sachet.",
+  "ja": "小売価格は焙煎コーヒー1 kgあたりで、8%のVATと送料は含まれていません。250 g、500 g、1 kg、5 kgの袋があります。月5 kgから卸価格1段階目、20 kg超で2段階目になります。五行シリーズは250 gの袋で販売しています。箱入り・ギフトは1箱または1袋ごとの価格です。",
+  "zh": "零售价按每公斤烘焙咖啡计算，不含8%增值税和运费。有250克、500克、1公斤和5公斤袋装。每月5公斤起享一级批发价，20公斤以上享二级批发价。五行系列按250克袋装销售。盒装与礼品按盒或按个计价。"
+ },
+ "Hương cà phê rang cho xe và tủ áo": {
+  "en": "The scent of roasted coffee for your car and wardrobe",
+  "ja": "車やクローゼットに、焙煎コーヒーの香りを",
+  "zh": "为车内和衣柜带来烘焙咖啡香"
+ },
+ "Hương cà phê rang cho xe và tủ áo. Túi thơm đựng hạt cà phê rang, treo trong xe hoặc đặt trong tủ áo.": {
+  "en": "The scent of roasted coffee for your car and wardrobe. A scent sachet filled with roasted coffee beans, to hang in your car or place in your wardrobe.",
+  "ja": "車やクローゼットに、焙煎コーヒーの香りを。ロースト済みのコーヒー豆を入れた香りサシェ。車に吊るしたり、クローゼットに置いたりして使います。",
+  "zh": "为车内和衣柜带来烘焙咖啡香。装有烘焙咖啡豆的香包，可挂在车内或放在衣柜里。"
+ },
+ "Hạt cà phê rang · Treo xe, tủ áo": {
+  "en": "Roasted coffee beans · For cars and wardrobes",
+  "ja": "ロースト済みコーヒー豆 · 車やクローゼットに",
+  "zh": "烘焙咖啡豆 · 挂车内、放衣柜"
+ },
+ "Hộp & quà": {
+  "en": "Boxes & gifts",
+  "ja": "箱入り・ギフト",
+  "zh": "盒装与礼品"
+ },
+ "Hộp & quà <1>4</1>": {
+  "en": "Boxes & gifts <1>4</1>",
+  "ja": "箱入り・ギフト <1>4</1>",
+  "zh": "盒装与礼品 <1>4</1>"
+ },
+ "Hộp 20 gói × 25 g": {
+  "en": "Box of 20 sachets × 25 g",
+  "ja": "25 g × 20包入りの箱",
+  "zh": "每盒20包 × 25 g"
+ },
+ "Hộp 20 gói × 25 g, khối lượng tịnh 500 g": {
+  "en": "Box of 20 sachets × 25 g, net weight 500 g",
+  "ja": "25 g × 20包入りの箱、内容量500 g",
+  "zh": "每盒20包 × 25 g，净含量500 g"
+ },
+ "Hộp 20 túi lọc × 25 g": {
+  "en": "Box of 20 filter bags × 25 g",
+  "ja": "フィルターバッグ25 g × 20袋入りの箱",
+  "zh": "每盒20个滤袋 × 25 g"
+ },
+ "Hộp 20 túi lọc × 25 g, khối lượng tịnh 500 g": {
+  "en": "Box of 20 filter bags × 25 g, net weight 500 g",
+  "ja": "フィルターバッグ25 g × 20袋入りの箱、内容量500 g",
+  "zh": "每盒20个滤袋 × 25 g，净含量500 g"
+ },
+ "Hộp 5 gói × 50 g": {
+  "en": "Box of 5 packs × 50 g",
+  "ja": "50 g × 5包入りの箱",
+  "zh": "每盒5包 × 50 g"
+ },
+ "Hộp 5 gói × 50 g, khối lượng tịnh 250 g": {
+  "en": "Box of 5 packs × 50 g, net weight 250 g",
+  "ja": "50 g × 5包入りの箱、内容量250 g",
+  "zh": "每盒5包 × 50 g，净含量250 g"
+ },
+ "MeCold Brew": {
+  "en": "MeCold Brew",
+  "ja": "MeCold Brew",
+  "zh": "MeCold Brew"
+ },
+ "MeCold Brew · Cà phê MeDili": {
+  "en": "MeCold Brew · MeDili Coffee",
+  "ja": "MeCold Brew · MeDiliのコーヒー",
+  "zh": "MeCold Brew · MeDili咖啡"
+ },
+ "MeCold Brew: Ủ lạnh qua đêm. Socola đen, caramel, ngọt dịu, ít chua. Hộp 20 túi lọc × 25 g, 270.000 đ/hộp.": {
+  "en": "MeCold Brew: steeped cold overnight. Dark chocolate, caramel, gentle sweetness, low acidity. Box of 20 filter bags × 25 g, 270,000 VND/box.",
+  "ja": "MeCold Brew：一晩かけて水出し。ダークチョコレート、キャラメル、やさしい甘み、控えめな酸味。フィルターバッグ25 g × 20袋入りの箱、270,000 VND/箱。",
+  "zh": "MeCold Brew：冷藏浸泡一夜。黑巧克力、焦糖、柔和甜感、低酸。每盒20个滤袋 × 25 g，270,000 VND/盒。"
+ },
+ "MePhin Coffee": {
+  "en": "MePhin Coffee",
+  "ja": "MePhin Coffee",
+  "zh": "MePhin Coffee"
+ },
+ "MePhin Coffee · Cà phê MeDili": {
+  "en": "MePhin Coffee · MeDili Coffee",
+  "ja": "MePhin Coffee · MeDiliのコーヒー",
+  "zh": "MePhin Coffee · MeDili咖啡"
+ },
+ "MePhin Coffee: Pha phin mỗi sáng. Đậm, đắng dịu, hậu socola, thơm caramel. Hộp 20 gói × 25 g, 230.000 đ/hộp.": {
+  "en": "MePhin Coffee: a phin every morning. Bold, gently bitter, chocolate finish, caramel aroma. Box of 20 sachets × 25 g, 230,000 VND/box.",
+  "ja": "MePhin Coffee：毎朝フィンで。濃厚、やわらかな苦味、チョコレートの余韻、キャラメルの香り。25 g × 20包入りの箱、230,000 VND/箱。",
+  "zh": "MePhin Coffee：每天早晨一壶滴滤。浓郁、苦味柔和、巧克力尾韵、焦糖香。每盒20包 × 25 g，230,000 VND/盒。"
+ },
+ "Mô tả": {
+  "en": "Description",
+  "ja": "説明",
+  "zh": "说明"
+ },
+ "Một gói pha một phin, nhỏ giọt 4–5 phút": {
+  "en": "One sachet makes one phin, dripping for 4–5 minutes",
+  "ja": "1包でフィン1杯分、4〜5分かけて落とします",
+  "zh": "一包冲一壶，滴滤4–5分钟"
+ },
+ "Một túi lọc pha 250 ml, ủ lạnh 12–16 giờ": {
+  "en": "One filter bag for 250 ml, steeped cold for 12–16 hours",
+  "ja": "フィルターバッグ1袋で250 ml、冷蔵で12〜16時間",
+  "zh": "一个滤袋配250 ml水，冷藏浸泡12–16小时"
+ },
+ "Pha như trà": {
+  "en": "Brew it like tea",
+  "ja": "お茶のように淹れます",
+  "zh": "像茶一样冲泡"
+ },
+ "Pha phin mỗi sáng": {
+  "en": "A phin every morning",
+  "ja": "毎朝フィンで",
+  "zh": "每天早晨一壶滴滤"
+ },
+ "Pha phin mỗi sáng. Đậm, đắng dịu, hậu socola, thơm caramel. Hộp 20 gói × 25 g.": {
+  "en": "A phin every morning. Bold, gently bitter, chocolate finish, caramel aroma. Box of 20 sachets × 25 g.",
+  "ja": "毎朝フィンで。濃厚、やわらかな苦味、チョコレートの余韻、キャラメルの香り。25 g × 20包入りの箱。",
+  "zh": "每天早晨一壶滴滤。浓郁、苦味柔和、巧克力尾韵、焦糖香。每盒20包 × 25 g。"
+ },
+ "Robusta Di Linh và Arabica Cầu Đất": {
+  "en": "Robusta Di Linh and Arabica Cầu Đất",
+  "ja": "Robusta Di LinhとArabica Cầu Đất",
+  "zh": "Robusta Di Linh与Arabica Cầu Đất"
+ },
+ "Socola đen, caramel, ngọt dịu, ít chua": {
+  "en": "Dark chocolate, caramel, gentle sweetness, low acidity",
+  "ja": "ダークチョコレート、キャラメル、やさしい甘み、控えめな酸味",
+  "zh": "黑巧克力、焦糖、柔和甜感、低酸"
+ },
+ "Treo trong xe, đặt trong tủ áo": {
+  "en": "Hang it in your car or place it in your wardrobe",
+  "ja": "車に吊るしたり、クローゼットに置いたりして使います",
+  "zh": "挂在车内，或放在衣柜里"
+ },
+ "Trà": {
+  "en": "Tea",
+  "ja": "お茶",
+  "zh": "茶"
+ },
+ "Trà Cascara": {
+  "en": "Cascara tea",
+  "ja": "カスカラティー",
+  "zh": "Cascara 咖啡果皮茶"
+ },
+ "Trà Cascara · MeDili": {
+  "en": "Cascara tea · MeDili",
+  "ja": "カスカラティー · MeDili",
+  "zh": "Cascara 咖啡果皮茶 · MeDili"
+ },
+ "Trà Cascara: Trà từ vỏ trái cà phê. Vỏ trái cà phê phơi khô, pha như trà. Hộp 5 gói × 50 g, 250.000 đ/hộp.": {
+  "en": "Cascara tea: tea made from coffee cherry husks. Dried coffee cherry husks, brewed like tea. Box of 5 packs × 50 g, 250,000 VND/box.",
+  "ja": "カスカラティー：コーヒーチェリーの皮から作るお茶。乾燥させたコーヒーチェリーの皮を、お茶のように淹れます。50 g × 5包入りの箱、250,000 VND/箱。",
+  "zh": "Cascara 咖啡果皮茶：用咖啡果皮制成的茶。晒干的咖啡果皮，像茶一样冲泡。每盒5包 × 50 g，250,000 VND/盒。"
+ },
+ "Trà từ vỏ trái cà phê": {
+  "en": "Tea made from coffee cherry husks",
+  "ja": "コーヒーチェリーの皮から作るお茶",
+  "zh": "用咖啡果皮制成的茶"
+ },
+ "Trà từ vỏ trái cà phê. Vỏ trái cà phê phơi khô, pha như trà. Hộp 5 gói × 50 g.": {
+  "en": "Tea made from coffee cherry husks. Dried coffee cherry husks, brewed like tea. Box of 5 packs × 50 g.",
+  "ja": "コーヒーチェリーの皮から作るお茶。乾燥させたコーヒーチェリーの皮を、お茶のように淹れます。50 g × 5包入りの箱。",
+  "zh": "用咖啡果皮制成的茶。晒干的咖啡果皮，像茶一样冲泡。每盒5包 × 50 g。"
+ },
+ "Trà vỏ trái cà phê · Cascara": {
+  "en": "Coffee cherry husk tea · Cascara",
+  "ja": "コーヒーチェリーの皮のお茶 · カスカラ",
+  "zh": "咖啡果皮茶 · Cascara"
+ },
+ "Túi thơm": {
+  "en": "Scent sachet",
+  "ja": "香りサシェ",
+  "zh": "香包"
+ },
+ "Túi thơm cà phê MeDili": {
+  "en": "MeDili coffee scent sachet",
+  "ja": "MeDiliコーヒーの香りサシェ",
+  "zh": "MeDili咖啡香包"
+ },
+ "Túi thơm cà phê MeDili: Hương cà phê rang cho xe và tủ áo. Túi thơm đựng hạt cà phê rang, treo trong xe hoặc đặt trong tủ áo. 30.000 đ/túi.": {
+  "en": "MeDili coffee scent sachet: the scent of roasted coffee for your car and wardrobe. A scent sachet filled with roasted coffee beans, to hang in your car or place in your wardrobe. 30,000 VND/sachet.",
+  "ja": "MeDiliコーヒーの香りサシェ：車やクローゼットに、焙煎コーヒーの香りを。ロースト済みのコーヒー豆を入れた香りサシェ。車に吊るしたり、クローゼットに置いたりして使います。30,000 VND/袋。",
+  "zh": "MeDili咖啡香包：为车内和衣柜带来烘焙咖啡香。装有烘焙咖啡豆的香包，可挂在车内或放在衣柜里。30,000 VND/个。"
+ },
+ "Túi thơm đựng hạt cà phê rang, treo trong xe hoặc đặt trong tủ áo": {
+  "en": "A scent sachet filled with roasted coffee beans, to hang in your car or place in your wardrobe",
+  "ja": "ロースト済みのコーヒー豆を入れた香りサシェ。車に吊るしたり、クローゼットに置いたりして使います",
+  "zh": "装有烘焙咖啡豆的香包，可挂在车内或放在衣柜里"
+ },
+ "Tạm tính: <1>{1} đ</1><2>{2} {3}, chưa gồm 8% VAT và phí giao.</2>": {
+  "en": "Subtotal: <1>{1} VND</1><2>{2} {3}, excluding 8% VAT and delivery.</2>",
+  "ja": "小計：<1>{1} VND</1><2>{2} {3}、8%のVATと送料は含まれていません。</2>",
+  "zh": "小计：<1>{1} VND</1><2>{2} {3}，不含8%增值税和运费。</2>"
+ },
+ "Về sản phẩm": {
+  "en": "About the product",
+  "ja": "商品について",
+  "zh": "关于产品"
+ },
+ "Vỏ trái cà phê phơi khô, pha như trà": {
+  "en": "Dried coffee cherry husks, brewed like tea",
+  "ja": "乾燥させたコーヒーチェリーの皮を、お茶のように淹れます",
+  "zh": "晒干的咖啡果皮，像茶一样冲泡"
+ },
+ "cold brew cà phê ủ lạnh túi lọc": {
+  "en": "cold brew coffee filter bag",
+  "ja": "コールドブリュー 水出しコーヒー フィルターバッグ",
+  "zh": "冷萃 冷泡咖啡 滤袋"
+ },
+ "drip phin cà phê phin gói": {
+  "en": "drip phin coffee sachet",
+  "ja": "ドリップ フィン コーヒー 個包装",
+  "zh": "滴滤 滴滤壶咖啡 小包"
+ },
+ "sản phẩm": {
+  "en": "products",
+  "ja": "点の商品",
+  "zh": "件商品"
+ },
+ "trà cascara casacara vỏ cà phê": {
+  "en": "cascara tea coffee cherry husk",
+  "ja": "カスカラ ティー コーヒーの皮",
+  "zh": "Cascara 咖啡果皮茶"
+ },
+ "túi thơm hương cà phê treo xe tủ áo hạt rang": {
+  "en": "scent sachet coffee aroma car wardrobe roasted beans",
+  "ja": "香りサシェ コーヒーの香り 車 クローゼット 焙煎豆",
+  "zh": "香包 咖啡香 车内 衣柜 烘焙豆"
+ },
+ "Đậm, đắng dịu, hậu socola, thơm caramel": {
+  "en": "Bold, gently bitter, chocolate finish, caramel aroma",
+  "ja": "濃厚、やわらかな苦味、チョコレートの余韻、キャラメルの香り",
+  "zh": "浓郁、苦味柔和、巧克力尾韵、焦糖香"
+ },
+ "đ/hộp": {
+  "en": "VND/box",
+  "ja": "VND/箱",
+  "zh": "VND/盒"
+ },
+ "đ/túi": {
+  "en": "VND/sachet",
+  "ja": "VND/袋",
+  "zh": "VND/个"
+ },
+ "Ở Yemen, người ta pha vỏ cà phê thành thức uống gọi là qishr.": {
+  "en": "In Yemen, coffee husks are brewed into a drink called qishr.",
+  "ja": "イエメンでは、コーヒーの皮で淹れる飲み物を「キシル（qishr）」と呼びます。",
+  "zh": "在也门，人们用咖啡果皮冲泡一种名为qishr的饮品。"
+ },
+ "Ủ lạnh qua đêm": {
+  "en": "Steeped cold overnight",
+  "ja": "一晩かけて水出し",
+  "zh": "冷藏浸泡一夜"
+ },
+ "Ủ lạnh qua đêm. Socola đen, caramel, ngọt dịu, ít chua. Hộp 20 túi lọc × 25 g.": {
+  "en": "Steeped cold overnight. Dark chocolate, caramel, gentle sweetness, low acidity. Box of 20 filter bags × 25 g.",
+  "ja": "一晩かけて水出し。ダークチョコレート、キャラメル、やさしい甘み、控えめな酸味。フィルターバッグ25 g × 20袋入りの箱。",
+  "zh": "冷藏浸泡一夜。黑巧克力、焦糖、柔和甜感、低酸。每盒20个滤袋 × 25 g。"
+ },
+ "Ủ trong ngăn mát tủ lạnh.": {
+  "en": "Steep it in the refrigerator.",
+  "ja": "冷蔵庫で抽出します。",
+  "zh": "放在冰箱冷藏室中浸泡。"
+ },
+ "Ủ xong nhấc túi lọc ra, giữ lạnh và dùng trong 3 ngày.": {
+  "en": "When it is done, lift out the filter bag, keep the coffee chilled and drink it within 3 days.",
+  "ja": "抽出が終わったらフィルターバッグを取り出し、冷蔵して3日以内にお飲みください。",
+  "zh": "浸泡完成后取出滤袋，冷藏保存，3天内饮用。"
+ }
+}

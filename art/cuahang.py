@@ -23,6 +23,7 @@ SLUG = {'pc': 'phin-robusta-classic', 'pp': 'phin-robusta-premium', 'mc': 'may-r
         'bm': 'blend-medili', 'cat': 'catimor', 'cul': 'culi',
         'ng-suong': 'ngu-hanh-suong', 'ng-rung': 'ngu-hanh-rung', 'ng-suoi': 'ngu-hanh-suoi',
         'ng-nang': 'ngu-hanh-nang', 'ng-nui': 'ngu-hanh-nui', 'ng-may': 'ngu-hanh-may',
+        'h-cb': 'mecold-brew', 'h-ph': 'mephin-coffee', 'h-tt': 'tui-thom-ca-phe', 'h-cas': 'tra-cascara',
         'frd': 'fine-robusta-di-linh', 'rh': 'fine-robusta-honey-di-linh', 'acd': 'arabica-cau-dat', 'sig': 'signature-coffee',
         'an': 'arabica-natural-cau-dat', 'aw': 'arabica-washed-cau-dat'}
 ORDER = list(SLUG)
@@ -121,6 +122,38 @@ NGU = {
 }
 NGU_NOTE = 'Bộ sưu tập Ngũ Hành: sáu dòng cà phê, sáu cảnh trời đất Di Linh. Bán theo túi 250 g, chưa có giá sỉ.'
 
+# Hộp & quà (chị Ngân 11/12/2026): bán theo hộp hoặc theo túi, không chọn gói, không chọn độ xay, không có giá sỉ.
+# MeCold Brew, MePhin Coffee: chữ lấy đúng theo bao bì (file in 10/12/2026); chị chốt 11/12/2026 web ghi theo bao bì: hộp 20 × 25 g.
+# Túi thơm, Trà Cascara: chỉ ghi điều chị đã nói (hạt cà phê rang, treo xe, tủ áo; hộp 5 gói × 50 g). Chưa có ảnh nên dùng hình vẽ.
+# p = giá mỗi hộp hoặc túi (nghìn đồng), sửa ở trang quản trị, nhóm "Hộp & quà" (loai hop). kg = khối lượng tính vào tổng đơn (túi thơm: chưa rõ).
+HOP_LINE = 'Hộp & quà'
+HOP = {
+    'h-cb': dict(n='MeCold Brew', p=270, per='hộp', lab='Hộp 20 túi lọc × 25 g', net=500, kg=.5, box=True, col='#9E3B26', ph='hop-mecold-brew',
+                 kline='Cà phê ủ lạnh · Cold Brew', badge='Cold Brew', sub='Ủ lạnh', cf=True, head='Ủ lạnh qua đêm',
+                 taste='Socola đen, caramel, ngọt dịu, ít chua', mix='Blend Robusta Honey và Arabica Cầu Đất',
+                 use='Một túi lọc pha 250 ml, ủ lạnh 12–16 giờ', brews=['coldbrew'], cat='Cà phê ủ lạnh',
+                 tips=['Ủ trong ngăn mát tủ lạnh.', 'Ủ xong nhấc túi lọc ra, giữ lạnh và dùng trong 3 ngày.'],
+                 links=[('quay-pha.html', 'Cold brew ở Quầy pha'), ('cold-brew.html', 'Cỗ máy Cold Brew')],
+                 kw='cold brew cà phê ủ lạnh túi lọc'),
+    'h-ph': dict(n='MePhin Coffee', p=230, per='hộp', lab='Hộp 20 gói × 25 g', net=500, kg=.5, box=True, col='#7A4A2E', ph='hop-mephin-coffee',
+                 kline='Cà phê phin · Phin Coffee', badge='Phin', sub='Cà phê phin', cf=True, head='Pha phin mỗi sáng',
+                 taste='Đậm, đắng dịu, hậu socola, thơm caramel', mix='Robusta Di Linh và Arabica Cầu Đất',
+                 use='Một gói pha một phin, nhỏ giọt 4–5 phút', brews=['phin'], cat='Cà phê phin', tips=[],
+                 links=[('quay-pha.html', 'Công thức phin ở Quầy pha'), ('journal-phin.html', 'Bài viết: cà phê phin')],
+                 kw='drip phin cà phê phin gói'),
+    'h-tt': dict(n='Túi thơm cà phê MeDili', bn='Hương cà phê', p=30, per='túi', lab='1 túi', net=None, kg=0, box=False, col='#8D4E22', ph='',
+                 kline='Hạt cà phê rang · Treo xe, tủ áo', badge='Túi thơm', sub='Hạt rang', cf=False, head='Hương cà phê rang cho xe và tủ áo',
+                 taste='Túi thơm đựng hạt cà phê rang, treo trong xe hoặc đặt trong tủ áo', mix='',
+                 use='Treo trong xe, đặt trong tủ áo', brews=[], cat='Túi thơm', tips=[], links=[],
+                 kw='túi thơm hương cà phê treo xe tủ áo hạt rang'),
+    'h-cas': dict(n='Trà Cascara', p=250, per='hộp', lab='Hộp 5 gói × 50 g', net=250, kg=.25, box=True, col='#A33B2A', ph='',
+                  kline='Trà vỏ trái cà phê · Cascara', badge='Cascara', sub='Vỏ cà phê', cf=False, head='Trà từ vỏ trái cà phê',
+                  taste='Vỏ trái cà phê phơi khô, pha như trà', mix='', use='Pha như trà', brews=[], cat='Trà',
+                  tips=['Cascara là phần vỏ trái cà phê được phơi khô sau khi tách lấy hạt.',
+                        'Ở Yemen, người ta pha vỏ cà phê thành thức uống gọi là qishr.'], links=[],
+                  kw='trà cascara casacara vỏ cà phê'),
+}
+
 
 def _brews(text, kind):
     t = text.lower()
@@ -148,6 +181,11 @@ def products(P):
             x = {k: v for k, v in g.items() if k not in ('kg', 'base', 'story')}
             x.update(id=i, line='Ngũ Hành', tier='Ngũ Hành', kind='all', full=f'{g["n"]} · {g["sub"]}', p=[g['kg'], None, None], st='ban',
                      bars=list(P[g['base']]['bars']), tips=[g['story']], note=NGU_NOTE, kline=f'Ngũ Hành · {g["badge"]}')
+        elif i in HOP:
+            g = HOP[i]
+            x = {k: v for k, v in g.items() if k not in ('p', 'per', 'lab', 'net', 'kg', 'box', 'ph')}
+            x.update(id=i, line=HOP_LINE, tier=HOP_LINE, kind='all', full=g['n'], p=[g['p'], None, None], st='ban', oshort='', proc='',
+                     fit='', bars=[], note='', u=dict(per=g['per'], lab=g['lab'], net=g['net'], kg=g['kg'], box=g['box']))
         elif i in NEW6:
             x = dict(NEW6[i])
             x.update(id=i, kind='all', p=None, st='sap', brews=list(m['brews']), use=', '.join(BREW[b] for b in m['brews']).capitalize(),
@@ -171,18 +209,23 @@ def products(P):
             if not p: notes.append('Giá theo từng lô, MeDili sẽ báo giá khi đặt hàng.')
             x['note'] = ' '.join(notes)
         x['brews'] = [k for k in BREW if k in x['brews']]
-        x['pk'] = _pk(x['proc'])
-        x['packs'] = [250] if i in NGU else [1000, 5000] if i in ('ms', 'cul') else PACKS
+        x['pk'] = [] if i in HOP else _pk(x['proc'])
+        x['packs'] = [0] if i in HOP else [250] if i in NGU else [1000, 5000] if i in ('ms', 'cul') else PACKS   # hộp & quà: 0 = bán theo hộp/túi
         x.setdefault('badge', x['tier'])
         x.setdefault('sub', x['oshort'])
         x.setdefault('kline', f'{x["tier"]} · {x["oshort"]}')
         x.setdefault('grinds', None)
         x['slug'] = slug
         x['file'] = f'sp-{slug}.html'
-        ph = os.path.exists(os.path.join(OUT, 'assets', f'sp-{slug}.jpg'))
-        x['ph'] = f'assets/sp-{slug}' if ph else ''          # ảnh phối cảnh bao bì mới (11/12/2026)
-        x['img'] = f'assets/sp-{slug}-t.jpg' if ph else ''   # ảnh nhỏ trong giỏ hàng
-        sanpham.catalog(x, 'ngu' if i in NGU else 'sap' if i in NEW6 else 'core' if i in sanpham.TG_ID else 'le')   # trang quản trị (27/11/2026)
+        pf = HOP[i]['ph'] if i in HOP else f'sp-{slug}'   # hộp MeCold Brew, MePhin Coffee: ảnh phối cảnh bao bì hộp
+        ph = bool(pf) and os.path.exists(os.path.join(OUT, 'assets', f'{pf}.jpg'))
+        x['ph'] = f'assets/{pf}' if ph else ''          # ảnh phối cảnh bao bì mới (11/12/2026)
+        x['img'] = f'assets/{pf}-t.jpg' if ph else ''   # ảnh nhỏ trong giỏ hàng
+        sanpham.catalog(x, 'ngu' if i in NGU else 'hop' if i in HOP else 'sap' if i in NEW6 else 'core' if i in sanpham.TG_ID else 'le')   # trang quản trị (27/11/2026)
+        if i in HOP:   # giá mỗi hộp/túi (đồng); bỏ p để mọi chỗ tính theo kg không đụng tới dòng này
+            x['u']['pu'] = x['p'][0] * 1000 if x['p'] else None
+            x['u']['per2'] = 'đ/' + HOP[i]['per']
+            x['p'] = None
         out.append(x)
     assert len(out) == len(ORDER) and len({x['file'] for x in out}) == len(ORDER)
     return out
@@ -194,6 +237,8 @@ def tui(x):
 
 
 def price_txt(x):
+    if x.get('u'):   # hộp & quà: giá mỗi hộp/túi
+        return f'{fm(x["u"]["pu"])} {x["u"]["per2"]}' if x['u']['pu'] else 'Liên hệ'
     if not x['p']:
         return 'Liên hệ'
     return f'{fm(x["p"][0] * 250)} đ/túi 250 g' if tui(x) else f'{fm(x["p"][0] * 1000)} đ/kg'
@@ -201,6 +246,8 @@ def price_txt(x):
 
 def price_html(x):
     """Giá trên thẻ: số tiền đậm, đơn vị nhỏ."""
+    if x.get('u'):
+        return f'{fm(x["u"]["pu"])} đ<small>/{x["u"]["per"]}</small>' if x['u']['pu'] else 'Liên hệ'
     if not x['p']:
         return 'Liên hệ'
     v, u = (x['p'][0] * 250, 'túi 250 g') if tui(x) else (x['p'][0] * 1000, 'kg')
@@ -212,8 +259,10 @@ def bag(x, cls=''):
     if x['ph']:   # có ảnh phối cảnh bao bì: thẻ ở Cửa hàng, Xem nhanh (chép nguyên .sbw), Cùng kệ
         return (f'<div class="sbw sph" aria-hidden="true"><img src="{x["ph"]}-s.jpg" srcset="{x["ph"]}-s.jpg 480w, {x["ph"]}.jpg 960w" '
                 f'sizes="(max-width:560px) 50vw, 300px" width="480" height="600" alt="" loading="lazy" decoding="async"></div>')
+    if x.get('u') and x['u']['box']:   # hộp & quà chưa có ảnh: vẽ hộp giấy thay cho túi
+        cls = (cls + ' sb-hop').strip()   # không dùng tên "box": trùng khung .box chung của web
     return (f'<div class="sbw" aria-hidden="true"><div class="sb {cls}" style="--c:{x["col"]}"><span class="sb-t">{esc(x["badge"])}</span>'
-            f'<span class="sb-l"><b>MeDili</b><i>{esc(x["n"])}</i><small>{esc(x["sub"])}</small></span></div></div>')
+            f'<span class="sb-l"><b>MeDili</b><i>{esc(x.get("bn") or x["n"])}</i><small>{esc(x["sub"])}</small></span></div></div>')
 
 
 def fig(x):
@@ -227,7 +276,7 @@ def fig(x):
 # Ảnh cả dòng bao bì mới (chị Ngân 11/12/2026): assets/dong-<khóa>.jpg, các dòng có trong ảnh theo thứ tự từ trái sang phải.
 LINE_PH = [('classic', ['pc', 'mc']), ('premium-robusta', ['pp', 'mp']), ('arabica-cau-dat', ['pa', 'ma']),
            ('blend', ['b91', 'b82', 'b73', 'b55']), ('dac-san', ['ms', 'bm', 'cat', 'cul']),
-           ('ngu-hanh', ['ng-suong', 'ng-rung', 'ng-suoi', 'ng-nang', 'ng-nui'])]
+           ('ngu-hanh', ['ng-suong', 'ng-rung', 'ng-suoi', 'ng-nang', 'ng-nui']), ('hop-20-goi', ['h-cb', 'h-ph'])]
 
 
 def line_sec(x, L):
@@ -260,7 +309,7 @@ def card(x):
     return (f'<article class="sh-card" data-id="{x["id"]}"><a class="sh-img{" ph" if x["ph"] else ""}" href="{x["file"]}" tabindex="-1" aria-hidden="true">{bag(x)}</a>'
             f'<div class="sh-b">{badge}<p class="sh-k">{esc(x["kline"])}</p>'
             f'<h3 class="sh-h"><a href="{x["file"]}">{esc(x["n"])}</a></h3>'
-            f'<p class="sh-t">{esc(x["taste"])}</p><p class="sh-u">{" · ".join(BREW[b] for b in x["brews"])}</p>'
+            f'<p class="sh-t">{esc(x["taste"])}</p><p class="sh-u">{(esc(x["u"]["lab"]) if x["u"]["lab"] != "1 túi" else "") if x.get("u") else " · ".join(BREW[b] for b in x["brews"])}</p>'
             f'<div class="sh-f"><b class="sh-p">{price_html(x)}</b><div class="sh-a">'
             + (f'<a class="btn small main" href="{ZALO}" target="_blank" rel="noopener">Hỏi qua Zalo</a>' if x['st'] == 'het' else
                f'<button type="button" class="btn small main" data-add="{x["id"]}">{add}</button>') +
@@ -270,7 +319,13 @@ def card(x):
 def jsdata(L):
     keep = ('id', 'n', 'file', 'tier', 'line', 'kind', 'brews', 'pk', 'p', 'st', 'packs', 'col', 'taste', 'use', 'fit', 'head', 'oshort', 'bars', 'note',
             'kline', 'grinds', 'img')
-    return json.dumps([{k: x[k] for k in keep} for x in L], ensure_ascii=False, separators=(',', ':'))
+    def one(x):
+        d = {k: x[k] for k in keep}
+        if x.get('u'):   # hộp & quà: pu giá mỗi hộp/túi (đồng), per2 "đ/hộp", lab quy cách, kg khối lượng tính vào đơn, kw chữ để tìm
+            d['u'] = {k: x['u'][k] for k in ('pu', 'per2', 'lab', 'kg')}
+            d['kw'] = x['kw']
+        return d
+    return json.dumps([one(x) for x in L], ensure_ascii=False, separators=(',', ':'))
 
 
 def js_head(L):
@@ -302,6 +357,12 @@ CSS = r'''
 .sb-l i{font:600 .78rem/1.25 var(--body);font-style:normal;overflow-wrap:anywhere}
 .sb-l small{font:600 .6rem/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#8D4E22}
 .sb.big{max-width:320px}.sb.big .sb-l{padding:16px 10px 14px}.sb.big .sb-l b{font-size:1.7rem}.sb.big .sb-l i{font-size:1rem}.sb.big .sb-t{font-size:.72rem}
+/* hộp giấy (hộp & quà chưa có ảnh, 11/12/2026): thân chữ nhật, nắp gấp, không van, không mép hàn */
+.sb.sb-hop{clip-path:none;border-radius:5px;
+ background:linear-gradient(90deg,rgba(30,18,12,.2),rgba(30,18,12,0) 7%,rgba(255,243,214,.09) 12%,rgba(255,243,214,0) 24%,rgba(255,243,214,0) 80%,rgba(30,18,12,.12) 92%,rgba(30,18,12,.24)),
+  linear-gradient(160deg,color-mix(in srgb,var(--c) 82%,#FFF3D6) 0%,var(--c) 52%,color-mix(in srgb,var(--c) 82%,#1E120C) 100%)}
+.sb.sb-hop::before{height:10%;border-bottom:1px solid rgba(30,18,12,.25);background:linear-gradient(180deg,rgba(255,243,214,.18),rgba(255,243,214,0) 70%,rgba(30,18,12,.14))}
+.sb.sb-hop::after{display:none}
 /* thanh lọc */
 .sh-tool{display:grid;gap:12px;background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:14px 16px;position:sticky;top:calc(var(--mhh,57px) + 10px + env(safe-area-inset-top,0px));z-index:5;box-shadow:var(--sh1,none)}
 .sh-s{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:999px;padding:0 14px;background:var(--bg)}
@@ -359,6 +420,8 @@ CSS = r'''
 .sh-hg img{display:block;width:100%;height:auto;border-radius:16px;background:var(--tint)}
 .sh-hg figcaption{display:grid;gap:3px;font-size:.88rem;line-height:1.45}
 .sh-hg figcaption b{font:800 1.12rem/1.2 var(--display);color:var(--ink)}
+.sh-hg figcaption b a{color:inherit;text-decoration:none}.sh-hg figcaption b a:hover{color:var(--accent)}
+.sh-hp{font:700 1rem var(--body);font-variant-numeric:tabular-nums;color:var(--accent)}
 @media (max-width:760px){.sh-hg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sh-hg .w{grid-column:1/-1}.sh-hg img{border-radius:12px}}
 .sh-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
 .sh-info p{margin:4px 0 0}
@@ -395,6 +458,8 @@ CSS = r'''
 .pd-form legend{font:600 .88rem var(--body);margin-bottom:6px;padding:0}
 .pd-l{display:grid;gap:4px;font:600 .88rem var(--body)}
 .pd-l select{font:500 1rem var(--body);padding:9px 11px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink);max-width:320px}
+.pd-pk{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font:600 .88rem var(--body)}
+.pd-pk b{font:700 1rem var(--body);color:var(--ink)}
 .pd-q{display:flex;align-items:center;gap:12px;font:600 .88rem var(--body)}
 .pd-st{display:inline-flex;align-items:center;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
 .pd-st button{width:38px;height:38px;border:0;background:transparent;color:var(--ink);font:600 1.2rem/1 var(--body);cursor:pointer}
@@ -518,29 +583,31 @@ const wlab=w=>w>=1000?(w/1000)+' kg':w+' g';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const unitP=(x,tier)=>x.p?(tier&&x.p[1]?x.p[1]:x.p[0]):null;   // nghìn đồng mỗi kg
 const tuiJ=x=>x.packs.length===1&&x.packs[0]===250;   // bộ Ngũ Hành: bán theo túi 250 g
-const ptxt=x=>x.p?(tuiJ(x)?fmt(x.p[0]*250)+' đ/túi 250 g':fmt(x.p[0]*1000)+' đ/kg'):'Liên hệ';
+const ptxt=x=>x.u?(x.u.pu?fmt(x.u.pu)+' '+x.u.per2:'Liên hệ'):x.p?(tuiJ(x)?fmt(x.p[0]*250)+' đ/túi 250 g':fmt(x.p[0]*1000)+' đ/kg'):'Liên hệ';
 const GR=x=>x.grinds||GRIND;
+const pick=x=>x.u?[0,'']:[x.packs.includes(500)?500:x.packs[0],GR(x)[0]];   // gói, độ xay mặc định khi bấm Thêm vào giỏ trên thẻ; hộp & quà: [0,'']
 function toast(h){let t=document.getElementById('sh-toast');if(!t){t=document.createElement('div');t.id='sh-toast';t.className='sh-toast';t.setAttribute('role','status');document.body.append(t)}
  t.innerHTML=h;t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>{t.hidden=true},3600)}
 function addCart(id,w,g,q){MDC.add({id,w,g,q});toast(`Đã thêm <b>${esc(byId[id].n)}</b> vào giỏ · <a href="gio-hang.html">Xem giỏ</a>`)}
 function buyHTML(x,k){
  const ban=x.st==='ban',w0=x.packs.includes(500)?500:x.packs[0];
  return `<div class="pd-form" data-buy="${x.id}">
- <fieldset><legend>Quy cách</legend><div class="opts">${x.packs.map(w=>`<label><input type="radio" name="w-${k}" value="${w}"${w===w0?' checked':''}>${wlab(w)}</label>`).join('')}</div></fieldset>
- <label class="pd-l">${x.grinds?'Bản và độ xay':'Độ xay'}<select name="g">${GR(x).map(g=>`<option>${g}</option>`).join('')}</select></label>
+ ${x.u?(k==='q'?`<p class="pd-pk"><span>Quy cách</span><b>${esc(x.u.lab)}</b></p>`:''):`<fieldset><legend>Quy cách</legend><div class="opts">${x.packs.map(w=>`<label><input type="radio" name="w-${k}" value="${w}"${w===w0?' checked':''}>${wlab(w)}</label>`).join('')}</div></fieldset>
+ <label class="pd-l">${x.grinds?'Bản và độ xay':'Độ xay'}<select name="g">${GR(x).map(g=>`<option>${g}</option>`).join('')}</select></label>`}
  <div class="pd-q"><span>Số lượng</span><div class="pd-st"><button type="button" data-d="-1" aria-label="Bớt một">−</button><output aria-live="polite">1</output><button type="button" data-d="1" aria-label="Thêm một">+</button></div></div>
  <p class="pd-sum" aria-live="polite"></p>
  <div class="pd-cta">${x.st==='het'?'<button type="button" class="btn main" data-act="add" disabled>Tạm hết hàng</button>':ban?'<button type="button" class="btn alt" data-act="add">Thêm vào giỏ</button><button type="button" class="btn main" data-act="buy">Mua ngay</button>':'<button type="button" class="btn main" data-act="add">Thêm vào giỏ để hỏi giá</button>'}</div>
  <a class="pd-zl" href="${ZALO}" target="_blank" rel="noopener" data-act="zalo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.5H9.5L5.5 19.5V16H4z"/></svg>Hỏi qua Zalo</a></div>`}
 function wireBuy(root){
  const f=root.querySelector('[data-buy]');if(!f)return;const x=byId[f.dataset.buy],out=f.querySelector('output');
- const st=()=>({w:+f.querySelector('input[type=radio]:checked').value,g:f.querySelector('select').value,q:+out.textContent});
- const sum=()=>{const s=st(),u=unitP(x,0);f.querySelector('.pd-sum').innerHTML=x.st==='het'?`<b>Tạm hết hàng</b><small>Nhắn Zalo để MeDili báo khi có hàng lại.</small>`:u?`Tạm tính: <b>${fmt(u*s.w*s.q)} đ</b><small>${tuiJ(x)?`Túi 250 g giá ${fmt(u*250)} đ`:`Giá lẻ ${fmt(u*1000)} đ/kg`}, chưa gồm 8% VAT và phí giao.${x.p[1]?' Đơn từ 5 kg được giá sỉ.':''}</small>`:`Giá: <b>Liên hệ</b><small>MeDili báo giá khi nhận đơn.</small>`};
+ const st=()=>x.u?{w:0,g:'',q:+out.textContent}:{w:+f.querySelector('input[type=radio]:checked').value,g:f.querySelector('select').value,q:+out.textContent};
+ const sum=()=>{const s=st(),u=unitP(x,0);f.querySelector('.pd-sum').innerHTML=x.st==='het'?`<b>Tạm hết hàng</b><small>Nhắn Zalo để MeDili báo khi có hàng lại.</small>`:
+  x.u&&x.u.pu?`Tạm tính: <b>${fmt(x.u.pu*s.q)} đ</b><small>${fmt(x.u.pu)} ${x.u.per2}, chưa gồm 8% VAT và phí giao.</small>`:u?`Tạm tính: <b>${fmt(u*s.w*s.q)} đ</b><small>${tuiJ(x)?`Túi 250 g giá ${fmt(u*250)} đ`:`Giá lẻ ${fmt(u*1000)} đ/kg`}, chưa gồm 8% VAT và phí giao.${x.p[1]?' Đơn từ 5 kg được giá sỉ.':''}</small>`:`Giá: <b>Liên hệ</b><small>MeDili báo giá khi nhận đơn.</small>`};
  f.addEventListener('change',sum);
  f.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{out.textContent=Math.max(1,Math.min(99,+out.textContent+ +b.dataset.d));sum()}));
  f.querySelector('[data-act=add]').addEventListener('click',()=>{const s=st();addCart(x.id,s.w,s.g,s.q)});
  const nb=f.querySelector('[data-act=buy]');if(nb)nb.addEventListener('click',()=>{const s=st();MDC.add({id:x.id,w:s.w,g:s.g,q:s.q});location.href='gio-hang.html'});
- f.querySelector('[data-act=zalo]').addEventListener('click',async()=>{const s=st();const t=`Chào MeDili, mình muốn hỏi về ${x.n}, gói ${wlab(s.w)}, ${s.g.toLowerCase()}, số lượng ${s.q}.`;
+ f.querySelector('[data-act=zalo]').addEventListener('click',async()=>{const s=st();const t=x.u?`Chào MeDili, mình muốn hỏi về ${x.n}, ${x.u.lab.toLowerCase()}, số lượng ${s.q}.`:`Chào MeDili, mình muốn hỏi về ${x.n}, gói ${wlab(s.w)}, ${s.g.toLowerCase()}, số lượng ${s.q}.`;
   try{await navigator.clipboard.writeText(t);toast('Đã sao chép câu hỏi. Dán vào Zalo MeDili để gửi.')}catch(e){}});
  sum()}
 '''
@@ -549,17 +616,18 @@ SHOP_PAGE_JS = r'''
 (()=>{const grid=document.getElementById('sh-grid'),cards=[...grid.children],q=document.getElementById('sh-q'),pk=document.getElementById('sh-pk'),so=document.getElementById('sh-sort'),clr=document.getElementById('sh-clr'),
  tabs=[...document.querySelectorAll('.sh-tabs button')],n=document.getElementById('sh-n'),empty=document.getElementById('sh-empty');
  const N=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[đĐ]/g,'d').toLowerCase();
- const TXT=Object.fromEntries(D.map(x=>[x.id,N([x.n,x.tier,x.line,x.taste,x.use,x.fit,x.head,x.oshort,x.pk.join(' '),x.brews.map(b=>BREW[b]).join(' ')].join(' '))]));
+ const TXT=Object.fromEntries(D.map(x=>[x.id,N([x.n,x.tier,x.line,x.taste,x.use,x.fit,x.head,x.oshort,x.kline,x.kw||'',x.u?x.u.lab:'',x.pk.join(' '),x.brews.map(b=>BREW[b]).join(' ')].join(' '))]));
  const F={all:()=>1,ngu:x=>x.line==='Ngũ Hành',phin:x=>x.brews.includes('phin'),may:x=>x.brews.includes('espresso'),robusta:x=>x.line==='Robusta',arabica:x=>x.line==='Arabica',
-  blend:x=>x.line==='Blend',dac:x=>x.tier==='Specialty'||x.line==='Đặc sản',sap:x=>x.st==='sap'};
+  blend:x=>x.line==='Blend',dac:x=>x.tier==='Specialty'||x.line==='Đặc sản',hop:x=>!!x.u,sap:x=>x.st==='sap'};
  let tab='all';
  const P0=new URLSearchParams(location.search);if(F[P0.get('loai')])tab=P0.get('loai');if(P0.get('q'))q.value=P0.get('q');if(P0.get('so-che'))pk.value=P0.get('so-che');
  function apply(){const terms=N(q.value.trim()).split(/\s+/).filter(Boolean);let shown=0;
-  const order=[...cards];const pr=c=>{const x=byId[c.dataset.id];return x.p?x.p[0]:1e9};
-  if(so.value==='pa')order.sort((a,b)=>pr(a)-pr(b));else if(so.value==='pd')order.sort((a,b)=>(byId[b.dataset.id].p?byId[b.dataset.id].p[0]:-1)-(byId[a.dataset.id].p?byId[a.dataset.id].p[0]:-1));
+  const order=[...cards];const pv=x=>x.u?(x.u.pu?x.u.pu/1000:null):x.p?x.p[0]:null;   // nghìn đồng: giá kg, hộp & quà theo giá hộp/túi
+  const pr=(c,z)=>{const v=pv(byId[c.dataset.id]);return v==null?z:v};
+  if(so.value==='pa')order.sort((a,b)=>pr(a,1e9)-pr(b,1e9));else if(so.value==='pd')order.sort((a,b)=>pr(b,-1)-pr(a,-1));
   else if(so.value==='n')order.sort((a,b)=>byId[a.dataset.id].n.localeCompare(byId[b.dataset.id].n,'vi'));
   order.forEach(c=>{const x=byId[c.dataset.id],ok=F[tab](x)&&(!pk.value||x.pk.includes(pk.value))&&terms.every(t=>TXT[x.id].includes(t));c.hidden=!ok;if(ok)shown++;grid.append(c)});
-  n.textContent=shown+' dòng cà phê';empty.hidden=!!shown;tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===tab));
+  n.textContent=shown+' sản phẩm';empty.hidden=!!shown;tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===tab));
   clr.hidden=tab==='all'&&!q.value.trim()&&!pk.value;
   const u=new URLSearchParams();if(tab!=='all')u.set('loai',tab);if(q.value.trim())u.set('q',q.value.trim());if(pk.value)u.set('so-che',pk.value);
   try{history.replaceState(null,'',u.toString()?'?'+u:location.pathname)}catch(e){}}
@@ -568,14 +636,14 @@ SHOP_PAGE_JS = r'''
  const reset=()=>{tab='all';q.value='';pk.value='';apply()};
  document.getElementById('sh-reset').addEventListener('click',reset);clr.addEventListener('click',()=>{reset();q.focus({preventScroll:true})});
  grid.addEventListener('click',e=>{const a=e.target.closest('[data-add]'),v=e.target.closest('[data-quick]');
-  if(a){const x=byId[a.dataset.add];addCart(x.id,x.packs.includes(500)?500:x.packs[0],GR(x)[0],1)}
+  if(a){const x=byId[a.dataset.add];addCart(x.id,...pick(x),1)}
   if(v)quick(byId[v.dataset.quick])});
  const dlg=document.getElementById('sh-dlg'),dw=document.getElementById('sh-dw');
  function quick(x){
   dw.innerHTML=`<button type="button" class="sh-x" aria-label="Đóng">×</button>
   <div>${document.querySelector(`.sh-card[data-id="${x.id}"] .sbw`).outerHTML}</div>
   <div class="pd-info"><p class="eye">${esc(x.kline)}</p><h2 class="pd-h" id="sh-dt" style="font-size:2rem">${esc(x.n)}</h2>
-  ${x.head?`<p class="pd-tag">${esc(x.head)}</p>`:''}<p style="margin:0">${esc(x.taste)}</p><p class="note">Pha: ${x.brews.map(b=>BREW[b]).join(' · ')}. Phù hợp với: ${esc(x.fit)}.</p>
+  ${x.head?`<p class="pd-tag">${esc(x.head)}</p>`:''}<p style="margin:0">${esc(x.taste)}</p>${x.u?`<p class="note">${esc(x.use)}.</p>`:`<p class="note">Pha: ${x.brews.map(b=>BREW[b]).join(' · ')}. Phù hợp với: ${esc(x.fit)}.</p>`}
   <div class="pd-pr"><b>${ptxt(x)}</b>${x.p&&x.p[1]?`<small>Sỉ 5–20 kg/tháng ${fmt(x.p[1]*1000)} đ/kg · trên 20 kg ${fmt(x.p[2]*1000)} đ/kg</small>`:x.p&&tuiJ(x)?`<small>Tương đương ${fmt(x.p[0]*1000)} đ/kg</small>`:''}</div>
   ${x.note?`<p class="pd-note">${esc(x.note)}</p>`:''}${buyHTML(x,'q')}<a class="lnk" href="${x.file}">Xem trang ${esc(x.n)} →</a></div>`;
   dw.querySelector('.sh-x').addEventListener('click',()=>dlg.close());wireBuy(dw);
@@ -596,13 +664,14 @@ CART_JS = r'''
  // mã đơn giữ nguyên trong phiên để nội dung xem trước khớp với đơn gửi đi
  let CODE='';try{CODE=sessionStorage.getItem('medili-ma')||''}catch(e){}if(!CODE){CODE=MDO.code();try{sessionStorage.setItem('medili-ma',CODE)}catch(e){}}
  const today=()=>{const d=new Date();return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear()};
- function calc(){const c=MDC.get().filter(it=>byId[it.id]);let kg=0;c.forEach(it=>{const x=byId[it.id];if(x.p&&!tuiJ(x))kg+=it.w*it.q/1000});const tier=kg>=5?1:0;
-  let tot=0,ask=0;const rows=c.map(it=>{const x=byId[it.id],u=unitP(x,tier),v=u?u*it.w*it.q:null;if(v)tot+=v;else ask++;return {it,x,v}});
-  const all=c.reduce((a,it)=>a+it.w*it.q,0)/1000,vat=Math.round(tot*.08);
+ // hộp & quà (x.u): giá theo hộp/túi, không tính vào mức giá sỉ; khối lượng tính vào đơn theo x.u.kg
+ function calc(){const c=MDC.get().filter(it=>byId[it.id]);let kg=0;c.forEach(it=>{const x=byId[it.id];if(x.p&&!x.u&&!tuiJ(x))kg+=it.w*it.q/1000});const tier=kg>=5?1:0;
+  let tot=0,ask=0;const rows=c.map(it=>{const x=byId[it.id],u=x.u?null:unitP(x,tier),v=x.u?(x.u.pu?x.u.pu*it.q:null):u?u*it.w*it.q:null;if(v)tot+=v;else ask++;return {it,x,v}});
+  const all=c.reduce((a,it)=>{const x=byId[it.id];return a+(x.u?x.u.kg*1000:it.w)*it.q},0)/1000,vat=Math.round(tot*.08);
   return {c,rows,kg,all,tier,tot,vat,pay:tot+vat,ask,used:!!tier&&rows.some(o=>o.x.p&&o.x.p[1]&&!tuiJ(o.x))}}
  const PT=r=>r.ask?'bg':f.elements.pt.value;
  function text(){const r=calc(),v=f.elements,pt=PT(r);const L=['ĐƠN CÀ PHÊ · MEDILI '+CODE,'Ngày: '+today(),''];
-  r.rows.forEach(({it,x,v:val},i)=>L.push(`${i+1}. ${x.n} · ${wlab(it.w)} · ${it.g} · x${it.q} · ${val?fmt(val)+' đ':'hỏi giá'}`));
+  r.rows.forEach(({it,x,v:val},i)=>L.push(x.u?`${i+1}. ${x.n} · ${x.u.lab} · x${it.q} · ${val?fmt(val)+' đ':'hỏi giá'}`:`${i+1}. ${x.n} · ${wlab(it.w)} · ${it.g} · x${it.q} · ${val?fmt(val)+' đ':'hỏi giá'}`));
   L.push('',`Tổng khối lượng: ${(Math.round(r.all*10)/10).toLocaleString('vi-VN')} kg`);
   L.push(`Tạm tính: ${fmt(r.tot)} đ (${r.used?'giá sỉ cấp 1':'giá lẻ'})${r.ask?' + '+r.ask+' dòng hỏi giá':''}`);
   L.push(`VAT 8%: ${fmt(r.vat)} đ`,`Cần thanh toán: ${fmt(r.pay)} đ, chưa gồm phí giao`);
@@ -613,8 +682,8 @@ CART_JS = r'''
   return L.join('\n')}
  function render(){const r=calc();$('ct-has').hidden=!r.c.length;$('ct-none').hidden=!!r.c.length;
   box.innerHTML=r.rows.map(({it,x,v},i)=>`<div class="ct-row" data-i="${i}">${x.img?`<img class="ct-ph" src="${x.img}" width="44" height="55" alt="" decoding="async">`:`<i class="ct-sw" style="--c:${x.col}" aria-hidden="true"></i>`}
-  <div class="ct-n"><a href="${x.file}">${esc(x.n)}</a><small>${esc(x.kline)} · ${x.p?(tuiJ(x)?fmt(x.p[0]*250)+' đ/túi 250 g':fmt(unitP(x,r.tier)*1000)+' đ/kg'+(r.tier&&x.p[1]?' (sỉ)':'')):'Liên hệ'}${x.st==='het'?' · Tạm hết hàng':''}</small>
-  <select aria-label="Quy cách" data-k="w">${x.packs.map(w=>`<option value="${w}"${w===it.w?' selected':''}>${wlab(w)}</option>`).join('')}</select><select aria-label="Độ xay" data-k="g">${GR(x).map(g=>`<option${g===it.g?' selected':''}>${g}</option>`).join('')}</select></div>
+  <div class="ct-n"><a href="${x.file}">${esc(x.n)}</a><small>${x.u?esc(x.u.lab)+' · '+ptxt(x):esc(x.kline)+' · '+(x.p?(tuiJ(x)?fmt(x.p[0]*250)+' đ/túi 250 g':fmt(unitP(x,r.tier)*1000)+' đ/kg'+(r.tier&&x.p[1]?' (sỉ)':'')):'Liên hệ')}${x.st==='het'?' · Tạm hết hàng':''}</small>
+  ${x.u?'':`<select aria-label="Quy cách" data-k="w">${x.packs.map(w=>`<option value="${w}"${w===it.w?' selected':''}>${wlab(w)}</option>`).join('')}</select><select aria-label="Độ xay" data-k="g">${GR(x).map(g=>`<option${g===it.g?' selected':''}>${g}</option>`).join('')}</select>`}</div>
   <div class="ct-r"><div class="pd-st"><button type="button" data-d="-1" aria-label="Bớt một">−</button><output>${it.q}</output><button type="button" data-d="1" aria-label="Thêm một">+</button></div>
   <b>${v?fmt(v)+' đ':'Hỏi giá'}</b><button type="button" class="ct-rm" data-rm>Bỏ khỏi giỏ</button></div></div>`).join('');
   $('ct-kg').textContent=(Math.round(r.all*10)/10).toLocaleString('vi-VN')+' kg';
@@ -689,11 +758,12 @@ SEARCH_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="1
 
 
 # ---------------- trang ----------------
-# Hộp 20 gói MeCold Brew, MePhin Coffee (bao bì chị Ngân duyệt, file in 10/12/2026): chưa có trang sản phẩm, chưa có giá trên web.
-# Chữ lấy đúng theo bao bì. Không ghi tình trạng bán, khách hỏi qua Zalo.
-def hop_sec():
+# Hộp 20 gói MeCold Brew, MePhin Coffee (bao bì chị Ngân duyệt, file in 10/12/2026). Chữ lấy đúng theo bao bì.
+# Từ 11/12/2026 hai hộp có trang sản phẩm và giá (nhóm Hộp & quà): khối này dẫn sang trang sản phẩm, ghi giá theo danh mục.
+def hop_sec(L):
     if not all(os.path.exists(os.path.join(OUT, 'assets', f + '.jpg')) for f in ('dong-hop-20-goi', 'hop-mecold-brew', 'hop-mephin-coffee')):
         return ''
+    by = {x['id']: x for x in L}
     im = lambda f, w, h, sz, alt: (f'<img src="assets/{f}-s.jpg" srcset="assets/{f}-s.jpg {w // 2}w, assets/{f}.jpg {w}w" sizes="{sz}" '
                                    f'width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">')
     return f'''<section class="p-sec sh-hop" aria-labelledby="hop-h">
@@ -702,25 +772,27 @@ def hop_sec():
  <div class="sh-hg">
   <figure class="w">{im('dong-hop-20-goi', 1440, 960, '(max-width:760px) 94vw, 540px', 'Hộp và gói MeCold Brew, MePhin Coffee')}</figure>
   <figure>{im('hop-mecold-brew', 960, 1200, '(max-width:760px) 46vw, 290px', 'Hộp MeCold Brew 20 túi lọc')}
-   <figcaption><b>MeCold Brew</b><span>Cà phê ủ lạnh. Blend Robusta Honey và Arabica Cầu Đất. Socola đen, caramel, ngọt dịu, ít chua. Một túi lọc cho 250 ml, ủ lạnh 12–16 giờ.</span></figcaption></figure>
+   <figcaption><b><a href="{by["h-cb"]["file"]}">MeCold Brew</a></b><span>Cà phê ủ lạnh. Blend Robusta Honey và Arabica Cầu Đất. Socola đen, caramel, ngọt dịu, ít chua. Một túi lọc cho 250 ml, ủ lạnh 12–16 giờ.</span><span class="sh-hp">{price_txt(by["h-cb"])}</span></figcaption></figure>
   <figure>{im('hop-mephin-coffee', 960, 1200, '(max-width:760px) 46vw, 290px', 'Hộp MePhin Coffee 20 gói')}
-   <figcaption><b>MePhin Coffee</b><span>Cà phê phin. Robusta Di Linh và Arabica Cầu Đất. Đậm, đắng dịu, hậu socola, thơm caramel. Một gói pha một phin, nhỏ giọt 4–5 phút.</span></figcaption></figure>
+   <figcaption><b><a href="{by["h-ph"]["file"]}">MePhin Coffee</a></b><span>Cà phê phin. Robusta Di Linh và Arabica Cầu Đất. Đậm, đắng dịu, hậu socola, thơm caramel. Một gói pha một phin, nhỏ giọt 4–5 phút.</span><span class="sh-hp">{price_txt(by["h-ph"])}</span></figcaption></figure>
  </div>
- <div class="cta" style="margin:0"><a class="btn" href="{ZALO}" target="_blank" rel="noopener">Hỏi MeDili qua Zalo</a></div>
+ <div class="cta" style="margin:0"><a class="btn main" href="{by["h-cb"]["file"]}">Mua MeCold Brew</a><a class="btn" href="{by["h-ph"]["file"]}">Mua MePhin Coffee</a></div>
 </section>
 '''
 
 
 def shop_page(L):
-    ban = [x for x in L if x['st'] != 'sap']
+    ban = [x for x in L if x['st'] != 'sap' and not x.get('u')]   # dòng cà phê đang bán
     sap = [x for x in L if x['st'] == 'sap']
     ngu = [x for x in L if x['line'] == 'Ngũ Hành']
+    hop = [x for x in L if x.get('u')]   # Hộp & quà (11/12/2026)
     tabs = [('all', 'Tất cả', len(L)), ('ngu', 'Ngũ Hành', len(ngu)), ('phin', 'Pha phin', sum('phin' in x['brews'] for x in L)),
             ('may', 'Pha máy', sum('espresso' in x['brews'] for x in L)), ('robusta', 'Robusta', sum(x['line'] == 'Robusta' for x in L)),
             ('arabica', 'Arabica', sum(x['line'] == 'Arabica' for x in L)), ('blend', 'Blend', sum(x['line'] == 'Blend' for x in L)),
-            ('dac', 'Đặc sản', sum(x['tier'] == 'Specialty' or x['line'] == 'Đặc sản' for x in L)), ('sap', 'Sắp mở bán', len(sap))]
+            ('dac', 'Đặc sản', sum(x['tier'] == 'Specialty' or x['line'] == 'Đặc sản' for x in L)), ('hop', HOP_LINE, len(hop)), ('sap', 'Sắp mở bán', len(sap))]
     body = head('Cửa hàng MeDili', 'Cà phê rang mộc <em>từ Di Linh.</em>',
-                f'{len(ban)} dòng đang bán (gồm bộ Ngũ Hành túi 250 g) và {len(sap)} dòng sắp mở bán, dành cho pha phin, pha máy và pha thủ công. Chọn gói, thêm vào giỏ rồi gửi đơn. '
+                f'{len(ban)} dòng cà phê đang bán (gồm bộ Ngũ Hành túi 250 g) cho pha phin, pha máy và pha thủ công, {len(hop)} sản phẩm hộp và quà, '
+                f'cùng {len(sap)} dòng sắp mở bán. Chọn gói, thêm vào giỏ rồi gửi đơn. '
                 'MeDili xác nhận giá cuối và phí giao trước khi chốt đơn.',
                 '<a class="btn main" href="#ke">Xem kệ cà phê</a><a class="btn" href="tim-gu.html">Chưa biết chọn? Tìm gu</a>'
                 '<a class="btn" href="mua-hang.html">Mua cho quán: Phòng chọn mua</a>')
@@ -732,20 +804,20 @@ def shop_page(L):
   <label>Sơ chế <select id="sh-pk"><option value="">Tất cả</option><option value="natural">Natural</option><option value="honey">Honey</option><option value="washed">Washed</option><option value="lot">Theo lô</option></select></label>
   <label>Sắp xếp <select id="sh-sort"><option value="">Gợi ý MeDili</option><option value="pa">Giá thấp đến cao</option><option value="pd">Giá cao đến thấp</option><option value="n">Tên A đến Z</option></select></label>
   <button type="button" class="sh-clr" id="sh-clr" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Xóa lọc</button>
-  <p class="sh-n" id="sh-n" aria-live="polite">{len(L)} dòng cà phê</p>
+  <p class="sh-n" id="sh-n" aria-live="polite">{len(L)} sản phẩm</p>
  </div>
 </section>
 <div class="sh-grid" id="sh-grid">{"".join(card(x) for x in L)}</div>
 <p class="sh-empty" id="sh-empty" hidden>Không có dòng nào khớp. <button type="button" class="lnk" id="sh-reset">Xem tất cả</button></p>
-{hop_sec()}<section class="sh-info" aria-label="Mua hàng tại MeDili">
- <div class="box"><p class="eye">Giá và quy cách</p><p>Giá bán lẻ tính theo kg cà phê rang, chưa gồm 8% VAT và phí giao. Có các gói 250 g, 500 g, 1 kg và 5 kg. Từ 5 kg mỗi tháng có giá sỉ cấp 1, trên 20 kg có giá sỉ cấp 2. Bộ Ngũ Hành bán theo túi 250 g.</p></div>
+{hop_sec(L)}<section class="sh-info" aria-label="Mua hàng tại MeDili">
+ <div class="box"><p class="eye">Giá và quy cách</p><p>Giá bán lẻ tính theo kg cà phê rang, chưa gồm 8% VAT và phí giao. Có các gói 250 g, 500 g, 1 kg và 5 kg. Từ 5 kg mỗi tháng có giá sỉ cấp 1, trên 20 kg có giá sỉ cấp 2. Bộ Ngũ Hành bán theo túi 250 g. Hộp & quà tính giá theo hộp hoặc theo túi.</p></div>
  <div class="box"><p class="eye">Đặt hàng</p><p>Thêm vào giỏ, điền tên, số điện thoại, địa chỉ rồi gửi đơn qua Google Form, Zalo hoặc email. MeDili liên hệ lại để xác nhận giá cuối, phí giao và thời gian giao.</p></div>
  <div class="box"><p class="eye">Đổi trả</p><p>Đổi trả trong 7 ngày đối với lỗi sản xuất, lỗi đóng gói, hư hỏng khi vận chuyển hoặc giao sai loại. <a class="lnk" href="giao-hang.html">Giao hàng và đổi trả</a></p></div>
 </section>
 <dialog class="sh-dlg" id="sh-dlg" aria-labelledby="sh-dt"><div class="sh-dw" id="sh-dw"></div></dialog>
 '''
     return doc('cua-hang.html', 'Cửa hàng MeDili · Cà phê rang mộc Di Linh',
-               'Cửa hàng cà phê rang mộc MeDili: Robusta Di Linh, Arabica Cầu Đất, blend pha máy, Culi, Catimor. '
+               'Cửa hàng cà phê rang mộc MeDili: Robusta Di Linh, Arabica Cầu Đất, blend pha máy, Culi, Catimor, hộp MeCold Brew, MePhin Coffee, trà Cascara. '
                'Giá theo kg, giá sỉ từ 5 kg, gửi đơn qua Zalo, Google Form hoặc email.',
                body, css=CSS, js=js_head(L) + SHOP_JS + SHOP_PAGE_JS, wrap_cls='wrap pg')
 
@@ -767,6 +839,13 @@ def trust(keys=None):
 
 
 def _ld(x):
+    if x.get('u'):   # hộp & quà: giá mỗi hộp/túi
+        d = dict(**{'@context': 'https://schema.org', '@type': 'Product'}, name=x['n'], brand={'@type': 'Brand', 'name': 'MeDili'},
+                 description=f'{x["head"]}. {x["taste"]}.' + ('' if x['u']['lab'] == '1 túi' else f' {x["u"]["lab"]}.'), category=x['cat'], url=SITE + x['file'])
+        if x['u']['pu']:
+            d['offers'] = {'@type': 'Offer', 'priceCurrency': 'VND', 'price': x['u']['pu'], 'url': SITE + x['file'],
+                           'availability': 'https://schema.org/' + ('OutOfStock' if x['st'] == 'het' else 'InStock')}
+        return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     d = dict(**{'@context': 'https://schema.org', '@type': 'Product'}, name=x['n'], brand={'@type': 'Brand', 'name': 'MeDili'},
              description=f'{x["head"] + ". " if x["head"] else ""}{x["taste"]}. Pha: {", ".join(BREW[b] for b in x["brews"]).lower()}.',
              category='Cà phê rang', url=SITE + x['file'])
@@ -778,7 +857,65 @@ def _ld(x):
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 
+def unit_page(x, L):
+    """Trang sản phẩm Hộp & quà: quy cách cố định, giá theo hộp/túi, không hồ sơ vị, không chọn gói, độ xay (11/12/2026)."""
+    u = x['u']
+    one = u['lab'] == '1 túi'   # túi thơm: bán từng túi
+    pr = (f'<b>{fm(u["pu"])} {u["per2"]}</b><small>Giá mỗi {u["per"]}, chưa gồm 8% VAT và phí giao.</small>' if u['pu'] else
+          '<b>Liên hệ</b><small>MeDili báo giá khi nhận đơn.</small>')
+    dl = [('Quy cách', u['lab'] + (f', khối lượng tịnh {u["net"]} g' if u['net'] else ''))]
+    if x['mix']:
+        dl.append(('Phối trộn', x['mix']))
+    dl += [('Hương vị' if x['cf'] else 'Mô tả', x['taste']), ('Cách pha' if x['cf'] else 'Cách dùng', x['use'])]
+    if x['fit']:   # chị điền ở trang quản trị thì hiện
+        dl.append(('Phù hợp với', x['fit']))
+    tips = ''.join(f'<li>{esc(t)}</li>' for t in x['tips'])
+    more = ''
+    if tips or x['links']:
+        links = ''.join(f'<a class="btn" href="{h}">{esc(t)}</a>' for h, t in x['links'])
+        more = f'''<section class="p-sec">
+ <p class="eye">{'Pha cho ngon' if x['cf'] else 'Về sản phẩm'}</p>
+ {f'<div class="box"><ul class="pd-tips" style="margin:0">{tips}</ul></div>' if tips else ''}
+ {f'<div class="pd-brew">{links}</div>' if links else ''}
+</section>
+'''
+    rel = sorted((y for y in L if y['id'] != x['id']),
+                 key=lambda y: (not y.get('u'), y['st'] != 'ban', ORDER.index(y['id'])))[:4]
+    bar_btn = (f'<a class="btn main" href="{ZALO}" target="_blank" rel="noopener" tabindex="-1">Hỏi qua Zalo</a>' if x['st'] == 'het' else
+               f'<button type="button" class="btn main" tabindex="-1">{"Thêm vào giỏ" if x["st"] == "ban" else "Hỏi giá"}</button>')
+    bar = (f'<div class="pd-dock" id="pd-dock" aria-hidden="true"><div class="pd-dock-t"><div class="pd-dock-n">{esc(x["n"])}</div><div class="pd-dock-p">{price_txt(x)}</div></div>{bar_btn}</div>')
+    body = f'''{_ld(x)}
+<nav class="pd-bc" aria-label="Vị trí trang"><a href="./">Trang chủ</a>/<a href="cua-hang.html">Cửa hàng</a>/<a href="cua-hang.html?loai=hop">{HOP_LINE}</a>/<span aria-current="page">{esc(x['n'])}</span></nav>
+<section class="pd-top">
+ {fig(x)}
+ <div class="pd-info">
+  {badge_html(x)}<p class="eye">{esc(x['kline'])}</p>
+  <h1 class="pd-h">{esc(x['n'])}</h1>
+  {f'<p class="pd-tag">{esc(x["head"])}</p>' if x['head'] else ''}
+  <dl class="pd-dl">{"".join(f'<dt>{k}</dt><dd>{esc(v)}</dd>' for k, v in dl)}</dl>
+  <div class="pd-pr">{pr}</div>
+  <div id="pd-buy"><noscript><p>Đặt hàng qua Zalo {PHONE} hoặc email {EMAIL}.</p></noscript></div>
+  {trust()}
+ </div>
+</section>
+{bar}
+{more}{line_sec(x, L)}<section class="p-sec">
+ <p class="eye">Cùng kệ MeDili</p>
+ <h2 class="p-h2">Có thể bạn cũng thích.</h2>
+ <div class="pd-rel">{"".join(card(y) for y in rel)}</div>
+</section>
+'''
+    js = (js_head(L) + SHOP_JS +
+          "document.getElementById('pd-buy').innerHTML=buyHTML(byId[%s],'p');wireBuy(document.getElementById('pd-buy'));\n" % json.dumps(x['id']) +
+          REL_JS + BAR_JS)
+    desc = f'{x["n"]}: {x["head"]}. {x["taste"]}. ' + (f'{price_txt(x)}.' if one else f'{u["lab"]}, {price_txt(x)}.')
+    title = f'{x["n"]} · Cà phê MeDili' if x['cf'] else x['n'] if 'MeDili' in x['n'] else f'{x["n"]} · MeDili'
+    return doc(x['file'], title, desc, body, css=CSS, js=js, wrap_cls='wrap pg')
+
+
 def product_page(x, L):
+    if x.get('u'):
+        return unit_page(x, L)
     pr = (f'<b>{fm(x["p"][0] * 250)} đ/túi 250 g</b><small>Tương đương {fm(x["p"][0] * 1000)} đ/kg, chưa gồm 8% VAT và phí giao.</small>'
           if x['p'] and tui(x) else
           f'<b>{fm(x["p"][0] * 1000)} đ/kg</b><small>Giá lẻ, chưa gồm 8% VAT và phí giao.'
@@ -857,7 +994,7 @@ BAR_JS = r'''
 # nút trên thẻ "Cùng kệ" ở trang sản phẩm: thêm vào giỏ, xem nhanh thì mở trang dòng đó
 REL_JS = r'''
 document.querySelector('.pd-rel').addEventListener('click',e=>{const a=e.target.closest('[data-add]'),v=e.target.closest('[data-quick]');
- if(a){const x=byId[a.dataset.add];addCart(x.id,x.packs.includes(500)?500:x.packs[0],GR(x)[0],1)}if(v)location.href=byId[v.dataset.quick].file});
+ if(a){const x=byId[a.dataset.add];addCart(x.id,...pick(x),1)}if(v)location.href=byId[v.dataset.quick].file});
 '''
 
 

@@ -307,6 +307,62 @@
   "fit": "Người thích ly đậm mà thoáng, pha phin hoặc máy",
   "head": "Vững như núi, thoáng như mây"
  },
+ "h-cb": {
+  "ten": "MeCold Brew",
+  "nhom": "Hộp & quà",
+  "loai": "hop",
+  "dv": "hop",
+  "p": [
+   270
+  ],
+  "st": "ban",
+  "taste": "Socola đen, caramel, ngọt dịu, ít chua",
+  "use": "Một túi lọc pha 250 ml, ủ lạnh 12–16 giờ",
+  "fit": "",
+  "head": "Ủ lạnh qua đêm"
+ },
+ "h-ph": {
+  "ten": "MePhin Coffee",
+  "nhom": "Hộp & quà",
+  "loai": "hop",
+  "dv": "hop",
+  "p": [
+   230
+  ],
+  "st": "ban",
+  "taste": "Đậm, đắng dịu, hậu socola, thơm caramel",
+  "use": "Một gói pha một phin, nhỏ giọt 4–5 phút",
+  "fit": "",
+  "head": "Pha phin mỗi sáng"
+ },
+ "h-tt": {
+  "ten": "Túi thơm cà phê MeDili",
+  "nhom": "Hộp & quà",
+  "loai": "hop",
+  "dv": "tui",
+  "p": [
+   30
+  ],
+  "st": "ban",
+  "taste": "Túi thơm đựng hạt cà phê rang, treo trong xe hoặc đặt trong tủ áo",
+  "use": "Treo trong xe, đặt trong tủ áo",
+  "fit": "",
+  "head": "Hương cà phê rang cho xe và tủ áo"
+ },
+ "h-cas": {
+  "ten": "Trà Cascara",
+  "nhom": "Hộp & quà",
+  "loai": "hop",
+  "dv": "hop",
+  "p": [
+   250
+  ],
+  "st": "ban",
+  "taste": "Vỏ trái cà phê phơi khô, pha như trà",
+  "use": "Pha như trà",
+  "fit": "",
+  "head": "Trà từ vỏ trái cà phê"
+ },
  "frd": {
   "ten": "Fine Robusta Di Linh",
   "nhom": "Robusta",

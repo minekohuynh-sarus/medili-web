@@ -30,13 +30,14 @@
     const bad = (n, msg) => { const e = $(`[name=${n}]`, c); if (e) { e.setAttribute('aria-invalid', 'true'); e.focus() } throw new Error(name + ': ' + msg) };
     for (let i = 0; i < 3; i++) if (p[i] != null && (p[i] < 10000 || p[i] > 5000000)) bad('p' + i, 'giá cần từ 10.000 đến 5.000.000 đ.');
     if (loai === 'ngu') { if (p[0] == null) bad('p0', 'chị nhập giá túi 250 g.'); if (p[0] % 250) bad('p0', 'giá túi cần chia hết cho 250 đ.') }
+    else if (loai === 'hop') { if (p[0] == null) bad('p0', 'chị nhập giá.'); if (p[0] % 1000) bad('p0', 'giá cần tròn nghìn đồng (vd. 270.000).') }   // Hộp & quà (11/12/2026)
     else for (let i = 0; i < 3; i++) if (p[i] != null && p[i] % 1000) bad('p' + i, 'giá theo kg cần tròn nghìn đồng (vd. 285.000).');
     if (loai === 'core') for (let i = 0; i < 3; i++) if (p[i] == null) bad('p' + i, 'dòng này cần đủ giá lẻ và hai mức giá sỉ.');
     if (loai === 'le') {
       if (p[0] == null && (p[1] != null || p[2] != null)) bad('p0', 'có giá sỉ thì cần có giá lẻ.');
       if ((p[1] == null) !== (p[2] == null)) bad(p[1] == null ? 'p1' : 'p2', 'nhập cả hai mức giá sỉ, hoặc để trống cả hai.');
     }
-    if (loai !== 'ngu' && loai !== 'sap') {
+    if (loai !== 'ngu' && loai !== 'sap' && loai !== 'hop') {
       if (p[1] != null && p[1] > p[0]) bad('p1', 'giá sỉ 5–20 kg không cao hơn giá lẻ.');
       if (p[2] != null && p[1] != null && p[2] > p[1]) bad('p2', 'giá sỉ trên 20 kg không cao hơn giá sỉ 5–20 kg.');
     }

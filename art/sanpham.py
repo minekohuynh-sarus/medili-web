@@ -4,7 +4,8 @@
 # taste (hương vị), use (cách dùng), fit (phù hợp với), head (một câu giới thiệu).
 # ten, nhom, loai, dv chỉ để trang quản trị hiển thị và kiểm tra.
 # loai: core = 11 dòng có đủ 3 mức giá (Tìm gu, HORECA, Đồng hành cùng quán, trang chủ cần đủ giá); le = Blend MeDili, Catimor,
-# Culi (giá sỉ có thể để trống, giá lẻ để trống là liên hệ); ngu = Ngũ Hành (túi 250 g); sap = 6 dòng sắp mở bán.
+# Culi (giá sỉ có thể để trống, giá lẻ để trống là liên hệ); ngu = Ngũ Hành (túi 250 g); sap = 6 dòng sắp mở bán;
+# hop = Hộp & quà (11/12/2026): MeCold Brew, MePhin Coffee, túi thơm, Trà Cascara, p = [giá mỗi hộp hoặc túi, nghìn đồng], bắt buộc có giá.
 # Giá trị sai (chữ, số âm, thiếu giá ở dòng bắt buộc) thì bỏ qua, giữ giá trị trong mã, để web luôn dựng được.
 import json, os, re
 from kit import HERE
@@ -47,7 +48,7 @@ def price(loai, v, old):
         if isinstance(v, list) and len(v) == 3 and _n(v[0]) and ((v[1] is None and v[2] is None) or (_n(v[1]) and _n(v[2]))):
             return list(v)
         return old
-    if loai in ('ngu', 'sap'):
+    if loai in ('ngu', 'sap', 'hop'):
         if v is None and loai == 'sap':
             return None
         return [v[0]] if isinstance(v, list) and len(v) == 1 and _n(v[0]) else old
@@ -111,7 +112,7 @@ def catalog(x, loai):
     d = load().get(x['id'])
     if not isinstance(d, dict):
         return x
-    if loai in ('ngu', 'sap'):
+    if loai in ('ngu', 'sap', 'hop'):
         old = [x['p'][0]] if x['p'] else None
         p = price(loai, d.get('p', old), old)
         x['p'] = [p[0], None, None] if p else None

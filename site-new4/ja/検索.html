@@ -559,6 +559,12 @@ svg.pi .fi{fill:var(--accent);stroke:none}
 .sb-l i{font:600 .78rem/1.25 var(--body);font-style:normal;overflow-wrap:anywhere}
 .sb-l small{font:600 .6rem/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#8D4E22}
 .sb.big{max-width:320px}.sb.big .sb-l{padding:16px 10px 14px}.sb.big .sb-l b{font-size:1.7rem}.sb.big .sb-l i{font-size:1rem}.sb.big .sb-t{font-size:.72rem}
+/* hộp giấy (hộp & quà chưa có ảnh, 11/12/2026): thân chữ nhật, nắp gấp, không van, không mép hàn */
+.sb.sb-hop{clip-path:none;border-radius:5px;
+ background:linear-gradient(90deg,rgba(30,18,12,.2),rgba(30,18,12,0) 7%,rgba(255,243,214,.09) 12%,rgba(255,243,214,0) 24%,rgba(255,243,214,0) 80%,rgba(30,18,12,.12) 92%,rgba(30,18,12,.24)),
+  linear-gradient(160deg,color-mix(in srgb,var(--c) 82%,#FFF3D6) 0%,var(--c) 52%,color-mix(in srgb,var(--c) 82%,#1E120C) 100%)}
+.sb.sb-hop::before{height:10%;border-bottom:1px solid rgba(30,18,12,.25);background:linear-gradient(180deg,rgba(255,243,214,.18),rgba(255,243,214,0) 70%,rgba(30,18,12,.14))}
+.sb.sb-hop::after{display:none}
 /* thanh lọc */
 .sh-tool{display:grid;gap:12px;background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:14px 16px;position:sticky;top:calc(var(--mhh,57px) + 10px + env(safe-area-inset-top,0px));z-index:5;box-shadow:var(--sh1,none)}
 .sh-s{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:999px;padding:0 14px;background:var(--bg)}
@@ -616,6 +622,8 @@ svg.pi .fi{fill:var(--accent);stroke:none}
 .sh-hg img{display:block;width:100%;height:auto;border-radius:16px;background:var(--tint)}
 .sh-hg figcaption{display:grid;gap:3px;font-size:.88rem;line-height:1.45}
 .sh-hg figcaption b{font:800 1.12rem/1.2 var(--display);color:var(--ink)}
+.sh-hg figcaption b a{color:inherit;text-decoration:none}.sh-hg figcaption b a:hover{color:var(--accent)}
+.sh-hp{font:700 1rem var(--body);font-variant-numeric:tabular-nums;color:var(--accent)}
 @media (max-width:760px){.sh-hg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sh-hg .w{grid-column:1/-1}.sh-hg img{border-radius:12px}}
 .sh-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
 .sh-info p{margin:4px 0 0}
@@ -652,6 +660,8 @@ svg.pi .fi{fill:var(--accent);stroke:none}
 .pd-form legend{font:600 .88rem var(--body);margin-bottom:6px;padding:0}
 .pd-l{display:grid;gap:4px;font:600 .88rem var(--body)}
 .pd-l select{font:500 1rem var(--body);padding:9px 11px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink);max-width:320px}
+.pd-pk{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font:600 .88rem var(--body)}
+.pd-pk b{font:700 1rem var(--body);color:var(--ink)}
 .pd-q{display:flex;align-items:center;gap:12px;font:600 .88rem var(--body)}
 .pd-st{display:inline-flex;align-items:center;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
 .pd-st button{width:38px;height:38px;border:0;background:transparent;color:var(--ink);font:600 1.2rem/1 var(--body);cursor:pointer}

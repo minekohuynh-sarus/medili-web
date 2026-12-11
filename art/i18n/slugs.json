@@ -244,6 +244,16 @@
   "ja": "エスプレッソ用ロブスタ-スペシャルティ",
   "zh": "意式罗布斯塔-精品"
  },
+ "sp-mecold-brew.html": {
+  "en": "mecold-brew",
+  "ja": "MeCold-Brew-コールドブリュー",
+  "zh": "MeCold-Brew-冷萃咖啡"
+ },
+ "sp-mephin-coffee.html": {
+  "en": "mephin-coffee",
+  "ja": "MePhin-Coffee-フィンコーヒー",
+  "zh": "MePhin-Coffee-滴滤壶咖啡"
+ },
  "sp-ngu-hanh-may.html": {
   "en": "five-elements-cloud",
   "ja": "五行-雲",
@@ -293,6 +303,16 @@
   "en": "medili-signature",
   "ja": "MeDiliシグネチャー",
   "zh": "MeDili招牌"
+ },
+ "sp-tra-cascara.html": {
+  "en": "cascara-tea",
+  "ja": "カスカラティー",
+  "zh": "咖啡果皮茶"
+ },
+ "sp-tui-thom-ca-phe.html": {
+  "en": "coffee-scent-sachet",
+  "ja": "コーヒーの香りサシェ",
+  "zh": "咖啡香包"
  },
  "suc-khoe.html": {
   "en": "coffee-and-the-body",

@@ -130,7 +130,7 @@ NEW[thanhtoan.FILE] = thanhtoan.page()   # Thanh toán: mã VietQR chuyển kho�
 NEW[lenmentuthan.FILE] = lenmentuthan.page()   # Lên men tự thân trái cà phê: clip 3D trong mục Vùng trồng & sản xuất (25/11/2026)
 NEW[coxay.FILE] = coxay.page()   # Cỡ xay và định lượng: 7 cỡ xay, 23 cách pha, tiêu chuẩn đo độ mịn (06/12/2026)
 NEW[lich2027.FILE] = lich2027.page()   # Lịch MeDili 2027: tải bản in A1, xem ngày tốt xấu, bánh xe năm Đinh Mùi (11/12/2026)
-N_SHELF = sum(x['st'] != 'sap' for x in CATALOG)   # dòng đang bán (kể cả Ngũ Hành)
+N_SHELF = sum(x['st'] != 'sap' and not x.get('u') for x in CATALOG)   # dòng cà phê đang bán (kể cả Ngũ Hành, không tính Hộp & quà)
 
 # ---------- trang cũ: menu, chân trang, màu ----------
 OLD = ['gia-ca-phe.html', 'vuon.html', 'trai-ca-phe.html', 'len-men-men-bia.html', 'len-men-trai-cay.html', 'rang.html',

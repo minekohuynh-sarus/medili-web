@@ -79,7 +79,7 @@ function save_contact($in) {
 }
 
 // ---------------------------------------------------------------- sản phẩm và giá
-// Giá nhận vào bằng đồng (vd. 280000). Dữ liệu lưu nghìn đồng mỗi kg; Ngũ Hành nhận giá túi 250 g.
+// Giá nhận vào bằng đồng (vd. 280000). Dữ liệu lưu nghìn đồng mỗi kg; Ngũ Hành nhận giá túi 250 g; Hộp & quà (hop) lưu nghìn đồng mỗi hộp/túi.
 function price_in($v, $what) {
     if ($v === null || $v === '') return null;
     $n = (int)preg_replace('~\D~', '', (string)$v);
@@ -96,6 +96,12 @@ function product_input($id, $old, $in) {
         if (!$bag) throw new QtError("$name: chị nhập giá túi 250 g.");
         if ($bag % 250) throw new QtError("$name: giá túi cần chia hết cho 250 đ.");
         $o['p'] = array(intdiv($bag, 250));
+    } elseif ($loai === 'hop') {   // Hộp & quà (11/12/2026): một giá mỗi hộp hoặc túi, bắt buộc
+        $one = price_in(isset($in['p'][0]) ? $in['p'][0] : null, $name);
+        $what = $old['dv'] === 'tui' ? 'giá mỗi túi' : 'giá mỗi hộp';
+        if (!$one) throw new QtError("$name: chị nhập $what.");
+        if ($one % 1000) throw new QtError("$name: $what cần tròn nghìn đồng (vd. 270.000).");
+        $o['p'] = array(intdiv($one, 1000));
     } else {
         $p = array();
         foreach (array(0, 1, 2) as $i) {

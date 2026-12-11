@@ -325,6 +325,8 @@ render();
 def page(catalog):
     sp = []
     for x in catalog:
+        if x.get('u'):   # Hộp & quà (11/12/2026): không lên công thức theo gói kg
+            continue
         price = (f'{fm(x["p"][0] * 250)} đ/túi 250 g' if x['packs'] == [250] else f'{fm(x["p"][0] * 1000)} đ/kg') if x['p'] else 'Liên hệ'
         sp.append(dict(id=x['id'], n=x['n'], file=x['file'], col=x['col'], pk=x['pk'], rk=_rk(x['roast']), m=_method(x),
                        st=x['st'], price=price + {'sap': ' · sắp mở bán', 'het': ' · tạm hết hàng'}.get(x['st'], '')))
