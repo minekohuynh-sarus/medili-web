@@ -993,6 +993,8 @@ def localize(page, s, lang, tr, M=None):
     s = tr.html(s)
     # đường dẫn: trang con nằm trong /<lang>/
     s = re.sub(r'(\s(?:src|href|poster)=")assets/', r'\1../assets/', s)
+    # srcset: đổi mọi ảnh trong danh sách, không chỉ ảnh đầu (11/12/2026)
+    s = re.sub(r'(\ssrcset=")([^"]*)"', lambda m: m.group(1) + re.sub(r'(^|,\s*)assets/', r'\1../assets/', m.group(2)) + '"', s)
     s = re.sub(r'url\((["\']?)assets/', r'url(\1../assets/', s)
     s = re.sub(r"(['\"`])assets/", r'\1../assets/', s)
     s = s.replace("'gia-ca-phe.json'", "'../gia-ca-phe.json'").replace('"gia-ca-phe.json"', '"../gia-ca-phe.json"')

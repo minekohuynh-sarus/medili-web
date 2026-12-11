@@ -210,8 +210,12 @@ COLL = [
      f'Pha máy · <b>{fm(pr("b91"))}–{fm(pr("b55"))} đ/kg</b>'),
 ]
 COLL_HREF = ['cua-hang.html?q=classic', 'cua-hang.html?q=robusta%20premium', 'cua-hang.html?loai=arabica', 'cua-hang.html?loai=blend']
-coll = ''.join(f'<a class="box coll" href="{h}"><i class="bag" style="--c:{c}" aria-hidden="true"></i><span class="k">{k}</span><h3>{t}</h3>'
-               f'<p>{taste}.</p><p class="use">{use}</p><div class="ft">{ft}</div></a>' for h, (c, k, t, taste, use, ft) in zip(COLL_HREF, COLL))
+# ảnh cả dòng bao bì mới (chị Ngân 11/12/2026) thay hình túi nhỏ vẽ bằng CSS; màu cũ làm nền khi ảnh đang tải
+COLL_PH = ['dong-classic', 'dong-premium-robusta', 'dong-arabica-cau-dat', 'dong-blend']
+coll = ''.join(f'<a class="box coll" href="{h}"><img class="coll-ph" src="assets/{f}-s.jpg" srcset="assets/{f}-s.jpg 720w, assets/{f}.jpg 1440w" '
+               f'sizes="(max-width:640px) 84vw, (max-width:1100px) 46vw, 290px" width="720" height="480" alt="" loading="lazy" decoding="async" style="background:{c}">'
+               f'<span class="k">{k}</span><h3>{t}</h3>'
+               f'<p>{taste}.</p><p class="use">{use}</p><div class="ft">{ft}</div></a>' for h, f, (c, k, t, taste, use, ft) in zip(COLL_HREF, COLL_PH, COLL))
 
 BAND_MUA = anhvuon.band('bg-mua-vu', 'Trái cà phê chuyển màu dưới tán lá', 'Ảnh vườn MeDili', 'Mỗi mùa chín <em>là một câu chuyện.</em>',
                         f'Trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, rồi phơi và xay xát. Trọn mùa vụ trong {len(anhvuon.GAL)} tấm ảnh.',
@@ -328,9 +332,9 @@ HOME_CSS = '''
 .tick b{font:700 .95rem var(--mono)}.tick i{font-style:normal;color:var(--accent);font-weight:600;margin-left:auto}
 .tick:hover{border-color:var(--accent)}
 .coll{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink)}.coll p{margin:0}.coll .ft{margin-top:auto}
-.coll .bag{position:relative;display:block;width:34px;height:44px;margin-bottom:8px;border-radius:0 0 6px 6px;clip-path:polygon(8% 0,92% 0,100% 8%,100% 100%,0 100%,0 8%);background:linear-gradient(90deg,rgba(30,18,12,.22),rgba(30,18,12,0) 14%,rgba(30,18,12,0) 84%,rgba(30,18,12,.26)),linear-gradient(160deg,color-mix(in srgb,var(--c) 80%,#FFF3D6),var(--c) 55%,color-mix(in srgb,var(--c) 80%,#1E120C))}
-.coll .bag::before{content:"";position:absolute;left:0;right:0;top:0;height:10%;background:repeating-linear-gradient(90deg,rgba(255,243,214,.22) 0 1px,rgba(30,18,12,.12) 1px 2px)}
-.coll .bag::after{content:"";position:absolute;left:20%;right:20%;top:42%;height:32%;border-radius:2px;background:#FFF3D6;box-shadow:inset 0 0 0 1px rgba(141,78,34,.4)}
+.coll{overflow:hidden}.coll-ph{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:-18px -20px 10px;aspect-ratio:3/2;object-fit:cover;transition:transform .6s var(--ease,ease)}
+@media (hover:hover){.coll:hover .coll-ph{transform:scale(1.03)}}
+@media (prefers-reduced-motion:reduce){.coll-ph{transition:none!important;transform:none!important}}
 @media (min-width:821px){.phero .btn{padding:12px 22px;font-size:.98rem}}
 .coll .use{font-size:.88rem;color:var(--muted)}
 .coll:hover h3{color:var(--accent)}

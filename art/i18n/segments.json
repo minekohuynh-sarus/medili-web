@@ -26802,10 +26802,13 @@
 "cong-thuc-pha.html",
 "cua-hang.html",
 "sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
 "sp-may-blend-premium-5-5.html",
 "sp-may-blend-premium-7-3.html",
 "sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html"
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-specialty.html"
 ],
 "c": "Blend MeDili"
 },
@@ -26816,8 +26819,10 @@
 "cong-thuc-pha.html",
 "cua-hang.html",
 "phan-biet-ca-phe.html",
+"sp-blend-medili.html",
 "sp-catimor.html",
-"sp-culi.html"
+"sp-culi.html",
+"sp-may-robusta-specialty.html"
 ],
 "c": "Catimor"
 },
@@ -26829,8 +26834,10 @@
 "cua-hang.html",
 "nhan-xanh.html",
 "phan-biet-ca-phe.html",
+"sp-blend-medili.html",
 "sp-catimor.html",
-"sp-culi.html"
+"sp-culi.html",
+"sp-may-robusta-specialty.html"
 ],
 "c": "Culi"
 },
@@ -29284,23 +29291,6 @@
 ],
 "c": "26 dòng cà phê"
 },
-"8864c57fc": {
-"s": "<1>Classic</1><2><3>MeDili</3><4>Phin Robusta Classic</4><5>Di Linh</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html"
-],
-"c": "<span class=\"sb-t\">Classic</span><span class=\"sb-l\"><b>MeDili</b><i>Phin Robusta"
-},
 "5b2a8eb09": {
 "s": "Classic · Di Linh",
 "k": "h",
@@ -29440,23 +29430,6 @@
 ],
 "c": "Xem nhanh"
 },
-"7d4e3a3e4": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Phin Robusta Premium</4><5>Di Linh</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Phin Robusta"
-},
 "b48de94d8": {
 "s": "Premium · Di Linh",
 "k": "h",
@@ -29549,23 +29522,6 @@
 ],
 "c": "320.000 đ<small>/kg</small>"
 },
-"3aefd3c31": {
-"s": "<1>Classic</1><2><3>MeDili</3><4>Máy Robusta Classic</4><5>Di Linh</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-catimor.html",
-"sp-culi.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html"
-],
-"c": "<span class=\"sb-t\">Classic</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Robusta "
-},
 "4306293d2": {
 "s": "Đậm đà, đắng rõ, socola đen, hậu tròn",
 "k": "h",
@@ -29638,21 +29594,6 @@
 ],
 "c": "Máy espresso"
 },
-"a4ccee9e4": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Máy Robusta Premium</4><5>Di Linh</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-fine-robusta-di-linh.html",
-"sp-fine-robusta-honey-di-linh.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Robusta "
-},
 "5d75d490b": {
 "s": "Cân bằng, êm dịu, hương đường nâu và caramel",
 "k": "h",
@@ -29688,19 +29629,6 @@
 "sp-signature-coffee.html"
 ],
 "c": "Cân bằng, êm dịu, hương đường nâu và caramel"
-},
-"d7dfb55ee": {
-"s": "<1>Specialty</1><2><3>MeDili</3><4>Máy Robusta Specialty</4><5>Di Linh</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-may-robusta-classic.html",
-"sp-may-robusta-premium.html",
-"sp-may-robusta-specialty.html",
-"sp-phin-robusta-classic.html",
-"sp-phin-robusta-premium.html"
-],
-"c": "<span class=\"sb-t\">Specialty</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Robust"
 },
 "72d924706": {
 "s": "Specialty · Di Linh",
@@ -29779,19 +29707,6 @@
 ],
 "c": "550.000 đ<small>/kg</small>"
 },
-"3ee378ccf": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Phin Arabica Premium</4><5>Cầu Đất</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-arabica-cau-dat.html",
-"sp-arabica-natural-cau-dat.html",
-"sp-arabica-washed-cau-dat.html",
-"sp-may-arabica-premium.html",
-"sp-phin-arabica-premium.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Phin Arabica"
-},
 "3795c7fb4": {
 "s": "Premium · Cầu Đất",
 "k": "h",
@@ -29863,19 +29778,6 @@
 ],
 "c": "Socola, cam chanh, chua nhẹ, đắng vừa, ngọt hậu"
 },
-"4012ab4ba": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Máy Arabica Premium</4><5>Cầu Đất</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-arabica-cau-dat.html",
-"sp-arabica-natural-cau-dat.html",
-"sp-arabica-washed-cau-dat.html",
-"sp-may-arabica-premium.html",
-"sp-phin-arabica-premium.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Arabica "
-},
 "396ae5b8b": {
 "s": "Cam chanh thanh mát, trái cây khô, ngọt hậu caramel",
 "k": "h",
@@ -29928,20 +29830,6 @@
 "sp-signature-coffee.html"
 ],
 "c": "Máy espresso · Cold brew"
-},
-"df42e6c42": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Máy Blend 9:1</4><5>Di Linh · Cầu Đất</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-blend-medili.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-signature-coffee.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Blend 9:"
 },
 "28546fb27": {
 "s": "Premium · Di Linh · Cầu Đất",
@@ -30027,20 +29915,6 @@
 ],
 "c": "345.000 đ<small>/kg</small>"
 },
-"182a55f90": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Máy Blend 8:2</4><5>Di Linh · Cầu Đất</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-blend-medili.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-signature-coffee.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Blend 8:"
-},
 "5c19ab215": {
 "s": "Caramel, đường nâu, hậu ngọt, chua rất nhẹ",
 "k": "h",
@@ -30089,20 +29963,6 @@
 "sp-signature-coffee.html"
 ],
 "c": "365.000 đ<small>/kg</small>"
-},
-"1bd3c7377": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Máy Blend 7:3</4><5>Di Linh · Cầu Đất</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-blend-medili.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-signature-coffee.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Blend 7:"
 },
 "6f511f52b": {
 "s": "Cân bằng, caramel, trái cây khô, chua thanh nhẹ",
@@ -30153,20 +30013,6 @@
 ],
 "c": "389.000 đ<small>/kg</small>"
 },
-"791ee4993": {
-"s": "<1>Premium</1><2><3>MeDili</3><4>Máy Blend 5:5</4><5>Di Linh · Cầu Đất</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-blend-medili.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html",
-"sp-signature-coffee.html"
-],
-"c": "<span class=\"sb-t\">Premium</span><span class=\"sb-l\"><b>MeDili</b><i>Máy Blend 5:"
-},
 "0509b898a": {
 "s": "Cam chanh nhẹ, caramel, trái cây khô, thân vừa",
 "k": "h",
@@ -30215,19 +30061,6 @@
 "sp-signature-coffee.html"
 ],
 "c": "435.000 đ<small>/kg</small>"
-},
-"6a9c68d4a": {
-"s": "<1>Signature</1><2><3>MeDili</3><4>Blend MeDili</4><5>Di Linh · Cầu Đất</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-blend-medili.html",
-"sp-may-blend-premium-5-5.html",
-"sp-may-blend-premium-7-3.html",
-"sp-may-blend-premium-8-2.html",
-"sp-may-blend-premium-9-1.html"
-],
-"c": "<span class=\"sb-t\">Signature</span><span class=\"sb-l\"><b>MeDili</b><i>Blend MeDi"
 },
 "5a90e6e35": {
 "s": "Signature · Di Linh · Cầu Đất",
@@ -30332,16 +30165,6 @@
 ],
 "c": "400.000 đ<small>/kg</small>"
 },
-"1818002ee": {
-"s": "<1>Catimor</1><2><3>MeDili</3><4>Catimor</4><5>Lâm Đồng</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-catimor.html",
-"sp-culi.html"
-],
-"c": "<span class=\"sb-t\">Catimor</span><span class=\"sb-l\"><b>MeDili</b><i>Catimor</i><"
-},
 "3bdbdca01": {
 "s": "Catimor · Lâm Đồng",
 "k": "h",
@@ -30423,16 +30246,6 @@
 ],
 "c": "Phin · Máy espresso · Pha thủ công"
 },
-"33f28c5b7": {
-"s": "<1>Culi</1><2><3>MeDili</3><4>Culi</4><5>Lâm Đồng</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-catimor.html",
-"sp-culi.html"
-],
-"c": "<span class=\"sb-t\">Culi</span><span class=\"sb-l\"><b>MeDili</b><i>Culi</i><small>"
-},
 "f0f0ce835": {
 "s": "Culi · Lâm Đồng",
 "k": "h",
@@ -30513,20 +30326,6 @@
 ],
 "c": "350.000 đ<small>/kg</small>"
 },
-"41dcf48e8": {
-"s": "<1>Kim</1><2><3>MeDili</3><4>Sương</4><5>Mist</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html"
-],
-"c": "<span class=\"sb-t\">Kim</span><span class=\"sb-l\"><b>MeDili</b><i>Sương</i><small>"
-},
 "b12864109": {
 "s": "Ngũ Hành · Kim",
 "k": "h",
@@ -30574,20 +30373,6 @@
 "sp-ngu-hanh-suoi.html"
 ],
 "c": "112.500 đ<small>/túi 250 g</small>"
-},
-"3d918b52e": {
-"s": "<1>Mộc</1><2><3>MeDili</3><4>Rừng</4><5>Forest</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html"
-],
-"c": "<span class=\"sb-t\">Mộc</span><span class=\"sb-l\"><b>MeDili</b><i>Rừng</i><small>F"
 },
 "2fee672be": {
 "s": "Ngũ Hành · Mộc",
@@ -30673,20 +30458,6 @@
 ],
 "c": "87.500 đ<small>/túi 250 g</small>"
 },
-"76a2c7828": {
-"s": "<1>Thủy</1><2><3>MeDili</3><4>Suối</4><5>Stream</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html"
-],
-"c": "<span class=\"sb-t\">Thủy</span><span class=\"sb-l\"><b>MeDili</b><i>Suối</i><small>"
-},
 "afbd38c3a": {
 "s": "Ngũ Hành · Thủy",
 "k": "h",
@@ -30771,20 +30542,6 @@
 ],
 "c": "100.000 đ<small>/túi 250 g</small>"
 },
-"51dbb5e3c": {
-"s": "<1>Hỏa</1><2><3>MeDili</3><4>Nắng</4><5>Sunshine</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-ngu-hanh-may.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html"
-],
-"c": "<span class=\"sb-t\">Hỏa</span><span class=\"sb-l\"><b>MeDili</b><i>Nắng</i><small>S"
-},
 "484fa21b3": {
 "s": "Ngũ Hành · Hỏa",
 "k": "h",
@@ -30819,19 +30576,6 @@
 "sp-signature-coffee.html"
 ],
 "c": "Ngũ Hành · Hỏa"
-},
-"886112ce8": {
-"s": "<1>Thổ</1><2><3>MeDili</3><4>Núi</4><5>Mountain</5></2>",
-"k": "h",
-"f": [
-"cua-hang.html",
-"sp-ngu-hanh-nang.html",
-"sp-ngu-hanh-nui.html",
-"sp-ngu-hanh-rung.html",
-"sp-ngu-hanh-suoi.html",
-"sp-ngu-hanh-suong.html"
-],
-"c": "<span class=\"sb-t\">Thổ</span><span class=\"sb-l\"><b>MeDili</b><i>Núi</i><small>Mo"
 },
 "21feb81a0": {
 "s": "Ngũ Hành · Thổ",
@@ -31326,6 +31070,70 @@
 "cua-hang.html"
 ],
 "c": "Xem tất cả"
+},
+"986d8adee": {
+"s": "Bao bì mới · Hộp 20 gói × 25 g",
+"k": "h",
+"f": [
+"cua-hang.html"
+],
+"c": "Bao bì mới · Hộp 20 gói × 25 g"
+},
+"3448677fc": {
+"s": "MeCold Brew và MePhin Coffee, <1>pha gọn mỗi ngày.</1>",
+"k": "h",
+"f": [
+"cua-hang.html"
+],
+"c": "MeCold Brew và MePhin Coffee, <em>pha gọn mỗi ngày.</em>"
+},
+"ed869f512": {
+"s": "Hộp và gói MeCold Brew, MePhin Coffee",
+"k": "a",
+"f": [
+"cua-hang.html"
+],
+"c": ""
+},
+"3a611df33": {
+"s": "Hộp MeCold Brew 20 túi lọc",
+"k": "a",
+"f": [
+"cua-hang.html"
+],
+"c": ""
+},
+"63527033a": {
+"s": "<1>MeCold Brew</1><2>Cà phê ủ lạnh. Blend Robusta Honey và Arabica Cầu Đất. Socola đen, caramel, ngọt dịu, ít chua. Một túi lọc cho 250 ml, ủ lạnh 12–16 giờ.</2>",
+"k": "h",
+"f": [
+"cua-hang.html"
+],
+"c": "<b>MeCold Brew</b><span>Cà phê ủ lạnh. Blend Robusta Honey và Arabica Cầu Đất. S"
+},
+"ca0c176b5": {
+"s": "Hộp MePhin Coffee 20 gói",
+"k": "a",
+"f": [
+"cua-hang.html"
+],
+"c": ""
+},
+"502a9d1ca": {
+"s": "<1>MePhin Coffee</1><2>Cà phê phin. Robusta Di Linh và Arabica Cầu Đất. Đậm, đắng dịu, hậu socola, thơm caramel. Một gói pha một phin, nhỏ giọt 4–5 phút.</2>",
+"k": "h",
+"f": [
+"cua-hang.html"
+],
+"c": "<b>MePhin Coffee</b><span>Cà phê phin. Robusta Di Linh và Arabica Cầu Đất. Đậm, "
+},
+"7168e7a1e": {
+"s": "Hỏi MeDili qua Zalo",
+"k": "h",
+"f": [
+"cua-hang.html"
+],
+"c": "Hỏi MeDili qua Zalo"
 },
 "b80f1b030": {
 "s": "Mua hàng tại MeDili",
@@ -39354,13 +39162,13 @@
 ],
 "c": "Bốn nhóm cà phê rang mộc của MeDili. Mỗi nhóm có loại pha phin, loại pha máy và "
 },
-"218506ce5": {
-"s": "<1></1><2>Classic · Natural</2>",
+"95171bfa9": {
+"s": "<1/><2>Classic · Natural</2>",
 "k": "h",
 "f": [
 "index.html"
 ],
-"c": "<i class=\"bag\" style=\"--c:#6B4226\" aria-hidden=\"true\"></i><span class=\"k\">Classi"
+"c": "<img class=\"coll-ph\" src=\"assets/dong-classic-s.jpg\" srcset=\"assets/dong-classic"
 },
 "870fe7ee8": {
 "s": "Robusta Classic",
@@ -39378,13 +39186,13 @@
 ],
 "c": "Phin và máy · từ <b>280.000 đ/kg</b>"
 },
-"1fcb827e6": {
-"s": "<1></1><2>Premium · Honey, Washed</2>",
+"b8986353d": {
+"s": "<1/><2>Premium · Honey, Washed</2>",
 "k": "h",
 "f": [
 "index.html"
 ],
-"c": "<i class=\"bag\" style=\"--c:#A23B24\" aria-hidden=\"true\"></i><span class=\"k\">Premiu"
+"c": "<img class=\"coll-ph\" src=\"assets/dong-premium-robusta-s.jpg\" srcset=\"assets/dong"
 },
 "faa87f11e": {
 "s": "Robusta Premium",
@@ -39402,13 +39210,13 @@
 ],
 "c": "Phin và máy · từ <b>320.000 đ/kg</b>"
 },
-"85ab9c2f4": {
-"s": "<1></1><2>Premium · Cầu Đất</2>",
+"5dfd7d35a": {
+"s": "<1/><2>Premium · Cầu Đất</2>",
 "k": "h",
 "f": [
 "index.html"
 ],
-"c": "<i class=\"bag\" style=\"--c:#B5832F\" aria-hidden=\"true\"></i><span class=\"k\">Premiu"
+"c": "<img class=\"coll-ph\" src=\"assets/dong-arabica-cau-dat-s.jpg\" srcset=\"assets/dong"
 },
 "3892c9f5c": {
 "s": "Arabica Premium",
@@ -39426,13 +39234,13 @@
 ],
 "c": "Phin và máy · <b>550.000 đ/kg</b>"
 },
-"54a58dfcb": {
-"s": "<1></1><2>Premium · Robusta, Arabica</2>",
+"58656e822": {
+"s": "<1/><2>Premium · Robusta, Arabica</2>",
 "k": "h",
 "f": [
 "index.html"
 ],
-"c": "<i class=\"bag\" style=\"--c:#8A5A32\" aria-hidden=\"true\"></i><span class=\"k\">Premiu"
+"c": "<img class=\"coll-ph\" src=\"assets/dong-blend-s.jpg\" srcset=\"assets/dong-blend-s.j"
 },
 "6c4a93f92": {
 "s": "Blend 9:1 đến 5:5",
@@ -62186,6 +61994,95 @@
 ],
 "c": "<a class=\"btn main\" href=\"cong-thuc-pha.html?sp=bm\">Công thức pha cho dòng này</"
 },
+"ef9260509": {
+"s": "Bao bì MeDili",
+"k": "h",
+"f": [
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html"
+],
+"c": "Bao bì MeDili"
+},
+"eef72d9b9": {
+"s": "Một nhà, <1>nhiều gu.</1>",
+"k": "h",
+"f": [
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html"
+],
+"c": "Một nhà, <em>nhiều gu.</em>"
+},
+"02cc516eb": {
+"s": "Bao bì MeDili: Máy Robusta Specialty, Blend MeDili, Catimor, Culi",
+"k": "a",
+"f": [
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-may-robusta-specialty.html"
+],
+"c": ""
+},
+"066d1af33": {
+"s": "Trong ảnh",
+"k": "h",
+"f": [
+"sp-blend-medili.html",
+"sp-catimor.html",
+"sp-culi.html",
+"sp-may-arabica-premium.html",
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html",
+"sp-may-robusta-classic.html",
+"sp-may-robusta-premium.html",
+"sp-may-robusta-specialty.html",
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html",
+"sp-phin-arabica-premium.html",
+"sp-phin-robusta-classic.html",
+"sp-phin-robusta-premium.html"
+],
+"c": "Trong ảnh"
+},
 "28a26804b": {
 "s": "Catimor MeDili: Giống Arabica lai, dễ uống, phù hợp với cao nguyên Việt Nam. Định hướng: chua dịu, caramel, trái cây nhẹ. Pha phin, máy espresso, pha thủ công. 400.000 đ/kg.",
 "k": "a",
@@ -62584,6 +62481,15 @@
 ],
 "c": "<a class=\"btn main\" href=\"cong-thuc-pha.html?sp=ma\">Công thức pha cho dòng này</"
 },
+"6be9c4cce": {
+"s": "Bao bì MeDili: Phin Arabica Premium, Máy Arabica Premium",
+"k": "a",
+"f": [
+"sp-may-arabica-premium.html",
+"sp-phin-arabica-premium.html"
+],
+"c": ""
+},
 "a5f906378": {
 "s": "Máy Blend 5:5 MeDili: Thanh thoát, thơm hương, vẫn đủ thân. Cam chanh nhẹ, caramel, trái cây khô, thân vừa. Pha máy espresso, cold brew. 435.000 đ/kg.",
 "k": "a",
@@ -62668,6 +62574,17 @@
 "sp-may-blend-premium-5-5.html"
 ],
 "c": "Quán lớn, khách sạn."
+},
+"356aaeb9f": {
+"s": "Bao bì MeDili: Máy Blend 9:1, Máy Blend 8:2, Máy Blend 7:3, Máy Blend 5:5",
+"k": "a",
+"f": [
+"sp-may-blend-premium-5-5.html",
+"sp-may-blend-premium-7-3.html",
+"sp-may-blend-premium-8-2.html",
+"sp-may-blend-premium-9-1.html"
+],
+"c": ""
 },
 "df7cb4ea8": {
 "s": "Máy Blend 7:3 MeDili: Cân bằng giữa thân dày và hương thơm. Cân bằng, caramel, trái cây khô, chua thanh nhẹ. Pha máy espresso. 389.000 đ/kg.",
@@ -63026,6 +62943,15 @@
 ],
 "c": "Quán nhỏ có máy."
 },
+"1358a4b3b": {
+"s": "Bao bì MeDili: Phin Robusta Classic, Máy Robusta Classic",
+"k": "a",
+"f": [
+"sp-may-robusta-classic.html",
+"sp-phin-robusta-classic.html"
+],
+"c": ""
+},
 "295db952e": {
 "s": "Máy Robusta Premium MeDili: Đậm đà, ngọt hương caramel, êm vị cho espresso. Cân bằng, êm dịu, hương đường nâu và caramel. Pha máy espresso. 320.000 đ/kg.",
 "k": "a",
@@ -63082,6 +63008,15 @@
 "sp-may-robusta-premium.html"
 ],
 "c": "Quán vừa muốn nổi bật Robusta."
+},
+"97f64d109": {
+"s": "Bao bì MeDili: Phin Robusta Premium, Máy Robusta Premium",
+"k": "a",
+"f": [
+"sp-may-robusta-premium.html",
+"sp-phin-robusta-premium.html"
+],
+"c": ""
 },
 "686460751": {
 "s": "Máy Robusta Specialty MeDili: Xác nhận theo từng lô. Pha máy espresso, pha thủ công. 550.000 đ/kg.",
@@ -63337,6 +63272,18 @@
 "sp-phin-robusta-premium.html"
 ],
 "c": "<a class=\"btn main\" href=\"cong-thuc-pha.html?sp=ng-nang\">Công thức pha cho dòng "
+},
+"d371513ae": {
+"s": "Bao bì MeDili: Sương, Rừng, Suối, Nắng, Núi",
+"k": "a",
+"f": [
+"sp-ngu-hanh-nang.html",
+"sp-ngu-hanh-nui.html",
+"sp-ngu-hanh-rung.html",
+"sp-ngu-hanh-suoi.html",
+"sp-ngu-hanh-suong.html"
+],
+"c": ""
 },
 "d1e4fca98": {
 "s": "Núi MeDili: Đậm, đắng rõ, cho buổi sáng tỉnh táo. Đậm đà, đắng rõ, hậu tròn, socola đen. Pha phin. 100.000 đ/túi 250 g.",

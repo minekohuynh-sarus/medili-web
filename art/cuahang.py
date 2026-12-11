@@ -179,6 +179,9 @@ def products(P):
         x.setdefault('grinds', None)
         x['slug'] = slug
         x['file'] = f'sp-{slug}.html'
+        ph = os.path.exists(os.path.join(OUT, 'assets', f'sp-{slug}.jpg'))
+        x['ph'] = f'assets/sp-{slug}' if ph else ''          # ảnh phối cảnh bao bì mới (11/12/2026)
+        x['img'] = f'assets/sp-{slug}-t.jpg' if ph else ''   # ảnh nhỏ trong giỏ hàng
         sanpham.catalog(x, 'ngu' if i in NGU else 'sap' if i in NEW6 else 'core' if i in sanpham.TG_ID else 'le')   # trang quản trị (27/11/2026)
         out.append(x)
     assert len(out) == len(ORDER) and len({x['file'] for x in out}) == len(ORDER)
@@ -206,8 +209,44 @@ def price_html(x):
 
 def bag(x, cls=''):
     # .sbw bọc ngoài để đổ bóng theo đúng dáng túi (bóng đặt trên .sb thì bị clip-path cắt mất)
+    if x['ph']:   # có ảnh phối cảnh bao bì: thẻ ở Cửa hàng, Xem nhanh (chép nguyên .sbw), Cùng kệ
+        return (f'<div class="sbw sph" aria-hidden="true"><img src="{x["ph"]}-s.jpg" srcset="{x["ph"]}-s.jpg 480w, {x["ph"]}.jpg 960w" '
+                f'sizes="(max-width:560px) 50vw, 300px" width="480" height="600" alt="" loading="lazy" decoding="async"></div>')
     return (f'<div class="sbw" aria-hidden="true"><div class="sb {cls}" style="--c:{x["col"]}"><span class="sb-t">{esc(x["badge"])}</span>'
             f'<span class="sb-l"><b>MeDili</b><i>{esc(x["n"])}</i><small>{esc(x["sub"])}</small></span></div></div>')
+
+
+def fig(x):
+    """Ảnh lớn trang sản phẩm: ảnh phối cảnh bao bì nếu có, không thì túi vẽ bằng CSS."""
+    if not x['ph']:
+        return f'<div class="pd-fig">{bag(x, "big")}</div>'
+    return (f'<div class="pd-fig ph"><img src="{x["ph"]}.jpg" srcset="{x["ph"]}-s.jpg 480w, {x["ph"]}.jpg 960w" '
+            f'sizes="(max-width:760px) 94vw, 470px" width="960" height="1200" alt="{esc(x["n"])}" fetchpriority="high" decoding="async"></div>')
+
+
+# Ảnh cả dòng bao bì mới (chị Ngân 11/12/2026): assets/dong-<khóa>.jpg, các dòng có trong ảnh theo thứ tự từ trái sang phải.
+LINE_PH = [('classic', ['pc', 'mc']), ('premium-robusta', ['pp', 'mp']), ('arabica-cau-dat', ['pa', 'ma']),
+           ('blend', ['b91', 'b82', 'b73', 'b55']), ('dac-san', ['ms', 'bm', 'cat', 'cul']),
+           ('ngu-hanh', ['ng-suong', 'ng-rung', 'ng-suoi', 'ng-nang', 'ng-nui'])]
+
+
+def line_sec(x, L):
+    """Trang sản phẩm: ảnh cả dòng có túi của dòng này, kèm link tới các dòng cùng ảnh."""
+    k = next((k for k, ids in LINE_PH if x['id'] in ids), None)
+    if not k or not os.path.exists(os.path.join(OUT, 'assets', f'dong-{k}.jpg')):
+        return ''
+    by = {y['id']: y for y in L}
+    ids = dict(LINE_PH)[k]
+    alt = 'Bao bì MeDili: ' + ', '.join(by[i]['n'] for i in ids)
+    li = ''.join(f'<li><b aria-current="page">{esc(by[i]["n"])}</b></li>' if i == x['id'] else
+                 f'<li><a href="{by[i]["file"]}">{esc(by[i]["n"])}</a></li>' for i in ids)
+    return f'''<section class="p-sec">
+ <p class="eye">Bao bì MeDili</p>
+ <h2 class="p-h2">Một nhà, <em>nhiều gu.</em></h2>
+ <figure class="pd-lf"><img src="assets/dong-{k}-s.jpg" srcset="assets/dong-{k}-s.jpg 720w, assets/dong-{k}.jpg 1440w" sizes="(max-width:900px) 94vw, 860px" width="1440" height="960" alt="{esc(alt)}" loading="lazy" decoding="async">
+  <figcaption><span class="pd-lk">Trong ảnh</span><ul>{li}</ul></figcaption></figure>
+</section>
+'''
 
 
 def badge_html(x):
@@ -218,7 +257,7 @@ def badge_html(x):
 def card(x):
     badge = badge_html(x)
     add = 'Thêm vào giỏ' if x['st'] == 'ban' else 'Hỏi giá'
-    return (f'<article class="sh-card" data-id="{x["id"]}"><a class="sh-img" href="{x["file"]}" tabindex="-1" aria-hidden="true">{bag(x)}</a>'
+    return (f'<article class="sh-card" data-id="{x["id"]}"><a class="sh-img{" ph" if x["ph"] else ""}" href="{x["file"]}" tabindex="-1" aria-hidden="true">{bag(x)}</a>'
             f'<div class="sh-b">{badge}<p class="sh-k">{esc(x["kline"])}</p>'
             f'<h3 class="sh-h"><a href="{x["file"]}">{esc(x["n"])}</a></h3>'
             f'<p class="sh-t">{esc(x["taste"])}</p><p class="sh-u">{" · ".join(BREW[b] for b in x["brews"])}</p>'
@@ -230,7 +269,7 @@ def card(x):
 
 def jsdata(L):
     keep = ('id', 'n', 'file', 'tier', 'line', 'kind', 'brews', 'pk', 'p', 'st', 'packs', 'col', 'taste', 'use', 'fit', 'head', 'oshort', 'bars', 'note',
-            'kline', 'grinds')
+            'kline', 'grinds', 'img')
     return json.dumps([{k: x[k] for k in keep} for x in L], ensure_ascii=False, separators=(',', ':'))
 
 
@@ -293,8 +332,14 @@ CSS = r'''
 .sh-card:has(.sh-h a:focus-visible){outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:2px}
 .sh-h a:focus-visible{outline:none}
 .sh-card[hidden]{display:none}
-.sh-img{display:block;background:radial-gradient(120% 95% at 50% 28%,color-mix(in srgb,var(--tint) 35%,var(--panel)) 0%,var(--tint) 72%);padding:22px 18px 18px;text-decoration:none;color:inherit}
+.sh-img{display:grid;align-content:center;aspect-ratio:4/5;background:radial-gradient(120% 95% at 50% 28%,color-mix(in srgb,var(--tint) 35%,var(--panel)) 0%,var(--tint) 72%);padding:22px 18px 18px;text-decoration:none;color:inherit}
 .sh-img .sb{max-width:150px}
+/* ảnh phối cảnh bao bì (11/12/2026): ảnh 4:5 phủ kín khung thẻ, bỏ bóng đổ dáng túi */
+.sh-img.ph{display:block;padding:0;overflow:hidden;background:var(--tint)}
+.sbw.sph{filter:none}
+.sph img{display:block;width:100%;height:auto;transition:transform .6s var(--ease,ease)}
+@media (hover:hover){.sh-card:hover .sbw.sph{transform:none}.sh-card:hover .sph img{transform:scale(1.035)}}
+@media (prefers-reduced-motion:reduce){.sph img{transition:none!important;transform:none!important}}
 .sh-b{display:flex;flex-direction:column;gap:5px;padding:12px 14px 14px;min-width:0}
 .sh-bd{align-self:flex-start;font:700 .66rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:var(--tint);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 8px}
 .sh-k{margin:0;font:600 .7rem/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
@@ -309,6 +354,12 @@ CSS = r'''
 .sh-a .btn{flex:1 1 auto;text-align:center;justify-content:center}
 .sh-empty{text-align:center;color:var(--muted);margin:10px 0}
 .sh-empty button{background:none;border:0;font:inherit;cursor:pointer;padding:0}
+.sh-hg{display:grid;grid-template-columns:1.5fr .8fr .8fr;gap:14px;align-items:start}
+.sh-hg figure{margin:0;display:grid;gap:8px}
+.sh-hg img{display:block;width:100%;height:auto;border-radius:16px;background:var(--tint)}
+.sh-hg figcaption{display:grid;gap:3px;font-size:.88rem;line-height:1.45}
+.sh-hg figcaption b{font:800 1.12rem/1.2 var(--display);color:var(--ink)}
+@media (max-width:760px){.sh-hg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sh-hg .w{grid-column:1/-1}.sh-hg img{border-radius:12px}}
 .sh-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
 .sh-info p{margin:4px 0 0}
 @media (max-width:560px){.sh-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sh-img{padding:12px 10px 8px}.sh-b{padding:10px 10px 12px}
@@ -319,7 +370,8 @@ CSS = r'''
 .sh-dlg::backdrop{background:rgba(30,18,12,.55)}
 .sh-dw{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px;padding:22px;position:relative}
 .sh-x{position:absolute;z-index:3;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--panel);color:var(--ink);font:500 1.3rem/1 var(--body);cursor:pointer}
-@media (max-width:620px){.sh-dw{grid-template-columns:minmax(0,1fr);padding:18px}.sh-dw .sb{max-width:150px}}
+.sh-dw .sph img{border-radius:14px;background:var(--tint)}
+@media (max-width:620px){.sh-dw{grid-template-columns:minmax(0,1fr);padding:18px}.sh-dw .sb{max-width:150px}.sh-dw .sph{max-width:240px;margin:0 auto}}
 .sh-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:80;background:var(--ink);color:var(--panel);border-radius:999px;padding:10px 18px;font:500 .9rem var(--body);box-shadow:0 10px 26px rgba(30,18,12,.3);max-width:calc(100vw - 24px)}
 .sh-toast a{color:inherit;font-weight:700}
 /* trang sản phẩm */
@@ -391,10 +443,21 @@ CSS = r'''
 .pd-brew{display:flex;flex-wrap:wrap;gap:8px}
 .pd-rel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 @media (max-width:980px){.pd-rel{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.pd-top{grid-template-columns:minmax(0,1fr);gap:18px}.pd-fig{position:static;padding:22px}.pd-fig .sb{max-width:210px}.pd-two{grid-template-columns:minmax(0,1fr)}}
+.pd-fig.ph{padding:0;overflow:hidden;background:var(--tint)}
+.pd-fig.ph img{display:block;width:100%;height:auto}
+.pd-lf{margin:4px 0 0;display:grid;gap:10px;max-width:860px}
+.pd-lf img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 100%;border-radius:18px;background:var(--tint)}
+.pd-lf figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:.92rem}
+.pd-lk{font:600 .7rem/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.pd-lf ul{display:flex;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.pd-lf li:not(:last-child)::after{content:"·";margin:0 8px;color:var(--muted)}
+.pd-lf a{color:var(--ink)}.pd-lf b{font-weight:700}
+@media (max-width:760px){.pd-top{grid-template-columns:minmax(0,1fr);gap:18px}.pd-fig{position:static;padding:22px}.pd-fig .sb{max-width:210px}.pd-two{grid-template-columns:minmax(0,1fr)}
+ .pd-fig.ph{width:100%;max-width:460px;margin-inline:auto}.pd-lf img{border-radius:14px}}
 /* giỏ hàng */
 .ct-wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px;align-items:start}
 .ct-list{display:grid;gap:10px}
+.ct-ph{display:block;width:44px;height:55px;object-fit:cover;border-radius:6px;background:var(--tint)}
 .ct-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:6px 12px;align-items:center;background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:12px}
 /* túi nhỏ trong giỏ: cùng màu, mép hàn và nhãn kem như túi ở Cửa hàng */
 .ct-sw{position:relative;width:44px;height:54px;border-radius:0 0 6px 6px;clip-path:polygon(8% 0,92% 0,100% 7%,100% 100%,0 100%,0 7%);background:linear-gradient(90deg,rgba(30,18,12,.22),rgba(30,18,12,0) 14%,rgba(30,18,12,0) 84%,rgba(30,18,12,.26)),linear-gradient(160deg,color-mix(in srgb,var(--c) 80%,#FFF3D6),var(--c) 55%,color-mix(in srgb,var(--c) 80%,#1E120C))}
@@ -431,7 +494,7 @@ CSS = r'''
 #ct-go{width:100%;font-size:1rem;padding:13px 16px}
 #ct-go:disabled{opacity:.6;cursor:progress}
 @media (max-width:900px){.ct-wrap{grid-template-columns:minmax(0,1fr)}.ct-side{position:static}}
-@media (max-width:420px){.ct-row{grid-template-columns:36px minmax(0,1fr)}.ct-sw{width:36px;height:44px}.ct-r{grid-column:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}}
+@media (max-width:420px){.ct-row{grid-template-columns:36px minmax(0,1fr)}.ct-sw{width:36px;height:44px}.ct-ph{width:36px;height:45px}.ct-r{grid-column:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}}
 /* tìm kiếm */
 .sr-box{display:grid;gap:10px}
 .sr-chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -549,7 +612,7 @@ CART_JS = r'''
   if(v.dc.value.trim())L.push('Giao đến: '+v.dc.value.trim());L.push('Mua cho: '+v.ai.value);if(v.gc.value.trim())L.push('Ghi chú: '+v.gc.value.trim());
   return L.join('\n')}
  function render(){const r=calc();$('ct-has').hidden=!r.c.length;$('ct-none').hidden=!!r.c.length;
-  box.innerHTML=r.rows.map(({it,x,v},i)=>`<div class="ct-row" data-i="${i}"><i class="ct-sw" style="--c:${x.col}" aria-hidden="true"></i>
+  box.innerHTML=r.rows.map(({it,x,v},i)=>`<div class="ct-row" data-i="${i}">${x.img?`<img class="ct-ph" src="${x.img}" width="44" height="55" alt="" decoding="async">`:`<i class="ct-sw" style="--c:${x.col}" aria-hidden="true"></i>`}
   <div class="ct-n"><a href="${x.file}">${esc(x.n)}</a><small>${esc(x.kline)} · ${x.p?(tuiJ(x)?fmt(x.p[0]*250)+' đ/túi 250 g':fmt(unitP(x,r.tier)*1000)+' đ/kg'+(r.tier&&x.p[1]?' (sỉ)':'')):'Liên hệ'}${x.st==='het'?' · Tạm hết hàng':''}</small>
   <select aria-label="Quy cách" data-k="w">${x.packs.map(w=>`<option value="${w}"${w===it.w?' selected':''}>${wlab(w)}</option>`).join('')}</select><select aria-label="Độ xay" data-k="g">${GR(x).map(g=>`<option${g===it.g?' selected':''}>${g}</option>`).join('')}</select></div>
   <div class="ct-r"><div class="pd-st"><button type="button" data-d="-1" aria-label="Bớt một">−</button><output>${it.q}</output><button type="button" data-d="1" aria-label="Thêm một">+</button></div>
@@ -626,6 +689,28 @@ SEARCH_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="1
 
 
 # ---------------- trang ----------------
+# Hộp 20 gói MeCold Brew, MePhin Coffee (bao bì chị Ngân duyệt, file in 10/12/2026): chưa có trang sản phẩm, chưa có giá trên web.
+# Chữ lấy đúng theo bao bì. Không ghi tình trạng bán, khách hỏi qua Zalo.
+def hop_sec():
+    if not all(os.path.exists(os.path.join(OUT, 'assets', f + '.jpg')) for f in ('dong-hop-20-goi', 'hop-mecold-brew', 'hop-mephin-coffee')):
+        return ''
+    im = lambda f, w, h, sz, alt: (f'<img src="assets/{f}-s.jpg" srcset="assets/{f}-s.jpg {w // 2}w, assets/{f}.jpg {w}w" sizes="{sz}" '
+                                   f'width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">')
+    return f'''<section class="p-sec sh-hop" aria-labelledby="hop-h">
+ <p class="eye">Bao bì mới · Hộp 20 gói × 25 g</p>
+ <h2 class="p-h2" id="hop-h">MeCold Brew và MePhin Coffee, <em>pha gọn mỗi ngày.</em></h2>
+ <div class="sh-hg">
+  <figure class="w">{im('dong-hop-20-goi', 1440, 960, '(max-width:760px) 94vw, 540px', 'Hộp và gói MeCold Brew, MePhin Coffee')}</figure>
+  <figure>{im('hop-mecold-brew', 960, 1200, '(max-width:760px) 46vw, 290px', 'Hộp MeCold Brew 20 túi lọc')}
+   <figcaption><b>MeCold Brew</b><span>Cà phê ủ lạnh. Blend Robusta Honey và Arabica Cầu Đất. Socola đen, caramel, ngọt dịu, ít chua. Một túi lọc cho 250 ml, ủ lạnh 12–16 giờ.</span></figcaption></figure>
+  <figure>{im('hop-mephin-coffee', 960, 1200, '(max-width:760px) 46vw, 290px', 'Hộp MePhin Coffee 20 gói')}
+   <figcaption><b>MePhin Coffee</b><span>Cà phê phin. Robusta Di Linh và Arabica Cầu Đất. Đậm, đắng dịu, hậu socola, thơm caramel. Một gói pha một phin, nhỏ giọt 4–5 phút.</span></figcaption></figure>
+ </div>
+ <div class="cta" style="margin:0"><a class="btn" href="{ZALO}" target="_blank" rel="noopener">Hỏi MeDili qua Zalo</a></div>
+</section>
+'''
+
+
 def shop_page(L):
     ban = [x for x in L if x['st'] != 'sap']
     sap = [x for x in L if x['st'] == 'sap']
@@ -652,7 +737,7 @@ def shop_page(L):
 </section>
 <div class="sh-grid" id="sh-grid">{"".join(card(x) for x in L)}</div>
 <p class="sh-empty" id="sh-empty" hidden>Không có dòng nào khớp. <button type="button" class="lnk" id="sh-reset">Xem tất cả</button></p>
-<section class="sh-info" aria-label="Mua hàng tại MeDili">
+{hop_sec()}<section class="sh-info" aria-label="Mua hàng tại MeDili">
  <div class="box"><p class="eye">Giá và quy cách</p><p>Giá bán lẻ tính theo kg cà phê rang, chưa gồm 8% VAT và phí giao. Có các gói 250 g, 500 g, 1 kg và 5 kg. Từ 5 kg mỗi tháng có giá sỉ cấp 1, trên 20 kg có giá sỉ cấp 2. Bộ Ngũ Hành bán theo túi 250 g.</p></div>
  <div class="box"><p class="eye">Đặt hàng</p><p>Thêm vào giỏ, điền tên, số điện thoại, địa chỉ rồi gửi đơn qua Google Form, Zalo hoặc email. MeDili liên hệ lại để xác nhận giá cuối, phí giao và thời gian giao.</p></div>
  <div class="box"><p class="eye">Đổi trả</p><p>Đổi trả trong 7 ngày đối với lỗi sản xuất, lỗi đóng gói, hư hỏng khi vận chuyển hoặc giao sai loại. <a class="lnk" href="giao-hang.html">Giao hàng và đổi trả</a></p></div>
@@ -717,7 +802,7 @@ def product_page(x, L):
     body = f'''{_ld(x)}
 <nav class="pd-bc" aria-label="Vị trí trang"><a href="./">Trang chủ</a>/<a href="cua-hang.html">Cửa hàng</a>/<span aria-current="page">{esc(x['n'])}</span></nav>
 <section class="pd-top">
- <div class="pd-fig">{bag(x, 'big')}</div>
+ {fig(x)}
  <div class="pd-info">
   {badge}<p class="eye">{esc(x['kline'])}{' · Túi 250 g' if tui(x) else ' · ' + esc(x['line']) if x['line'] not in x['kline'] else ''}</p>
   <h1 class="pd-h">{esc(x['n'])}{f' <span class="pd-en">{esc(x["sub"])}</span>' if ngu else ''}</h1>
@@ -744,7 +829,7 @@ def product_page(x, L):
  <p class="eye">Pha cho ngon</p>
  <div class="pd-brew">{"".join(brew_links)}</div>
 </section>
-<section class="p-sec">
+{line_sec(x, L)}<section class="p-sec">
  <p class="eye">Cùng kệ MeDili</p>
  <h2 class="p-h2">Có thể bạn cũng thích.</h2>
  <div class="pd-rel">{"".join(card(y) for y in rel)}</div>
