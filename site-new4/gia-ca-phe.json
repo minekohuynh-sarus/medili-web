@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T13:44:00+07:00",
+ "updated": "2026-12-12T19:50:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -908,6 +908,36 @@
     {
      "name": "Dân tộc & Phát triển (VietNamNet)",
      "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "time": "19:50",
+   "vn": {
+    "lamdong": 69000,
+    "daklak": 69800,
+    "gialai": 69700,
+    "daknong": 70000
+   },
+   "world": {
+    "robusta": 2647,
+    "robustaChg": -96,
+    "robustaPct": -3.5,
+    "robustaTerm": "03/2027",
+    "arabica": 273.1,
+    "arabicaChg": -2.45,
+    "arabicaPct": -0.89,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "VietNamNet (Dân tộc & Phát triển)",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    },
+    {
+     "name": "C&C Coffee",
+     "url": "https://caphecc.com/gia-ca-phe-hom-nay-moi-nhat-ngay-12-12-2026/"
     }
    ]
   }
