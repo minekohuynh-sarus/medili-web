@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12T19:50:00+07:00",
+ "updated": "2026-12-14T13:38:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -938,6 +938,36 @@
     {
      "name": "C&C Coffee",
      "url": "https://caphecc.com/gia-ca-phe-hom-nay-moi-nhat-ngay-12-12-2026/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "vn": {
+    "lamdong": 69300,
+    "daklak": 70000,
+    "gialai": 70000,
+    "daknong": 70200
+   },
+   "time": "13:38",
+   "world": {
+    "robusta": 2647,
+    "robustaChg": -96,
+    "robustaPct": -3.5,
+    "robustaTerm": "03/2027",
+    "arabica": 273.1,
+    "arabicaChg": -2.45,
+    "arabicaPct": -0.89,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
     }
    ]
   }
