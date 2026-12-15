@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T13:38:00+07:00",
+ "updated": "2026-12-15T13:44:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -970,9 +970,50 @@
      "url": "https://baolamdong.vn/gia-ca-phe/"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 69200,
+    "daklak": 69800,
+    "gialai": 69800,
+    "daknong": 70000
+   },
+   "world": {
+    "robusta": 2629,
+    "robustaChg": -18,
+    "robustaPct": -0.68,
+    "robustaTerm": "03/2027",
+    "arabica": 270.7,
+    "arabicaChg": -2.4,
+    "arabicaPct": -0.88,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe"
+    }
+   ]
   }
  ],
  "fresh": [
+  {
+   "date": "2026-12-15",
+   "low": 12000,
+   "high": 13000,
+   "place": "Lâm Hà, Lâm Đồng",
+   "note": "12.000–13.000 đ/kg theo lời nông dân xã Phúc Thọ, Lâm Hà",
+   "src": {
+    "name": "Dân Trí",
+    "url": "https://dantri.com.vn/lao-dong-viec-lam/nong-dan-lam-dong-hoi-ha-thu-hoach-ca-phe-ky-vong-thang-lon-de-an-tet-20261214163905075.htm"
+   }
+  },
   {
    "date": "2026-11-18",
    "low": 16500,
