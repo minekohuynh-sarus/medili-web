@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T13:44:00+07:00",
+ "updated": "2026-12-16T13:45:06+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -998,6 +998,36 @@
     {
      "name": "Báo Lâm Đồng",
      "url": "https://baolamdong.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:45",
+   "vn": {
+    "lamdong": 69300,
+    "daklak": 70000,
+    "gialai": 70000,
+    "daknong": 70000
+   },
+   "world": {
+    "robusta": 2654,
+    "robustaChg": 25,
+    "robustaPct": 0.95,
+    "robustaTerm": "03/2027",
+    "arabica": 272.7,
+    "arabicaChg": 2.0,
+    "arabicaPct": 0.74,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-16-12-lay-lai-sac-xanh-gia-gao-xuat-khau-tang-cao-giua-vu-thu-hoach-viet-nam-se-chi-hon-1-ty-usd-nhap-rau-qua-my-482169.html"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-16122026-gia-ca-phe-the-gioi-dong-loat-tang-trong-nuoc-giam-nhe-156796.html"
     }
    ]
   }
