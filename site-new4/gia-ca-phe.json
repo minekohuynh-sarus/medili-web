@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T13:45:06+07:00",
+ "updated": "2026-12-17T13:44:54+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -1028,6 +1028,36 @@
     {
      "name": "Doanh nghiệp Hội nhập",
      "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-16122026-gia-ca-phe-the-gioi-dong-loat-tang-trong-nuoc-giam-nhe-156796.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 70200,
+    "daklak": 70800,
+    "gialai": 70800,
+    "daknong": 71000
+   },
+   "world": {
+    "robusta": 2690,
+    "robustaChg": 36,
+    "robustaPct": 1.36,
+    "robustaTerm": "03/2027",
+    "arabica": 272.5,
+    "arabicaChg": -0.2,
+    "arabicaPct": -0.07,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-17-12-co-the-thiet-lap-mat-bang-gia-cao-hon-gia-tieu-giam-thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-482573.html"
+    },
+    {
+     "name": "Giacaphe.com",
+     "url": "https://giacaphe.com/gia-ca-phe-noi-dia/"
     }
    ]
   }
