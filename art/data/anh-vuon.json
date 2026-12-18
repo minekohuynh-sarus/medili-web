@@ -41,6 +41,22 @@
    ]
   },
   {
+   "ma": "gian",
+   "ten": "Phơi giàn",
+   "h2": "Phơi <em>trên giàn cao.</em>",
+   "lead": "Sau khi ủ, cà phê Honey được rải mỏng trên giàn phơi cao trong nhà phơi, đảo liên tục suốt 20–25 ngày đến khi hạt còn khoảng 12% độ ẩm. Trái phơi nguyên quả (Natural) cũng được phơi trên giàn để khô đều.",
+   "links": [
+    [
+     "len-men-tu-than.html",
+     "Lên men tự thân trái cà phê"
+    ],
+    [
+     "sp-fine-robusta-honey-di-linh.html",
+     "Robusta Honey Di Linh"
+    ]
+   ]
+  },
+  {
    "ma": "phoi",
    "ten": "Phơi & xay",
    "h2": "Phơi <em>và xay xát.</em>",
@@ -454,6 +470,156 @@
    "y": 0.5,
    "alt": "Hai thành viên đội MeDili mặc áo MeDili giơ ngón cái giữa những cây cà phê trĩu trái",
    "cap": "Đội MeDili giữa vườn vào mùa."
+  },
+  {
+   "nhom": "vuon",
+   "ten": "vuon-cay-triu-trai",
+   "nguon": "dot5/DSC04851.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Cây cà phê trĩu những chùm trái xanh, vàng và đỏ trong vườn MeDili",
+   "cap": "Cây cà phê trĩu trái vào mùa."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-nia-trai-chin",
+   "nguon": "dot5/DSC04857.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người hái mặc áo MeDili bưng nia đầy trái cà phê chín đỏ bên cành trĩu trái",
+   "cap": "Nia trái chín vừa hái."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-voc-trai-vao-nia",
+   "nguon": "dot5/DSC04898.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Đôi tay vốc trái cà phê chín đỏ đổ vào nia giữa vườn",
+   "cap": "Vốc trái chín vào nia."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-nia-va-canh",
+   "nguon": "dot5/DSC04901.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Nia đầy trái cà phê chín đỏ, trên có một nhánh còn nguyên chùm trái, nền lá xanh",
+   "cap": "Nia đầy trái chín giữa hàng cà phê."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-gui-sau-lung",
+   "nguon": "dot5/DSC04907.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Lưng áo in logo MeDili và chiếc gùi đan đựng trái cà phê chín",
+   "cap": "Gùi trái chín sau lưng người hái."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-giua-hang",
+   "nguon": "dot5/DSC04913.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người hái đội mũ, đeo gùi, đứng giữa hàng cà phê trĩu trái",
+   "cap": "Hái giữa hàng cà phê."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-gui-chum-chin",
+   "nguon": "dot5/DSC04933.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người hái ôm gùi đan đầy trái cà phê chín, một nhánh còn chùm trái vắt ngang miệng gùi",
+   "cap": "Gùi đầy trái chín, cả chùm trên nhánh."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-nha-phoi",
+   "nguon": "dot5/DSC04949.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Bên trong nhà phơi mái trong suốt, các giàn phơi cao trải đầy cà phê",
+   "cap": "Nhà phơi với những giàn phơi cao."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-honey-rai",
+   "nguon": "dot5/DSC04955.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Một giàn phơi dài phủ lớp cà phê Honey màu cam nâu",
+   "cap": "Cà phê Honey rải mỏng trên giàn."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-honey-tren-tay",
+   "nguon": "dot5/DSC04944.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Bàn tay vốc nắm hạt cà phê Honey còn lớp nhớt trên giàn phơi",
+   "cap": "Hạt Honey còn giữ lớp nhớt."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-honey-can-canh",
+   "nguon": "dot5/DSC04948.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Cận cảnh hạt cà phê Honey phủ lớp nhớt nằm trên lưới giàn phơi",
+   "cap": "Cận cảnh hạt Honey trên lưới."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-natural",
+   "nguon": "dot5/DSC04978.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Giàn phơi dài trải kín trái cà phê phơi nguyên quả màu nâu đỏ",
+   "cap": "Giàn phơi trái nguyên quả (Natural)."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-natural-tren-tay",
+   "nguon": "dot5/DSC04964.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Bàn tay vốc trái cà phê phơi nguyên quả đã ngả nâu đỏ",
+   "cap": "Trái Natural đã sẫm màu trên giàn."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-dao-trai",
+   "nguon": "dot5/DSC04966.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Đôi tay đảo lớp trái cà phê đang phơi trên giàn",
+   "cap": "Đảo trái cho khô đều."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-nhieu-tang",
+   "nguon": "dot5/DSC04998.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Nhiều dãy giàn phơi cà phê dưới mái che trong suốt",
+   "cap": "Nhiều dãy giàn phơi dưới mái che."
   }
  ],
  "vung_trong": [

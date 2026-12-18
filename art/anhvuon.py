@@ -15,6 +15,9 @@ D = lambda p: p            # đường dẫn trong thư mục ảnh Drive đã t
 # Ảnh đợt 4 (02/12/2026, thư mục Drive "ẢNH CHỌN LỌC", nguồn dot4/): Cành cà phê (bản chỉnh màu của IMG_0582), Hái cà, Rổ cà phê, Team,
 # 20261114_110244 (thay ảnh 110252 cùng cảnh). Không dùng lại IMG_0638: chị Ngân đã xóa khỏi web ngày 27/11/2026. Các ảnh 0582, 0585, 0612, 0614
 # đã có từ đợt 3; ảnh vuon-chum-do-xen (IMG_0582 gốc) ẩn khỏi thư viện vì trùng bản chỉnh vuon-chin-mong. IMG_0586 là cùng chùm trái, không đăng thêm.
+# Ảnh đợt 5 (18/12/2026, thư mục Drive "HÌNH ẢNH" của chị Nhi, 280 ảnh RAW Sony A7C II chụp 13/12/2026, nguồn dot5/): chị Ngân nhờ lọc ảnh đẹp theo quy trình
+# vườn, hái, sơ chế, làm sáng rồi đóng logo. Chọn 15 ảnh: 1 vườn, 6 hái, 8 phơi giàn (nhóm mới "gian"); lấy ảnh JPEG cỡ đầy đủ nhúng trong file ARW,
+# nâng vùng tối, giữ màu thật. Không dùng ảnh rõ mặt người, ảnh người nữ đội mũ MeDili (DSC04751-4753) và ảnh chụp bao bì sản phẩm. Đợt này không có ảnh ủ.
 DATA = os.path.join(HERE, 'data', 'anh-vuon.json')
 _J = json.load(open(DATA, encoding='utf8'))
 GROUPS = [(g['ma'], g['ten'], g['h2'], g['lead'], [tuple(l) for l in g['links']]) for g in _J['nhom']]
@@ -277,10 +280,11 @@ def counts():
 def page():
     n = counts()
     nav = ''.join(f'<a href="#{g}">{t} <small>{n[g]}</small></a>' for g, t, *_ in GROUPS if n[g])
+    dry = 'phơi trên giàn cao và sân phơi, xay xát' if n.get('gian') else 'phơi và xay xát'   # nhóm Phơi giàn (đợt 5, 18/12/2026)
     top = hero('bg-anh-vuon-2', 'Những chùm cà phê chín đỏ mọng trên cành, nền lá xanh',
                f'<p class="eye">Ảnh vườn MeDili · {len(GAL)} ảnh</p><h1>Từ cành chín <em>đến sân phơi.</em></h1>'
-               + ('<p class="sub">Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, phơi và xay xát, rồi pha cà phê giữa đồi. Bấm vào ảnh để xem lớn.</p>'
-                  if n.get('doi') else '<p class="sub">Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, rồi phơi và xay xát. Bấm vào ảnh để xem lớn.</p>') +
+               + (f'<p class="sub">Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, {dry}, rồi pha cà phê giữa đồi. Bấm vào ảnh để xem lớn.</p>'
+                  if n.get('doi') else f'<p class="sub">Mùa vụ cà phê qua từng tấm ảnh: trái chín trên cành, bàn tay hái, máy cày chở bao rời vườn, rồi {dry}. Bấm vào ảnh để xem lớn.</p>') +
                f'<nav class="ph-nav" aria-label="Nhóm ảnh">{nav}</nav>', cls='phero ph-s')
     body = ''
     for k, (g, t, h2, lead, links) in enumerate([x for x in GROUPS if n[x[0]]], 1):
@@ -295,5 +299,5 @@ def page():
              f'<div class="cta"><a class="btn main" href="{ZALO}" target="_blank" rel="noopener">Nhắn Zalo MeDili</a><a class="btn" href="vung-trong.html">Vùng trồng Di Linh</a><a class="btn" href="cua-hang.html">Chọn cà phê</a></div></div></section>')
     dlg = lb_dialog()
     return doc(FILE, 'Ảnh vườn MeDili',
-               'Ảnh mùa vụ cà phê của MeDili: vườn vào mùa, hái bằng tay, máy cày chở bao rời vườn, phơi và xay xát' + (', pha cà phê giữa đồi.' if n.get('doi') else '.'),
+               f'Ảnh mùa vụ cà phê của MeDili: vườn vào mùa, hái bằng tay, máy cày chở bao rời vườn, {dry}' + (', pha cà phê giữa đồi.' if n.get('doi') else '.'),
                body + dlg, css=PHOTO_CSS + GAL_CSS, js=GAL_JS, wrap_cls='wrap av', hero=top)
