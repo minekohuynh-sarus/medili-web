@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T13:38:00+07:00",
+ "updated": "2026-12-19T13:38:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -1088,6 +1088,40 @@
     {
      "name": "Báo Lâm Đồng",
      "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 71800,
+    "daklak": 72300,
+    "gialai": 72300,
+    "daknong": 72500
+   },
+   "world": {
+    "robusta": 2779,
+    "robustaChg": 47,
+    "robustaPct": 1.72,
+    "robustaTerm": "03/2027",
+    "arabica": 286.3,
+    "arabicaChg": 7.2,
+    "arabicaPct": 2.58,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-19-12-dong-loat-but-pha-thong-tin-du-cung-bi-ap-dao-thuong-vien-my-thong-qua-du-luat-nong-nghiep-tri-gia-1-400-ty-usd-483357.html"
+    },
+    {
+     "name": "Báo VTC News",
+     "url": "https://baomoi.com/gia-ca-phe-hom-nay-truc-tuyen-19-12-2026-tang-len-71-800-72-500-dong-kg-c56796605.epi"
+    },
+    {
+     "name": "Thể thao 247",
+     "url": "https://thethao247.vn/395-gia-ca-phe-hom-nay-19-12-bon-vung-vuot-hoac-giu-moc-71000-c123-d452171.html"
     }
    ]
   }
