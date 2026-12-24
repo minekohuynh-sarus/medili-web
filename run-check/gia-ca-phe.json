@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T19:38:00+07:00",
+ "updated": "2026-12-24T13:38:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -165,23 +165,13 @@
   },
   {
    "date": "2026-11-11",
+   "time": "13:37",
    "vn": {
     "lamdong": 83800,
     "daklak": 84300,
     "gialai": 84000,
     "daknong": 84000
    },
-   "src": [
-    {
-     "name": "Báo Lâm Đồng",
-     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
-    },
-    {
-     "name": "VietNamNet",
-     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
-    }
-   ],
-   "time": "13:37",
    "world": {
     "robusta": 3267,
     "robustaChg": -3,
@@ -191,15 +181,6 @@
     "arabicaChg": -4.4,
     "arabicaPct": -1.62,
     "arabicaTerm": "03/2027"
-   }
-  },
-  {
-   "date": "2026-11-12",
-   "vn": {
-    "lamdong": 83200,
-    "daklak": 83700,
-    "gialai": 83700,
-    "daknong": 83800
    },
    "src": [
     {
@@ -210,8 +191,17 @@
      "name": "VietNamNet",
      "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
     }
-   ],
+   ]
+  },
+  {
+   "date": "2026-11-12",
    "time": "12:37",
+   "vn": {
+    "lamdong": 83200,
+    "daklak": 83700,
+    "gialai": 83700,
+    "daknong": 83800
+   },
    "world": {
     "robusta": 3240,
     "robustaChg": -10,
@@ -221,15 +211,6 @@
     "arabicaChg": -1.8,
     "arabicaPct": -0.68,
     "arabicaTerm": "03/2027"
-   }
-  },
-  {
-   "date": "2026-11-13",
-   "vn": {
-    "lamdong": 82300,
-    "daklak": 83000,
-    "gialai": 82800,
-    "daknong": 83000
    },
    "src": [
     {
@@ -240,8 +221,17 @@
      "name": "VietNamNet",
      "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
     }
-   ],
+   ]
+  },
+  {
+   "date": "2026-11-13",
    "time": "13:37",
+   "vn": {
+    "lamdong": 82300,
+    "daklak": 83000,
+    "gialai": 82800,
+    "daknong": 83000
+   },
    "world": {
     "robusta": 3207,
     "robustaChg": -38,
@@ -251,7 +241,17 @@
     "arabicaChg": 9.9,
     "arabicaPct": 3.74,
     "arabicaTerm": "03/2027"
-   }
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
   },
   {
    "date": "2026-11-14",
@@ -285,11 +285,22 @@
   },
   {
    "date": "2026-11-16",
+   "time": "18:37",
    "vn": {
     "lamdong": 81300,
     "daklak": 82000,
     "gialai": 81800,
     "daknong": 82000
+   },
+   "world": {
+    "robusta": 3176,
+    "robustaChg": -20,
+    "robustaPct": -0.63,
+    "robustaTerm": "01/2027",
+    "arabica": 276.4,
+    "arabicaChg": 2.9,
+    "arabicaPct": 1.06,
+    "arabicaTerm": "03/2027"
    },
    "src": [
     {
@@ -300,21 +311,11 @@
      "name": "VietNamNet",
      "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
     }
-   ],
-   "time": "18:37",
-   "world": {
-    "robusta": 3176,
-    "robustaChg": -20,
-    "robustaPct": -0.63,
-    "robustaTerm": "01/2027",
-    "arabica": 276.4,
-    "arabicaChg": 2.9,
-    "arabicaPct": 1.06,
-    "arabicaTerm": "03/2027"
-   }
+   ]
   },
   {
    "date": "2026-11-17",
+   "time": "22:51",
    "vn": {
     "lamdong": 79300,
     "daklak": 80000,
@@ -340,8 +341,7 @@
      "name": "VietNamNet",
      "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
     }
-   ],
-   "time": "22:51"
+   ]
   },
   {
    "date": "2026-11-18",
@@ -365,6 +365,7 @@
   },
   {
    "date": "2026-11-19",
+   "time": "13:38",
    "vn": {
     "lamdong": 74200,
     "daklak": 74800,
@@ -381,7 +382,6 @@
     "arabicaPct": -2.11,
     "arabicaTerm": "03/2027"
    },
-   "time": "13:38",
    "src": [
     {
      "name": "Báo Lâm Đồng",
@@ -429,13 +429,13 @@
   },
   {
    "date": "2026-11-21",
+   "time": "19:38",
    "vn": {
     "lamdong": 71200,
     "daklak": 71800,
     "gialai": 71800,
     "daknong": 72000
    },
-   "time": "19:38",
    "world": {
     "robusta": 2881,
     "robustaChg": -97,
@@ -465,13 +465,13 @@
   },
   {
    "date": "2026-11-24",
+   "time": "13:38",
    "vn": {
     "lamdong": 70500,
     "daklak": 71000,
     "gialai": 71000,
     "daknong": 71300
    },
-   "time": "13:38",
    "world": {
     "robusta": 2854,
     "robustaChg": null,
@@ -491,13 +491,13 @@
   },
   {
    "date": "2026-11-25",
+   "time": "13:42",
    "vn": {
     "lamdong": 69500,
     "daklak": 70000,
     "gialai": 70000,
     "daknong": 70300
    },
-   "time": "13:42",
    "world": {
     "robusta": 2813,
     "robustaChg": -41,
@@ -577,13 +577,13 @@
   },
   {
    "date": "2026-11-28",
+   "time": "13:45",
    "vn": {
     "lamdong": 72000,
     "daklak": 72700,
     "gialai": 72700,
     "daknong": 73000
    },
-   "time": "13:45",
    "world": {
     "robusta": 2946,
     "robustaChg": 89,
@@ -607,13 +607,13 @@
   },
   {
    "date": "2026-11-30",
+   "time": "19:42",
    "vn": {
     "lamdong": 72800,
     "daklak": 73700,
     "gialai": 73700,
     "daknong": 74000
    },
-   "time": "19:42",
    "world": {
     "robusta": 2976,
     "robustaChg": 30,
@@ -671,13 +671,13 @@
   },
   {
    "date": "2026-12-02",
+   "time": "13:46",
    "vn": {
     "lamdong": 72300,
     "daklak": 73400,
     "gialai": 73400,
     "daknong": 73500
    },
-   "time": "13:46",
    "world": {
     "robusta": 2894,
     "robustaChg": -43,
@@ -774,16 +774,6 @@
     "gialai": 73600,
     "daknong": 74000
    },
-   "src": [
-    {
-     "name": "Báo Lâm Đồng",
-     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
-    },
-    {
-     "name": "Báo Thế giới và Việt Nam",
-     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-7-12-tang-manh-phien-dau-tuan-thi-truong-giang-co-giu-gia-eu-thao-luan-co-che-do-bo-trung-phat-nga-478169.html"
-    }
-   ],
    "world": {
     "robusta": 2804,
     "robustaChg": -68,
@@ -793,7 +783,17 @@
     "arabicaChg": -1.8,
     "arabicaPct": -0.67,
     "arabicaTerm": "03/2027"
-   }
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-7-12-tang-manh-phien-dau-tuan-thi-truong-giang-co-giu-gia-eu-thao-luan-co-che-do-bo-trung-phat-nga-478169.html"
+    }
+   ]
   },
   {
    "date": "2026-12-08",
@@ -943,13 +943,13 @@
   },
   {
    "date": "2026-12-14",
+   "time": "13:38",
    "vn": {
     "lamdong": 69300,
     "daklak": 70000,
     "gialai": 70000,
     "daknong": 70200
    },
-   "time": "13:38",
    "world": {
     "robusta": 2647,
     "robustaChg": -96,
@@ -1201,6 +1201,32 @@
     {
      "name": "Báo Lâm Đồng",
      "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 73600,
+    "daklak": 74200,
+    "gialai": 74000,
+    "daknong": 74300
+   },
+   "world": {
+    "robusta": 2857,
+    "robustaChg": 17,
+    "robustaPct": 0.6,
+    "robustaTerm": "03/2027",
+    "arabica": 295.45,
+    "arabicaChg": 15.05,
+    "arabicaPct": 5.37,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe"
     }
    ]
   }
