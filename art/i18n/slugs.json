@@ -349,6 +349,11 @@
   "ja": "気候変動でコーヒーはおいしくなくなり-安くなるかもしれない-0312",
   "zh": "气候变化可能让咖啡变得不那么好喝-也更便宜-0312"
  },
+ "tin-tuc-bieu-do-kiem-soat-pha-che-ca-phe-tds-va-ty-le-chiet-xuat-2312.html": {
+  "en": "coffee-brewing-chart-2312",
+  "ja": "コーヒー抽出チャート-2312",
+  "zh": "咖啡冲煮图表-2312"
+ },
  "tin-tuc-bon-lan-song-ca-phe-va-ly-ca-phe-viet-nam-0512.html": {
   "en": "the-four-waves-of-coffee-0512",
   "ja": "コーヒーの4つの波-0512",
@@ -374,6 +379,11 @@
   "ja": "フルーティーな発酵コーヒーがラテの一杯へ-0112",
   "zh": "果香发酵咖啡走进拿铁杯-0112"
  },
+ "tin-tuc-ca-phe-nhan-tang-7-phien-lien-tiep-lay-lai-moc-74000-dong-2412.html": {
+  "en": "green-coffee-rises-for-7-straight-sessions-regaining-the-2412",
+  "ja": "生豆価格が7営業日連続で上昇-74000-VNDの水準を回復-2412",
+  "zh": "生豆价格连涨7个交易日-重回74000-VND关口-2412"
+ },
  "tin-tuc-caffeine-trong-ca-phe-va-nghien-cuu-sa-sut-tri-nho-2711.html": {
   "en": "caffeine-in-coffee-and-a-43-year-study-on-memory-2711",
   "ja": "コーヒーのカフェインと-記憶力に関する43年間の研究-2711",
@@ -384,6 +394,11 @@
   "ja": "コーヒー収穫の最盛期-2711",
   "zh": "咖啡采收高峰-2711"
  },
+ "tin-tuc-carbonic-maceration-len-men-nguyen-trai-trong-khi-co2-2412.html": {
+  "en": "carbonic-maceration-whole-cherry-fermentation-in-co2-2412",
+  "ja": "カーボニックマセレーション-2412",
+  "zh": "二氧化碳浸渍法-2412"
+ },
  "tin-tuc-cham-diem-ca-phe-dac-san-80-diem-va-he-thong-cva-1512.html": {
   "en": "scoring-specialty-coffee-1512",
   "ja": "スペシャルティコーヒーの採点-1512",
@@ -393,6 +408,11 @@
   "en": "how-much-caffeine-is-in-cold-brew-3011",
   "ja": "コールドブリューのカフェインはどれくらい-3011",
   "zh": "冷萃含有多少咖啡因-3011"
+ },
+ "tin-tuc-cold-brew-ca-phe-u-lanh-khac-ca-phe-da-the-nao-1712.html": {
+  "en": "what-is-cold-brew-1712",
+  "ja": "コールドブリューとは-1712",
+  "zh": "什么是冷萃-1712"
  },
  "tin-tuc-colombia-giam-du-bao-xuat-khau-ca-phe-2811.html": {
   "en": "us-cuts-colombias-coffee-export-forecast-by-760000-bags-2811",
@@ -494,6 +514,11 @@
   "ja": "焙煎後の豆の休ませ方-0712",
   "zh": "烘焙后养豆-0712"
  },
+ "tin-tuc-nghi-nhan-ca-phe-sau-khi-phoi-reposo-la-gi-2012.html": {
+  "en": "resting-beans-after-drying-2012",
+  "ja": "乾燥後のレスティング-2012",
+  "zh": "晾晒后的生豆静置-2012"
+ },
  "tin-tuc-nghien-cuu-dan-mach-ca-phe-va-he-vi-sinh-duong-ruot-2611.html": {
   "en": "does-drinking-coffee-regularly-change-your-gut-2611",
   "ja": "コーヒーを習慣的に飲むと腸は変わるのでしょうか-2611",
@@ -554,6 +579,16 @@
   "ja": "Washed-Natural-Honey-2911",
   "zh": "Washed-Natural-Honey-2911"
  },
+ "tin-tuc-so-che-honey-vang-do-den-khac-nhau-the-nao-1612.html": {
+  "en": "yellow-red-black-honey-1612",
+  "ja": "イエロー-レッド-ブラックハニー-1612",
+  "zh": "黄蜜-红蜜-黑蜜-1612"
+ },
+ "tin-tuc-so-che-washed-ca-phe-uot-tung-buoc-tu-trai-chin-den-nhan-2212.html": {
+  "en": "washed-processing-each-step-toward-a-clean-tasting-cup-2212",
+  "ja": "Washed精製-2212",
+  "zh": "Washed处理法-2212"
+ },
  "tin-tuc-thi-truong-ca-phe-the-gioi-hai-san-cung-hoi-phuc-0412.html": {
   "en": "world-coffee-market-dec-4-0412",
   "ja": "世界のコーヒー市場-12月4日-0412",
@@ -573,6 +608,11 @@
   "en": "world-coffee-market-dec-7-0712",
   "ja": "世界のコーヒー市場-12月7日-0712",
   "zh": "全球咖啡市场-12月7日-0712"
+ },
+ "tin-tuc-thoi-gian-phat-trien-dtr-khi-rang-ca-phe-1912.html": {
+  "en": "development-time-dtr-1912",
+  "ja": "発達時間-DTR-1912",
+  "zh": "发展时间-DTR-1912"
  },
  "tin-tuc-thu-hai-trai-chin-va-phan-loai-trai-ca-phe-0212.html": {
   "en": "picking-ripe-cherries-and-sorting-them-0212",
