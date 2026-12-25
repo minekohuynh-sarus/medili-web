@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T13:38:00+07:00",
+ "updated": "2026-12-25T13:38:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -1221,6 +1221,32 @@
     "arabica": 295.45,
     "arabicaChg": 15.05,
     "arabicaPct": 5.37,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 74600,
+    "daklak": 75000,
+    "gialai": 74800,
+    "daknong": 75000
+   },
+   "world": {
+    "robusta": 2889,
+    "robustaChg": 32,
+    "robustaPct": 1.12,
+    "robustaTerm": "03/2027",
+    "arabica": 293.15,
+    "arabicaChg": -2.3,
+    "arabicaPct": -0.78,
     "arabicaTerm": "03/2027"
    },
    "src": [
