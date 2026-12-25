@@ -163,6 +163,7 @@ function news_body($text) {
         $b = trim($b);
         if ($b === '') continue;
         if (preg_match('~^#{1,3}\s*(.+)$~us', $b, $m)) $out[] = array('h' => txt($m[1], 160));
+        elseif (preg_match('~^!\[([a-z0-9-]{2,60})\]\s*(.*)$~us', $b, $m)) $out[] = array('img' => $m[1], 'cap' => txt($m[2], 160));
         else $out[] = array('p' => txt($b, 4000));
     }
     return $out;
@@ -170,7 +171,7 @@ function news_body($text) {
 
 function news_text($body) {
     $s = array();
-    foreach ($body as $b) $s[] = isset($b['h']) ? '## ' . $b['h'] : (isset($b['p']) ? $b['p'] : '');
+    foreach ($body as $b) $s[] = isset($b['h']) ? '## ' . $b['h'] : (isset($b['p']) ? $b['p'] : (isset($b['img']) ? '![' . $b['img'] . '] ' . (isset($b['cap']) ? $b['cap'] : '') : ''));
     return implode("\n\n", $s);
 }
 

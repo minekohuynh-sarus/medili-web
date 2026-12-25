@@ -620,6 +620,206 @@
    "y": 0.5,
    "alt": "Nhiều dãy giàn phơi cà phê dưới mái che trong suốt",
    "cap": "Nhiều dãy giàn phơi dưới mái che."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-nia-giua-canh",
+   "nguon": "dot6/DSC04855.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Nia tre đầy trái cà phê chín đỏ giữa những cành trĩu trái",
+   "cap": "Nia trái chín giữa cành."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-nia-ao-medili",
+   "nguon": "dot6/DSC04859.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người hái mặc áo MeDili ôm nia trái chín bên cây cà phê",
+   "cap": "Nia đầy trái chín, áo MeDili."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-vo-trai-chin",
+   "nguon": "dot6/DSC04900.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Hai bàn tay vốc trái chín từ nia ngay dưới cây",
+   "cap": "Vốc trái chín vừa hái."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-nia-tan-la",
+   "nguon": "dot6/DSC04902.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Nia trái chín đỏ đặt giữa tán lá cà phê xanh",
+   "cap": "Nia trái chín giữa tán lá."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-vuon-tay-hai",
+   "nguon": "dot6/DSC04909.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người hái đeo gùi sau lưng, vươn tay hái chùm chín trên cao",
+   "cap": "Vươn tay hái chùm trên cao."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-gui-logo-ao",
+   "nguon": "dot6/DSC04924.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Gùi mây đựng trái chín đeo bên hông áo in logo MeDili",
+   "cap": "Gùi mây bên áo MeDili."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-chum-trong-gui",
+   "nguon": "dot6/DSC04931.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Chùm cà phê chín đỏ đặt vào gùi mây",
+   "cap": "Cả chùm chín vào gùi."
+  },
+  {
+   "nhom": "hai",
+   "ten": "hai-gui-can-canh",
+   "nguon": "dot6/DSC04936.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Cận cảnh gùi mây đầy trái chín và chùm cà phê trên nhánh",
+   "cap": "Cận cảnh gùi trái chín."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-dao-honey",
+   "nguon": "dot6/DSC04937.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người làm vườn đảo hạt Honey trên giàn phơi cao",
+   "cap": "Đảo hạt Honey trên giàn."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-tay-dao-hat",
+   "nguon": "dot6/DSC04939.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Hai tay đảo nhẹ lớp hạt Honey trên lưới giàn phơi",
+   "cap": "Đảo nhẹ cho hạt khô đều."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-vo-hat-honey",
+   "nguon": "dot6/DSC04947.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Bàn tay vốc một nắm hạt Honey còn lớp nhớt trên giàn",
+   "cap": "Một nắm hạt Honey."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-giua-day-gian",
+   "nguon": "dot6/DSC04951.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người làm vườn đi giữa các dãy giàn phơi trong nhà phơi",
+   "cap": "Đi giữa các dãy giàn."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-day-honey",
+   "nguon": "dot6/DSC04956.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Những dãy giàn phơi hạt Honey nối dài trong nhà phơi",
+   "cap": "Dãy giàn hạt Honey."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-gian-dai",
+   "nguon": "dot6/DSC04957.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Giàn phơi cà phê Honey trải dài dưới mái che",
+   "cap": "Giàn phơi trải dài."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-vo-natural",
+   "nguon": "dot6/DSC04965.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Bàn tay vốc trái cà phê phơi nguyên quả đã sẫm màu",
+   "cap": "Trái Natural đã sẫm màu."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-trai-natural",
+   "nguon": "dot6/DSC04970.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người làm vườn trải đều trái Natural trên giàn phơi",
+   "cap": "Trải đều trái Natural."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-can-trai",
+   "nguon": "dot6/DSC04971.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Hai bàn tay cào đều lớp trái Natural trên giàn",
+   "cap": "Cào đều lớp trái phơi."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-cham-trai",
+   "nguon": "dot6/DSC04974.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người làm vườn mặc áo MeDili chăm từng lớp trái trên giàn",
+   "cap": "Chăm từng lớp trái phơi."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-nha-phoi-sang",
+   "nguon": "dot6/DSC05000.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Nhà phơi buổi sáng với nhiều dãy giàn phơi cà phê",
+   "cap": "Nhà phơi buổi sáng."
+  },
+  {
+   "nhom": "gian",
+   "ten": "gian-gom-trai",
+   "nguon": "dot6/DSC04992.jpg",
+   "ty_le": null,
+   "x": 0.5,
+   "y": 0.5,
+   "alt": "Người làm vườn gom trái trên giàn phơi bằng rổ lưới",
+   "cap": "Gom trái trên giàn."
   }
  ],
  "vung_trong": [

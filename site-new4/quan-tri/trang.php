@@ -303,7 +303,7 @@ function page_post($slug) {
        . '<div class="qt-grid2"><label class="qt-f"><span>Ngày đăng</span><input type="date" name="date" required value="' . h($p['date']) . '"></label>'
        . '<label class="qt-f"><span>Đường dẫn</span><output class="qt-slug" data-slug-out>' . h($p['slug'] ? 'tin-tuc-' . $p['slug'] . '.html' : 'tự tạo theo tiêu đề') . '</output></label></div>'
        . '<label class="qt-f"><span>Mô tả ngắn <small data-dem="200"></small></span><textarea name="desc" rows="2" maxlength="200" placeholder="Hiện ở danh sách tin và trên Google">' . h($p['desc']) . '</textarea></label>'
-       . '<label class="qt-f"><span>Nội dung <small>Mỗi đoạn cách nhau một dòng trống. Dòng bắt đầu bằng ## là tiêu đề nhỏ.</small></span><textarea name="body" rows="16" required>' . h(news_text($p['body'])) . '</textarea></label>'
+       . '<label class="qt-f"><span>Nội dung <small>Mỗi đoạn cách nhau một dòng trống. Dòng bắt đầu bằng ## là tiêu đề nhỏ. Chèn ảnh vườn: ![tên-ảnh] chú thích.</small></span><textarea name="body" rows="16" required>' . h(news_text($p['body'])) . '</textarea></label>'
        . '<details class="qt-more" data-xem-truoc><summary>Xem trước bài</summary><article class="qt-preview"></article></details>'
        . '<label class="qt-f"><span>Lời mời cuối bài <small>(tùy chọn, hiện kèm nút Đặt cà phê qua Zalo)</small></span><textarea name="cta" rows="2" maxlength="300">' . h($p['cta']) . '</textarea></label>'
        . '<fieldset class="qt-f"><legend>Nguồn tin <small>(ghi rõ báo gốc khi dùng tin của báo khác)</small></legend><div class="qt-srcs">' . $src . '</div>'

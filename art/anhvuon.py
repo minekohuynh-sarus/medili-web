@@ -18,6 +18,8 @@ D = lambda p: p            # đường dẫn trong thư mục ảnh Drive đã t
 # Ảnh đợt 5 (18/12/2026, thư mục Drive "HÌNH ẢNH" của chị Nhi, 280 ảnh RAW Sony A7C II chụp 13/12/2026, nguồn dot5/): chị Ngân nhờ lọc ảnh đẹp theo quy trình
 # vườn, hái, sơ chế, làm sáng rồi đóng logo. Chọn 15 ảnh: 1 vườn, 6 hái, 8 phơi giàn (nhóm mới "gian"); lấy ảnh JPEG cỡ đầy đủ nhúng trong file ARW,
 # nâng vùng tối, giữ màu thật. Không dùng ảnh rõ mặt người, ảnh người nữ đội mũ MeDili (DSC04751-4753) và ảnh chụp bao bì sản phẩm. Đợt này không có ảnh ủ.
+# Ảnh đợt 6 (25/12/2026, thư mục Drive "HÌNH (MÁY ẢNH)/RETOUCH SƠ CHẾ NBAN", 58 ảnh đã chỉnh màu cùng buổi chụp 13/12, nguồn dot6/): chị Ngân nhờ lọc 20 ảnh đẹp
+# đăng web. Chọn 8 ảnh hái, 12 ảnh phơi giàn, không trùng ảnh đợt 5; vẫn không dùng ảnh rõ mặt và ảnh chụp bao bì. Ảnh tải bản 2400 px từ Drive, chỉ đóng logo.
 DATA = os.path.join(HERE, 'data', 'anh-vuon.json')
 _J = json.load(open(DATA, encoding='utf8'))
 GROUPS = [(g['ma'], g['ten'], g['h2'], g['lead'], [tuple(l) for l in g['links']]) for g in _J['nhom']]

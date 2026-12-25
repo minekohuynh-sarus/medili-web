@@ -1,14 +1,17 @@
 # Mục Tin tức MeDili (24/11/2026): mỗi ngày một bài tin về cà phê, ca cao, nông sản Di Linh.
 # Bài do tác vụ "Bài tin tức MeDili hằng ngày" soạn, chị Ngân duyệt trên trang "Duyệt bài MeDili",
 # tác vụ "Đăng bài tin tức đã duyệt" ghi bài vào art/data/tin-tuc.json rồi dựng lại web.
-# Mỗi bài: {"slug","date":"YYYY-MM-DD","title","desc","keywords":[..],"body":[{"h":".."}|{"p":".."}],
+# Mỗi bài: {"slug","date":"YYYY-MM-DD","title","desc","keywords":[..],"body":[{"h":".."}|{"p":".."}|{"img":"<ten>","cap":".."}],
 #           "cta":"..","sources":[{"name","url"}]}. Chữ trong bài là chữ thuần (không HTML), được thoát ký tự khi dựng.
 # Trang quản trị medili.vn/quan-tri (27/11/2026): chị và nhân viên viết, sửa, ẩn bài ("an": true), lưu bài nháp chưa đăng
 # ("nhap": true, chưa từng lên web nên không cần trang báo gỡ); chị xóa bài thì tên bài vào
 # art/data/tin-tuc-go.json. Hosting không xóa tệp cũ, nên bài đã ẩn hoặc đã xóa được thay bằng một trang ngắn báo bài không còn,
 # không đưa vào tìm kiếm và sơ đồ trang.
+# Ảnh trong bài (25/12/2026): {"img": tên ảnh trong thư viện Ảnh vườn (assets/g-<ten>.jpg), "cap": chú thích}; ở trang quản trị
+# viết một đoạn "![<ten>] chú thích". Ảnh không có tệp thì bỏ qua.
 import json, os, re
 from kit import *
+from kit import _psize
 from pages_a import head
 
 DATA = os.path.join(HERE, 'data', 'tin-tuc.json')
@@ -31,6 +34,9 @@ CSS = r'''
 .tt-src a{word-break:break-word}
 .tt-kw{font-size:.82rem;opacity:.75}
 .tt-empty{padding:18px 20px}
+.tt-fig{margin:18px 0 20px}
+.tt-fig img{display:block;width:100%;height:auto;border-radius:10px;background:#EFE4D6}
+.tt-fig figcaption{font-size:.88rem;opacity:.8;margin-top:6px;line-height:1.5}
 '''
 
 
@@ -60,6 +66,18 @@ def safe_url(u):
     return u if isinstance(u, str) and u.startswith('https://') else ''
 
 
+def fig(b):
+    n = str(b.get('img', ''))
+    if not re.fullmatch(r'[a-z0-9-]{2,60}', n) or not all(os.path.isfile(os.path.join(OUT, 'assets', f'g-{n}{x}.jpg')) for x in ('', '-s')):
+        return ''
+    cap = str(b.get('cap', '')).strip()
+    alt = str(b.get('alt', '')).strip() or cap or 'Ảnh vườn MeDili'
+    w, h = _psize(f'g-{n}.jpg')
+    return (f'<figure class="tt-fig"><img src="assets/g-{n}-s.jpg" srcset="assets/g-{n}-s.jpg 760w, assets/g-{n}.jpg {w}w" '
+            f'sizes="(max-width:760px) 100vw, 720px" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{esc(alt)}">'
+            + (f'<figcaption>{esc(cap)}</figcaption>' if cap else '') + '</figure>')
+
+
 def article(p, posts):
     blocks = ''
     for b in p['body']:
@@ -67,6 +85,8 @@ def article(p, posts):
             blocks += f'<h2>{esc(b["h"])}</h2>'
         elif 'p' in b:
             blocks += f'<p>{esc(b["p"])}</p>'
+        elif 'img' in b:
+            blocks += fig(b)
     src = ''.join((f'<li><a href="{esc(safe_url(s.get("url")))}" target="_blank" rel="noopener nofollow">{esc(s.get("name", ""))}</a></li>'
                    if safe_url(s.get('url')) else f'<li>{esc(s.get("name", ""))}</li>') for s in p.get('sources', []))
     cta = (f'<div class="box tt-cta"><p>{esc(p["cta"])}</p>'
