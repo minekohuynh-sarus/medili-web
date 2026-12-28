@@ -809,7 +809,8 @@
    "x": 0.5,
    "y": 0.5,
    "alt": "Nhà phơi buổi sáng với nhiều dãy giàn phơi cà phê",
-   "cap": "Nhà phơi buổi sáng."
+   "cap": "Nhà phơi buổi sáng.",
+   "an": true
   },
   {
    "nhom": "gian",
