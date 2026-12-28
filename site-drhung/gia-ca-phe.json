@@ -1,0 +1,1317 @@
+{
+ "version": 1,
+ "updated": "2026-12-25T13:38:00+07:00",
+ "days": [
+  {
+   "date": "2026-10-31",
+   "vn": {
+    "lamdong": 86500
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "vn": {
+    "lamdong": 84200
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "vn": {
+    "lamdong": 84000
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "vn": {
+    "lamdong": 83300
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "vn": {
+    "lamdong": 83500
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "vn": {
+    "lamdong": 83600,
+    "daklak": 84200,
+    "gialai": 84000,
+    "daknong": 84500
+   },
+   "world": {
+    "robusta": 3241,
+    "robustaChg": 13,
+    "robustaPct": 0.4,
+    "robustaTerm": "01/2027",
+    "arabica": 277.15,
+    "arabicaChg": -2.6,
+    "arabicaPct": -0.93,
+    "arabicaTerm": "12/2026"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "time": "12:37",
+   "vn": {
+    "lamdong": 84000,
+    "daklak": 84500,
+    "gialai": 84500,
+    "daknong": 84700
+   },
+   "world": {
+    "robusta": 3270,
+    "robustaChg": 29,
+    "robustaPct": 0.89,
+    "robustaTerm": "01/2027",
+    "arabica": 280.0,
+    "arabicaChg": 2.85,
+    "arabicaPct": 1.03,
+    "arabicaTerm": "12/2026"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "time": "13:37",
+   "vn": {
+    "lamdong": 84500,
+    "daklak": 85000,
+    "gialai": 85000,
+    "daknong": 85300
+   },
+   "world": {
+    "robusta": 3270,
+    "robustaChg": 29,
+    "robustaPct": 0.89,
+    "robustaTerm": "01/2027",
+    "arabica": 280.0,
+    "arabicaChg": 2.85,
+    "arabicaPct": 1.03,
+    "arabicaTerm": "12/2026"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "vn": {
+    "lamdong": 84400
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "time": "13:37",
+   "vn": {
+    "lamdong": 83800,
+    "daklak": 84300,
+    "gialai": 84000,
+    "daknong": 84000
+   },
+   "world": {
+    "robusta": 3267,
+    "robustaChg": -3,
+    "robustaPct": -0.09,
+    "robustaTerm": "01/2027",
+    "arabica": 267.25,
+    "arabicaChg": -4.4,
+    "arabicaPct": -1.62,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "time": "12:37",
+   "vn": {
+    "lamdong": 83200,
+    "daklak": 83700,
+    "gialai": 83700,
+    "daknong": 83800
+   },
+   "world": {
+    "robusta": 3240,
+    "robustaChg": -10,
+    "robustaPct": -0.31,
+    "robustaTerm": "01/2027",
+    "arabica": 264.1,
+    "arabicaChg": -1.8,
+    "arabicaPct": -0.68,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "time": "13:37",
+   "vn": {
+    "lamdong": 82300,
+    "daklak": 83000,
+    "gialai": 82800,
+    "daknong": 83000
+   },
+   "world": {
+    "robusta": 3207,
+    "robustaChg": -38,
+    "robustaPct": -1.17,
+    "robustaTerm": "01/2027",
+    "arabica": 274.55,
+    "arabicaChg": 9.9,
+    "arabicaPct": 3.74,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "time": "13:37",
+   "vn": {
+    "lamdong": 82300,
+    "daklak": 83000,
+    "gialai": 82800,
+    "daknong": 83000
+   },
+   "world": {
+    "robusta": 3196,
+    "robustaChg": -11,
+    "robustaPct": -0.34,
+    "robustaTerm": "01/2027",
+    "arabica": 273.5,
+    "arabicaChg": -1.05,
+    "arabicaPct": -0.38,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "time": "18:37",
+   "vn": {
+    "lamdong": 81300,
+    "daklak": 82000,
+    "gialai": 81800,
+    "daknong": 82000
+   },
+   "world": {
+    "robusta": 3176,
+    "robustaChg": -20,
+    "robustaPct": -0.63,
+    "robustaTerm": "01/2027",
+    "arabica": 276.4,
+    "arabicaChg": 2.9,
+    "arabicaPct": 1.06,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "time": "22:51",
+   "vn": {
+    "lamdong": 79300,
+    "daklak": 80000,
+    "gialai": 79800,
+    "daknong": 80000
+   },
+   "world": {
+    "robusta": 3048,
+    "robustaChg": -96,
+    "robustaPct": -3.05,
+    "robustaTerm": "01/2027",
+    "arabica": 277.35,
+    "arabicaChg": 2.45,
+    "arabicaPct": 0.89,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "time": "19:38",
+   "vn": {
+    "lamdong": 76500,
+    "daklak": 77000,
+    "gialai": 77000,
+    "daknong": 77200
+   },
+   "src": [
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Dân Trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-ca-phe-roi-khoi-moc-80000-dongkg-nong-dan-giu-hang-cho-gia-20261118152626164.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 74200,
+    "daklak": 74800,
+    "gialai": 74800,
+    "daknong": 75000
+   },
+   "world": {
+    "robusta": 3019,
+    "robustaChg": -52,
+    "robustaPct": -1.69,
+    "robustaTerm": "01/2027",
+    "arabica": 275.45,
+    "arabicaChg": -5.95,
+    "arabicaPct": -2.11,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "time": "19:40",
+   "vn": {
+    "lamdong": 73200,
+    "daklak": 73800,
+    "gialai": 73800,
+    "daknong": 74000
+   },
+   "world": {
+    "robusta": 3005,
+    "robustaChg": -14,
+    "robustaPct": -0.46,
+    "robustaTerm": "01/2027",
+    "arabica": 280.95,
+    "arabicaChg": -5.65,
+    "arabicaPct": -1.97,
+    "arabicaTerm": "12/2026"
+   },
+   "src": [
+    {
+     "name": "Cà Phê Hôm Nay",
+     "url": "https://caphehomnay.com/"
+    },
+    {
+     "name": "Dân Việt",
+     "url": "https://trangtraiviet.danviet.vn/gia-ca-phe-hom-nay-tang-nhe-tro-lai-voi-arabica-va-tiep-tuc-giam-manh-tren-thi-truong-robusta-d1476464.html"
+    },
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "time": "19:38",
+   "vn": {
+    "lamdong": 71200,
+    "daklak": 71800,
+    "gialai": 71800,
+    "daknong": 72000
+   },
+   "world": {
+    "robusta": 2881,
+    "robustaChg": -97,
+    "robustaPct": -3.26,
+    "robustaTerm": "01/2027",
+    "arabica": 268.5,
+    "arabicaChg": -7.5,
+    "arabicaPct": -2.72,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "vn": {
+    "lamdong": 71000
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 70500,
+    "daklak": 71000,
+    "gialai": 71000,
+    "daknong": 71300
+   },
+   "world": {
+    "robusta": 2854,
+    "robustaChg": null,
+    "robustaPct": -0.94,
+    "robustaTerm": null,
+    "arabica": 267.75,
+    "arabicaChg": null,
+    "arabicaPct": -0.28,
+    "arabicaTerm": null
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "time": "13:42",
+   "vn": {
+    "lamdong": 69500,
+    "daklak": 70000,
+    "gialai": 70000,
+    "daknong": 70300
+   },
+   "world": {
+    "robusta": 2813,
+    "robustaChg": -41,
+    "robustaPct": -1.44,
+    "robustaTerm": "01/2027",
+    "arabica": 262.6,
+    "arabicaChg": -5.15,
+    "arabicaPct": -1.92,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Doanh nghiệp Kinh tế Xanh",
+     "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25112026-robusta-giam-phien-thu-12-sat-moc-2800-usd-a56448.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 69200,
+    "daklak": 69700,
+    "gialai": 69700,
+    "daknong": 70000
+   },
+   "world": {
+    "robusta": 2798,
+    "robustaChg": -15,
+    "robustaPct": -0.53,
+    "robustaTerm": "01/2027",
+    "arabica": 270.0,
+    "arabicaChg": 7.4,
+    "arabicaPct": 2.82,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/the-gioi"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 69800,
+    "daklak": 70400,
+    "gialai": 70400,
+    "daknong": 70500
+   },
+   "world": {
+    "robusta": 2857,
+    "robustaChg": 59,
+    "robustaPct": 2.11,
+    "robustaTerm": "01/2027",
+    "arabica": 270.0,
+    "arabicaChg": 0.0,
+    "arabicaPct": 0.0,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "VietNamNet (Dân tộc & Phát triển)",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "time": "13:45",
+   "vn": {
+    "lamdong": 72000,
+    "daklak": 72700,
+    "gialai": 72700,
+    "daknong": 73000
+   },
+   "world": {
+    "robusta": 2946,
+    "robustaChg": 89,
+    "robustaPct": 3.12,
+    "robustaTerm": "01/2027",
+    "arabica": 275.55,
+    "arabicaChg": 5.55,
+    "arabicaPct": 2.06,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lào Cai",
+     "url": "https://baolaocai.vn/gia-ca-phe-hom-nay-28112026-trong-nuoc-bat-tang-robusta-tien-sat-moc-3000-usdtan-post915662.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "19:42",
+   "vn": {
+    "lamdong": 72800,
+    "daklak": 73700,
+    "gialai": 73700,
+    "daknong": 74000
+   },
+   "world": {
+    "robusta": 2976,
+    "robustaChg": 30,
+    "robustaPct": 1.02,
+    "robustaTerm": "01/2027",
+    "arabica": 273.7,
+    "arabicaChg": -1.85,
+    "arabicaPct": -0.67,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Công Thương",
+     "url": "https://congthuong.vn/gia-ca-phe-hom-nay-30-11-2026-tang-800-1-000-dong-kg-483108.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:46",
+   "vn": {
+    "lamdong": 72800,
+    "daklak": 73900,
+    "gialai": 73900,
+    "daknong": 74000
+   },
+   "world": {
+    "robusta": 2982,
+    "robustaChg": 36,
+    "robustaPct": 1.22,
+    "robustaTerm": "01/2027",
+    "arabica": 268.2,
+    "arabicaChg": -7.35,
+    "arabicaPct": -2.67,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Cà phê CC",
+     "url": "https://caphecc.com/gia-ca-phe-hom-nay-moi-nhat-ngay-1-12-2026/"
+    },
+    {
+     "name": "Siêu thị Cafe",
+     "url": "https://sieuthicafe.vn/gia-ca-phe-hom-nay"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-1122026-gia-ca-phe-tay-nguyen-tang-manh-robusta-va-arabica-dien-bien-trai-chieu-155523.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:46",
+   "vn": {
+    "lamdong": 72300,
+    "daklak": 73400,
+    "gialai": 73400,
+    "daknong": 73500
+   },
+   "world": {
+    "robusta": 2894,
+    "robustaChg": -43,
+    "robustaPct": -1.46,
+    "robustaTerm": "03/2027",
+    "arabica": 263.45,
+    "arabicaChg": -4.75,
+    "arabicaPct": -1.77,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-2122026-gia-ca-tay-nguyen-tiep-da-tang-the-gioi-dong-loat-giam-155648.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "19:49",
+   "vn": {
+    "lamdong": 72800,
+    "daklak": 73900,
+    "gialai": 73900,
+    "daknong": 74000
+   },
+   "world": {
+    "robusta": 2921,
+    "robustaChg": 27,
+    "robustaPct": 0.93,
+    "robustaTerm": "03/2027",
+    "arabica": 266.6,
+    "arabicaChg": 3.15,
+    "arabicaPct": 1.2,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-3122026-gia-ca-phe-tay-nguyen-quay-dau-giam-robusta-va-arabica-dao-chieu-tang-155740.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "vn": {
+    "lamdong": 72200
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 71700,
+    "daklak": 72800,
+    "gialai": 72800,
+    "daknong": 73000
+   },
+   "world": {
+    "robusta": 2872,
+    "robustaChg": -26,
+    "robustaPct": -0.9,
+    "robustaTerm": "03/2027",
+    "arabica": 267.95,
+    "arabicaChg": -3.85,
+    "arabicaPct": -1.42,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-5122026-gia-ca-phe-tay-nguyen-bat-tang-the-gioi-dong-loat-giam-155940.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "19:46",
+   "vn": {
+    "lamdong": 72600,
+    "daklak": 73600,
+    "gialai": 73600,
+    "daknong": 74000
+   },
+   "world": {
+    "robusta": 2804,
+    "robustaChg": -68,
+    "robustaPct": -2.37,
+    "robustaTerm": "03/2027",
+    "arabica": 266.15,
+    "arabicaChg": -1.8,
+    "arabicaPct": -0.67,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-7-12-tang-manh-phien-dau-tuan-thi-truong-giang-co-giu-gia-eu-thao-luan-co-che-do-bo-trung-phat-nga-478169.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 70600,
+    "daklak": 71600,
+    "gialai": 71600,
+    "daknong": 72000
+   },
+   "world": {
+    "robusta": 2777,
+    "robustaChg": -95,
+    "robustaPct": -3.31,
+    "robustaTerm": "03/2027",
+    "arabica": 269.4,
+    "arabicaChg": 1.45,
+    "arabicaPct": 0.54,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Quốc tế",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-8-12-quay-xe-lao-doc-voi-tam-ly-bi-quan-gia-tieu-dong-loat-tang-manh-ly-do-trung-quoc-tang-manh-nhap-nong-san-viet-478665.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 69800,
+    "daklak": 70800,
+    "gialai": 70800,
+    "daknong": 71000
+   },
+   "world": {
+    "robusta": 2728,
+    "robustaChg": -49,
+    "robustaPct": -1.76,
+    "robustaTerm": "03/2027",
+    "arabica": 269.95,
+    "arabicaChg": 0.55,
+    "arabicaPct": 0.2,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:43",
+   "vn": {
+    "lamdong": 71500,
+    "daklak": 72000,
+    "gialai": 72000,
+    "daknong": 72300
+   },
+   "world": {
+    "robusta": 2785,
+    "robustaChg": 57,
+    "robustaPct": 2.09,
+    "robustaTerm": "03/2027",
+    "arabica": 275.0,
+    "arabicaChg": 5.05,
+    "arabicaPct": 1.87,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-10-12-dong-loat-khoi-sac-ky-vong-lon-vao-cac-quy-dau-tu-eu-muon-dung-bien-phap-thuong-mai-moi-nham-giam-phu-thuoc-trung-quoc-479621.html"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-10122026-gia-ca-phe-tay-nguyen-dao-chieu-giam-the-gioi-tang-manh-156298.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 70500,
+    "daklak": 70800,
+    "gialai": 70800,
+    "daknong": 71000
+   },
+   "world": {
+    "robusta": 2743,
+    "robustaChg": -42,
+    "robustaPct": -1.51,
+    "robustaTerm": "03/2027",
+    "arabica": 275.55,
+    "arabicaChg": 0.55,
+    "arabicaPct": 0.2,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Thể thao 247",
+     "url": "https://thethao247.vn/395-gia-ca-phe-hom-nay-11-12-dak-nong-giam-manh-nhat-tay-nguyen-c123-d450590.html"
+    },
+    {
+     "name": "Dân tộc & Phát triển (VietNamNet)",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "time": "19:50",
+   "vn": {
+    "lamdong": 69000,
+    "daklak": 69800,
+    "gialai": 69700,
+    "daknong": 70000
+   },
+   "world": {
+    "robusta": 2647,
+    "robustaChg": -96,
+    "robustaPct": -3.5,
+    "robustaTerm": "03/2027",
+    "arabica": 273.1,
+    "arabicaChg": -2.45,
+    "arabicaPct": -0.89,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "VietNamNet (Dân tộc & Phát triển)",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe"
+    },
+    {
+     "name": "C&C Coffee",
+     "url": "https://caphecc.com/gia-ca-phe-hom-nay-moi-nhat-ngay-12-12-2026/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 69300,
+    "daklak": 70000,
+    "gialai": 70000,
+    "daknong": 70200
+   },
+   "world": {
+    "robusta": 2647,
+    "robustaChg": -96,
+    "robustaPct": -3.5,
+    "robustaTerm": "03/2027",
+    "arabica": 273.1,
+    "arabicaChg": -2.45,
+    "arabicaPct": -0.89,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 69200,
+    "daklak": 69800,
+    "gialai": 69800,
+    "daknong": 70000
+   },
+   "world": {
+    "robusta": 2629,
+    "robustaChg": -18,
+    "robustaPct": -0.68,
+    "robustaTerm": "03/2027",
+    "arabica": 270.7,
+    "arabicaChg": -2.4,
+    "arabicaPct": -0.88,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:45",
+   "vn": {
+    "lamdong": 69300,
+    "daklak": 70000,
+    "gialai": 70000,
+    "daknong": 70000
+   },
+   "world": {
+    "robusta": 2654,
+    "robustaChg": 25,
+    "robustaPct": 0.95,
+    "robustaTerm": "03/2027",
+    "arabica": 272.7,
+    "arabicaChg": 2.0,
+    "arabicaPct": 0.74,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-16-12-lay-lai-sac-xanh-gia-gao-xuat-khau-tang-cao-giua-vu-thu-hoach-viet-nam-se-chi-hon-1-ty-usd-nhap-rau-qua-my-482169.html"
+    },
+    {
+     "name": "Doanh nghiệp Hội nhập",
+     "url": "https://doanhnghiephoinhap.vn/gia-ca-phe-hom-nay-16122026-gia-ca-phe-the-gioi-dong-loat-tang-trong-nuoc-giam-nhe-156796.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "time": "13:44",
+   "vn": {
+    "lamdong": 70200,
+    "daklak": 70800,
+    "gialai": 70800,
+    "daknong": 71000
+   },
+   "world": {
+    "robusta": 2690,
+    "robustaChg": 36,
+    "robustaPct": 1.36,
+    "robustaTerm": "03/2027",
+    "arabica": 272.5,
+    "arabicaChg": -0.2,
+    "arabicaPct": -0.07,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-17-12-co-the-thiet-lap-mat-bang-gia-cao-hon-gia-tieu-giam-thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-482573.html"
+    },
+    {
+     "name": "Giacaphe.com",
+     "url": "https://giacaphe.com/gia-ca-phe-noi-dia/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 71000,
+    "daklak": 71400,
+    "gialai": 71400,
+    "daknong": 71700
+   },
+   "world": {
+    "robusta": 2732,
+    "robustaChg": 42,
+    "robustaPct": 1.56,
+    "robustaTerm": "03/2027",
+    "arabica": 279.1,
+    "arabicaChg": 6.6,
+    "arabicaPct": 2.42,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 71800,
+    "daklak": 72300,
+    "gialai": 72300,
+    "daknong": 72500
+   },
+   "world": {
+    "robusta": 2779,
+    "robustaChg": 47,
+    "robustaPct": 1.72,
+    "robustaTerm": "03/2027",
+    "arabica": 286.3,
+    "arabicaChg": 7.2,
+    "arabicaPct": 2.58,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Thế giới và Việt Nam",
+     "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-19-12-dong-loat-but-pha-thong-tin-du-cung-bi-ap-dao-thuong-vien-my-thong-qua-du-luat-nong-nghiep-tri-gia-1-400-ty-usd-483357.html"
+    },
+    {
+     "name": "Báo VTC News",
+     "url": "https://baomoi.com/gia-ca-phe-hom-nay-truc-tuyen-19-12-2026-tang-len-71-800-72-500-dong-kg-c56796605.epi"
+    },
+    {
+     "name": "Thể thao 247",
+     "url": "https://thethao247.vn/395-gia-ca-phe-hom-nay-19-12-bon-vung-vuot-hoac-giu-moc-71000-c123-d452171.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "vn": {
+    "lamdong": 72100,
+    "daklak": 72600,
+    "gialai": 72600,
+    "daknong": 72800
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 72800,
+    "daklak": 73500,
+    "gialai": 73500,
+    "daknong": 73800
+   },
+   "world": {
+    "robusta": 2812,
+    "robustaChg": 33,
+    "robustaPct": 1.19,
+    "robustaTerm": "03/2027",
+    "arabica": 286.35,
+    "arabicaChg": 0.05,
+    "arabicaPct": 0.02,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "time": "19:38",
+   "vn": {
+    "lamdong": 73300,
+    "daklak": 74000,
+    "gialai": 73800,
+    "daknong": 74000
+   },
+   "world": {
+    "robusta": 2840,
+    "robustaChg": 28,
+    "robustaPct": 1.0,
+    "robustaTerm": "03/2027",
+    "arabica": 280.4,
+    "arabicaChg": -5.95,
+    "arabicaPct": -2.08,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 73600,
+    "daklak": 74200,
+    "gialai": 74000,
+    "daknong": 74300
+   },
+   "world": {
+    "robusta": 2857,
+    "robustaChg": 17,
+    "robustaPct": 0.6,
+    "robustaTerm": "03/2027",
+    "arabica": 295.45,
+    "arabicaChg": 15.05,
+    "arabicaPct": 5.37,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 74600,
+    "daklak": 75000,
+    "gialai": 74800,
+    "daknong": 75000
+   },
+   "world": {
+    "robusta": 2889,
+    "robustaChg": 32,
+    "robustaPct": 1.12,
+    "robustaTerm": "03/2027",
+    "arabica": 293.15,
+    "arabicaChg": -2.3,
+    "arabicaPct": -0.78,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe"
+    }
+   ]
+  }
+ ],
+ "fresh": [
+  {
+   "date": "2026-12-15",
+   "low": 12000,
+   "high": 13000,
+   "place": "Lâm Hà, Lâm Đồng",
+   "note": "12.000–13.000 đ/kg theo lời nông dân xã Phúc Thọ, Lâm Hà",
+   "src": {
+    "name": "Dân Trí",
+    "url": "https://dantri.com.vn/lao-dong-viec-lam/nong-dan-lam-dong-hoi-ha-thu-hoach-ca-phe-ky-vong-thang-lon-de-an-tet-20261214163905075.htm"
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "low": 16500,
+   "high": 16500,
+   "place": "Bảo Lâm, Lâm Đồng",
+   "note": "16.500 đ/kg, giảm 1.500 đ/kg so với đầu tháng 11 (vựa tại xã Bảo Lâm; chú thích ảnh trong bài ghi Đắk Lắk)",
+   "src": {
+    "name": "Dân Trí",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-ca-phe-roi-khoi-moc-80000-dongkg-nong-dan-giu-hang-cho-gia-20261118152626164.htm"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "low": 18000,
+   "high": 18000,
+   "place": "",
+   "note": "trên dưới 18.000 đ/kg",
+   "src": {
+    "name": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/gia-ca-dau-ngay-nho-than-go-gia-200000-dong-kg-ca-phe-dau-vu-tiep-tuc-rot-gia-10026110508561234.htm"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "low": 16000,
+   "high": 18000,
+   "place": "Di Linh, Lâm Đồng",
+   "note": "Di Linh 16.000–18.000 đ/kg; Bảo Lâm 17.500–17.800 đ/kg, tùy chất lượng trái",
+   "src": {
+    "name": "Báo Lâm Đồng",
+    "url": "https://baolamdong.vn/nong-dan-tat-bat-thu-hoach-ca-phe-472867.html"
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "low": 17500,
+   "high": 17800,
+   "place": "Bảo Lâm, Lâm Đồng",
+   "note": "trái chín nhiều được 17.800 đ/kg",
+   "src": {
+    "name": "Dân Trí",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-ca-phe-giam-manh-nong-dan-co-dong-thai-bat-ngo-20261103183301042.htm"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "ten_mien": "caonguyendilinh.vn",
+ "thuong_hieu": "€afé Dr.Hung",
+ "lien_he": {
+  "dien_thoai": "0966 770 788",
+  "zalo": "https://zalo.me/0966770788",
+  "email": "cafedrhung@gmail.com"
+ },
+ "khau_hieu": {
+  "vi": "Cà phê từ ngọn núi Di Linh",
+  "en": "Coffee from the mountains of Di Linh",
+  "ja": "Di Linhの山から届くコーヒー",
+  "zh": "来自Di Linh山间的咖啡"
+ },
+ "bo_anh": [
+  "g-gian-cham-trai",
+  "g-gian-dao-honey",
+  "g-gian-giua-day-gian",
+  "g-gian-trai-natural",
+  "g-hai-ao-medili",
+  "g-hai-chum-trong-gui",
+  "g-hai-doi-medili",
+  "g-hai-gio-dan",
+  "g-hai-giua-hang",
+  "g-hai-gui-can-canh",
+  "g-hai-gui-chum-chin",
+  "g-hai-gui-logo-ao",
+  "g-hai-gui-sau-lung",
+  "g-hai-lung-ao-medili",
+  "g-hai-nia-ao-medili",
+  "g-hai-nia-trai-chin",
+  "g-hai-vuon-tay-hai",
+  "g-thu-chat-bao",
+  "g-doi-ban-pha",
+  "g-doi-canh-trai",
+  "g-doi-espresso",
+  "g-doi-ly-nhieu-lop",
+  "g-doi-trai-tren-tay",
+  "g-vuon-chum-do-xen",
+  "g-gian-nha-phoi-sang",
+  "p-doi-ngu-team",
+  "p-sq-may-cay",
+  "len-men-tu-than",
+  "len-men-tu-than-thumb",
+  "len-men-tu-than-b05",
+  "len-men-tu-than-b09",
+  "len-men-tu-than-b10",
+  "g-vuon-nguoi-vuon",
+  "p-doi-ngu-vuon",
+  "p-nguoi-vuon",
+  "p-sq-nguoi-vuon"
+ ]
+}
