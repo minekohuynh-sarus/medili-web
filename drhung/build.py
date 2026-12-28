@@ -9,6 +9,8 @@
 #  4. kiểm tra: không còn chữ MeDili, không link hỏng, không ảnh thiếu
 import os, re, json, shutil, subprocess, sys, tempfile, html as H, unicodedata
 from urllib.parse import quote, unquote
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bai_viet as BV   # trang Bài viết về Dr.Hung (29/12/2026)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
@@ -402,8 +404,96 @@ def add_story(s, lang):
     end = _match_close(s, m.start(), 'section')
     eye, h2, ps = STORY[lang]
     sec = ('\n<section class="p-sec dh-ten">\n <p class="eye">' + eye + '</p>\n <h2 class="p-h2">' + h2 + '</h2>\n'
-           + ''.join(' <p>' + p + '</p>\n' for p in ps) + '</section>\n')
+           + ''.join(' <p>' + p + '</p>\n' for p in ps)
+           + ' <div class="lnks"><a class="lnk" href="' + BV.DRP[lang] + '">' + BV.DRLINK[lang] + '</a></div>\n</section>\n')
     return s[:end] + sec + s[end:], True
+
+
+# ---------------- Bài viết về Dr.Hung: menu, chân trang, trang mới (chị Ngân 29/12/2026) ----------------
+CHEV = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>'
+
+
+def story_files(sl):
+    d = {'vi': 'cau-chuyen.html'}
+    for l in LANGS:
+        v = (sl.get('cau-chuyen.html') or {}).get(l)
+        if v: d[l] = path_brand(v + '.html')
+    return d
+
+
+def dr_nav(s, lang, sp, cur):
+    """Thêm trang Bài viết về Dr.Hung vào menu Tất cả trang, chân trang, và đổi tab Câu chuyện thành menu con."""
+    dp, lab = BV.DRP[lang], BV.DRL[lang]
+    lm = re.search(r'<li><a href="' + re.escape(sp) + r'"[^>]*>([^<]*)</a></li>', s)
+    m = re.search(r'<nav class="mh-pan".*?</nav>', s, re.S)
+    if m:
+        seg = re.sub(r'(<li><a href="' + re.escape(sp) + r'"(?: aria-current="page")?>[^<]*</a></li>)',
+                     lambda x: x.group(1) + '<li><a href="' + dp + '">' + lab + '</a></li>', m.group(0), count=1)
+        s = s[:m.start()] + seg + s[m.end():]
+    m = re.search(r'<footer class="mf">.*?</footer>', s, re.S)
+    if m:
+        seg = re.sub(r'(<a href="' + re.escape(sp) + r'">[^<]*</a>)',
+                     lambda x: x.group(1) + '<a href="' + dp + '">' + lab + '</a>', m.group(0), count=1)
+        s = s[:m.start()] + seg + s[m.end():]
+    m = re.search(r'<a href="' + re.escape(sp) + r'" data-p="7"( aria-current="page")?>([^<]+)</a>', s)
+    if m:
+        full = lm.group(1) if lm else m.group(2)
+        dd = ('<details class="mh-d' + (' on' if cur else '') + '" data-p="7"><summary><span>' + m.group(2) + '</span>' + CHEV + '</summary>'
+              '<div class="mh-dd"><p class="mh-g">Dr.Hung</p><ul>'
+              '<li><a href="' + sp + '"' + (' aria-current="page"' if cur == 'story' else '') + '>' + full + '</a></li>'
+              '<li><a href="' + dp + '"' + (' aria-current="page"' if cur == 'dr' else '') + '>' + lab + '</a></li></ul></div></details>')
+        s = s[:m.start()] + dd + s[m.end():]
+    return s
+
+
+def make_dr_pages(SP):
+    """Trang Bài viết về Dr.Hung (4 thứ tiếng), dựng từ khung trang Câu chuyện đã dựng xong."""
+    for lang in ('vi',) + LANGS:
+        d = '' if lang == 'vi' else lang
+        sp, dp = SP[lang], BV.DRP[lang]
+        s = open(os.path.join(OUT, d, sp), encoding='utf8').read()
+        desc, ti = H.escape(BV.DESC[lang]), H.escape(BV.TITLE[lang])
+        s = re.sub(r'<title>[^<]*</title>', '<title>' + ti + '</title>', s, count=1)
+        s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + desc + '">', s, count=1)
+        s = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="' + ti + '">', s, count=1)
+        s = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="' + desc + '">', s, count=1)
+
+        def swap(seg):
+            for l2 in ('vi',) + LANGS:
+                seg = seg.replace(quote(SP[l2]), quote(BV.DRP[l2])).replace(SP[l2], BV.DRP[l2])
+            return seg
+        s = re.sub(r'<link rel="alternate"[^>]*>', lambda m: swap(m.group(0)), s)
+        s = re.sub(r'<div class="mh-lp">.*?</div>', lambda m: swap(m.group(0)), s, count=1, flags=re.S)
+        s = s.replace('<a href="' + sp + '" aria-current="page">', '<a href="' + sp + '">')
+        s = s.replace('<li><a href="' + dp + '">', '<li><a href="' + dp + '" aria-current="page">')
+        i = s.find('<div class="wrap pg">')
+        j = s.find('<section class="contact"', i)
+        if i < 0 or j < 0:
+            raise SystemExit('Không dựng được trang Bài viết về Dr.Hung: trang Câu chuyện đổi khung')
+        s = s[:i] + '<div class="wrap pg">\n' + BV.content(lang, sp) + s[j:]
+        s = s.replace('</head>', BV.CSS + '</head>', 1)
+        open(os.path.join(OUT, d, dp), 'w', encoding='utf8').write(s)
+    # sơ đồ trang và tìm kiếm
+    base = 'https://www.' + DOMAIN + '/'
+    p = os.path.join(OUT, 'sitemap.xml')
+    if os.path.exists(p):
+        s = open(p, encoding='utf8').read()
+        for lang in ('vi',) + LANGS:
+            pre = '' if lang == 'vi' else lang + '/'
+            old = '<url><loc>' + base + pre + quote(SP[lang]) + '</loc></url>'
+            new = '<url><loc>' + base + pre + quote(BV.DRP[lang]) + '</loc></url>'
+            if new not in s and old in s:
+                s = s.replace(old, old + '\n' + new, 1)
+        open(p, 'w', encoding='utf8').write(s)
+    for lang in ('vi',) + LANGS:
+        p = os.path.join(OUT, '' if lang == 'vi' else lang, 'tim-kiem.json')
+        if not os.path.exists(p): continue
+        j = json.load(open(p, encoding='utf8'))
+        if not any(x.get('u') == BV.DRP[lang] for x in j):
+            k = next((n for n, x in enumerate(j) if x.get('u') == SP[lang]), len(j) - 1) + 1
+            j.insert(k, {'u': BV.DRP[lang], 't': BV.DRL[lang], 'k': BV.KIND[lang], 'd': BV.DESC[lang]})
+        open(p, 'w', encoding='utf8').write(json.dumps(j, ensure_ascii=False, separators=(',', ':')))
+    log('trang Bài viết về Dr.Hung:', ', '.join(BV.DRP[l] for l in ('vi',) + LANGS))
 
 
 # ---------------- 4. dựng bản Dr.Hung ----------------
@@ -426,6 +516,7 @@ def main():
         built = os.path.join(tmp, 'site-new4')
         shutil.rmtree(OUT, ignore_errors=True)
         sl = slugs()
+        SP = story_files(sl)
         # trang bỏ: mọi bản ngôn ngữ, và trang chuyển hướng cũ trỏ tới chúng
         dropped = set()
         for p in DROP_PAGES:
@@ -513,9 +604,12 @@ def main():
                             e[k] = ' · '.join(x for x in e[k].split(' · ') if not re.search(r'Mê [Vv]ị Di Linh|2027', x))
                 s = json.dumps(j, ensure_ascii=False, separators=(',', ':'))
             s = brand_all(s, lang, rel.endswith('.html'))
+            if rel.endswith('.html') and SP.get(lang):
+                s = dr_nav(s, lang, SP[lang], 'story' if os.path.basename(new_rel) == SP[lang] else None)
             open(dst, 'w', encoding='utf8').write(s)
             kept += 1
         log(f'tệp: {kept}, đổi tên: {len(renames)}, link trang bỏ gỡ: {n_un}, khung ảnh gỡ: {n_fig}')
+        make_dr_pages(SP)
         reindex()
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
