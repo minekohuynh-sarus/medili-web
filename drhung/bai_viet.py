@@ -1,4 +1,5 @@
-# Trang "Bài viết về Dr.Hung" cho web €afé Dr.Hung (chị Ngân 29/12/2026).
+# Trang "Bài viết về bác sĩ Nguyễn Mạnh Hùng" cho web DR. HUNG COFFEE (chị Ngân 29/12/2026).
+# Không để "Dr Hung" trống không: nói về bác sĩ thì ghi đủ tên bác sĩ Nguyễn Mạnh Hùng, thương hiệu viết DR. HUNG COFFEE.
 # Nguồn: website của bác sĩ Nguyễn Mạnh Hùng https://drnguyenmanhhung.manus.space/ (trang chủ, /ve-bac-si, /an-tuong-chuyen-mon).
 # Mỗi bài chỉ có tiêu đề và một câu tóm tắt viết lại, kèm link đọc đầy đủ trên website của bác sĩ; không chép bài báo.
 # Không dùng ảnh của bác sĩ. Không nói gì về công dụng của cà phê với sức khỏe.
@@ -11,13 +12,14 @@ LANGS4 = ('vi', 'en', 'ja', 'zh')
 DRP = {'vi': 'bai-viet-dr-hung.html', 'en': 'articles-about-dr-hung.html',
        'ja': 'DrHungに関する記事.html', 'zh': '关于DrHung的文章.html'}
 # chữ của link ở menu, chân trang
-DRL = {'vi': 'Bài viết về Dr.Hung', 'en': 'Articles about Dr.Hung', 'ja': 'Dr.Hungに関する記事', 'zh': '关于Dr.Hung的文章'}
+DRL = {'vi': 'Bài viết về bác sĩ Nguyễn Mạnh Hùng', 'en': 'Articles about Dr. Nguyễn Mạnh Hùng',
+       'ja': 'Nguyễn Mạnh Hùng医師に関する記事', 'zh': '关于Nguyễn Mạnh Hùng医生的文章'}
 # link ở mục "Tên gọi" trang Câu chuyện
-DRLINK = {'vi': 'Bài viết về bác sĩ Hùng', 'en': 'Articles about Dr. Hùng', 'ja': 'Hùng医師に関する記事', 'zh': '关于Hùng医生的文章'}
+DRLINK = DRL
 KIND = {'vi': 'Trang', 'en': 'Page', 'ja': 'ページ', 'zh': '页面'}
 
-TITLE = {'vi': 'Bài viết về Dr.Hung · Bác sĩ Nguyễn Mạnh Hùng', 'en': 'Articles about Dr.Hung · Dr. Nguyễn Mạnh Hùng',
-         'ja': 'Dr.Hungに関する記事 · Nguyễn Mạnh Hùng医師', 'zh': '关于Dr.Hung的文章 · Nguyễn Mạnh Hùng医生'}
+TITLE = {'vi': 'Bài viết về bác sĩ Nguyễn Mạnh Hùng · DR. HUNG COFFEE', 'en': 'Articles about Dr. Nguyễn Mạnh Hùng · DR. HUNG COFFEE',
+         'ja': 'Nguyễn Mạnh Hùng医師に関する記事 · DR. HUNG COFFEE', 'zh': '关于Nguyễn Mạnh Hùng医生的文章 · DR. HUNG COFFEE'}
 DESC = {
     'vi': 'Bài viết về bác sĩ Nguyễn Mạnh Hùng, bác sĩ Ngoại Thần kinh – Cột sống: tóm tắt các bài báo, quá trình công tác, đào tạo và hoạt động học thuật quốc tế, kèm link đọc đầy đủ trên website của bác sĩ.',
     'en': 'Articles about Dr. Nguyễn Mạnh Hùng, neurosurgery and spine surgeon: summaries of press stories, his career, training and international academic work, with links to read them in full on his website.',
@@ -198,7 +200,7 @@ INTL = [
 DANTRI = 'https://dantri.com.vn/suc-khoe/bac-si-nguyen-manh-hung-benh-vien-fv-xem-benh-nhan-nhu-nguoi-nha-de-giup-do-20240822231641521.htm'
 
 T = {
-    'vi': dict(eye='Bài viết về Dr.Hung', h1='Bác sĩ Nguyễn Mạnh Hùng. <em>Chính xác và tận tâm.</em>',
+    'vi': dict(eye='Bài viết về bác sĩ', h1='Bác sĩ Nguyễn Mạnh Hùng. <em>Chính xác và tận tâm.</em>',
                lead='BS.CKI. Nguyễn Mạnh Hùng là bác sĩ Ngoại Thần kinh – Cột sống với hơn 20 năm kinh nghiệm, chuyên sâu về phẫu thuật thần kinh, phẫu thuật cột sống và các kỹ thuật ít xâm lấn. Trang này tập hợp các bài báo viết về bác sĩ, mỗi bài một đoạn tóm tắt ngắn, kèm đường dẫn đọc đầy đủ trên website của bác sĩ.',
                b1='Website của bác sĩ ↗', b2='Hồ sơ chuyên môn ↗',
                facts=[('20+', 'năm Ngoại Thần kinh – Cột sống'), ('9', 'bài báo viết về bác sĩ'), ('2005', 'tốt nghiệp Đại học Y Dược TP.HCM'), ('UBE', 'nội soi cột sống hai cổng')],
@@ -209,10 +211,10 @@ T = {
                ce='Quá trình công tác', pos='Vị trí', te='Đào tạo & giảng dạy',
                ie='Hoạt động học thuật quốc tế', ih='Chia sẻ chuyên môn <em>cùng đồng nghiệp quốc tế.</em>', aih='Tin tại AIH ↗',
                note='Nội dung trang được tóm tắt từ website của bác sĩ Nguyễn Mạnh Hùng (drnguyenmanhhung.manus.space) và các bài báo đã đăng. Trang chỉ giới thiệu về bác sĩ, không phải lời khuyên y khoa. Cần tư vấn hoặc đặt lịch khám, vui lòng liên hệ qua website của bác sĩ.',
-               l1='Câu chuyện tên gọi €afé Dr.Hung', l2='Thư viện kiến thức của bác sĩ ↗'),
-    'en': dict(eye='Articles about Dr.Hung', h1='Dr. Nguyễn Mạnh Hùng. <em>Precise and dedicated.</em>',
+               l1='Câu chuyện tên gọi DR. HUNG COFFEE', l2='Thư viện kiến thức của bác sĩ ↗'),
+    'en': dict(eye='Articles about the doctor', h1='Dr. Nguyễn Mạnh Hùng. <em>Precise and dedicated.</em>',
                lead='Dr. Nguyễn Mạnh Hùng is a neurosurgery and spine surgeon (Specialist Level I) with more than 20 years of experience, focused on neurosurgery, spine surgery and minimally invasive techniques. This page gathers press stories about him, each with a short summary and a link to read it in full (in Vietnamese) on his website.',
-               b1='Dr. Hùng’s website ↗', b2='Professional profile ↗',
+               b1='The doctor’s website ↗', b2='Professional profile ↗',
                facts=[('20+', 'years in neurosurgery and spine surgery'), ('9', 'press stories about him'), ('2005', 'graduated in medicine in Ho Chi Minh City'), ('UBE', 'biportal endoscopic spine surgery')],
                pe='In the press', ph='Stories <em>told in the press.</em>',
                pp='Each story below was retold by his website from an article published in the Vietnamese press, newest first. Open a story to read it in full (in Vietnamese).',
@@ -220,9 +222,9 @@ T = {
                q='“… perfectionism is the first requirement I set for myself.”', qc='Dr. Nguyễn Mạnh Hùng · Dân trí, 23.08.2024',
                ce='Career', pos='Position', te='Training & teaching',
                ie='International academic work', ih='Sharing expertise <em>with colleagues worldwide.</em>', aih='AIH news ↗',
-               note='This page summarises Dr. Nguyễn Mạnh Hùng’s website (drnguyenmanhhung.manus.space) and published press articles. It introduces Dr. Hùng and is not medical advice. For consultations or appointments, please contact him through his website.',
-               l1='The story behind the name €afé Dr.Hung', l2='Dr. Hùng’s knowledge library ↗'),
-    'ja': dict(eye='Dr.Hungに関する記事', h1='Nguyễn Mạnh Hùng医師。<em>正確さと献身。</em>',
+               note='This page summarises Dr. Nguyễn Mạnh Hùng’s website (drnguyenmanhhung.manus.space) and published press articles. It introduces the doctor and is not medical advice. For consultations or appointments, please contact him through his website.',
+               l1='The story behind the name DR. HUNG COFFEE', l2='The doctor’s knowledge library ↗'),
+    'ja': dict(eye='医師に関する記事', h1='Nguyễn Mạnh Hùng医師。<em>正確さと献身。</em>',
                lead='Nguyễn Mạnh Hùng医師（専門医I級）は、脳神経外科・脊椎外科で20年以上の経験を持つ外科医で、脳神経外科手術、脊椎手術、低侵襲手術を専門としています。このページでは、医師について書かれた新聞記事を短い要約とともに紹介し、医師のウェブサイトで全文（ベトナム語）を読めるようリンクしています。',
                b1='医師のウェブサイト ↗', b2='経歴 ↗',
                facts=[('20+', '脳神経外科・脊椎外科での経験年数'), ('9', '医師に関する新聞記事'), ('2005', 'ホーチミン市で医学部を卒業'), ('UBE', '二孔式脊椎内視鏡手術')],
@@ -233,8 +235,8 @@ T = {
                ce='経歴', pos='役職', te='学歴・研修・教育',
                ie='国際的な学術活動', ih='世界の医師たちと<em>専門知識を共有。</em>', aih='AIHのニュース ↗',
                note='このページは、Nguyễn Mạnh Hùng医師のウェブサイト（drnguyenmanhhung.manus.space）と掲載済みの新聞記事を要約したものです。医師の紹介を目的としており、医療上の助言ではありません。診察やご相談は、医師のウェブサイトからお問い合わせください。',
-               l1='€afé Dr.Hungという名前の由来', l2='医師の医療知識ライブラリー ↗'),
-    'zh': dict(eye='关于Dr.Hung的文章', h1='Nguyễn Mạnh Hùng医生。<em>精准与尽心。</em>',
+               l1='DR. HUNG COFFEEという名前の由来', l2='医師の医療知識ライブラリー ↗'),
+    'zh': dict(eye='关于医生的文章', h1='Nguyễn Mạnh Hùng医生。<em>精准与尽心。</em>',
                lead='Nguyễn Mạnh Hùng医生（一级专科医师）是神经外科与脊柱外科医生，拥有20多年经验，专长于神经外科手术、脊柱手术和微创技术。本页汇集了报刊上关于他的文章，每篇附简短摘要，并链接到医生的网站阅读全文（越南语）。',
                b1='医生的网站 ↗', b2='专业履历 ↗',
                facts=[('20+', '年神经外科与脊柱外科经验'), ('9', '篇关于医生的报道'), ('2005', '毕业于胡志明市医药大学'), ('UBE', '双通道脊柱内镜')],
@@ -245,7 +247,7 @@ T = {
                ce='工作经历', pos='职位', te='教育、培训与教学',
                ie='国际学术活动', ih='与国际同行<em>分享专业经验。</em>', aih='AIH新闻 ↗',
                note='本页内容摘自Nguyễn Mạnh Hùng医生的网站（drnguyenmanhhung.manus.space）及已发表的报刊文章，旨在介绍医生，并非医疗建议。如需咨询或预约，请通过医生的网站联系。',
-               l1='€afé Dr.Hung名称的由来', l2='医生的医学知识库 ↗'),
+               l1='DR. HUNG COFFEE名称的由来', l2='医生的医学知识库 ↗'),
 }
 
 CSS = ('<style id="dh-bv">'

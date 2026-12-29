@@ -1,4 +1,4 @@
-# Dựng web €afé Dr.Hung (caonguyendilinh.vn) từ mã web MeDili, chị Ngân 28/12/2026.
+# Dựng web DR. HUNG COFFEE (caonguyendilinh.vn) từ mã web MeDili, chị Ngân 28/12/2026; tên thương hiệu viết đủ DR. HUNG COFFEE (29/12/2026).
 # Chạy: python3 drhung/build.py   ->  ghi site-drhung/ (bản đầy đủ cho hosting caonguyendilinh.vn)
 # Cùng vùng trồng, cùng xưởng rang, cùng nhà phân phối DSunfood, cùng dòng hàng và giá như MeDili; chỉ đổi thương hiệu:
 #  1. chép mã web vào thư mục tạm, ẩn ảnh có chữ MeDili (drhung/cau-hinh.json, mục bo_anh), đổi liên hệ, đặt ảnh Dr.Hung
@@ -18,6 +18,10 @@ CFG = json.load(open(os.path.join(HERE, 'cau-hinh.json'), encoding='utf8'))
 OUT = os.path.join(ROOT, 'site-drhung')
 LANGS = ('en', 'ja', 'zh')
 DOMAIN = CFG['ten_mien']
+# tên thương hiệu luôn viết đủ "DR. HUNG COFFEE", không để "Dr.Hung" trống không (chị Ngân 29/12/2026);
+# riêng tên in trên logo giữ đúng như logo, và khi nói về bác sĩ thì ghi tên bác sĩ Nguyễn Mạnh Hùng
+BRAND = CFG['thuong_hieu']
+LOGO_NAME = '€afé DR.HUNG de La Montagne’s'
 TEXT_EXT = ('.html', '.json', '.xml', '.txt', '.js', '.css', '.svg', '.webmanifest')
 DROP_IMG = set(CFG['bo_anh'])
 # trang không đưa sang (tên trang tiếng Việt; bản EN/JA/ZH tra trong art/i18n/slugs.json)
@@ -280,8 +284,8 @@ DPP_WORDS = [
     ('コーヒーに夢中、<em>Origin Robusta Di Linhに夢中。</em>', '山から届くコーヒー、<em>Origin Robusta Di Linhから。</em>'),
     ('迷恋咖啡，<em>迷恋Origin Robusta Di Linh。</em>', '来自山间的咖啡，<em>源自Origin Robusta Di Linh。</em>'),
     ('Mê cà phê, mê Di Linh.', 'Cà phê của bác sĩ Hùng, từ ngọn núi.'),
-    ('In love with coffee, in love with Di Linh.', 'Dr. Hung’s coffee, from the mountain.'),
-    ('コーヒーに夢中、Di Linhに夢中。', 'Dr.Hungのコーヒー、山から。'), ('迷恋咖啡，迷恋Di Linh。', 'Dr.Hung的咖啡，来自山间。'),
+    ('In love with coffee, in love with Di Linh.', 'The doctor’s coffee, from the mountain.'),
+    ('コーヒーに夢中、Di Linhに夢中。', '医師のコーヒー、山から。'), ('迷恋咖啡，迷恋Di Linh。', '医生的咖啡，来自山间。'),
     # bảng giao cold brew, link Quầy pha ở trang cold brew
     ('GrabMart, ShopeeFood, quán Dr.Hung, hoặc', 'GrabMart, ShopeeFood, điểm phân phối Dr.Hung, hoặc'),
     ('GrabMart, ShopeeFood, €afé Dr.Hung, or', 'GrabMart, ShopeeFood, the Dr.Hung distribution point, or'),
@@ -496,6 +500,54 @@ def brand_all(s, lang, is_html):
     return san_xuat(diem_phan_phoi(brand_text(s, lang), lang, is_html), lang)
 
 
+# ---------------- tên thương hiệu viết đủ: DR. HUNG COFFEE (chị Ngân 29/12/2026) ----------------
+# chạy sau cùng trên mọi tệp chữ; "Dr.Hung" có dấu chấm chỉ có trong chữ hiển thị (tên tệp, link viết DrHung/drhung, không đụng tới)
+BRAND_FIX = [
+    # hộp hàng vẽ 3D ở trang máy cold brew: tên dài hơn nên thu nhỏ chữ cho vừa mặt hộp
+    (re.compile(r'style="font-size:6\.6px">DR\.HUNG</text>'), 'style="font-size:4.2px">' + BRAND + '</text>'),
+    (re.compile(r'€afé Dr\.Hung(?! de La Montagne)'), 'Dr.Hung'),
+    (re.compile(r'Dr\.Hung Phin Coffee'), BRAND + ' Phin'),
+    (re.compile(r'Dr\.Hung ?(?:Coffee|coffee|COFFEE)\b'), BRAND),
+    (re.compile(r'(?<![Tt]úi thơm )[Cc]à phê Dr\.Hung'), BRAND),                 # "điểm phân phối cà phê Dr.Hung" -> "điểm phân phối DR. HUNG COFFEE"
+    (re.compile(r'Dr\.Hung(?=コーヒーの香り)'), BRAND + ' '),
+    (re.compile(r'Dr\.Hung(?:の)?コーヒー'), BRAND),
+    (re.compile(r'Dr\.Hung(?=咖啡香包)'), BRAND + ' '),
+    (re.compile(r'Dr\.Hung(?:的)?咖啡'), BRAND),
+    (re.compile(r'DR\.HUNG(?! COFFEE| de La Montagne)'), BRAND),
+    (re.compile(r'Dr\.Hung(?! de La Montagne)'), BRAND),
+]
+BARE_RX = re.compile(r'Dr\.\s?H[uù]ng(?!\s?COFFEE)|\bDr\s+H[uù]ng|DR\.\s?HUNG(?! COFFEE| de La Montagne)')
+
+
+def ten_thuong_hieu(s):
+    for rx, b in BRAND_FIX:
+        s = rx.sub(b, s)
+    return s
+
+
+def nbsp_brand(s):
+    """Ở chân trang và menu Tất cả trang (cột hẹp), không ngắt dòng giữa tên DR. HUNG COFFEE."""
+    nb = BRAND.replace(' ', '&nbsp;')
+    seg = lambda m: m.group(0).replace(BRAND, nb)
+    s = re.sub(r'<footer class="mf">.*?</footer>', seg, s, flags=re.S)
+    return re.sub(r'<nav class="mh-pan".*?</nav>', seg, s, flags=re.S)
+
+
+def ten_thuong_hieu_all():
+    n = 0
+    for d, ds, fs in os.walk(OUT):
+        for f in fs:
+            if not f.endswith(TEXT_EXT): continue
+            p = os.path.join(d, f)
+            s = open(p, encoding='utf8').read()
+            t = ten_thuong_hieu(s)
+            if f.endswith('.html'):
+                t = nbsp_brand(t)
+            if t != s:
+                open(p, 'w', encoding='utf8').write(t); n += 1
+    log(f'tên thương hiệu viết đủ "{BRAND}": {n} tệp')
+
+
 # logo huy hiệu (Option 3, rộng/cao ~1,47): cỡ ô ảnh logo trên trang, chiều cao logo đầu trang
 LOGO_AR = 4506 / 3072
 LOGO_W = {'lgK': 170, 'lgk': 150, 'lgL': 180, 'lgD': 180}
@@ -521,19 +573,19 @@ def logo_tags(s):
     return s
 
 
-STORY = {
-    'vi': ('Tên gọi €afé Dr.Hung de La Montagne’s', 'Cà phê của bác sĩ Hùng, <em>từ ngọn núi.</em>',
-           ['Hơn một thế kỷ trước, bác sĩ người Pháp Alexandre Yersin băng rừng khám phá cao nguyên Lâm Đồng. Tiếp nối tinh thần yêu thiên nhiên ấy, Dr.Hung, một bác sĩ mê núi rừng, gắn bó với vườn cà phê ở Di Linh.',
-            'Chữ € thay cho chữ C là lời tri ân cội nguồn châu Âu của hành trình khám phá cao nguyên. Còn “de La Montagne’s” nghĩa là “Cà phê của bác sĩ Hùng từ ngọn núi”: vườn nằm ở độ cao khoảng 1.000 m, trên đất đỏ bazan Di Linh.']),
-    'en': ('The name €afé Dr.Hung de La Montagne’s', 'Dr. Hung’s coffee, <em>from the mountain.</em>',
-           ['More than a century ago, the French physician Alexandre Yersin crossed the forests to explore the Lâm Đồng highlands. Carrying on that love of nature, Dr. Hung, a doctor drawn to the mountains, tends a coffee farm in Di Linh.',
-            'The € in place of the C honours the European roots of that journey into the highlands. “de La Montagne’s” means “Dr. Hung’s coffee from the mountain”: the farm sits at about 1,000 m, on the red basalt soil of Di Linh.']),
-    'ja': ('€afé Dr.Hung de La Montagne’s という名前', 'Dr.Hungのコーヒー、<em>山から。</em>',
-           ['百年以上前、フランス人医師アレクサンドル・イェルサンは森を越えてラムドン高原を探検しました。その自然を愛する心を受け継ぎ、山を愛する医師Dr.HungがDi Linhのコーヒー農園を営んでいます。',
-            'Cの代わりの€は、高原への旅のヨーロッパのルーツへの感謝のしるしです。「de La Montagne’s」は「山から届くDr.Hungのコーヒー」という意味。農園は標高約1,000 m、Di Linhの赤い玄武岩土壌の上にあります。']),
-    'zh': ('€afé Dr.Hung de La Montagne’s 的由来', 'Dr.Hung的咖啡，<em>来自山间。</em>',
-           ['一百多年前，法国医生亚历山大·耶尔森穿越丛林，探索林同高原。秉承这份对自然的热爱，热爱山林的医生Dr.Hung在Di Linh照料着一片咖啡园。',
-            '以€代替C，是向这段高原探索之旅的欧洲渊源致敬。“de La Montagne’s”意为“来自山间的Dr.Hung咖啡”：咖啡园海拔约1,000米，坐落在Di Linh的红色玄武岩土壤上。']),
+STORY = {   # tên gọi: thương hiệu DR. HUNG COFFEE, logo €afé DR.HUNG de La Montagne’s; nói về bác sĩ thì ghi đủ tên
+    'vi': ('Tên gọi ' + BRAND, 'Cà phê của bác sĩ Hùng, <em>từ ngọn núi.</em>',
+           ['Hơn một thế kỷ trước, bác sĩ người Pháp Alexandre Yersin băng rừng khám phá cao nguyên Lâm Đồng. Tiếp nối tinh thần yêu thiên nhiên ấy, bác sĩ Nguyễn Mạnh Hùng, một người mê núi rừng, gắn bó với vườn cà phê ở Di Linh.',
+            'Trên logo ' + LOGO_NAME + ', chữ € thay cho chữ C là lời tri ân cội nguồn châu Âu của hành trình khám phá cao nguyên. Còn “de La Montagne’s” nghĩa là “Cà phê của bác sĩ Hùng từ ngọn núi”: vườn nằm ở độ cao khoảng 1.000 m, trên đất đỏ bazan Di Linh.']),
+    'en': ('The name ' + BRAND, 'The doctor’s coffee, <em>from the mountain.</em>',
+           ['More than a century ago, the French physician Alexandre Yersin crossed the forests to explore the Lâm Đồng highlands. Carrying on that love of nature, Dr. Nguyễn Mạnh Hùng, a doctor drawn to the mountains, tends a coffee farm in Di Linh.',
+            'On the ' + LOGO_NAME + ' logo, the € in place of the C honours the European roots of that journey into the highlands. “de La Montagne’s” means “the doctor’s coffee from the mountain”: the farm sits at about 1,000 m, on the red basalt soil of Di Linh.']),
+    'ja': (BRAND + 'という名前', '医師のコーヒー、<em>山から。</em>',
+           ['百年以上前、フランス人医師アレクサンドル・イェルサンは森を越えてラムドン高原を探検しました。その自然を愛する心を受け継ぎ、山を愛するNguyễn Mạnh Hùng医師がDi Linhのコーヒー農園を営んでいます。',
+            LOGO_NAME + 'のロゴで、Cの代わりの€は、高原への旅のヨーロッパのルーツへの感謝のしるしです。「de La Montagne’s」は「山から届く医師のコーヒー」という意味。農園は標高約1,000 m、Di Linhの赤い玄武岩土壌の上にあります。']),
+    'zh': (BRAND + ' 的由来', '医生的咖啡，<em>来自山间。</em>',
+           ['一百多年前，法国医生亚历山大·耶尔森穿越丛林，探索林同高原。秉承这份对自然的热爱，热爱山林的Nguyễn Mạnh Hùng医生在Di Linh照料着一片咖啡园。',
+            '在' + LOGO_NAME + '的标志上，以€代替C，是向这段高原探索之旅的欧洲渊源致敬。“de La Montagne’s”意为“来自山间的医生的咖啡”：咖啡园海拔约1,000米，坐落在Di Linh的红色玄武岩土壤上。']),
 }
 
 
@@ -749,6 +801,7 @@ def main():
             kept += 1
         log(f'tệp: {kept}, đổi tên: {len(renames)}, link trang bỏ gỡ: {n_un}, khung ảnh gỡ: {n_fig}')
         make_dr_pages(SP)
+        ten_thuong_hieu_all()
         reindex()
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
@@ -761,6 +814,16 @@ def _plain(s):
     s = re.sub(r'<[^>]+>', ' ', s)
     s = H.unescape(s).replace('\xa0', ' ')
     return unicodedata.normalize('NFC', re.sub(r'\s+', ' ', s)).strip()
+
+
+def _cut(t, n):
+    """Cắt chữ còn n ký tự; không để tên DR. HUNG COFFEE bị cắt dở ở cuối."""
+    if len(t) <= n: return t
+    t = t[:n]
+    k = t.rfind(BRAND[:3], max(0, n - len(BRAND)))
+    if k >= 0 and BRAND.startswith(t[k:]) and t[k:] != BRAND:
+        t = t[:k]
+    return t.rstrip(' ·')
 
 
 def reindex():
@@ -779,8 +842,8 @@ def reindex():
             b = re.sub(r'<footer class="mf">.*?</footer>', ' ', b, flags=re.S)
             b = re.sub(r'<aside class="mdtb.*?</aside>', ' ', b, flags=re.S)
             b = re.sub(r'<section class="contact".*?</section>', ' ', b, flags=re.S)
-            e['h'] = ' · '.join(dict.fromkeys(_plain(h) for h in re.findall(r'<h[1-3][^>]*>(.*?)</h[1-3]>', b, flags=re.S) if _plain(h)))[:600]
-            e['x'] = _plain(b)[:3000]
+            e['h'] = _cut(' · '.join(dict.fromkeys(_plain(h) for h in re.findall(r'<h[1-3][^>]*>(.*?)</h[1-3]>', b, flags=re.S) if _plain(h))), 600)
+            e['x'] = _cut(_plain(b), 3000)
         open(p, 'w', encoding='utf8').write(json.dumps(j, ensure_ascii=False, separators=(',', ':')))
 
 
@@ -797,6 +860,9 @@ def check():
             for m in re.finditer(r'(?i:(?<!farm )(?<!farm)medili|mecold|mephin|dsun\s*food)|Mê [vV]ị Di Linh|MÊ VỊ', s):
                 bad.append((rel, s[max(0, m.start() - 50):m.end() + 30].replace('\n', ' ')))
                 break
+            m = BARE_RX.search(s)   # tên Dr Hung trống không (phải là DR. HUNG COFFEE, hoặc tên bác sĩ Nguyễn Mạnh Hùng)
+            if m:
+                bad.append(('tên trống ' + rel, s[max(0, m.start() - 50):m.end() + 30].replace('\n', ' ')))
             if f.endswith('.html'):
                 n += 1
                 for m in re.finditer(r'(?:href|src)="([^"#?:]+?)(?:[#?][^"]*)?"', s):
@@ -805,7 +871,7 @@ def check():
                     t = os.path.normpath(os.path.join(d, unquote(u)))
                     if not os.path.exists(t):
                         missing.setdefault(os.path.relpath(t, OUT), set()).add(rel)
-    log(f'kiểm tra {n} trang: còn chữ MeDili ở {len(bad)} tệp, link/ảnh thiếu {len(missing)}')
+    log(f'kiểm tra {n} trang: còn chữ MeDili hoặc tên Dr Hung trống không ở {len(bad)} chỗ, link/ảnh thiếu {len(missing)}')
     for b in bad[:12]: log('  ', b)
     for k, v in list(missing.items())[:12]: log('   thiếu', k, '<-', sorted(v)[:3])
     return not bad and not missing
