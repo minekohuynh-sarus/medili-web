@@ -69,9 +69,15 @@ def prepare(tmp):
     old = "('p-sq-may-cay.jpg', 'Bao cà phê chất cao trên máy cày, hai người mặc áo MeDili đứng cạnh', 'Bao cà phê lên máy cày rời vườn.')"
     if old in s:
         s = s.replace(old, "('p-sq-trong-kho.jpg', 'Xe xúc làm việc trong kho cà phê dưới ánh đèn vàng', 'Trong kho, mùa thu hoạch.')")
-        open(p, 'w', encoding='utf8').write(s)
     else:
         log('!! không thấy ảnh p-sq-may-cay trong art/kit.py: bước gỡ ảnh sẽ bỏ khung ảnh này')
+    # tài khoản nhận chuyển khoản của Dr.Hung (drhung/cau-hinh.json "ngan_hang"); để trống thì trang Thanh toán không hiện mã QR
+    # (chị Ngân 29/12/2026: bỏ hết DSunfood, tài khoản Farm MeDili chị gửi sau)
+    bank = {k: NH.get(k, '') for k in ('bin', 'code', 'bank', 'acc', 'name')}
+    s, n = re.subn(r'^BANK = dict\(.*$', lambda m: 'BANK = ' + repr(bank) + '   # Dr.Hung: drhung/cau-hinh.json', s, count=1, flags=re.M)
+    if not n:
+        raise SystemExit('Không thấy BANK trong art/kit.py')
+    open(p, 'w', encoding='utf8').write(s)
 
 
 def run_build(tmp):
@@ -289,6 +295,139 @@ DPP_WORDS = [
     ('Quầy pha: cold brew tại quán', 'Quầy pha: công thức cold brew'), ('Brew Bar: cold brew at the café', 'Brew Bar: the cold brew recipe'),
     ('ブリューバー：カフェのコールドブリュー', 'ブリューバー：コールドブリューのレシピ'), ('冲煮吧台：店内冷萃', '冲煮吧台：冷萃配方'),
 ]
+# ---- chị Ngân 29/12/2026: bỏ hết thông tin DSunfood, thay bằng "Sản xuất: Farm MeDili Specialty Coffee" ----
+FARM = CFG.get('san_xuat') or 'Farm MeDili Specialty Coffee'
+NH = CFG.get('ngan_hang') or {}
+BANK_ON = bool(NH.get('bin') and NH.get('acc'))
+PHONE = CFG['lien_he']['dien_thoai']
+CO = {'vi': 'Công ty TNHH Thực phẩm DSunfood', 'en': 'DSunfood Food Co., Ltd.', 'ja': 'DSunfood食品有限会社', 'zh': 'DSunfood食品有限责任公司'}
+SX_RX = [
+    # chân trang: cột Phân phối · DSunfood thành Sản xuất · Farm MeDili
+    (r'<p class="mf-t">Phân phối · DSunfood</p><p>Công ty TNHH Thực phẩm DSunfood<br>([^<]*)</p><p>Vườn &amp; xưởng rang<br>([^<]*)</p>',
+     '<p class="mf-t">Sản xuất · Farm MeDili</p><p>' + FARM + '<br>Vườn &amp; xưởng rang: \\2</p><p>Điểm phân phối<br>\\1</p>'),
+    (r'<p class="mf-t">Distribution · DSunfood</p><p>DSunfood Food Co\., Ltd\.<br>([^<]*)</p><p>Farm &amp; roastery<br>([^<]*)</p>',
+     '<p class="mf-t">Production · Farm MeDili</p><p>' + FARM + '<br>Farm &amp; roastery: \\2</p><p>Distribution point<br>\\1</p>'),
+    (r'<p class="mf-t">販売元 · DSunfood</p><p>DSunfood食品有限会社<br>([^<]*)</p><p>農園・焙煎所<br>([^<]*)</p>',
+     '<p class="mf-t">生産 · Farm MeDili</p><p>' + FARM + '<br>農園・焙煎所：\\2</p><p>販売拠点<br>\\1</p>'),
+    (r'<p class="mf-t">经销 · DSunfood</p><p>DSunfood食品有限责任公司<br>([^<]*)</p><p>庄园与烘焙厂<br>([^<]*)</p>',
+     '<p class="mf-t">生产 · Farm MeDili</p><p>' + FARM + '<br>庄园与烘焙厂：\\2</p><p>经销点<br>\\1</p>'),
+    # khối liên hệ cuối trang
+    (r'Phân phối: Công ty TNHH Thực phẩm DSunfood, ([^<]*?)\.<br>Vườn và xưởng rang: ([^<]*?)\.',
+     'Sản xuất: ' + FARM + ', \\2.<br>Điểm phân phối: \\1.'),
+    (r'Distributor: DSunfood Food Co\., Ltd\., ([^<]*?)\.<br>Farm and roastery: ([^<]*?)\.',
+     'Production: ' + FARM + ', \\2.<br>Distribution point: \\1.'),
+    (r'販売元：DSunfood食品有限会社、([^<]*?)。<br>農園・焙煎所：([^<]*?)。', '生産：' + FARM + '、\\2。<br>販売拠点：\\1。'),
+    (r'经销商：DSunfood食品有限责任公司，([^<]*?)。<br>庄园与烘焙厂：([^<]*?)。', '生产：' + FARM + '，\\2。<br>经销点：\\1。'),
+    # trang Điểm phân phối: câu giới thiệu
+    (r'Công ty TNHH Thực phẩm DSunfood tại 143 Phạm Văn Hai(?:, Tân Bình,)? là', '143 Phạm Văn Hai, Tân Bình là'),
+    (r'DSunfood Food Co\., Ltd\. at 143 Phạm Văn Hai(?:, Tân Bình,)? is', '143 Phạm Văn Hai, Tân Bình, is'),
+    (r'143 Phạm Văn HaiのDSunfood食品有限会社は、', '143 Phạm Văn Hai（Tân Bình）は、'),
+    (r'位于143 Phạm Văn Hai的DSunfood食品有限责任公司是', '143 Phạm Văn Hai（Tân Bình）是'),
+    # trang Chính sách: khối liên hệ
+    (r'<h3>(?:Công ty TNHH Thực phẩm DSunfood · phân phối Dr\.Hung)</h3><p>(143 [^<]*)</p>', '<h3>' + FARM + ' · sản xuất Dr.Hung</h3><p>Điểm phân phối: \\1</p>'),
+    (r'<h3>(?:DSunfood Food Co\., Ltd\. · Dr\.Hung distributor)</h3><p>(143 [^<]*)</p>', '<h3>' + FARM + ' · Dr.Hung producer</h3><p>Distribution point: \\1</p>'),
+    (r'<h3>(?:DSunfood食品有限会社 · Dr\.Hung販売元)</h3><p>(143 [^<]*)</p>', '<h3>' + FARM + ' · Dr.Hung生産元</h3><p>販売拠点：\\1</p>'),
+    (r'<h3>(?:DSunfood食品有限责任公司 · Dr\.Hung经销商)</h3><p>(143 [^<]*)</p>', '<h3>' + FARM + ' · Dr.Hung生产方</h3><p>经销点：\\1</p>'),
+    # bảo mật: đơn vị vận hành
+    (r'Đơn vị vận hành: Công ty TNHH Thực phẩm DSunfood, 143 Phạm Văn Hai, Phường Tân Sơn Nhất, Quận Tân Bình, TP\.HCM',
+     'Đơn vị vận hành: ' + FARM + ', Thôn 11, Xã Di Linh, Lâm Đồng'),
+    (r'Operator: DSunfood Food Co\., Ltd\., 143 Phạm Văn Hai, Phường Tân Sơn Nhất, Quận Tân Bình, TP\.HCM',
+     'Operator: ' + FARM + ', Thôn 11, Xã Di Linh, Lâm Đồng'),
+    (r'運営：DSunfood食品有限会社、143 Phạm Văn Hai, Phường Tân Sơn Nhất, Quận Tân Bình, TP\.HCM', '運営：' + FARM + '、Thôn 11, Xã Di Linh, Lâm Đồng'),
+    (r'运营方：DSunfood食品有限责任公司，143 Phạm Văn Hai, Phường Tân Sơn Nhất, Quận Tân Bình, TP\.HCM', '运营方：' + FARM + '，Thôn 11, Xã Di Linh, Lâm Đồng'),
+]
+SX_WORDS = [
+    # ô địa điểm (trang chủ, HORECA, Đồng hành, Liên hệ)
+    ('<span class="k">Vườn &amp; xưởng rang</span>', '<span class="k">Sản xuất · ' + FARM + '</span>'),
+    ('<span class="k">Farm &amp; roastery</span>', '<span class="k">Production · ' + FARM + '</span>'),
+    ('<span class="k">農園と焙煎所</span>', '<span class="k">生産 · ' + FARM + '</span>'),
+    ('<span class="k">庄园与烘焙厂</span>', '<span class="k">生产 · ' + FARM + '</span>'),
+    ('Phân phối · Công ty TNHH Thực phẩm DSunfood', 'Điểm phân phối'), ('Distribution · DSunfood Food Co., Ltd.', 'Distribution point'),
+    ('販売 · DSunfood食品有限会社', '販売拠点'), ('经销 · DSunfood食品有限责任公司', '经销点'),
+    ('<h3>Điểm phân phối · DSunfood</h3>', '<h3>Điểm phân phối Dr.Hung</h3>'), ('<h3>Distribution point · DSunfood</h3>', '<h3>Dr.Hung distribution point</h3>'),
+    ('<h3>販売拠点 · DSunfood</h3>', '<h3>Dr.Hung販売拠点</h3>'), ('<h3>经销点 · DSunfood</h3>', '<h3>Dr.Hung经销点</h3>'),
+    # hóa đơn VAT: bỏ tên đơn vị xuất
+    ('Hóa đơn VAT do Công ty TNHH Thực phẩm DSunfood xuất. Cần hóa đơn, bạn gửi', 'Cần hóa đơn VAT, bạn gửi'),
+    ('VAT invoices are issued by DSunfood Food Co., Ltd. If you need an invoice, send', 'If you need a VAT invoice, send'),
+    ('VAT請求書はDSunfood食品有限会社が発行します。必要な場合は、', 'VAT請求書が必要な場合は、'),
+    ('增值税发票由DSunfood食品有限责任公司开具。如需发票，', '如需增值税发票，'),
+    (' Hóa đơn VAT do Công ty TNHH Thực phẩm DSunfood xuất.', ''), (' VAT invoices are issued by DSunfood Food Co., Ltd.', ''),
+    ('VAT請求書はDSunfood食品有限会社が発行します。', ''), ('增值税发票由DSunfood食品有限责任公司开具。', ''),
+    # nhãn phụ mẫu và hồ sơ bán hàng ở trang Cold Brew
+    ('……/DSUNFOOD/', '……/FARMMEDILI/'),
+    ('Công ty TNHH Thực phẩm DSunfood, ${ADDR}. ĐT ${PHONE}.', FARM + ', ${ADDR_FARM}. ĐT ${PHONE}.'),
+    ('DSunfood Food Co., Ltd., ${ADDR}. Tel. ${PHONE}.', FARM + ', ${ADDR_FARM}. Tel. ${PHONE}.'),
+    ('DSunfood食品有限会社、${ADDR}。電話 ${PHONE}。', FARM + '、${ADDR_FARM}。電話 ${PHONE}。'),
+    ('DSunfood食品有限责任公司，${ADDR}。电话 ${PHONE}。', FARM + '，${ADDR_FARM}。电话 ${PHONE}。'),
+    ('Công ty TNHH Thực phẩm DSunfood đứng tên tổ chức', FARM + ' đứng tên tổ chức'),
+    ('DSunfood Food Co., Ltd. is named as the organization', FARM + ' is named as the organization'),
+    ('DSunfood食品有限会社が製品の責任組織', FARM + 'が製品の責任組織'), ('DSunfood食品有限责任公司作为产品责任单位', FARM + '作为产品责任单位'),
+    # sơ đồ Từ vườn đến ly
+    ('DSunfood, 143 Phạm Văn Hai, TP.HCM', '143 Phạm Văn Hai, TP.HCM'), ('DSunfood, 143 Phạm Văn Hai, Ho Chi Minh City', '143 Phạm Văn Hai, Ho Chi Minh City'),
+    ('DSunfood、143 Phạm Văn Hai、ホーチミン市', '143 Phạm Văn Hai、ホーチミン市'), ('DSunfood，143 Phạm Văn Hai，胡志明市', '143 Phạm Văn Hai，胡志明市'),
+    # tin giá tiêu
+    ('Vườn Rừng Di Linh của DSunFood được chọn', 'Vườn Rừng Di Linh được chọn'),
+    ('Vườn Rừng Di Linh whole black pepper line from DSunFood is selected', 'Vườn Rừng Di Linh whole black pepper line is selected'),
+    ('DSunFoodの黒胡椒（ホール）Vườn Rừng Di Linhシリーズ', '黒胡椒（ホール）Vườn Rừng Di Linhシリーズ'),
+    ('DSunFood的Vườn Rừng Di Linh整粒黑胡椒系列', 'Vườn Rừng Di Linh整粒黑胡椒系列'),
+]
+# trang Thanh toán: câu nói tiền vào tài khoản DSunfood
+if BANK_ON:
+    _ten = NH.get('ten_hien_thi') or FARM
+    SX_PAY = [
+        (r'Tiền chuyển vào tài khoản Công ty TNHH Thực phẩm DSunfood, đơn vị phân phối Dr\.Hung\.', 'Tiền chuyển vào tài khoản ' + _ten + '.'),
+        (r"The money goes to the account of DSunfood Food Co\., Ltd\., Dr\.Hung(?:'|’)s distributor\.", 'The money goes to the account of ' + _ten + '.'),
+        (r'お振込先は、Dr\.Hungの販売元であるDSunfood食品有限会社の口座です。', 'お振込先は' + _ten + 'の口座です。'),
+        (r'款项转入Dr\.Hung经销商DSunfood食品有限责任公司的账户。', '款项转入' + _ten + '的账户。'),
+        (r'Dr\.Hung chỉ nhận chuyển khoản vào tài khoản Công ty TNHH Thực phẩm DSunfood ghi trên trang này\.', 'Dr.Hung chỉ nhận chuyển khoản vào tài khoản ' + _ten + ' ghi trên trang này.'),
+        (r'Dr\.Hung only accepts transfers to the DSunfood Food Co\., Ltd\. account shown on this page\.', 'Dr.Hung only accepts transfers to the ' + _ten + ' account shown on this page.'),
+        (r'Dr\.Hungへのお振込は、このページに記載のDSunfood食品有限会社の口座でのみ受け付けます。', 'Dr.Hungへのお振込は、このページに記載の' + _ten + 'の口座でのみ受け付けます。'),
+        (r'Dr\.Hung只接受转入本页所示DSunfood食品有限责任公司账户的款项。', 'Dr.Hung只接受转入本页所示' + _ten + '账户的款项。'),
+    ]
+else:
+    SX_PAY = [
+        (r'(<p class="lead" id="tt-lead">)[^<]*DSunfood[^<]*(</p>)', None),   # theo thứ tiếng, xem SX_LEAD
+        (r'Dr\.Hung chỉ nhận chuyển khoản vào tài khoản Công ty TNHH Thực phẩm DSunfood ghi trên trang này\.',
+         'Dr.Hung chỉ nhận chuyển khoản vào tài khoản do Dr.Hung gửi qua Zalo ' + PHONE + '.'),
+        (r'Dr\.Hung only accepts transfers to the DSunfood Food Co\., Ltd\. account shown on this page\.',
+         'Dr.Hung only accepts transfers to the account Dr.Hung sends you on Zalo (' + PHONE + ').'),
+        (r'Dr\.Hungへのお振込は、このページに記載のDSunfood食品有限会社の口座でのみ受け付けます。',
+         'Dr.Hungへのお振込は、Dr.HungがZalo（' + PHONE + '）でお知らせする口座でのみ受け付けます。'),
+        (r'Dr\.Hung只接受转入本页所示DSunfood食品有限责任公司账户的款项。', 'Dr.Hung只接受转入Dr.Hung通过Zalo（' + PHONE + '）告知的账户的款项。'),
+        (r'Chuyển khoản ngay bằng mã QR khi đặt hàng \(app ngân hàng, MoMo, ZaloPay\), hoặc trả tiền mặt khi nhận hàng\.',
+         'Chuyển khoản theo thông tin Dr.Hung gửi qua Zalo, hoặc trả tiền mặt khi nhận hàng.'),
+        (r'Pay by bank transfer with a QR code when you order \(banking app, MoMo, ZaloPay\), or pay cash on delivery\.',
+         'Pay by bank transfer using the details Dr.Hung sends you on Zalo, or pay cash on delivery.'),
+        (r'ご注文時にQRコードで銀行振込（銀行アプリ、MoMo、ZaloPay）いただくか、代金引換（現金）でお支払いください。',
+         'Dr.HungがZaloでお知らせする口座へのお振込、または代金引換（現金）でお支払いください。'),
+        (r'下单时扫描二维码银行转账（银行应用、MoMo、ZaloPay），或货到付款（现金）。', '按Dr.Hung通过Zalo告知的账户银行转账，或货到付款（现金）。'),
+        # chưa có mã QR: bỏ dòng lưu ý về mã QR
+        (r'<li>Mã QR dùng với app ngân hàng và ví điện tử tại Việt Nam\.[^<]*</li>', ''),
+        (r'<li>The QR code works with banking and e-wallet apps in Vietnam\.[^<]*</li>', ''),
+        (r'<li>QRコードはベトナム国内の銀行アプリと電子ウォレットで使えます。[^<]*</li>', ''),
+        (r'<li>二维码适用于越南境内的银行应用和电子钱包。[^<]*</li>', ''),
+    ]
+SX_LEAD = {'vi': 'Bạn nhắn Zalo ' + PHONE + ' để nhận thông tin chuyển khoản, hoặc trả tiền mặt khi nhận hàng.',
+           'en': 'Message us on Zalo (' + PHONE + ') for the transfer details, or pay cash on delivery.',
+           'ja': 'お振込先はZalo（' + PHONE + '）でお知らせします。代金引換（現金）でもお支払いいただけます。',
+           'zh': '请通过Zalo（' + PHONE + '）联系我们获取转账信息，或选择货到付款（现金）。'}
+
+
+def san_xuat(s, lang):
+    if 'DSunfood' not in s and 'DSunFood' not in s and 'DSUNFOOD' not in s:
+        return s
+    for rx, rep in SX_RX:
+        s = re.sub(rx, rep, s)
+    for a, b in SX_WORDS:
+        s = s.replace(a, b)
+    for rx, rep in SX_PAY:
+        if rep is None:
+            s = re.sub(rx, lambda m: m.group(1) + SX_LEAD[lang] + m.group(2), s)
+        else:
+            s = re.sub(rx, rep, s)
+    return s
+
+
 DPP_TITLE = {'vi': 'Điểm phân phối Dr.Hung · 143 Phạm Văn Hai', 'en': 'Dr.Hung distribution point · 143 Phạm Văn Hai',
              'ja': 'Dr.Hung販売拠点 · 143 Phạm Văn Hai', 'zh': 'Dr.Hung经销点 · 143 Phạm Văn Hai'}
 DPP_EYE = {'vi': 'Điểm phân phối', 'en': 'Distribution point', 'ja': '販売拠点', 'zh': '经销点'}
@@ -354,7 +493,7 @@ def brand_text(s, lang):
 
 
 def brand_all(s, lang, is_html):
-    return diem_phan_phoi(brand_text(s, lang), lang, is_html)
+    return san_xuat(diem_phan_phoi(brand_text(s, lang), lang, is_html), lang)
 
 
 # logo huy hiệu (Option 3, rộng/cao ~1,47): cỡ ô ảnh logo trên trang, chiều cao logo đầu trang
@@ -655,7 +794,7 @@ def check():
             if BRAND_RX.search(rel): bad.append(('tên tệp', rel))
             if not f.endswith(TEXT_EXT): continue
             s = open(p, encoding='utf8').read()
-            for m in re.finditer(r'(?i:medili|mecold|mephin)|Mê [vV]ị Di Linh|MÊ VỊ', s):
+            for m in re.finditer(r'(?i:(?<!farm )(?<!farm)medili|mecold|mephin|dsun\s*food)|Mê [vV]ị Di Linh|MÊ VỊ', s):
                 bad.append((rel, s[max(0, m.start() - 50):m.end() + 30].replace('\n', ' ')))
                 break
             if f.endswith('.html'):
