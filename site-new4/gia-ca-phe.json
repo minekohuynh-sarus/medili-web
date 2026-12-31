@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T13:38:00+07:00",
+ "updated": "2026-12-31T13:38:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -1313,6 +1313,36 @@
     {
      "name": "Báo Lâm Đồng",
      "url": "https://baolamdong.vn/gia-ca-phe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 73200,
+    "daklak": 73400,
+    "gialai": 73400,
+    "daknong": 73500
+   },
+   "world": {
+    "robusta": 2834,
+    "robustaChg": -30,
+    "robustaPct": -1.05,
+    "robustaTerm": "03/2027",
+    "arabica": 283.75,
+    "arabicaChg": 0.9,
+    "arabicaPct": 0.32,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "Thị trường cà phê",
+     "url": "https://thitruongcaphe.vn/gia-ca-phe/dak-lak"
+    },
+    {
+     "name": "Doanh nghiệp Kinh tế Xanh",
+     "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html"
     }
    ]
   }
