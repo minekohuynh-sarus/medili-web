@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T13:38:00+07:00",
+ "updated": "2027-01-01T19:38:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -1348,12 +1348,12 @@
   },
   {
    "date": "2027-01-01",
-   "time": "13:38",
+   "time": "19:38",
    "vn": {
     "lamdong": 73200,
-    "daklak": null,
-    "gialai": null,
-    "daknong": null
+    "daklak": 73500,
+    "gialai": 73500,
+    "daknong": 73500
    },
    "world": {
     "robusta": 2849,
@@ -1377,6 +1377,10 @@
     {
      "name": "Báo Lâm Đồng",
      "url": "https://baolamdong.vn/gia-ca-phe"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe/tinh-lam-dong"
     }
    ]
   }
