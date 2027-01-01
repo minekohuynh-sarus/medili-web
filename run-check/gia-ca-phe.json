@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T13:38:00+07:00",
+ "updated": "2027-01-01T13:38:00+07:00",
  "days": [
   {
    "date": "2026-10-31",
@@ -1343,6 +1343,40 @@
     {
      "name": "Doanh nghiệp Kinh tế Xanh",
      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-31122026-nhan-xo-giam-con-73875-dongkg-a58482.html"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "time": "13:38",
+   "vn": {
+    "lamdong": 73200,
+    "daklak": null,
+    "gialai": null,
+    "daknong": null
+   },
+   "world": {
+    "robusta": 2849,
+    "robustaChg": 15,
+    "robustaPct": 0.53,
+    "robustaTerm": "03/2027",
+    "arabica": 282.0,
+    "arabicaChg": -1.75,
+    "arabicaPct": -0.62,
+    "arabicaTerm": "03/2027"
+   },
+   "src": [
+    {
+     "name": "VietNamNet",
+     "url": "https://dantocphattrien.vietnamnet.vn/gia-ca-phe/tinh-lam-dong"
+    },
+    {
+     "name": "Giá cà phê",
+     "url": "https://giacaphe.com/gia-ca-phe-lam-dong/"
+    },
+    {
+     "name": "Báo Lâm Đồng",
+     "url": "https://baolamdong.vn/gia-ca-phe"
     }
    ]
   }
